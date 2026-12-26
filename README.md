@@ -2,13 +2,17 @@
 
 # readoutkorea: Korean Governance Echo Tracker
 
-readoutkorea traces how global governance agendas show up in Korean law, agencies, and courts.
+readoutkorea traces how global governance agendas show up in Korean law, agencies, and courts. It sets the two texts side by side, links to both sources, and grades the evidence.
 
-**Live site: [readoutkorea.russkysong.com](https://readoutkorea.russkysong.com/)**
+**[Open the site](https://readoutkorea.russkysong.com/)** · [All patterns](https://readoutkorea.russkysong.com/tracker) · [How we grade](https://readoutkorea.russkysong.com/methodology) · [Changelog](https://readoutkorea.russkysong.com/changelog)
 
-## 1. What readoutkorea asks
+[![The readoutkorea home page: a UN convention beside a Korean law, with the grade and the gap in years between them](docs/images/home.png)](https://readoutkorea.russkysong.com/)
 
-A global body publishes a recommendation, a guideline, or a treaty. Later, similar wording appears in a Korean law or policy. Did the Korean text follow the global one, and what is the evidence?
+**On this page:** [What it tells you](#1-what-readoutkorea-tells-you) · [Agenda](#2-the-agenda-it-follows) · [Method](#3-the-method-step-by-step) · [AI](#4-how-ai-is-used) · [Example](#5-one-pattern-start-to-finish) · [Limits](#6-what-the-grades-can-and-cannot-show) · [Reuse](#7-reuse-and-contact)
+
+## 1. What readoutkorea tells you
+
+A global body publishes a recommendation, a guideline, or a treaty. Later, similar wording appears in a Korean law or policy. readoutkorea tells you which texts match, which one came first, and how strong the evidence is that the Korean text followed the global one.
 
 International norms often travel through "soft law" such as recommendations, guidelines, and coordination frameworks, and appear in domestic policy without formal treaties or direct democratic consent. readoutkorea puts the two texts side by side, links to both sources, and grades the evidence from A to D. Each pair is called a pattern. A pattern is a hypothesis to verify, not a verdict.
 
@@ -166,15 +170,11 @@ A grade records how strong the evidence is that the Korean text follows the glob
 
 Treat grades C and D as leads, not findings. Open both primary sources before citing a pattern, and prefer the official text of a law to any summary, ours included.
 
-## 7. Run it, reuse it, get in touch
+## 7. Reuse and contact
 
-```bash
-git clone https://github.com/russkysong/readoutkorea.git
-cd readoutkorea
-npm install
-npm run dev        # http://localhost:3010, needs Node.js 20 or later
-```
+This repository holds the site's code and the full record of patterns, in [`data/patterns-export.json`](data/patterns-export.json).
 
 - **Privacy:** the site uses no cookies. It counts visits with Cloudflare Web Analytics and feature use with PostHog, and never sends search words. [`lib/usage-counts.ts`](lib/usage-counts.ts) lists every count.
 - **License:** [MIT](LICENSE)
 - **Contact and corrections:** [admin@russkysong.com](mailto:admin@russkysong.com)
+- **Sister project:** [readoutrussia](https://github.com/russkysong/readoutrussia) collects what Russian officials say, in Russian and English.
