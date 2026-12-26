@@ -157,7 +157,7 @@ export function PolicyTable({ seedQuery, seedCategory, laws = [] }: PolicyTableP
           onClick={async () => {
             const { exportPatternsCsv } = await import('@/lib/export-utils');
             const csv = exportPatternsCsv(isEnglish);
-            triggerDownload('policyecho-patterns.csv', csv, 'text/csv;charset=utf-8;');
+            triggerDownload('readoutkorea-patterns.csv', csv, 'text/csv;charset=utf-8;');
             countUse('file_saved', { kind: 'csv' });
           }}
           className="btn btn-secondary"

@@ -51,9 +51,9 @@ const TIER_PHRASE: Record<string, string> = {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
   const pattern = getEnrichedPattern(id);
-  if (!pattern) return { title: 'Pattern not found | PolicyEcho' };
+  if (!pattern) return { title: 'Pattern not found | readoutkorea' };
 
-  const title = `${pattern.echoTitle || pattern.topic} | PolicyEcho`;
+  const title = `${pattern.echoTitle || pattern.topic} | readoutkorea`;
   // Lead with the evidence tier, then the global-side text as the summary.
   const summary = pattern.globalText.replace(/\s+/g, ' ').trim();
   const description = `${TIER_PHRASE[pattern.confidenceTier]} — ${summary.length > 155 ? summary.slice(0, 152).replace(/\S*$/, '').trimEnd() + '…' : summary}`;

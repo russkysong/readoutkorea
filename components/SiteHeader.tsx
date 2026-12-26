@@ -103,7 +103,7 @@ export function SiteHeaderFallback() {
   return (
     <header className="site-header sticky top-0 z-30 border-b border-ink-800 bg-vault-base">
       <div className="page flex h-14 items-center gap-6 lg:h-[4.5rem]">
-        <Link href="/" className="text-[1.3125rem] font-semibold text-ink-100">PolicyEcho</Link>
+        <Link href="/" className="text-[1.375rem] font-semibold tracking-[0.02em] [font-variant-caps:small-caps] text-ink-100">readoutkorea</Link>
         <MenuLine />
         <div className="ml-auto h-9 w-40" />
       </div>
@@ -181,8 +181,8 @@ export function SiteHeader() {
         className={`site-header sticky top-0 border-b border-ink-800 bg-vault-base ${paletteOpen ? 'z-[110]' : 'z-30'}`}
       >
         <div className="page flex h-14 items-center gap-5 lg:h-[4.5rem] xl:gap-6">
-          <Link href="/" className="text-[1.3125rem] font-semibold tracking-[-0.01em] text-ink-100">
-            PolicyEcho
+          <Link href="/" className="text-[1.375rem] font-semibold tracking-[0.02em] [font-variant-caps:small-caps] text-ink-100">
+            readoutkorea
           </Link>
           <MenuLine />
           <div className="relative ml-auto min-w-0 max-w-[16rem] flex-1 lg:w-36 lg:flex-none xl:w-40">

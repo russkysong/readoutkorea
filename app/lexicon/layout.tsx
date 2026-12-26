@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 // page.tsx is a client component, so route metadata lives in this layout.
 export const metadata: Metadata = {
-  title: 'Dictionary | PolicyEcho',
+  title: 'Dictionary | readoutkorea',
   description:
     'Terms that recur across global governance documents: the ordinary reading, what each term means in policy use, and where it appears.',
 };

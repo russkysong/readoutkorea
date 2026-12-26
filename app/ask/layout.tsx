@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Moved | PolicyEcho',
+  title: 'Moved | readoutkorea',
   robots: { index: false },
 };
 

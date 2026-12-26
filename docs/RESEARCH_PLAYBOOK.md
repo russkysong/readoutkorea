@@ -1,9 +1,9 @@
-# PolicyEcho Research Playbook
+# readoutkorea Research Playbook
 ## How to Find and Verify New Global → Korea Echo Patterns
 
 **Version:** 1.0  
 **Date:** 2026-06-15  
-**Purpose:** Systematic, repeatable methodology for discovering, sourcing, and drafting new Echo Patterns for the PolicyEcho database.
+**Purpose:** Systematic, repeatable methodology for discovering, sourcing, and drafting new Echo Patterns for the readoutkorea database.
 
 ---
 

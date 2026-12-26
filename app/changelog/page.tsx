@@ -3,13 +3,13 @@ import ChangelogContent from './ChangelogContent';
 import { OG_IMAGE } from '@/lib/og-image';
 
 export const metadata: Metadata = {
-  title: 'Changelog | PolicyEcho',
-  description: 'Dated changes to the PolicyEcho corpus and site.',
-  alternates: { types: { 'application/rss+xml': 'https://policyecho.russkysong.com/feed.xml' } },
+  title: 'Changelog | readoutkorea',
+  description: 'Dated changes to the readoutkorea corpus and site.',
+  alternates: { types: { 'application/rss+xml': 'https://readoutkorea.russkysong.com/feed.xml' } },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Changelog | PolicyEcho',
-    description: 'Dated changes to the PolicyEcho corpus and site.',
+    title: 'Changelog | readoutkorea',
+    description: 'Dated changes to the readoutkorea corpus and site.',
   },
 };
 

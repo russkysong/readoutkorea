@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Compute multilingual sentence embeddings for PolicyEcho patterns.
+Compute multilingual sentence embeddings for readoutkorea patterns.
 
 This script loads pattern data (exported as JSON), computes multilingual
 embeddings for both the global (English) and Korean echo texts, calculates

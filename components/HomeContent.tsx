@@ -218,7 +218,7 @@ export function HomeContent({ data }: { data: HomeData }) {
           <>
             <h1 className="facing-title">How global policy language enters Korean law</h1>
             <p className="mt-6 max-w-[31rem] text-[1.125rem] leading-[1.62] text-ink-400 lg:text-[1.1875rem]">
-              PolicyEcho records where the wording and concepts of UN, EU, BIS and OECD documents reappear in Korean
+              readoutkorea records where the wording and concepts of UN, EU, BIS and OECD documents reappear in Korean
               statutes, agency rules and national plans. Each entry sets the two sides next to each other, grades the
               evidence, and links the primary sources.
             </p>
@@ -236,7 +236,7 @@ export function HomeContent({ data }: { data: HomeData }) {
           <div lang="ko" className="max-lg:pb-2 max-lg:pt-1">
             <p className="facing-title" role="presentation">글로벌 정책 언어는 어떻게 한국 법이 되는가</p>
             <p className="mt-6 max-w-[31rem] text-[1.0625rem] leading-[1.85] text-ink-400">
-              PolicyEcho는 UN·EU·BIS·OECD 문서의 표현과 개념이 한국 법령·기관 규칙·국가계획에 다시 나타나는 사례를 기록합니다.
+              readoutkorea는 UN·EU·BIS·OECD 문서의 표현과 개념이 한국 법령·기관 규칙·국가계획에 다시 나타나는 사례를 기록합니다.
               각 항목은 두 쪽을 나란히 놓고 증거 등급을 매기며 1차 출처를 연결합니다.
             </p>
           </div>
@@ -296,12 +296,12 @@ export function HomeContent({ data }: { data: HomeData }) {
           className="pt-10 lg:pt-12 max-lg:[&>.leaf-r]:hidden"
           left={
             <p data-text-status="summary" className="border-t border-ink-800 pt-3 text-sm italic text-ink-500">
-              {isEnglish ? 'From here both sides are PolicyEcho summaries, not quotations.' : '아래 양쪽은 모두 PolicyEcho 요약이며 원문 인용이 아닙니다.'}
+              {isEnglish ? 'From here both sides are readoutkorea summaries, not quotations.' : '아래 양쪽은 모두 readoutkorea 요약이며 원문 인용이 아닙니다.'}
             </p>
           }
           right={
             <p lang="ko" data-text-status="summary" className="border-t border-ink-800 pt-3 text-sm text-ink-500">
-              아래 글은 PolicyEcho가 쓴 요약입니다. 원문은 각 항목에서 열 수 있습니다.
+              아래 글은 readoutkorea가 쓴 요약입니다. 원문은 각 항목에서 열 수 있습니다.
             </p>
           }
         />
@@ -602,11 +602,11 @@ export function HomeContent({ data }: { data: HomeData }) {
             <div className="pt-5">
           <figure className="min-w-0">
             <video data-workflow-preview controls muted loop playsInline preload="none"
-              poster="/media/policy-workflow.jpg?v=2" width="960" height="960"
+              poster="/media/policy-workflow.jpg?v=3" width="960" height="960"
               className="block w-full h-auto border border-ink-800"
-              aria-label={isEnglish ? 'PolicyEcho walkthrough: open a pattern, inspect evidence, and check primary sources' : 'PolicyEcho 사용 예시: 패턴 열기, 근거 검토, 1차 출처 확인'}>
-              <source src="/media/policy-workflow.mp4?v=2" type="video/mp4" />
-              <a href="/media/policy-workflow.mp4?v=2">{isEnglish ? 'Watch the walkthrough' : '사용 예시 보기'}</a>
+              aria-label={isEnglish ? 'readoutkorea walkthrough: open a pattern, inspect evidence, and check primary sources' : 'readoutkorea 사용 예시: 패턴 열기, 근거 검토, 1차 출처 확인'}>
+              <source src="/media/policy-workflow.mp4?v=3" type="video/mp4" />
+              <a href="/media/policy-workflow.mp4?v=3">{isEnglish ? 'Watch the walkthrough' : '사용 예시 보기'}</a>
             </video>
             <figcaption className="mt-2 text-sm text-ink-500">
               {isEnglish ? 'Walkthrough: opening a pattern, reading its evidence, and checking the primary sources.' : '사용 예시: 패턴을 열고, 근거를 읽고, 1차 출처를 확인합니다.'}

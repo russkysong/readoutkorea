@@ -5,7 +5,7 @@ import { analyzePatternNetworks } from '@/lib/pattern-alerts';
 import LedgerContent from './LedgerContent';
 
 export const metadata: Metadata = {
-  title: 'Strongest evidence | PolicyEcho',
+  title: 'Strongest evidence | readoutkorea',
   description:
     'Global and Korean policy texts side by side, with matched wording, evidence tier and primary sources.',
 };

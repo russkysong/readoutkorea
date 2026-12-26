@@ -1,6 +1,6 @@
 # Source URL gating (CI-safe)
 
-PolicyEcho embeds hundreds of primary URLs (global + Korean). Live HTTP crawling
+readoutkorea embeds hundreds of primary URLs (global + Korean). Live HTTP crawling
 is useful locally but **too flaky for a hard CI gate**: law.go.kr / assembly /
 ministry WAFs return intermittent 403/5xx, and a full crawl can take tens of
 minutes.

@@ -18,6 +18,6 @@ describe('public source links', () => {
     const footer = readFileSync('components/SiteFooter.tsx', 'utf8');
     expect(footer).toContain("href: SOURCE_REPO, label: 'Source'");
     expect(footer).toContain("`${SOURCE_REPO}/blob/main/SECURITY.md`, label: 'Security'");
-    expect(readFileSync('lib/source-repo.ts', 'utf8')).toContain("'https://github.com/russkysong/policyecho'");
+    expect(readFileSync('lib/source-repo.ts', 'utf8')).toContain("'https://github.com/russkysong/readoutkorea'");
   });
 });

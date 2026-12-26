@@ -2,7 +2,7 @@
  * Borrowed English words in Korean policy writing, counted in the Korean
  * passages of the quote bank. Only passages taken from official sources are
  * counted; summaries in our own words are left out, because counting them would
- * measure PolicyEcho's writing rather than the government's.
+ * measure readoutkorea's writing rather than the government's.
  */
 import quoteBankJson from '@/data/pattern-quote-bank.json';
 

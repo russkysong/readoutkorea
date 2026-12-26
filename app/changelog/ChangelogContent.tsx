@@ -33,7 +33,7 @@ export default function ChangelogContent() {
       )}
       <TrustRailBlock title={isEnglish ? 'Full history' : '전체 이력'}>
         <a className="text-link" href={SOURCE_REPO} target="_blank" rel="noopener noreferrer">
-          russkysong/policyecho
+          russkysong/readoutkorea
         </a>
         <span className="text-ink-500">{isEnglish ? ' on GitHub' : ' (GitHub)'}</span>
       </TrustRailBlock>

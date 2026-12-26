@@ -473,7 +473,7 @@ export default function PatternDetailClient({
             onClick={() => {
               const md = isEnglish ? markdownEn : markdownKo;
               if (!md) return;
-              triggerDownload(`policyecho-${id}.md`, md, 'text/markdown');
+              triggerDownload(`readoutkorea-${id}.md`, md, 'text/markdown');
               countUse('file_saved', { kind: 'md' });
             }}
             className="btn btn-secondary"

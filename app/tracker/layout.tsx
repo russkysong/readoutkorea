@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'All patterns | PolicyEcho',
+  title: 'All patterns | readoutkorea',
   description:
     'Browse and search all tracked echo patterns — global governance agendas that resurface in Korean law, each linked to its primary sources and evidence tier.',
 };

@@ -1,5 +1,5 @@
 // app/lib/echoPatterns.ts
-// PolicyEcho Korea - Curated Echo Patterns Database
+// readoutkorea - Curated Echo Patterns Database
 // Update this file whenever you add or verify new patterns
 
 import type { EvidenceScorecard } from '@/lib/confidence-tier';

@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const w = DICTIONARY.find((d) => d.slug === slug);
   if (!w) return {};
   return {
-    title: `${w.word} “${w.english}” | Dictionary | PolicyEcho`,
+    title: `${w.word} “${w.english}” | Dictionary | readoutkorea`,
     description: `${w.standfirst} How often Korean laws and agencies use it, with the sentences.`,
   };
 }
@@ -99,7 +99,7 @@ export default async function DictionaryEntryPage({ params }: { params: Promise<
           </div>
           <p className="mt-4 max-w-[44rem] text-sm text-ink-500">
             Counted in {size.law} passages from {size.lawDocuments} laws and other legal texts, and {size.agency} passages from {size.agencyDocuments} agency documents,
-            that PolicyEcho quotes. They were chosen because they match a global text, so they are not a sample of all Korean policy writing.
+            that readoutkorea quotes. They were chosen because they match a global text, so they are not a sample of all Korean policy writing.
             Our own summaries are not counted.
           </p>
         </div>

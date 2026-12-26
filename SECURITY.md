@@ -2,14 +2,14 @@
 
 ## Supported versions
 
-Security fixes are applied to the `main` branch of PolicyEcho.
+Security fixes are applied to the `main` branch of readoutkorea.
 
 ## Reporting a vulnerability
 
 Please report security issues privately:
 
 - **Email:** [admin@russkysong.com](mailto:admin@russkysong.com)
-- **Canonical contact file:** <https://policyecho.russkysong.com/.well-known/security.txt>
+- **Canonical contact file:** <https://readoutkorea.russkysong.com/.well-known/security.txt>
 
 Do not open a public issue for vulnerabilities that could be exploited before a fix is available.
 

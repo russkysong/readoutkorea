@@ -4,7 +4,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const send = vi.fn(() => Promise.resolve(new Response()));
 
-async function mount(key: string, url = 'https://policyecho.russkysong.com/pattern/cbdc-1?q=secret') {
+async function mount(key: string, url = 'https://readoutkorea.russkysong.com/pattern/cbdc-1?q=secret') {
   vi.resetModules();
   vi.stubEnv('NEXT_PUBLIC_POSTHOG_KEY', key);
   vi.stubGlobal('location', new URL(url));
@@ -15,7 +15,7 @@ async function mount(key: string, url = 'https://policyecho.russkysong.com/patte
       <input type="search" aria-label="search" />
       <main>
         <a href="https://www.law.go.kr/lsInfoP.do?lsiSeq=1" onClick={(e) => e.preventDefault()}>source</a>
-        <a href="https://policyecho.russkysong.com/laws" onClick={(e) => e.preventDefault()}>own page</a>
+        <a href="https://readoutkorea.russkysong.com/laws" onClick={(e) => e.preventDefault()}>own page</a>
       </main>
       <footer><a href="https://github.com/x" onClick={(e) => e.preventDefault()}>footer</a></footer>
     </>,

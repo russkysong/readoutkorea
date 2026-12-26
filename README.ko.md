@@ -1,16 +1,16 @@
 [English](README.md) | **한국어**
 
-# PolicyEcho: 한국 거버넌스 에코 트래커
+# readoutkorea: 한국 거버넌스 에코 트래커
 
-PolicyEcho는 글로벌 거버넌스 의제가 한국의 법령, 행정기관, 법원에 어떻게 나타나는지 추적합니다.
+readoutkorea는 글로벌 거버넌스 의제가 한국의 법령, 행정기관, 법원에 어떻게 나타나는지 추적합니다.
 
-**웹사이트: [policyecho.russkysong.com](https://policyecho.russkysong.com/)**
+**웹사이트: [readoutkorea.russkysong.com](https://readoutkorea.russkysong.com/)**
 
-## 1. PolicyEcho가 묻는 것
+## 1. readoutkorea가 묻는 것
 
-국제기구가 권고나 지침, 조약을 내놓습니다. 시간이 지나 한국의 법이나 정책에 비슷한 표현이 등장합니다. PolicyEcho는 한국 문서가 글로벌 문서를 따른 것인지, 그렇게 볼 근거는 무엇인지 묻습니다.
+국제기구가 권고나 지침, 조약을 내놓습니다. 시간이 지나 한국의 법이나 정책에 비슷한 표현이 등장합니다. readoutkorea는 한국 문서가 글로벌 문서를 따른 것인지, 그렇게 볼 근거는 무엇인지 묻습니다.
 
-국제 규범은 권고, 지침, 협력 체계 같은 연성법을 통해 퍼지는 경우가 많습니다. 정식 조약이나 직접적인 민주적 동의를 거치지 않고 국내 정책에 나타나기도 합니다. PolicyEcho는 두 문서를 나란히 놓고, 양쪽 출처를 연결하고, 근거의 강도를 A부터 D까지 등급으로 매깁니다. 이렇게 짝지은 한 건을 패턴이라고 부릅니다. 패턴은 검증할 가설이지 결론이 아닙니다.
+국제 규범은 권고, 지침, 협력 체계 같은 연성법을 통해 퍼지는 경우가 많습니다. 정식 조약이나 직접적인 민주적 동의를 거치지 않고 국내 정책에 나타나기도 합니다. readoutkorea는 두 문서를 나란히 놓고, 양쪽 출처를 연결하고, 근거의 강도를 A부터 D까지 등급으로 매깁니다. 이렇게 짝지은 한 건을 패턴이라고 부릅니다. 패턴은 검증할 가설이지 결론이 아닙니다.
 
 ## 2. 추적하는 의제
 
@@ -77,7 +77,7 @@ PolicyEcho는 글로벌 거버넌스 의제가 한국의 법령, 행정기관, �
 | **C** | 시사적 유사성 | 일치하는 표현은 있지만, 글로벌 문서가 앞서면서 문서로 확인되는 연결고리까지 갖추지는 못함 | 414 |
 | **D** | 약한 신호 | 기록된 일치 표현이 없음 | 7 |
 
-표현이 비슷하다는 것만으로는 C보다 높은 등급을 받을 수 없습니다. 규칙은 [`lib/confidence-tier.ts`](lib/confidence-tier.ts)에 있고, 사이트의 [등급 기준(영문)](https://policyecho.russkysong.com/methodology) 설명과 맞는지 [자동 테스트](lib/grading-page.test.ts)로 확인합니다.
+표현이 비슷하다는 것만으로는 C보다 높은 등급을 받을 수 없습니다. 규칙은 [`lib/confidence-tier.ts`](lib/confidence-tier.ts)에 있고, 사이트의 [등급 기준(영문)](https://readoutkorea.russkysong.com/methodology) 설명과 맞는지 [자동 테스트](lib/grading-page.test.ts)로 확인합니다.
 
 ### 7단계. 출처 다시 확인하기
 
@@ -89,7 +89,7 @@ PolicyEcho는 글로벌 거버넌스 의제가 한국의 법령, 행정기관, �
 
 앞으로 석 달마다 모든 출처를 다시 확인할 계획입니다. 정기 검사는 아직 마련되어 있지 않습니다.
 
-수정 내용은 [변경 기록](https://policyecho.russkysong.com/changelog)에 남깁니다.
+수정 내용은 [변경 기록](https://readoutkorea.russkysong.com/changelog)에 남깁니다.
 
 ## 4. AI를 어떻게 쓰는가
 
@@ -137,7 +137,7 @@ AI가 패턴을 찾고 초안을 만듭니다. 등급은 그 기록에 고정된
 
 ## 5. 패턴 하나를 처음부터 끝까지
 
-**[유엔아동권리협약과 한국의 아동복지법](https://policyecho.russkysong.com/pattern/un-crc-1)**
+**[유엔아동권리협약과 한국의 아동복지법](https://readoutkorea.russkysong.com/pattern/un-crc-1)**
 
 1. **후보.** 협약은 각국이 입법과 그 밖의 조치로 아동의 권리를 실현하도록 요구합니다. 한국의 아동복지 법제가 이 협약을 따르는지가 질문입니다.
 2. **출처.** 글로벌 출처는 유엔인권최고대표사무소가 게시한 [협약 원문](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child)입니다. 한국 출처는 국가법령정보센터의 [「아동복지법」](https://www.law.go.kr/법령/아동복지법)입니다.
@@ -164,13 +164,13 @@ AI가 패턴을 찾고 초안을 만듭니다. 등급은 그 기록에 고정된
 - **연결고리.** 한국 공식 출처는 그 문서가 공식 문서라는 점을 보여 줄 뿐, 작성자가 글로벌 문서를 읽었다는 증거는 아닙니다. 이를 보여 주는 것은 인용뿐입니다. A등급 가운데 일부는 위 사례처럼 직접 인용에 근거합니다. 나머지는 한국 법령이나 기관이 글로벌 문서와 어떤 관계인지 적어 둔 기록에 근거하므로, 연결고리의 내용을 직접 읽어 보시기 바랍니다.
 - **조율 여부.** 표현과 시점이 비슷하고 문서상 연결고리가 있어도 은밀한 조율이 있었다는 증명은 되지 않습니다. 연성법은 표준 기구, 행정기관, 법원, 자금 지원 기관처럼 눈에 보이는 제도를 통해 퍼집니다.
 
-C와 D등급은 결론이 아니라 더 살펴볼 단서로 보시기 바랍니다. 패턴을 인용하기 전에는 양쪽 1차 출처를 모두 열어 보고, PolicyEcho의 요약을 포함한 어떤 요약보다 법령 원문을 우선하시기 바랍니다.
+C와 D등급은 결론이 아니라 더 살펴볼 단서로 보시기 바랍니다. 패턴을 인용하기 전에는 양쪽 1차 출처를 모두 열어 보고, readoutkorea의 요약을 포함한 어떤 요약보다 법령 원문을 우선하시기 바랍니다.
 
 ## 7. 실행, 이용, 문의
 
 ```bash
-git clone https://github.com/russkysong/policyecho.git
-cd policyecho
+git clone https://github.com/russkysong/readoutkorea.git
+cd readoutkorea
 npm install
 npm run dev        # http://localhost:3010, Node.js 20 이상 필요
 ```

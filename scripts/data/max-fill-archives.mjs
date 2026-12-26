@@ -21,7 +21,7 @@ const root = path.join(__dirname, '..', '..');
 const OUT = path.join(root, 'data', 'source-archives.json');
 const PATTERNS = path.join(root, 'data', 'patterns-export.json');
 
-const UA = 'PolicyEcho-max-fill-archives/1.0 (+https://russkysong.com/policyecho)';
+const UA = 'readoutkorea-max-fill-archives/1.0 (+https://readoutkorea.russkysong.com/)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const LIMIT = (() => {

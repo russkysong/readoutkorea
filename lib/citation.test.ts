@@ -6,7 +6,7 @@ describe('citations', () => {
 
   it('gives the same accessed date in both forms', () => {
     const c = patternCitation({ id: 'cbdc-1', title: 'BIS CBDC {x}', dateText: '2020–2025' }, when);
-    expect(c.prose).toBe(`PolicyEcho. “BIS CBDC x”. Pattern cbdc-1. ${SITE_URL}/pattern/cbdc-1 (accessed 21 Dec 2026).`);
+    expect(c.prose).toBe(`readoutkorea. “BIS CBDC x”. Pattern cbdc-1. ${SITE_URL}/pattern/cbdc-1 (accessed 21 Dec 2026).`);
     expect(c.bibtex).toContain('title        = {BIS CBDC x}');
     expect(c.bibtex).toContain('year         = {2020}');
     expect(c.bibtex).toContain('accessed 2026-12-21');
@@ -16,6 +16,6 @@ describe('citations', () => {
     const c = siteCitation(when);
     expect(c.prose).toContain(`${SITE_URL}/`);
     expect(c.bibtex).toContain(`\\url{${SITE_URL}/}`);
-    expect(SITE_URL).toBe('https://policyecho.russkysong.com');
+    expect(SITE_URL).toBe('https://readoutkorea.russkysong.com');
   });
 });

@@ -21,7 +21,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..', '..');
 const OUT = path.join(root, 'data', 'source-archives.json');
 
-const UA = 'PolicyEcho-archive-backfill/1.0 (+https://russkysong.com/policyecho)';
+const UA = 'readoutkorea-archive-backfill/1.0 (+https://readoutkorea.russkysong.com/)';
 const re = /https?:\/\/[^\s'"`)]+/g;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

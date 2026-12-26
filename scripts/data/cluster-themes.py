@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Cluster PolicyEcho patterns into themes from their embedding vectors.
+Cluster readoutkorea patterns into themes from their embedding vectors.
 
 Primary path uses BERTopic (UMAP + HDBSCAN + c-TF-IDF) on the pre-computed e5
 vectors, which yields data-driven topic counts and rich top-term labels. If

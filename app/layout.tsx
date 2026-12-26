@@ -24,20 +24,20 @@ const notoSerifKr = Noto_Serif_KR({
 });
 
 export const metadata: Metadata = {
-  title: 'PolicyEcho',
-  description: 'PolicyEcho traces how global governance agendas from bodies such as the UN, OECD, EU and BIS show up in Korean law, agencies and courts, through 572 echo patterns, each linked to primary sources.',
-  metadataBase: new URL('https://policyecho.russkysong.com'),
+  title: 'readoutkorea',
+  description: 'readoutkorea traces how global governance agendas from bodies such as the UN, OECD, EU and BIS show up in Korean law, agencies and courts, through 572 echo patterns, each linked to primary sources.',
+  metadataBase: new URL('https://readoutkorea.russkysong.com'),
   icons: { icon: '/favicon.svg?v=2', apple: '/apple-touch-icon.png?v=2' },
   manifest: '/manifest.json',
   openGraph: {
-    title: 'PolicyEcho',
+    title: 'readoutkorea',
     description: 'How global governance agendas show up in Korean law: 572 echo patterns, each linked to primary sources.',
     type: 'website',
     images: [OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'PolicyEcho',
+    title: 'readoutkorea',
     description: 'How global governance agendas show up in Korean law: 572 echo patterns, each linked to primary sources.',
     images: [OG_IMAGE.url],
   },

@@ -1,5 +1,5 @@
 /**
- * Data-quality gates for PolicyEcho.
+ * Data-quality gates for readoutkorea.
  * Run: npm run check-data
  *
  * 1) lib/patterns.ts id count === public/patterns-list.json length

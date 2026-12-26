@@ -1,1 +1,1 @@
-export const SOURCE_REPO = 'https://github.com/russkysong/policyecho';
+export const SOURCE_REPO = 'https://github.com/russkysong/readoutkorea';

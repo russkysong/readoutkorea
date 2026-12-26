@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow:
 
-Sitemap: https://policyecho.russkysong.com/sitemap.xml
+Sitemap: https://readoutkorea.russkysong.com/sitemap.xml

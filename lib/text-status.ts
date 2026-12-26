@@ -1,7 +1,7 @@
 /**
  * What kind of text a reader is looking at.
  *
- * The two texts stored on a pattern are PolicyEcho's own summaries. The quote
+ * The two texts stored on a pattern are readoutkorea's own summaries. The quote
  * bank holds source passages, but some of its entries are paraphrases too and
  * nothing in the data says which. The only passages that identify themselves
  * are provisions that open with their own article or paragraph number.
@@ -26,7 +26,7 @@ export function sideTextStatus(text: string, passages: { text: string }[] = []):
 }
 
 export const TEXT_STATUS_LABEL: Record<TextStatus, { en: string; ko: string }> = {
-  summary: { en: 'PolicyEcho summary, not a quotation', ko: 'PolicyEcho 요약, 원문 인용 아님' },
+  summary: { en: 'readoutkorea summary, not a quotation', ko: 'readoutkorea 요약, 원문 인용 아님' },
   quotation: { en: 'Quoted from the source', ko: '원문 인용' },
   recorded: { en: 'Recorded passage, wording not confirmed', ko: '기록된 구절, 원문 대조 전' },
 };

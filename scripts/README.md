@@ -1,4 +1,4 @@
-# PolicyEcho scripts
+# readoutkorea scripts
 
 | Folder | Purpose |
 | --- | --- |

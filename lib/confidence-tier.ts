@@ -1,5 +1,5 @@
 /**
- * Confidence tier system for PolicyEcho.
+ * Confidence tier system for readoutkorea.
  *
  * A single percentage cannot prove an echo. The tier is derived from a
  * triangulation scorecard across three independent lines of evidence:

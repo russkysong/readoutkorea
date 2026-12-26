@@ -1,4 +1,4 @@
-# Embedding computation dependencies for PolicyEcho
+# Embedding computation dependencies for readoutkorea
 # Install with: pip install -r scripts/requirements-embeddings.txt
 
 sentence-transformers>=4.0.0

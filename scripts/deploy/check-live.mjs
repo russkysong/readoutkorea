@@ -12,17 +12,17 @@ if (!buildId) {
   process.exit(2);
 }
 
-const MAIN = 'https://policyecho.russkysong.com';
+const MAIN = 'https://readoutkorea.russkysong.com';
 const FALLBACK = 'https://policyecho.pages.dev';
 const ATTEMPTS = Number(process.env.LIVE_ATTEMPTS ?? 12);
 const WAIT_MS = Number(process.env.LIVE_WAIT_MS ?? 10_000);
 
 const CHECKS = [
   { path: `/_next/static/${buildId}/_buildManifest.js`, text: '__BUILD_MANIFEST' },
-  { path: '/', text: 'PolicyEcho' },
-  { path: '/tracker', text: 'PolicyEcho' },
+  { path: '/', text: 'readoutkorea' },
+  { path: '/tracker', text: 'readoutkorea' },
   { path: '/methodology', text: 'How we grade' },
-  { path: '/pattern/un-crc-1', text: 'PolicyEcho' },
+  { path: '/pattern/un-crc-1', text: 'readoutkorea' },
   { path: '/sitemap.xml', text: '/pattern/un-crc-1' },
   { path: '/launcher', gone: true },
 ];

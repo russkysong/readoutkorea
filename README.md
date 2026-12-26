@@ -1,16 +1,16 @@
 **English** | [한국어](README.ko.md)
 
-# PolicyEcho: Korean Governance Echo Tracker
+# readoutkorea: Korean Governance Echo Tracker
 
-PolicyEcho traces how global governance agendas show up in Korean law, agencies, and courts.
+readoutkorea traces how global governance agendas show up in Korean law, agencies, and courts.
 
-**Live site: [policyecho.russkysong.com](https://policyecho.russkysong.com/)**
+**Live site: [readoutkorea.russkysong.com](https://readoutkorea.russkysong.com/)**
 
-## 1. What PolicyEcho asks
+## 1. What readoutkorea asks
 
 A global body publishes a recommendation, a guideline, or a treaty. Later, similar wording appears in a Korean law or policy. Did the Korean text follow the global one, and what is the evidence?
 
-International norms often travel through "soft law" such as recommendations, guidelines, and coordination frameworks, and appear in domestic policy without formal treaties or direct democratic consent. PolicyEcho puts the two texts side by side, links to both sources, and grades the evidence from A to D. Each pair is called a pattern. A pattern is a hypothesis to verify, not a verdict.
+International norms often travel through "soft law" such as recommendations, guidelines, and coordination frameworks, and appear in domestic policy without formal treaties or direct democratic consent. readoutkorea puts the two texts side by side, links to both sources, and grades the evidence from A to D. Each pair is called a pattern. A pattern is a hypothesis to verify, not a verdict.
 
 ## 2. The agenda it follows
 
@@ -77,7 +77,7 @@ The same rules are applied to every pattern.
 | **C** | Suggestive similarity | Some matching wording, but no documented link with the global text first | 414 |
 | **D** | Weak signal | No matching wording on record | 7 |
 
-Wording alone never raises a pattern above C. The rules are in [`lib/confidence-tier.ts`](lib/confidence-tier.ts), and [a test](lib/grading-page.test.ts) checks them against the published explanation, [How we grade](https://policyecho.russkysong.com/methodology).
+Wording alone never raises a pattern above C. The rules are in [`lib/confidence-tier.ts`](lib/confidence-tier.ts), and [a test](lib/grading-page.test.ts) checks them against the published explanation, [How we grade](https://readoutkorea.russkysong.com/methodology).
 
 ### Step 7. Check the sources again
 
@@ -89,7 +89,7 @@ Links break and laws are amended, so sources are checked again after a pattern i
 
 We plan to re-check every source every three months. No regular run is set up yet.
 
-Corrections are noted in the [changelog](https://policyecho.russkysong.com/changelog).
+Corrections are noted in the [changelog](https://readoutkorea.russkysong.com/changelog).
 
 ## 4. How AI is used
 
@@ -137,7 +137,7 @@ None of these nine changes a grade. The first three use a language model. The ot
 
 ## 5. One pattern, start to finish
 
-**[The UN Convention on the Rights of the Child and Korea's Child Welfare Act](https://policyecho.russkysong.com/pattern/un-crc-1)**
+**[The UN Convention on the Rights of the Child and Korea's Child Welfare Act](https://readoutkorea.russkysong.com/pattern/un-crc-1)**
 
 1. **Candidate.** The Convention asks countries to use laws and other measures to put children's rights into effect. The question is whether Korean child welfare law follows it.
 2. **Sources.** The global source is [the Convention](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child), published by the UN human rights office. The Korean source is [the Child Welfare Act (아동복지법)](https://www.law.go.kr/법령/아동복지법) on the national law site.
@@ -169,8 +169,8 @@ Treat grades C and D as leads, not findings. Open both primary sources before ci
 ## 7. Run it, reuse it, get in touch
 
 ```bash
-git clone https://github.com/russkysong/policyecho.git
-cd policyecho
+git clone https://github.com/russkysong/readoutkorea.git
+cd readoutkorea
 npm install
 npm run dev        # http://localhost:3010, needs Node.js 20 or later
 ```

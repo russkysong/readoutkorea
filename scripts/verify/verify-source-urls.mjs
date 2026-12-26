@@ -71,7 +71,7 @@ async function fetchStatus(method, url) {
 
 /** curl uses LibreSSL/OpenSSL — sometimes passes WAFs that block Node. */
 function curlHttpCode(url) {
-  const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'policyecho-source-'));
+  const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'readoutkorea-source-'));
   const cookies = path.join(scratch, 'cookies');
   try {
     const out = execFileSync(

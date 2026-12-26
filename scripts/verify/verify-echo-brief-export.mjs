@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..', '..');
 const scratch = process.env.SCRATCH_DIR
-  || path.join(os.tmpdir(), 'policyecho-verify');
+  || path.join(os.tmpdir(), 'readoutkorea-verify');
 const sampleDir = path.join(scratch, 'pattern-detail-samples');
 
 const PILOTS = ['cbdc-1', 'ai-1'];

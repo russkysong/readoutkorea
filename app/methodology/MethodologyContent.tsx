@@ -162,7 +162,7 @@ export default function MethodologyContent({ stats }: { stats: GradeStats }) {
               Wrong links, overstated claims and mislabelled statutes are corrected in the repository and noted in the{' '}
               <Link href="/changelog" className="text-link">changelog</Link>. A weakly supported pattern stays at tier D.
             </p>
-            <h3 id="cite" className="mt-8 scroll-mt-24 facing-head">Citing PolicyEcho</h3>
+            <h3 id="cite" className="mt-8 scroll-mt-24 facing-head">Citing readoutkorea</h3>
             <p className="mt-2 text-readable text-ink-300">
               Cite the site for the record as a whole. For one pair of texts, use “Copy a citation” on its pattern page, and cite the primary sources it links to.
             </p>

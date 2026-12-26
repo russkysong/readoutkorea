@@ -1,29 +1,29 @@
-# PolicyEcho
+# readoutkorea
 
 > Forensic dashboard tracing how global governance agendas echo into Korean law, agencies, and courts. Claims are hypotheses with primary sources, not verdicts.
 
-Live site: https://policyecho.russkysong.com/
-Source code: https://github.com/russkysong/policyecho
+Live site: https://readoutkorea.russkysong.com/
+Source code: https://github.com/russkysong/readoutkorea
 
-PolicyEcho is a bilingual (EN/KO) tracker of soft-law → Korean-law echo patterns. Each pattern links global instruments to Korean statutes, agencies, or courts and scores evidence across linguistic, temporal, and linkage dimensions. Patterns are found and drafted with AI, and fixed rules set the A-D grade. It is not a complete legal database and not a claim of causal influence unless mechanistic evidence is shown.
+readoutkorea is a bilingual (EN/KO) tracker of soft-law → Korean-law echo patterns. Each pattern links global instruments to Korean statutes, agencies, or courts and scores evidence across linguistic, temporal, and linkage dimensions. Patterns are found and drafted with AI, and fixed rules set the A-D grade. It is not a complete legal database and not a claim of causal influence unless mechanistic evidence is shown.
 
 ## Key pages
 
-- Home: https://policyecho.russkysong.com/
-- All patterns (list, Korean law filter, timeline): https://policyecho.russkysong.com/tracker
-- Strongest evidence (tier A): https://policyecho.russkysong.com/ledger
-- Forecast (our estimates, not recorded cases): https://policyecho.russkysong.com/forecast
-- Dictionary: https://policyecho.russkysong.com/lexicon
-- How we grade: https://policyecho.russkysong.com/methodology
-- AI Basic Act dossier: https://policyecho.russkysong.com/dossier/ai-basic-act
-- Sitemap: https://policyecho.russkysong.com/sitemap.xml
-- Pattern index (JSON): https://policyecho.russkysong.com/patterns-list.json
-- Example pattern (KOMSCO PASS): https://policyecho.russkysong.com/pattern/komsco-pass-1
+- Home: https://readoutkorea.russkysong.com/
+- All patterns (list, Korean law filter, timeline): https://readoutkorea.russkysong.com/tracker
+- Strongest evidence (tier A): https://readoutkorea.russkysong.com/ledger
+- Forecast (our estimates, not recorded cases): https://readoutkorea.russkysong.com/forecast
+- Dictionary: https://readoutkorea.russkysong.com/lexicon
+- How we grade: https://readoutkorea.russkysong.com/methodology
+- AI Basic Act dossier: https://readoutkorea.russkysong.com/dossier/ai-basic-act
+- Sitemap: https://readoutkorea.russkysong.com/sitemap.xml
+- Pattern index (JSON): https://readoutkorea.russkysong.com/patterns-list.json
+- Example pattern (KOMSCO PASS): https://readoutkorea.russkysong.com/pattern/komsco-pass-1
 
 ## How to cite
 
-Use PolicyEcho pattern IDs (for example `cbdc-1`, `komsco-pass-1`) and the matching `/pattern/{id}` URL. Then cite the pattern’s own primary sources (law.go.kr, EUR-Lex, WHO, OECD, and similar). Do not invent pattern IDs or Korean statute links.
+Use readoutkorea pattern IDs (for example `cbdc-1`, `komsco-pass-1`) and the matching `/pattern/{id}` URL. Then cite the pattern’s own primary sources (law.go.kr, EUR-Lex, WHO, OECD, and similar). Do not invent pattern IDs or Korean statute links.
 
 ## Reading rule
 
-Treat every echo as a hypothesis. Separate (a) what PolicyEcho records, (b) what primary sources say, and (c) what is unverified.
+Treat every echo as a hypothesis. Separate (a) what readoutkorea records, (b) what primary sources say, and (c) what is unverified.
