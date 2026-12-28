@@ -9,6 +9,7 @@ import { ECHO_CATEGORIES } from '@/lib/echo-categories';
 import { canonicalOrigin, collapseOrigins } from '@/lib/origin-normalize';
 import { initiativeByFamily, initiatorsByCategory } from '@/lib/initiative';
 import type { NamedInitiatorSummary } from '@/lib/named-initiator';
+import type { ThemeClustersSummary } from '@/lib/theme-clusters';
 import dynamic from 'next/dynamic';
 import BarRows from '@/components/BarRows';
 import PageHeader from '@/components/PageHeader';
@@ -74,11 +75,14 @@ export default function LedgerContent({
   hero,
   networkAnalysis,
   namedInitiators,
+  themeClusters,
 }: {
   hero: EnrichedPattern | null;
   networkAnalysis: NetworkStat[];
   /** Named-initiator summary (programs + intermediaries), computed server-side. */
   namedInitiators: NamedInitiatorSummary;
+  /** Embedding-derived theme clusters, computed server-side. */
+  themeClusters: ThemeClustersSummary;
 }) {
   const { isEnglish } = useLocale();
   const { patterns, loading } = usePatternList();
@@ -352,6 +356,107 @@ export default function LedgerContent({
             ))}
           </div>
         </section>
+
+        <section className="doc-section">
+          <h2 className="section-title">{isEnglish ? 'Theme clusters' : '테마 클러스터'}</h2>
+          <p className="mt-1 max-w-2xl text-sm text-ink-500">
+            {isEnglish
+              ? `The corpus partitions into ${themeClusters.clusters.length} clusters by multilingual embedding similarity — each cluster is one global-instrument-to-Korean-law mapping. Ranked by cluster size, then tier-A evidence.`
+              : `코퍼스는 다국어 임베딩 유사도로 ${themeClusters.clusters.length}개 클러스터로 나뉩니다. 각 클러스터는 하나의 글로벌 기구-한국법 매핑입니다. 클러스터 크기, 그다음 A등급 근거 순으로 정렬합니다.`}
+          </p>
+
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full min-w-[44rem] text-sm">
+              <thead>
+                <tr className="border-b border-ink-700 text-left text-ink-500">
+                  <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Cluster (canonical instance)' : '클러스터(정격 사례)'}</th>
+                  <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
+                  <th scope="col" className="px-2 py-2 text-right font-normal">Tier A</th>
+                  <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Top origins' : '최다 기원'}</th>
+                  <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Earliest text' : '최초 문구'}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {themeClusters.clusters.map(c => (
+                  <tr key={c.id} className="border-b border-ink-800 align-top">
+                    <th scope="row" className="py-3 pr-4 text-left font-normal">
+                      <Link href={`/pattern/${c.representativeId}`} className="text-link font-medium text-ink-100 hover:underline">
+                        {c.representativeTitle}
+                      </Link>
+                      <span className="mt-0.5 block text-xs text-ink-500">{c.label}</span>
+                      {c.programs.length > 0 && (
+                        <span className="mt-1 block text-xs text-ink-500">
+                          {isEnglish ? 'Programs: ' : '프로그램: '}
+                          <span className="text-ink-300">{c.programs.slice(0, 3).join(', ')}{c.programs.length > 3 ? ` +${c.programs.length - 3}` : ''}</span>
+                        </span>
+                      )}
+                    </th>
+                    <td className="px-2 py-3 text-right font-semibold text-ink-100 font-mono-num">{c.size}</td>
+                    <td className={`px-2 py-3 text-right font-mono-num ${c.tierA ? 'text-ink-100' : 'text-ink-600'}`}>{c.tierA}</td>
+                    <td className="px-2 py-3 text-ink-300">
+                      {c.topOrigins.map(o => `${o.family} (${o.count})`).join(', ') || '—'}
+                    </td>
+                    <td className="py-3 pl-2 text-right font-mono-num text-ink-300">{c.earliestGlobalYear ?? '—'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-sm text-ink-500">
+            {isEnglish
+              ? `${themeClusters.totalMembers} patterns, ${themeClusters.tierAPatterns} of them tier A. Cluster sizes sum to the full corpus — every pattern belongs to exactly one mapping.`
+              : `${themeClusters.totalMembers}개 패턴, 그중 ${themeClusters.tierAPatterns}개가 A등급입니다. 클러스터 합은 전체 코퍼스이며, 모든 패턴은 정확히 하나의 매핑에 속합니다.`}
+          </p>
+        </section>
+
+        {topEchoes.length > 0 && (
+          <section>
+            <StatHeading
+              title={isEnglish ? 'Pattern themes (embedding clusters)' : '패턴 테마 (임베딩 클러스터)'}
+              note={isEnglish
+                ? 'The whole corpus partitions into these clusters — every pattern belongs to exactly one global-to-Korea mapping theme. Each row links to its representative pattern.'
+                : '전체 코퍼스가 이 클러스터들로 나뉩니다. 모든 패턴은 하나의 글로벌-한국 매핑 테마에 속하며, 각 행은 정격 패턴으로 연결됩니다.'}
+            />
+            <div className="overflow-x-auto">
+              <table className="w-full min-w-[44rem] text-sm">
+                <thead>
+                  <tr className="border-b border-ink-700 text-left text-ink-500">
+                    <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Theme' : '테마'}</th>
+                    <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
+                    <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Tier A' : 'A등급'}</th>
+                    <th scope="col" className="py-2 pl-2 font-normal">{isEnglish ? 'Representative' : '정격 사례'}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {themeClusters.clusters.map(c => (
+                    <tr key={c.id} className="border-b border-ink-800 align-top">
+                      <td className="py-2 pr-4">
+                        <span className="text-ink-200">{c.label}</span>
+                        {c.topOrigins.length > 0 && (
+                          <span className="mt-0.5 block text-xs text-ink-500">
+                            {c.topOrigins.map(o => o.family).join(' · ')}
+                          </span>
+                        )}
+                      </td>
+                      <td className="px-2 py-2 text-right font-mono-num text-ink-200">{c.size}</td>
+                      <td className={`px-2 py-2 text-right font-mono-num ${c.tierA ? 'text-ink-100' : 'text-ink-600'}`}>{c.tierA}</td>
+                      <td className="py-2 pl-2">
+                        <Link href={`/pattern/${c.representativeId}`} className="text-link text-sm hover:underline">
+                          {c.representativeTitle}
+                        </Link>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-sm text-ink-500">
+              {isEnglish
+                ? `${themeClusters.clusters.length} clusters cover all ${themeClusters.totalMembers} patterns.`
+                : `${themeClusters.clusters.length}개 클러스터가 전체 ${themeClusters.totalMembers}개 패턴을 덮습니다.`}
+            </p>
+          </section>
+        )}
 
         <details className="doc-section group">
           <summary className="cursor-pointer">
