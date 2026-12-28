@@ -3,6 +3,7 @@ import { enrichedPatterns, type EnrichedPattern } from '@/lib/pattern-enrichment
 import { calculateEchoStrength } from '@/lib/pattern-relationships';
 import { analyzePatternNetworks } from '@/lib/pattern-alerts';
 import LedgerContent from './LedgerContent';
+import { namedInitiatorSummary } from '@/lib/named-initiator';
 
 export const metadata: Metadata = {
   title: 'Strongest evidence | readoutkorea',
@@ -26,6 +27,7 @@ export default function LedgerPage() {
     <LedgerContent
       hero={pickHero() ?? null}
       networkAnalysis={analyzePatternNetworks()}
+      namedInitiators={namedInitiatorSummary()}
     />
   );
 }

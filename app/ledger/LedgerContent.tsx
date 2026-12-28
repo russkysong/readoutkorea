@@ -8,6 +8,7 @@ import type { EnrichedPattern } from '@/lib/pattern-enrichment';
 import { ECHO_CATEGORIES } from '@/lib/echo-categories';
 import { canonicalOrigin, collapseOrigins } from '@/lib/origin-normalize';
 import { initiativeByFamily, initiatorsByCategory } from '@/lib/initiative';
+import type { NamedInitiatorSummary } from '@/lib/named-initiator';
 import dynamic from 'next/dynamic';
 import BarRows from '@/components/BarRows';
 import PageHeader from '@/components/PageHeader';
@@ -72,9 +73,12 @@ export interface NetworkStat {
 export default function LedgerContent({
   hero,
   networkAnalysis,
+  namedInitiators,
 }: {
   hero: EnrichedPattern | null;
   networkAnalysis: NetworkStat[];
+  /** Named-initiator summary (programs + intermediaries), computed server-side. */
+  namedInitiators: NamedInitiatorSummary;
 }) {
   const { isEnglish } = useLocale();
   const { patterns, loading } = usePatternList();
@@ -459,6 +463,46 @@ export default function LedgerContent({
                   {isEnglish
                     ? `${initiatorRows.reduce((s, r) => s + r.koreaFirst, 0)} patterns carry Korea-first evidence: the Korean text is dated before the global one.`
                     : `${initiatorRows.reduce((s, r) => s + r.koreaFirst, 0)}개 패턴은 한국 우선 증거: 한국 문구가 글로벌 문구보다 먼저 기록되었습니다.`}
+                </p>
+              )}
+            </section>
+
+            <section>
+              <StatHeading
+                title={isEnglish ? 'Named initiators: programs and actors' : '명명된 시작 주체: 프로그램과 행위자'}
+                note={isEnglish
+                  ? 'Concrete first movers the corpus names — programs (Paris Agreement, Sendai Framework, Basel II/III…) and the bridging actors documented for tier-A patterns. Ranked by dated evidence, not volume.'
+                  : '코퍼스가 명명된 구체적인 시작 주체 — 프로그램(파리 협정, 센다이 프레임워크, 바젤 II/III…)과 A등급 패턴에 문서화된 중개 행위자. 볼륨이 아니라 연도 근거로 정렬합니다.'}
+              />
+              {namedInitiators.programs.length > 0 && (
+                <div className="overflow-x-auto">
+                  <table className="w-full min-w-[36rem] text-sm">
+                    <thead>
+                      <tr className="border-b border-ink-700 text-left text-ink-500">
+                        <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Program / instrument' : '프로그램 / 기구'}</th>
+                        <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
+                        <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Tier A' : 'A등급'}</th>
+                        <th scope="col" className="py-2 pl-2 text-right font-normal">{isEnglish ? 'Earliest text' : '최초 문구'}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {namedInitiators.programs.slice(0, 12).map(row => (
+                        <tr key={row.label} className="border-b border-ink-800">
+                          <th scope="row" className="py-2 pr-4 text-left font-normal text-ink-200">{row.label}</th>
+                          <td className="px-2 py-2 text-right font-mono-num text-ink-200">{row.patternCount}</td>
+                          <td className={`px-2 py-2 text-right font-mono-num ${row.tierA ? 'text-ink-100' : 'text-ink-600'}`}>{row.tierA}</td>
+                          <td className="py-2 pl-2 text-right font-mono-num text-ink-300">{row.earliestYear ?? '—'}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              {namedInitiators.intermediaries.length > 0 && (
+                <p className="mt-3 text-sm text-ink-500">
+                  {isEnglish
+                    ? `${namedInitiators.tierAWith} of ${namedInitiators.tierAPatterns} tier-A patterns name a documented intermediary (e.g. ${namedInitiators.intermediaries.slice(0, 3).map(i => i.name).join(', ')}).`
+                    : `A등급 ${namedInitiators.tierAPatterns}개 패턴 중 ${namedInitiators.tierAWith}개가 문서화된 중개 행위자를 명시합니다(예: ${namedInitiators.intermediaries.slice(0, 3).map(i => i.name).join(', ')}).`}
                 </p>
               )}
             </section>
