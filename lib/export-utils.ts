@@ -176,19 +176,3 @@ export function generatePatternMarkdown(patternId: string, isEnglish: boolean): 
   return lines.join('\n');
 }
 
-
-
-export function generatePatternBibtex(patternId: string): string | null {
-  const p = enrichedPatterns.find((x) => x.id === patternId);
-  if (!p) return null;
-  const year = (p.yearRange || p.date || '2026').match(/\d{4}/)?.[0] || '2026';
-  const key = `readoutkorea-${p.id}`.replace(/[^a-zA-Z0-9-]/g, '');
-  const title = (p.topic).replace(/[{}]/g, '');
-  return `@misc{${key},
-  title        = {${title}},
-  author       = {{readoutkorea}},
-  howpublished = {\\url{https://readoutkorea.russkysong.com/pattern/${p.id}}},
-  year         = {${year}},
-  note         = {Echo pattern; verify primary sources before reuse}
-}`;
-}
