@@ -6,6 +6,8 @@ import { useLocale } from '@/lib/locale-context';
 import { usePatternList } from '@/lib/use-pattern-list';
 import type { EnrichedPattern } from '@/lib/pattern-enrichment';
 import { ECHO_CATEGORIES } from '@/lib/echo-categories';
+import { canonicalOrigin, collapseOrigins } from '@/lib/origin-normalize';
+import { initiativeByFamily, initiatorsByCategory } from '@/lib/initiative';
 import dynamic from 'next/dynamic';
 import BarRows from '@/components/BarRows';
 import PageHeader from '@/components/PageHeader';
@@ -101,12 +103,11 @@ export default function LedgerContent({
   }, [patterns]);
 
   // ── Origin Distribution ──────────────────────────
+  // Raw echoOrigin strings carry ~195 label variants of the same bodies
+  // ("OECD" vs its full parenthetical), which splits one institution's counts
+  // across several rows. Collapse to canonical family labels first.
   const originDist = useMemo(() => {
-    const counts = new Map<string, number>();
-    for (const p of patterns) {
-      for (const o of p.echoOrigin) counts.set(o, (counts.get(o) || 0) + 1);
-    }
-    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+    return collapseOrigins(patterns.flatMap(p => p.echoOrigin));
   }, [patterns]);
 
   // ── Influence Mechanism Distribution ─────────────
@@ -174,15 +175,24 @@ export default function LedgerContent({
     const matrix: Record<string, Record<string, number>> = {};
     for (const o of topOrigins) matrix[o] = {};
     for (const p of patterns) {
-      const pOrigins = p.echoOrigin.filter(o => topOrigins.includes(o));
-      const cat = p.echoCategory;
-      if (!topCats.includes(cat)) continue;
-      for (const o of pOrigins) {
-        matrix[o][cat] = (matrix[o][cat] || 0) + 1;
+      const seen = new Set<string>();
+      for (const o of p.echoOrigin) {
+        const family = canonicalOrigin(o);
+        if (!topOrigins.includes(family) || seen.has(family)) continue;
+        seen.add(family);
+        const cat = p.echoCategory;
+        if (!topCats.includes(cat)) continue;
+        matrix[family][cat] = (matrix[family][cat] || 0) + 1;
       }
     }
     return { origins: topOrigins, categories: topCats, matrix };
   }, [patterns, originDist, categoryBreakdown]);
+
+  // ── Who initiated this ──
+  // Corpus-wide first-mover evidence: per-family and per-area earliest dated
+  // global texts. Ranked by dated evidence, not volume alone.
+  const initiatorRows = useMemo(() => initiativeByFamily(patterns), [patterns]);
+  const areaInitiators = useMemo(() => initiatorsByCategory(patterns), [patterns]);
 
   // ── Coverage Gaps ──
   const coverageGaps = useMemo(() => {
@@ -396,6 +406,65 @@ export default function LedgerContent({
 
             <section>
               <StatHeading
+                title={isEnglish ? 'Who initiated each area' : '정책 분야별 최초 주체'}
+                note={isEnglish
+                  ? 'For each policy area, the global body whose earliest dated text leads the field. Dated evidence decides; undated patterns are excluded.'
+                  : '정책 분야별로 가장 먼저 기록된 글로벌 문구의 주체. 연도 근거가 판정하며, 연도 없는 패턴은 제외됩니다.'}
+              />
+              <div className="overflow-x-auto">
+                <table className="w-full min-w-[36rem] text-sm">
+                  <thead>
+                    <tr className="border-b border-ink-700 text-left text-ink-500">
+                      <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Policy area' : '정책 분야'}</th>
+                      <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'First mover' : '최초 주체'}</th>
+                      <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Earliest text' : '최초 문구'}</th>
+                      <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Global-first' : '글로벌 선행'}</th>
+                      <th scope="col" className="py-2 pl-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {areaInitiators.map(row => (
+                      <tr key={row.id} className="border-b border-ink-800">
+                        <th scope="row" className="py-2 pr-4 text-left font-normal">
+                          <Link href={`/tracker?category=${row.id}`} className="text-link">
+                            {isEnglish ? row.labelEn : row.labelKo}
+                          </Link>
+                        </th>
+                        <td className="px-2 py-2 text-ink-200">{row.initiatorFamily}</td>
+                        <td className="px-2 py-2 text-right font-mono-num text-ink-300">
+                          {row.firstYear ?? '—'}
+                        </td>
+                        <td className="px-2 py-2 text-right font-mono-num text-ink-300">{row.globalFirst}</td>
+                        <td className="py-2 pl-2 text-right font-semibold text-ink-100 font-mono-num">{row.patternCount}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section>
+              <StatHeading
+                title={isEnglish ? 'Origin bodies ranked by dated evidence' : '연도 근거로 정렬한 기원 주체'}
+                note={isEnglish
+                  ? 'Global-first count desc, then earliest recorded year. Answers "who tried and initiated this" from dated records, not volume alone.'
+                  : '글로벌 선행 횟수 내림차순, 그다음 최초 기록 연도. 볼륨이 아니라 연도 근거로 누가 먼저 이 패턴을 시작했는지 보여줍니다.'}
+              />
+              <BarRows rows={initiatorRows.slice(0, 15).map(r => ({
+                label: r.family + (r.firstYear ? ` (${r.firstYear})` : ''),
+                value: r.globalFirst,
+              }))} />
+              {initiatorRows.some(r => r.koreaFirst > 0) && (
+                <p className="mt-3 text-sm text-ink-500">
+                  {isEnglish
+                    ? `${initiatorRows.reduce((s, r) => s + r.koreaFirst, 0)} patterns carry Korea-first evidence: the Korean text is dated before the global one.`
+                    : `${initiatorRows.reduce((s, r) => s + r.koreaFirst, 0)}개 패턴은 한국 우선 증거: 한국 문구가 글로벌 문구보다 먼저 기록되었습니다.`}
+                </p>
+              )}
+            </section>
+
+            <section>
+              <StatHeading
                 title={isEnglish ? 'Origins and policy areas' : '기원과 정책 분야'}
                 note={isEnglish
                   ? 'The six most frequent origins against the first five policy areas. Darker cells hold more patterns.'
@@ -444,7 +513,9 @@ export default function LedgerContent({
               <section className="min-w-0">
                 <StatHeading
                   title={isEnglish ? 'Origins' : '기원'}
-                  note={isEnglish ? 'How often each global body is recorded as an origin.' : '각 글로벌 기관이 기원으로 기록된 횟수.'}
+                  note={isEnglish
+                    ? 'How often each global body family is recorded as an origin; name variants are collapsed.'
+                    : '각 글로벌 기관군(계열)이 기원으로 기록된 횟수. 명칭 변형은 통합 집계됩니다.'}
                 />
                 <BarRows rows={originDist.slice(0, 20).map(([label, value]) => ({ label, value }))} />
                 {originDist.length > 20 && (
