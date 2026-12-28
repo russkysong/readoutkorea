@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ChevronDown, ExternalLink } from 'lucide-react';
 import { useLocale } from '@/lib/locale-context';
@@ -10,6 +10,7 @@ import { highlightPaired } from '@/lib/highlight-paired';
 import { matrixKoreaRows } from '@/lib/matrix-korea-proof';
 import { EVIDENCE_LABELS, type ConfidenceTier } from '@/lib/confidence-tier';
 import { NAV, OTHER_PAGES } from '@/lib/navigation';
+import { researchFacts, type ResearchFacts } from '@/lib/research-facts';
 import type { FacingRecord, HomeData } from '@/lib/home-data';
 
 /* ── How-it-works steps ────────────────────────────────────── */
@@ -160,6 +161,26 @@ function PartHead({ children, ko }: { children: string; ko?: boolean }) {
   return <h2 lang={ko ? 'ko' : undefined} className="facing-head pt-4 lg:text-[1.5rem]">{children}</h2>;
 }
 
+/** The measured facts shown in the "solid facts" teaser — derived from researchFacts(). */
+function factRows(facts: ResearchFacts, isEnglish: boolean) {
+  const lag = facts.medianLagYears;
+  const lagLabel = isEnglish ? 'Median first-mover lag' : '선행 시차 중앙값';
+  const lagValue = lag === null
+    ? (isEnglish ? 'not computable yet' : '아직 계산 불가')
+    : `${lag} ${isEnglish ? 'years' : '년'} (${facts.lagged} of ${facts.total} patterns)`;
+  const initLabel = isEnglish ? 'Tier-A patterns naming their initiator' : '시작 주체를 명시한 A등급 패턴';
+  const initValue = `${facts.tierAWithInitiator} of ${facts.tierAPatterns} — across ${facts.programs} programs and ${facts.intermediaries} intermediaries`;
+  const clusterLabel = isEnglish ? 'Theme clusters partitioning the corpus' : '코퍼스를 나누는 테마 클러스터';
+  const clusterValue = `${facts.clusters} clusters — every pattern assigned`;
+  const diffLabel = isEnglish ? 'Patterns with both sources checked' : '양쪽 출처 확인된 패턴';
+  return [
+    { n: '1', label: lagLabel, value: lagValue },
+    { n: '2', label: initLabel, value: initValue },
+    { n: '3', label: clusterLabel, value: clusterValue },
+    { n: '4', label: diffLabel, value: isEnglish ? `the ${facts.lagged} lagged patterns are the diffusion measurement` : `시차가 계산된 ${facts.lagged}건이 곧 확산 측정값` },
+  ];
+}
+
 export function HomeContent({ data }: { data: HomeData }) {
   useEffect(() => {
     // Play the silent walkthrough only while it is visible and motion is welcome.
@@ -189,6 +210,7 @@ export function HomeContent({ data }: { data: HomeData }) {
 
   const { isEnglish } = useLocale();
   const [latestChange, setLatestChange] = useState<{ date: string; title: string } | null>(null);
+  const facts: ResearchFacts = useMemo(() => researchFacts(), []);
 
   useEffect(() => {
     fetch('/changelog.json')
@@ -511,6 +533,58 @@ export function HomeContent({ data }: { data: HomeData }) {
               </dl>
               <p className="mt-5">
                 <Link href="/lexicon" className="text-link">{isEnglish ? 'More terms in the dictionary' : '사전에서 더 보기'}</Link>
+              </p>
+            </>
+          }
+        />
+      </section>
+
+      {/* ═══════ SOLID FACTS: the research basis, measured ═══════ */}
+      <section id="facts" className="scroll-mt-20">
+        <Spread
+          rule
+          sides="loose"
+          className="pb-14 lg:pb-20"
+          left={
+            <>
+              <PartHead>{isEnglish ? 'The solid facts' : '확실한 사실'}</PartHead>
+              <p className="mt-3 text-ink-400">
+                {isEnglish
+                  ? 'Every figure below is computed from the corpus at build time, and each rests on a named study — not on impression.'
+                  : '아래 숫자는 전부 빌드 때 코퍼스로부터 계산되며, 각각 이름 있는 연구에 근거합니다. 인상이 아니라 측정입니다.'}
+              </p>
+              <dl className="mt-5 space-y-3">
+                {factRows(facts, isEnglish).map((f) => (
+                  <div key={f.label} className="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-2">
+                    <span className="font-mono-num text-ink-500">{f.n}</span>
+                    <p>
+                      <b className="font-semibold">{f.label}.</b>{' '}
+                      <span className="text-ink-400">{f.value}</span>
+                    </p>
+                  </div>
+                ))}
+              </dl>
+            </>
+          }
+          right={
+            <>
+              <PartHead>{isEnglish ? 'The research behind it' : '배경이 되는 연구'}</PartHead>
+              <ul className="mt-4 space-y-4">
+                {facts.citations.map((c) => (
+                  <li key={c.url}>
+                    <p className="font-semibold">
+                      <a href={c.url} target="_blank" rel="noopener noreferrer" className="text-link">
+                        {c.label}
+                      </a>
+                    </p>
+                    <p className="text-ink-400">{isEnglish ? c.supports : c.supportsKo}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5">
+                <Link href="/ledger" className="text-link">
+                  {isEnglish ? 'How these are measured → the Ledger' : '측정 방법 → 원장 보기'}
+                </Link>
               </p>
             </>
           }

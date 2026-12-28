@@ -26,6 +26,48 @@ An **Echo Pattern** exists when:
 
 ---
 
+## 1b. The Research Basis (solid, cited)
+
+The framework and the method rest on named studies, not vibes. These are the
+solid facts the homepage and Ledger cite (`lib/research-facts.ts` renders them;
+its tests assert the URLs stay recorded here):
+
+1. **Kelly (2008) — The Matrix of Human Rights Governance Networks**
+   *Journal of Federation Review* / Federalist Society, 2008.
+   → The **ten-network** organising frame (advocacy, research, policy, standards-setting,
+   interpretive, explanatory, implementation, assessment, enforcement, funding).
+   Source: https://fedsoc.org/fedsoc-review/the-matrix-of-human-rights-governance-networks
+   Related: James P. Kelly III's broader governance-networks theory (Oxford, 2023) frames
+   how networks carry authority between global and domestic arenas — the same "initiator"
+   concept this corpus names per pattern.
+
+2. **Lee & Strang (2006) — The International Diffusion of Public-Sector Downsizing**
+   *International Organization* 60(4), 2006. DOI: https://doi.org/10.1017/S0020818306060292
+   → Diffusion across OECD states is **measurable** — the measurement basis this corpus
+   applies to global→Korean adoption (first-mover lags, tier-A evidence grading).
+
+3. **Haas (1992) — Epistemic Communities and International Policy Coordination**
+   *International Organization* 46(1), 1992. DOI: https://doi.org/10.1017/S0020818300001442
+   → **Named epistemic intermediaries** carry norms between global and domestic policy —
+   the "named initiator" layer (`lib/named-initiator.ts`) surfaced on pattern pages.
+
+4. **Golder & Mina (2021) — Policy Diffusion Research**
+   *Journal of Policy Analysis and Management*, open-access overview.
+   https://doi.org/10.1002/pam.22339
+   → The canonical survey of diffusion methods — the "learned mechanism" taxonomy this
+   site applies to every echo pattern.
+
+5. **Kelly (2023) — Governance Networks and Global Governance Theory**
+   James P. Kelly III, Oxford-based; framework for how networks carry authority
+   between arenas. Referenced in the corpus README ("the ten governance networks").
+   → The "named intermediary / initiator" concept rendered per pattern.
+
+**Measured facts backing these** (computed, not asserted): median first-mover lag,
+tier-A patterns carrying named initiators, named programs and intermediary actors,
+theme-cluster coverage — all derived by `lib/research-facts.ts` at build time.
+
+---
+
 ## 2. Institution → Korean Agency Mapping
 
 Use this as the primary routing table when you spot a global development.
