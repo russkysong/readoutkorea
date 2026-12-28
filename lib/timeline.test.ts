@@ -15,8 +15,8 @@ describe('timeline of dated patterns', () => {
   });
 
   it('reports the figures the record supports', () => {
-    expect(summariseGaps(dated)).toEqual({ total: 405, globalFirst: 368, sameYear: 31, koreaFirst: 6, median: 7 });
-    expect(undated.length).toBe(167);
+    expect(summariseGaps(dated)).toEqual({ total: 560, globalFirst: 521, sameYear: 31, koreaFirst: 8, median: 9 });
+    expect(undated.length).toBe(12);
     expect(buildHomeData().gaps).toEqual(summariseGaps(dated));
   });
 

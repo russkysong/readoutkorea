@@ -177,6 +177,31 @@ for (const rel of ['README.md', 'CONTEXT.md']) {
   }
 }
 
+// 6) Date fields must be extractable: every double-quoted `date:` value needs a
+//    year, and no residual word concatenations (e.g. "currentlaw", "patentAct").
+{
+  const dateValues = [...patternsTs.matchAll(/date:\s*"((?:[^"\\]|\\.)*)"/g)].map((m) => m[1]);
+  const SENTINEL = 'Date not recorded';
+  const noYear = dateValues.filter((d) => !/\b(19|20)\d{2}\b/.test(d) && d !== SENTINEL);
+  if (noYear.length) {
+    errors.push(
+      `${noYear.length} double-quoted date values with no extractable year: ${noYear
+        .slice(0, 8)
+        .map((d) => `"${d.slice(0, 60)}"`)
+        .join(', ')}${noYear.length > 8 ? '…' : ''}`,
+    );
+  }
+  const mangled = dateValues.filter((d) => /[a-z]{2}[A-Z][a-z]|[\da-z][A-Z][a-z]{2,}|[a-z]\d{4}/.test(d));
+  if (mangled.length) {
+    errors.push(
+      `${mangled.length} date values with concatenated words (needs spaces): ${mangled
+        .slice(0, 8)
+        .map((d) => `"${d.slice(0, 60)}"`)
+        .join(', ')}${mangled.length > 8 ? '…' : ''}`,
+    );
+  }
+}
+
 // Write count stamp for docs automation (stable when count unchanged)
 const countPath = path.join(root, 'data/pattern-count.json');
 const stamp = { count: ids.length };
