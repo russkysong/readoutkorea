@@ -5,6 +5,7 @@ import { analyzePatternNetworks } from '@/lib/pattern-alerts';
 import LedgerContent from './LedgerContent';
 import { namedInitiatorSummary } from '@/lib/named-initiator';
 import { themeClusterStats } from '@/lib/theme-clusters';
+import { familyNetworkSummary } from '@/lib/family-network';
 
 export const metadata: Metadata = {
   title: 'Strongest evidence | readoutkorea',
@@ -30,6 +31,7 @@ export default function LedgerPage() {
       networkAnalysis={analyzePatternNetworks()}
       namedInitiators={namedInitiatorSummary()}
       themeClusters={themeClusterStats()}
+      familyNetwork={familyNetworkSummary()}
     />
   );
 }

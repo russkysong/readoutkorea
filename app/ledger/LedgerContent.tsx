@@ -10,6 +10,8 @@ import { canonicalOrigin, collapseOrigins } from '@/lib/origin-normalize';
 import { initiativeByFamily, initiatorsByCategory } from '@/lib/initiative';
 import type { NamedInitiatorSummary } from '@/lib/named-initiator';
 import type { ThemeClustersSummary } from '@/lib/theme-clusters';
+import type { FamilyNetworkSummary } from '@/lib/family-network';
+import { familyLabel } from '@/lib/family-network';
 import dynamic from 'next/dynamic';
 import BarRows from '@/components/BarRows';
 import PageHeader from '@/components/PageHeader';
@@ -76,6 +78,7 @@ export default function LedgerContent({
   networkAnalysis,
   namedInitiators,
   themeClusters,
+  familyNetwork,
 }: {
   hero: EnrichedPattern | null;
   networkAnalysis: NetworkStat[];
@@ -83,6 +86,8 @@ export default function LedgerContent({
   namedInitiators: NamedInitiatorSummary;
   /** Embedding-derived theme clusters, computed server-side. */
   themeClusters: ThemeClustersSummary;
+  /** Per-origin-family aggregation, computed server-side. */
+  familyNetwork: FamilyNetworkSummary;
 }) {
   const { isEnglish } = useLocale();
   const { patterns, loading } = usePatternList();
@@ -454,6 +459,65 @@ export default function LedgerContent({
               {isEnglish
                 ? `${themeClusters.clusters.length} clusters cover all ${themeClusters.totalMembers} patterns.`
                 : `${themeClusters.clusters.length}개 클러스터가 전체 ${themeClusters.totalMembers}개 패턴을 덮습니다.`}
+            </p>
+          </section>
+        )}
+
+        {familyNetwork.families.length > 0 && (
+          <section className="doc-section">
+            <h2 className="section-title">{isEnglish ? 'Origin families: the network view' : '기원별 계열: 네트워크 뷰'}</h2>
+            <p className="mt-1 max-w-2xl text-sm text-ink-500">
+              {isEnglish
+                ? `Every corpus pattern traces to a global origin family — which programs carried it, and which Korean bodies intermediated it. Ranked by pattern count, then tier-A evidence.`
+                : `모든 코퍼스 패턴은 글로벌 기원 계열로 거슬러 올라갑니다. 어떤 프로그램이 옮겼고 어떤 한국 기구가 중개했는지 보여줍니다. 패턴 수, 그다음 A등급 근거 순으로 정렬합니다.`}
+            </p>
+
+            <div className="mt-6 overflow-x-auto">
+              <table className="w-full min-w-[48rem] text-sm">
+                <thead>
+                  <tr className="border-b border-ink-700 text-left text-ink-500">
+                    <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Family' : '계열'}</th>
+                    <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
+                    <th scope="col" className="px-2 py-2 text-right font-normal">Tier A</th>
+                    <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Earliest' : '최초'}</th>
+                    <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Named programs' : '명명된 프로그램'}</th>
+                    <th scope="col" className="py-2 pl-2 font-normal">{isEnglish ? 'Korean intermediaries' : '한국 중개 기구'}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {familyNetwork.families.map(f => (
+                    <tr key={f.family} className="border-b border-ink-800 align-top">
+                      <th scope="row" className="py-3 pr-4 text-left font-normal">
+                        {f.representativeId ? (
+                          <Link href={`/pattern/${f.representativeId}`} className="font-medium text-ink-100 hover:underline">
+                            {familyLabel(f.family)}
+                          </Link>
+                        ) : (
+                          <span className="font-medium text-ink-100">{familyLabel(f.family)}</span>
+                        )}
+                      </th>
+                      <td className="px-2 py-3 text-right font-semibold text-ink-100 font-mono-num">{f.patternCount}</td>
+                      <td className={`px-2 py-3 text-right font-mono-num ${f.tierA ? 'text-ink-100' : 'text-ink-600'}`}>{f.tierA}</td>
+                      <td className="py-3 pl-2 text-right font-mono-num text-ink-300">{f.earliestGlobalYear ?? '—'}</td>
+                      <td className="px-2 py-3 text-ink-300">
+                        {f.topPrograms.length > 0
+                          ? f.topPrograms.map(p => `${p.name} (${p.count})`).join(', ')
+                          : '—'}
+                      </td>
+                      <td className="py-3 pl-2 text-ink-300">
+                        {f.topIntermediaries.length > 0
+                          ? f.topIntermediaries.map(i => `${i.name} (${i.count})`).join(', ')
+                          : '—'}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-sm text-ink-500">
+              {isEnglish
+                ? `${familyNetwork.familyCount} families cover all patterns; ${familyNetwork.tierAPatterns} tier-A patterns in total. A pattern citing several origins of one family counts once.`
+                : `${familyNetwork.familyCount}개 계열이 전체 패턴을 덮고, A등급 패턴은 총 ${familyNetwork.tierAPatterns}개입니다. 한 계열의 여러 기원을 인용해도 패턴은 한 번만 셉니다.`}
             </p>
           </section>
         )}
