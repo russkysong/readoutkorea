@@ -1,5 +1,5 @@
 /** Plain-DOM blockquote evidence view. */
-import type { EchoEvidenceBriefContent } from '@/lib/echo-evidence-brief';
+import type { EchoEvidenceBriefContent, BriefInitiator } from '@/lib/echo-evidence-brief';
 import { EVIDENCE_LABELS } from '@/lib/confidence-tier';
 import { highlightPaired } from '@/lib/highlight-paired';
 
@@ -61,6 +61,8 @@ export default function EchoEvidenceBriefView({
 
       <EchoPathway steps={pathwaySteps} isEnglish={isEnglish} />
 
+      <InitiatorBlock initiators={brief.initiators} isEnglish={isEnglish} />
+
       {brief.matchedConcepts.length > 0 && (
         <VocabularyBridge concepts={brief.matchedConcepts} isEnglish={isEnglish} />
       )}
@@ -121,6 +123,62 @@ export default function EchoEvidenceBriefView({
         </div>
       )}
     </section>
+  );
+}
+
+function InitiatorBlock({
+  initiators,
+  isEnglish,
+}: {
+  initiators: BriefInitiator;
+  isEnglish: boolean;
+}) {
+  const { programs, originFamilies, intermediaries } = initiators;
+  if (programs.length === 0 && originFamilies.length === 0 && intermediaries.length === 0) {
+    return null;
+  }
+  return (
+    <div className="mt-8">
+      <h3 className="font-semibold text-ink-100">
+        {isEnglish ? 'Named initiators and intermediaries' : '명명된 시작 주체와 중개 기구'}
+      </h3>
+      <p className="mt-1 text-sm text-ink-500 max-w-[42rem]">
+        {isEnglish
+          ? 'The named programs this pattern cites, the origin families behind it, and the Korean bodies that intermediated it.'
+          : '이 패턴이 인용하는 명명된 프로그램, 뒤의 기원 계열, 이를 중개한 한국 기구입니다.'}
+      </p>
+      <div className="ruled mt-2">
+        {originFamilies.length > 0 && (
+          <InitiatorRow
+            label={isEnglish ? 'Origin families' : '기원 계열'}
+            detail={originFamilies.join(', ')}
+          />
+        )}
+        {programs.length > 0 && (
+          <InitiatorRow label={isEnglish ? 'Named programs' : '명명된 프로그램'} detail={programs.join(', ')} />
+        )}
+        {intermediaries.map((i) => (
+          <InitiatorRow
+            key={i.name}
+            label={i.type || (isEnglish ? 'Intermediary' : '중개 기구')}
+            detail={
+              i.url
+                ? <a href={i.url} className="text-ink-200 underline decoration-ink-700 hover:text-ink-100">{i.name}</a>
+                : i.name
+            }
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function InitiatorRow({ label, detail }: { label: string; detail: React.ReactNode }) {
+  return (
+    <div className="grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[11rem_minmax(0,1fr)]">
+      <span className="text-ink-500">{label}</span>
+      <span className="min-w-0 text-ink-200 break-words">{detail}</span>
+    </div>
   );
 }
 

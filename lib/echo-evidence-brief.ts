@@ -3,6 +3,8 @@ import type { EnrichedPattern } from '@/lib/pattern-enrichment';
 import { EVIDENCE_LABELS } from '@/lib/confidence-tier';
 import { getPilotCitations, longestGlobalQuote, longestKoreanQuote } from '@/lib/pilot-echo-evidence';
 import { getDiscourseLeadsForPattern, type DiscourseLead } from '@/lib/x-discourse-leads';
+import { namedInstruments } from '@/lib/named-initiator';
+import { originFamily } from '@/lib/provenance-taxonomy';
 import type { CitationEvidence } from '@/app/lib/echoPatterns';
 
 function citationsFromQuoteBank(pattern: EnrichedPattern): CitationEvidence[] {
@@ -26,6 +28,15 @@ function citationsFromQuoteBank(pattern: EnrichedPattern): CitationEvidence[] {
   return out;
 }
 
+export interface BriefInitiator {
+  /** Named program(s) this pattern cites (named-initiator table), empty when none. */
+  programs: string[];
+  /** Origin-family labels derived from echoOrigin (deduplicated, ordered). */
+  originFamilies: string[];
+  /** Named Korean intermediaries with their type annotation. */
+  intermediaries: { name: string; type: string; url: string }[];
+}
+
 export interface EchoEvidenceBriefContent {
   summaryEn: string;
   summaryKo: string;
@@ -43,6 +54,8 @@ export interface EchoEvidenceBriefContent {
   globalQuote: CitationEvidence | null;
   koreanQuote: CitationEvidence | null;
   discourseLeads: DiscourseLead[];
+  /** Named programs / origin families / Korean intermediaries for this pattern. */
+  initiators: BriefInitiator;
   hasContent: boolean;
 }
 
@@ -96,6 +109,22 @@ export function buildEchoEvidenceBrief(pattern: EnrichedPattern): EchoEvidenceBr
   const globalQuoteLen = globalQuote?.quote.trim().length ?? 0;
   const koreanQuoteLen = (koreanQuote?.quoteKo ?? koreanQuote?.quote)?.trim().length ?? 0;
 
+  // Initiator block: named programs, origin families (deduped), Korean
+  // intermediaries. All derived from existing data, so no new hand-edits.
+  const originFamilies: string[] = [];
+  for (const raw of pattern.echoOrigin) {
+    const fam = originFamily(raw);
+    if (fam && !originFamilies.includes(fam)) originFamilies.push(fam);
+  }
+  const intermediaries = (pattern.mechanisticEvidence?.intermediaries ?? [])
+    .map(i => ({ name: i.name?.trim() ?? '', type: i.type ?? '', url: i.url ?? '' }))
+    .filter(i => i.name.length > 0);
+  const initiators: BriefInitiator = {
+    programs: namedInstruments(pattern),
+    originFamilies,
+    intermediaries,
+  };
+
   const hasContent =
     Boolean(globalBody.trim() && koreanBody.trim()) &&
     globalQuoteLen > 0 &&
@@ -116,6 +145,7 @@ export function buildEchoEvidenceBrief(pattern: EnrichedPattern): EchoEvidenceBr
     globalQuote,
     koreanQuote,
     discourseLeads,
+    initiators,
     hasContent,
   };
 }
