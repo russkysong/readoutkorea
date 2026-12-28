@@ -12,6 +12,7 @@ import type { NamedInitiatorSummary } from '@/lib/named-initiator';
 import type { ThemeClustersSummary } from '@/lib/theme-clusters';
 import type { FamilyNetworkSummary } from '@/lib/family-network';
 import { familyLabel } from '@/lib/family-network';
+import type { FirstMoverSummary } from '@/lib/first-mover';
 import dynamic from 'next/dynamic';
 import BarRows from '@/components/BarRows';
 import PageHeader from '@/components/PageHeader';
@@ -79,6 +80,7 @@ export default function LedgerContent({
   namedInitiators,
   themeClusters,
   familyNetwork,
+  firstMover,
 }: {
   hero: EnrichedPattern | null;
   networkAnalysis: NetworkStat[];
@@ -88,6 +90,8 @@ export default function LedgerContent({
   themeClusters: ThemeClustersSummary;
   /** Per-origin-family aggregation, computed server-side. */
   familyNetwork: FamilyNetworkSummary;
+  /** Corpus-wide first-mover lag statistics, computed server-side. */
+  firstMover: FirstMoverSummary;
 }) {
   const { isEnglish } = useLocale();
   const { patterns, loading } = usePatternList();
@@ -518,6 +522,81 @@ export default function LedgerContent({
               {isEnglish
                 ? `${familyNetwork.familyCount} families cover all patterns; ${familyNetwork.tierAPatterns} tier-A patterns in total. A pattern citing several origins of one family counts once.`
                 : `${familyNetwork.familyCount}개 계열이 전체 패턴을 덮고, A등급 패턴은 총 ${familyNetwork.tierAPatterns}개입니다. 한 계열의 여러 기원을 인용해도 패턴은 한 번만 셉니다.`}
+            </p>
+          </section>
+        )}
+
+        {firstMover.medianLag != null && (
+          <section className="doc-section">
+            <h2 className="section-title">{isEnglish ? 'First-mover lags' : '선행 시차'}</h2>
+            <p className="mt-1 max-w-2xl text-sm text-ink-500">
+              {isEnglish
+                ? `How long Korea takes to adopt a global policy instrument, measured from the global record's year to the Korean record's year. ${firstMover.withLag} of ${firstMover.total} patterns carry a computable pair; ${firstMover.medianLag} years is the median lag.`
+                : `한국이 글로벌 정책 수단을 수용하는 데 걸리는 시간입니다. 글로벌 기록 연도부터 한국 기록 연도까지 측정했으며, ${firstMover.total}개 중 ${firstMover.withLag}개가 계산 가능한 쌍이고 중위 시차는 ${firstMover.medianLag}년입니다.`}
+            </p>
+
+            <div className="ruled mt-6">
+              <div className="grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[11rem_minmax(0,1fr)]">
+                <span className="text-ink-500">{isEnglish ? 'Median lag' : '중위 시차'}</span>
+                <span className="font-mono-num text-ink-100">
+                  {firstMover.medianLag} {isEnglish ? 'years' : '년'}
+                </span>
+              </div>
+              <div className="grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[11rem_minmax(0,1fr)]">
+                <span className="text-ink-500">{isEnglish ? 'Korea-led' : '한국 선행'}</span>
+                <span className="font-mono-num text-ink-100">
+                  {firstMover.koreaLeads} · {isEnglish ? 'same-year' : '동일 연도'}{' '}
+                  {firstMover.sameYear} · {isEnglish ? 'lagged' : '시차'} {firstMover.lagged}
+                </span>
+              </div>
+              <div className="grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[11rem_minmax(0,1fr)]">
+                <span className="text-ink-500">{isEnglish ? 'Lag distribution' : '시차 분포'}</span>
+                <span className="min-w-0 text-ink-200 break-words">
+                  {firstMover.buckets.map(b =>
+                    `${b.key}${b.key === '<=0' ? (isEnglish ? 'y' : '년') : (isEnglish ? 'y' : '년')}: ${b.count}`,
+                  ).join(' · ')}
+                </span>
+              </div>
+            </div>
+
+            <div className="mt-6 grid gap-8 md:grid-cols-2">
+              <div>
+                <h3 className="font-semibold text-ink-100">{isEnglish ? 'Fastest adoptions' : '가장 빠른 수용'}</h3>
+                <ul className="mt-2 space-y-1.5">
+                  {firstMover.fastest.map(o => (
+                    <li key={o.id} className="text-sm">
+                      <Link href={`/pattern/${o.id}`} className="font-medium text-ink-100 hover:underline">
+                        {o.title}
+                      </Link>{' '}
+                      <span className="text-ink-500 font-mono-num">
+                        {o.lagYears <= 0
+                          ? `${isEnglish ? 'Korea led by' : '한국이'} ${Math.abs(o.lagYears)}${isEnglish ? 'y' : '년 선행'}`
+                          : `${isEnglish ? 'same year' : '동일 연도'}`}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h3 className="font-semibold text-ink-100">{isEnglish ? 'Longest lags' : '가장 긴 시차'}</h3>
+                <ul className="mt-2 space-y-1.5">
+                  {firstMover.slowest.map(o => (
+                    <li key={o.id} className="text-sm">
+                      <Link href={`/pattern/${o.id}`} className="font-medium text-ink-100 hover:underline">
+                        {o.title}
+                      </Link>{' '}
+                      <span className="text-ink-500 font-mono-num">
+                        {o.lagYears} {isEnglish ? 'y' : '년'}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            <p className="mt-3 text-sm text-ink-500">
+              {isEnglish
+                ? `Lag = Korean record year minus global record year. Negative means Korea's record predates the global one — usually localisation of an already-running programme. Patterns without a dated pair in either record are excluded.`
+                : `시차 = 한국 기록 연도 − 글로벌 기록 연도. 음수는 한국 기록이 글로벌 기록보다 빠르다는 뜻입니다(주로 이미 운영 중인 프로그램의 현지화). 양측 기록에 연도가 없는 패턴은 제외됩니다.`}
             </p>
           </section>
         )}

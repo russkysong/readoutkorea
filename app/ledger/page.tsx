@@ -6,6 +6,7 @@ import LedgerContent from './LedgerContent';
 import { namedInitiatorSummary } from '@/lib/named-initiator';
 import { themeClusterStats } from '@/lib/theme-clusters';
 import { familyNetworkSummary } from '@/lib/family-network';
+import { firstMoverSummary } from '@/lib/first-mover';
 
 export const metadata: Metadata = {
   title: 'Strongest evidence | readoutkorea',
@@ -32,6 +33,7 @@ export default function LedgerPage() {
       namedInitiators={namedInitiatorSummary()}
       themeClusters={themeClusterStats()}
       familyNetwork={familyNetworkSummary()}
+      firstMover={firstMoverSummary()}
     />
   );
 }
