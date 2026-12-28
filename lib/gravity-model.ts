@@ -108,10 +108,3 @@ export function computeGravityScore(originTags: string[]): GravityScore[] {
   }
   return results.sort((a, b) => b.score - a.score);
 }
-
-/**
- * Predict which patterns (by origin) are most likely to echo next.
- */
-export function predictNextEchoes(pendingOrigins: string[]): GravityScore[] {
-  return computeGravityScore(pendingOrigins);
-}
