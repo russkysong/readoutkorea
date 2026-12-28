@@ -206,6 +206,7 @@ export function HomeContent({ data }: { data: HomeData }) {
     { en: 'Both sources checked', ko: '양쪽 출처 확인', value: data.bothChecked },
     { en: 'Global bodies', ko: '글로벌 기관', value: data.origins },
     { en: 'Korean agencies', ko: '한국 기관', value: data.agencies },
+    { en: 'Median adoption gap (years)', ko: '도입 시차 중앙값(년)', value: data.gaps.median },
     { en: 'Forecasts, our estimates', ko: '예측(자체 추정)', value: data.forecastTotal },
   ];
 
