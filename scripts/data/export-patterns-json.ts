@@ -170,7 +170,9 @@ console.log(`Wrote ${rel(lawMappingsPath)} with ${lawMappings.length} mappings, 
 // Generated here (runs on every build) so it always covers the full corpus —
 // the previous hand-written public/sitemap.xml froze at 104 pattern pages.
 const SITE = 'https://readoutkorea.russkysong.com';
-const staticRoutes = ['', '/tracker', '/diffusion', '/ledger', '/forecast', '/themes', '/lexicon', ...DICTIONARY_PAGES.map(p => p.href), '/ask', '/laws'];
+// Every top-level route lives under app/<route>/page.tsx; the hand-written list
+// used to drop routes added later (e.g. /changelog, /cite, /gallery) from the sitemap.
+const staticRoutes = ['', '/tracker', '/diffusion', '/ledger', '/forecast', '/themes', '/lexicon', ...DICTIONARY_PAGES.map(p => p.href), '/ask', '/laws', '/changelog', '/cite', '/gallery', '/glossary', '/insights', '/matrix', '/methodology', '/assembly'];
 const sitemapUrls = [
   ...staticRoutes.map(r => `${SITE}${r}`),
   ...enrichedPatterns.map(p => `${SITE}/pattern/${p.id}`),

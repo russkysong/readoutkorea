@@ -72,7 +72,7 @@ describe('usage counts', () => {
     const page = await mount('phc_test');
     fireEvent.click(page.getByText('source'));
     expect(send).toHaveBeenCalledTimes(1);
-    expect([document.cookie, localStorage.length, sessionStorage.length]).toEqual(['', 0, 0]);
+    expect([document.cookie, localStorage?.length ?? 0, sessionStorage?.length ?? 0]).toEqual(['', 0, 0]);
   });
 
   it('respects Global Privacy Control and skips local previews', async () => {
