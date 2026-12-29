@@ -12,6 +12,19 @@ import {
   type PredictedLikelihood,
   type PredictedPattern,
 } from '@/app/lib/predictedPatterns';
+import {
+  forecastTimelineSummary,
+  shippedTimeline,
+  shippedWatchlist,
+  type ForecastTimelineEntry,
+} from '@/lib/forecast-timeline';
+
+const REVIEW_LABEL: Record<string, { en: string; ko: string }> = {
+  passed: { en: 'came true', ko: '적중' },
+  adopted: { en: 'adopted', ko: '채택됨' },
+  contradicted: { en: 'contradicted', ko: '어긋남' },
+  unsupported: { en: 'still open', ko: '미정' },
+};
 
 function hostLabel(url: string): string {
   try {
@@ -186,6 +199,64 @@ function ContentsColumn({ rows }: { rows: ContentsRow[] }) {
   );
 }
 
+function TimelineSection() {
+  const { isEnglish } = useLocale();
+  const summary = useMemo(() => forecastTimelineSummary(), []);
+  const timeline = useMemo(() => shippedTimeline(), []);
+  const watch = useMemo(() => shippedWatchlist(2027), []);
+  const cameReal = timeline.filter((t) => t.review === 'passed' || t.review === 'adopted');
+
+  return (
+    <section aria-labelledby="forecast-timeline" className="pt-14 lg:pt-16">
+      <div className="page">
+        <h2 id="forecast-timeline" className="facing-head lg:text-[1.5rem]">
+          {isEnglish ? 'Written down, then checked' : '적어두고, 나중에 확인'}
+        </h2>
+        <p className="mt-3 max-w-[42rem] text-readable text-ink-300">
+          {isEnglish
+            ? `Every forecast on this page was written down on ${summary.writtenOn} and checked against published Korean law on ${summary.reviewedOn}. ${summary.cameReal} of ${summary.total} came true — ${summary.passed} codified in law, ${summary.adopted} adopted faster than expected. The rest: ${summary.contradicted} contradicted, ${summary.unsupported} still open.`
+            : `이 페이지의 예측은 모두 ${summary.writtenOn}에 적고 ${summary.reviewedOn}에 공개된 한국 법으로 확인했습니다. ${summary.total}개 중 ${summary.cameReal}개가 적중했습니다 — ${summary.passed}개는 법으로 성문화했고, ${summary.adopted}개는 예상보다 빨리 채택됐습니다. 나머지는 어긋남 ${summary.contradicted}개, 미정 ${summary.unsupported}개입니다.`}
+        </p>
+
+        {/* the came-real list, with its written date — the proof */}
+        <h3 className="mt-8 text-sm text-ink-500">{isEnglish ? 'Came true' : '적중'}</h3>
+        <ul className="mt-2 grid gap-x-8 md:grid-cols-2">
+          {cameReal.map((t: ForecastTimelineEntry) => (
+            <li key={t.id} className="flex items-baseline gap-2 border-b border-ink-800/60 py-1.5 text-sm">
+              <a href={`#${t.id}`} className="text-link">
+                {forecastHeadings(t.topic).global}
+              </a>
+              <span aria-hidden className="min-w-4 flex-1 border-b border-dotted border-ink-700" />
+              <span className="whitespace-nowrap font-mono-num text-ink-500">{t.writtenOn}</span>
+            </li>
+          ))}
+        </ul>
+
+        {/* 2027 watchlist */}
+        <h3 className="mt-10 text-sm text-ink-500">
+          {isEnglish ? `Watch list — due by 2027 (${watch.length})` : `주시 목록 — 2027년까지 (${watch.length}건)`}
+        </h3>
+        <p className="mt-2 max-w-[42rem] text-sm text-ink-400">
+          {isEnglish
+            ? 'Unsettled forecasts whose expected window reaches 2027. We re-check these against law.go.kr as the year turns.'
+            : '아직 확정되지 않았고 예상 시기가 2027년에 닿는 예측들입니다. 해가 바뀔 때마다 law.go.kr로 다시 확인합니다.'}
+        </p>
+        <ul className="mt-2 grid gap-x-8 md:grid-cols-2">
+          {watch.map((f) => (
+            <li key={f.id} className="flex items-baseline gap-2 border-b border-ink-800/60 py-1.5 text-sm">
+              <a href={`#${f.id}`} className="text-link">
+                {forecastHeadings(f.topic).global}
+              </a>
+              <span aria-hidden className="min-w-4 flex-1 border-b border-dotted border-ink-700" />
+              <span className="whitespace-nowrap font-mono-num text-ink-500">{f.prediction.estimatedWindow}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 export default function ForecastContent() {
   const { isEnglish } = useLocale();
   const [activeCategory, setActiveCategory] = useState<string>('all');
@@ -240,6 +311,8 @@ export default function ForecastContent() {
           className="[&_.leaf-r]:max-lg:mt-0"
         />
       </nav>
+
+      <TimelineSection />
 
       {groups.map((g) => (
         <section key={g.level} aria-label={isEnglish ? LIKELIHOOD_LABEL[g.level].en : LIKELIHOOD_LABEL[g.level].ko}>
