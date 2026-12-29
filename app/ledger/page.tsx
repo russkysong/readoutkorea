@@ -7,7 +7,7 @@ import { namedInitiatorSummary } from '@/lib/named-initiator';
 import { themeClusterStats } from '@/lib/theme-clusters';
 import { familyNetworkSummary } from '@/lib/family-network';
 import { firstMoverSummary } from '@/lib/first-mover';
-import { deepStateSummary } from '@/lib/deep-state-orders';
+import { globalStandardsSummary } from '@/lib/global-standards';
 
 export const metadata: Metadata = {
   title: 'Strongest evidence | readoutkorea',
@@ -35,7 +35,7 @@ export default function LedgerPage() {
       themeClusters={themeClusterStats()}
       familyNetwork={familyNetworkSummary()}
       firstMover={firstMoverSummary()}
-      deepState={deepStateSummary()}
+      standards={globalStandardsSummary()}
     />
   );
 }

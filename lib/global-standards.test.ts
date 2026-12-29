@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { deepStateSummary } from './deep-state-orders';
+import { globalStandardsSummary } from './global-standards';
 import { firstMoverSummary } from './first-mover';
 
-describe('deepStateSummary', () => {
-  const s = deepStateSummary();
+describe('globalStandardsSummary', () => {
+  const s = globalStandardsSummary();
 
   it('koreaLed lists only negative-lag patterns, most negative first', () => {
     expect(s.koreaLed.length).toBeGreaterThan(0);
@@ -24,7 +24,7 @@ describe('deepStateSummary', () => {
     expect(ids).toEqual([...ids].sort());
   });
 
-  it('longWaits lists only 50y+ orders, longest first', () => {
+  it('longWaits lists only 50y+ standards, longest first', () => {
     expect(s.longWaits.length).toBeGreaterThan(0);
     for (const o of s.longWaits) expect(o.lagYears).toBeGreaterThanOrEqual(50);
     const lags = s.longWaits.map((o) => o.lagYears);

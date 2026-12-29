@@ -13,7 +13,7 @@ import type { ThemeClustersSummary } from '@/lib/theme-clusters';
 import type { FamilyNetworkSummary } from '@/lib/family-network';
 import { familyLabel } from '@/lib/family-network';
 import type { FirstMoverSummary } from '@/lib/first-mover';
-import type { DeepStateSummary } from '@/lib/deep-state-orders';
+import type { GlobalStandardsSummary } from '@/lib/global-standards';
 import dynamic from 'next/dynamic';
 import BarRows from '@/components/BarRows';
 import PageHeader from '@/components/PageHeader';
@@ -82,7 +82,7 @@ export default function LedgerContent({
   themeClusters,
   familyNetwork,
   firstMover,
-  deepState,
+  standards,
 }: {
   hero: EnrichedPattern | null;
   networkAnalysis: NetworkStat[];
@@ -94,8 +94,8 @@ export default function LedgerContent({
   familyNetwork: FamilyNetworkSummary;
   /** Corpus-wide first-mover lag statistics, computed server-side. */
   firstMover: FirstMoverSummary;
-  /** The deep-state orders, computed server-side. */
-  deepState: DeepStateSummary;
+  /** The standing global standards, computed server-side. */
+  standards: GlobalStandardsSummary;
 }) {
   const { isEnglish } = useLocale();
   const { patterns, loading } = usePatternList();
@@ -606,38 +606,38 @@ export default function LedgerContent({
         )}
 
         <section className="doc-section">
-          <h2 className="section-title">{isEnglish ? 'Standing global orders' : '상시 글로벌 명령'}</h2>
+          <h2 className="section-title">{isEnglish ? 'Standing global standards' : '상설 글로벌 표준'}</h2>
           <p className="mt-1 max-w-2xl text-sm text-ink-500">
             {isEnglish
-              ? `Every order in the corpus, grouped by how Korea answered it: ${deepState.koreaLed.length} cases where the Korean record predates the order, ${deepState.sameYear.length} answered in the same year, and ${deepState.longWaits.length} long waits of 50+ years. Each row shows the Korean law that copied the order and, where recorded, the agency and mechanism.`
-              : `코퍼스 전체의 글로벌 명령을 한국이 어떻게 답변했는지로 묶었습니다: 한국 기록이 명령보다 빠른 ${deepState.koreaLed.length}건, 같은 해에 답변한 ${deepState.sameYear.length}건, 50년 이상의 긴 기다림 ${deepState.longWaits.length}건. 각 행에 명령을 채택한 한국 법과, 기록된 경우 담당 기관과 메커니즘을 표시합니다.`}
+              ? `Every standing global standard in the corpus, grouped by how Korea responded: ${standards.koreaLed.length} cases where the Korean record predates the standard, ${standards.sameYear.length} adopted in the same year, and ${standards.longWaits.length} long waits of 50+ years. Each row shows the Korean law that adopted the standard and, where recorded, the agency and mechanism.`
+              : `코퍼스 전체의 상설 글로벌 표준을 한국이 어떻게 대응했는지로 묶었습니다: 한국 기록이 표준보다 빠른 ${standards.koreaLed.length}건, 같은 해에 채택한 ${standards.sameYear.length}건, 50년 이상의 긴 기다림 ${standards.longWaits.length}건. 각 행에 표준을 채택한 한국 법과, 기록된 경우 담당 기관과 메커니즘을 표시합니다.`}
           </p>
 
           <div className="mt-6 space-y-8">
             {([
               {
                 key: 'koreaLed' as const,
-                en: 'Korea led the order',
-                ko: '한국이 명령을 먼저 따랐다',
-                noteEn: 'The Korean record predates the global order — localisation of an already-running programme.',
-                noteKo: '한국 기록이 글로벌 명령보다 앞섭니다 — 이미 운영 중인 프로그램의 현지화.',
+                en: 'Korea set the standard first',
+                ko: '한국이 먼저 기준을 만들었다',
+                noteEn: 'The Korean record predates the global standard — localisation of an already-running programme.',
+                noteKo: '한국 기록이 글로벌 표준보다 앞섭니다 — 이미 운영 중인 프로그램의 현지화.',
               },
               {
                 key: 'longWaits' as const,
                 en: 'The long waits',
                 ko: '긴 기다림',
-                noteEn: 'Orders 50+ years in the making before the Korean instrument arrived.',
-                noteKo: '한국 법이 생기기까지 50년 이상 걸린 명령들입니다.',
+                noteEn: 'Standards 50+ years in the making before Korean law caught up.',
+                noteKo: '한국 법이 따라잡기까지 50년 이상 걸린 표준들입니다.',
               },
               {
                 key: 'sameYear' as const,
-                en: 'Answered at the signal',
-                ko: '그대로 채택한',
-                noteEn: 'The sharpest echoes — Korea adopted the order in the very year it was issued.',
-                noteKo: '가장 예리한 공명 — 명령이 내려진 해에 한국이 채택했습니다.',
+                en: 'Adopted in the same year',
+                ko: '같은 해에 바로 채택',
+                noteEn: 'The sharpest echoes — Korea adopted the standard in the very year it took effect.',
+                noteKo: '가장 예리한 공명 — 표준이 시행된 해에 한국이 바로 채택했습니다.',
               },
             ] as const).map((group) => {
-              const rows = deepState[group.key];
+              const rows = standards[group.key];
               if (rows.length === 0) return null;
               return (
                 <section key={group.key}>
@@ -653,7 +653,7 @@ export default function LedgerContent({
                             {o.lagYears < 0
                               ? isEnglish
                                 ? `${-o.lagYears}y Korea first`
-                                : `${-o.lagYears}년 Korea 선행`
+                                : `한국 ${-o.lagYears}년 선행`
                               : isEnglish
                                 ? `${o.lagYears}y lag`
                                 : `${o.lagYears}년 시차`}

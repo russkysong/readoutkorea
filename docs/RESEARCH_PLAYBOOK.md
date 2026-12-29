@@ -66,9 +66,9 @@ its tests assert the URLs stay recorded here):
 tier-A patterns carrying named initiators, named programs and intermediary actors,
 theme-cluster coverage — all derived by `lib/research-facts.ts` at build time.
 
-### The deep-state framing (copy killer)
+### The standing-standards framing (copy killer)
 
-The homepage "deep state" section (`lib/deep-state-orders.ts`) groups the standing
+The homepage "standing global standards" section (`lib/global-standards.ts`) groups the standing
 global orders by how Korea answered them — the "copy killer" view:
 
 - **Korea led the order** (negative lag): Korea wrote the law *before* the order was
@@ -77,7 +77,7 @@ global orders by how Korea answered them — the "copy killer" view:
   the IMO MASS framework by 3 years.
 - **Answered at the signal** (same-year): orders Korea adopted the very year they
   arrived — the sharpest echoes (e.g. CBAM, digital ID, FIDO passkeys).
-- **The long waits** (50y+ lag): the deepest orders — ILO labor standards waited
+- **The long waits** (50y+ lag): the slowest to catch up — ILO labor standards waited
   107y (근로기준법), UNHCR the Refugees Act waited 79y (난민법).
 
 These are computed from `echoTimeline.lagYears` via `firstMoverSummary()`, never

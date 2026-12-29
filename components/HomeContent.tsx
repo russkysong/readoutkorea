@@ -11,7 +11,7 @@ import { matrixKoreaRows } from '@/lib/matrix-korea-proof';
 import { EVIDENCE_LABELS, type ConfidenceTier } from '@/lib/confidence-tier';
 import { NAV, OTHER_PAGES } from '@/lib/navigation';
 import { researchFacts, type ResearchFacts } from '@/lib/research-facts';
-import { deepStateSummary, type DeepStateSummary } from '@/lib/deep-state-orders';
+import { globalStandardsSummary, type GlobalStandardsSummary } from '@/lib/global-standards';
 import type { FacingRecord, HomeData } from '@/lib/home-data';
 
 /* ── How-it-works steps ────────────────────────────────────── */
@@ -182,7 +182,7 @@ function factRows(facts: ResearchFacts, isEnglish: boolean) {
   ];
 }
 
-/** One block of standing-order rows (deep-state section). */
+/** One block of standing-standard rows (home section). */
 function OrderBlock({
   title,
   note,
@@ -192,7 +192,7 @@ function OrderBlock({
 }: {
   title: string;
   note: string;
-  items: DeepStateSummary['koreaLed'];
+  items: GlobalStandardsSummary['koreaLed'];
   isEnglish: boolean;
   lagFormat: (lagYears: number) => string;
 }) {
@@ -246,7 +246,7 @@ export function HomeContent({ data }: { data: HomeData }) {
   const { isEnglish } = useLocale();
   const [latestChange, setLatestChange] = useState<{ date: string; title: string } | null>(null);
   const facts: ResearchFacts = useMemo(() => researchFacts(), []);
-  const orders: DeepStateSummary = useMemo(() => deepStateSummary(), []);
+  const standards: GlobalStandardsSummary = useMemo(() => globalStandardsSummary(), []);
 
   useEffect(() => {
     fetch('/changelog.json')
@@ -627,25 +627,25 @@ export function HomeContent({ data }: { data: HomeData }) {
         />
       </section>
 
-      {/* ═══════ DEEP STATE: the standing orders, grouped by how Korea answered ═══════ */}
-      <section id="deep-state" className="scroll-mt-20">
+      {/* ═══════ STANDING STANDARDS: grouped by how Korea responded ═══════ */}
+      <section id="standing-standards" className="scroll-mt-20">
         <Spread
           rule
           sides="loose"
           className="pb-14 lg:pb-20"
           left={
             <>
-              <PartHead>{isEnglish ? 'The deep state' : '딥 스테이트'}</PartHead>
+              <PartHead>{isEnglish ? 'Standing global standards' : '상설 글로벌 표준'}</PartHead>
               <p className="mt-3 text-ink-400">
                 {isEnglish
-                  ? 'The standing global orders — conventions, standards, treaties — that Korean law and policy copy. Grouped by how Korea answered them.'
-                  : '한국 법령과 정책이 복사하는 상설 글로벌 명령 — 협정, 표준, 조약. 한국이 어떻게 응답했는지로 나눕니다.'}
+                  ? 'The standing global standards — conventions, benchmarks, treaties — that Korean law and policy adopt. Grouped by how Korea responded.'
+                  : '한국 법령과 정책이 채택하는 상설 글로벌 표준 — 협정, 기준, 조약. 한국이 어떻게 대응했는지로 나눕니다.'}
               </p>
               <dl className="mt-5 space-y-4">
                 <OrderBlock
-                  title={isEnglish ? 'Korea led the order' : '한국이 명령을 먼저 따랐다'}
-                  note={isEnglish ? 'Korea wrote the law before the order was issued.' : '명령이 나오기 전에 한국이 먼저 법을 썼습니다.'}
-                  items={orders.koreaLed}
+                  title={isEnglish ? 'Korea set the standard first' : '한국이 먼저 기준을 만들었다'}
+                  note={isEnglish ? 'Korea wrote the law before the standard took hold globally.' : '글로벌 기준이 굳어지기 전에 한국이 먼저 법을 만들었습니다.'}
+                  items={standards.koreaLed}
                   isEnglish={isEnglish}
                   lagFormat={(n) => (n < 0
                     ? (isEnglish ? `${Math.abs(n)}y Korea first` : `한국 ${Math.abs(n)}년 선행`)
@@ -653,29 +653,29 @@ export function HomeContent({ data }: { data: HomeData }) {
                 />
                 <OrderBlock
                   title={isEnglish ? 'The long waits' : '긴 기다림'}
-                  note={isEnglish ? 'Orders 50+ years deep — Korean law arrived late.' : '50년 이상 깊숙한 명령 — 한국법이 늦게 도착했습니다.'}
-                  items={orders.longWaits}
+                  note={isEnglish ? 'Standards 50+ years in the making before Korean law caught up.' : '한국법이 따라잡기까지 50년 이상 걸린 표준들입니다.'}
+                  items={standards.longWaits}
                   isEnglish={isEnglish}
                   lagFormat={(n) => (isEnglish ? `${n}y lag` : `${n}년 시차`)}
                 />
               </dl>
               <p className="mt-5 text-sm">
                 <Link href="/ledger" className="text-link">
-                  {isEnglish ? `${orders.measured} of ${orders.total} patterns measured → the Ledger` : `${orders.total}건 중 ${orders.measured}건 측정됨 → 원장 보기`}
+                  {isEnglish ? `${standards.measured} of ${standards.total} patterns measured → the Ledger` : `${standards.total}건 중 ${standards.measured}건 측정됨 → 원장 보기`}
                 </Link>
               </p>
             </>
           }
           right={
             <>
-              <PartHead>{isEnglish ? 'Answered at the signal' : '신호에 즉시 응답'}</PartHead>
+              <PartHead>{isEnglish ? 'Adopted in the same year' : '같은 해에 바로 채택'}</PartHead>
               <p className="mt-3 text-ink-400">
                 {isEnglish
-                  ? 'Orders Korea adopted in the very same year they arrived — the sharpest echoes in the record.'
-                  : '명령이 들어온 해에 그대로 채택한 한국 — 기록에서 가장 예리한 메아리.'}
+                  ? 'Global standards Korea adopted in the very same year they took effect — the sharpest echoes in the record.'
+                  : '글로벌 표준이 시행된 해에 한국이 바로 채택한 사례 — 기록에서 가장 예리한 메아리.'}
               </p>
               <ul className="mt-4 space-y-2">
-                {orders.sameYear.slice(0, 8).map((o) => (
+                {standards.sameYear.slice(0, 8).map((o) => (
                   <li key={o.id} className="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-2">
                     <span className="font-mono-num text-ink-500">0</span>
                     <p>
@@ -687,7 +687,7 @@ export function HomeContent({ data }: { data: HomeData }) {
               </ul>
               <p className="mt-5 text-sm">
                 <Link href="/ledger" className="text-link">
-                  {isEnglish ? `All ${orders.sameYear.length} same-year orders` : `같은 해 명령 ${orders.sameYear.length}건 전체`}
+                  {isEnglish ? `All ${standards.sameYear.length} same-year adoptions` : `같은 해 채택 ${standards.sameYear.length}건 전체`}
                 </Link>
               </p>
             </>
