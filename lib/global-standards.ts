@@ -47,7 +47,7 @@ function narrativeOf(p: (typeof enrichedPatterns)[number]): string | undefined {
   const parts: string[] = [];
   if (p.echoOrigin?.length) parts.push(`Origin: ${p.echoOrigin.join(' / ')}.`);
   const law = lawOf(p);
-  if (law) parts.push(`Korea adopted it as ${law}.`);
+  if (law) parts.push(`Korea wrote it into law as ${law}.`);
   if (p.koreanAgency?.length) parts.push(`Administered by ${p.koreanAgency.join(' / ')}.`);
   if (p.influenceMechanism?.length) parts.push(`Mechanism: ${p.influenceMechanism.join(' / ')}.`);
   if (parts.length < 2) return undefined;
