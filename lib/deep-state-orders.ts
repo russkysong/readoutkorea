@@ -20,6 +20,8 @@ export interface OrderStat {
   /** Named Korean law / policy instrument that copied the order, when recorded. */
   koreanLaw?: string;
   origin?: string;
+  /** Derived "how and why" chain: origin → law → agency → mechanism. */
+  narrative?: string;
 }
 
 export interface DeepStateSummary {
@@ -39,6 +41,18 @@ function lawOf(p: (typeof enrichedPatterns)[number]): string | undefined {
   return label && label.length > 2 && label.length < 120 ? label : undefined;
 }
 
+/** Derived "how and why" chain from corpus fields — never hand-written prose. */
+function narrativeOf(p: (typeof enrichedPatterns)[number]): string | undefined {
+  const parts: string[] = [];
+  if (p.echoOrigin?.length) parts.push(`Origin: ${p.echoOrigin.join(' / ')}.`);
+  const law = lawOf(p);
+  if (law) parts.push(`Korea copied it as ${law}.`);
+  if (p.koreanAgency?.length) parts.push(`Administered by ${p.koreanAgency.join(' / ')}.`);
+  if (p.influenceMechanism?.length) parts.push(`Mechanism: ${p.influenceMechanism.join(' / ')}.`);
+  if (parts.length < 2) return undefined;
+  return parts.join(' ');
+}
+
 export function deepStateSummary(): DeepStateSummary {
   const fm = firstMoverSummary();
   const byId = new Map(enrichedPatterns.map((p) => [p.id, p]));
@@ -56,6 +70,8 @@ export function deepStateSummary(): DeepStateSummary {
     if (law) s.koreanLaw = law;
     const origin = p.echoOrigin?.join(' · ');
     if (origin) s.origin = origin;
+    const narrative = narrativeOf(p);
+    if (narrative) s.narrative = narrative;
     return s;
   };
 
