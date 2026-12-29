@@ -8,6 +8,7 @@ import type { EnrichedPattern } from '@/lib/pattern-enrichment';
 import { ECHO_CATEGORIES } from '@/lib/echo-categories';
 import { canonicalOrigin, collapseOrigins } from '@/lib/origin-normalize';
 import { initiativeByFamily, initiatorsByCategory } from '@/lib/initiative';
+import { agencyFamilyLabel, koreanResponseSummary } from '@/lib/korean-response';
 import type { NamedInitiatorSummary } from '@/lib/named-initiator';
 import type { ThemeClustersSummary } from '@/lib/theme-clusters';
 import type { FamilyNetworkSummary } from '@/lib/family-network';
@@ -83,6 +84,7 @@ export default function LedgerContent({
   familyNetwork,
   firstMover,
   standards,
+  koreanResponse,
 }: {
   hero: EnrichedPattern | null;
   networkAnalysis: NetworkStat[];
@@ -96,6 +98,8 @@ export default function LedgerContent({
   firstMover: FirstMoverSummary;
   /** The standing global standards, computed server-side. */
   standards: GlobalStandardsSummary;
+  /** The Korean-side agency scoreboard, computed server-side. */
+  koreanResponse: ReturnType<typeof koreanResponseSummary>;
 }) {
   const { isEnglish } = useLocale();
   const { patterns, loading } = usePatternList();
@@ -673,6 +677,51 @@ export default function LedgerContent({
                 </section>
               );
             })}
+          </div>
+        </section>
+
+        <section className="doc-section" id="who-answered">
+          <h2 className="section-title">{isEnglish ? 'Who answered' : '누가 대응했나'}</h2>
+          <p className="mt-1 max-w-2xl text-sm text-ink-500">
+            {isEnglish
+              ? `The global side has origin families and named initiators; this is the Korean half of the same ledger. ${koreanResponse.withAgency} of ${koreanResponse.corpus} patterns name the agency that answered the standard — ${koreanResponse.canonicalAgencies} canonical agencies across ${koreanResponse.families.length} families (the corpus carries ${koreanResponse.rawLabels} raw label strings, so parenthetical variants are collapsed to one institution). ${koreanResponse.tierAWithAgency} of ${koreanResponse.tierATotal} tier-A patterns name a Korean responder.`
+              : `글로벌 쪽에 기원 계열과 명명된 시작 주체가 있다면, 이것은 같은 장부의 한국 쪽 절반입니다. 패턴 ${koreanResponse.corpus}건 중 ${koreanResponse.withAgency}건이 표준에 대응한 기관을 기록했고 — 정규화된 기관 ${koreanResponse.canonicalAgencies}개가 ${koreanResponse.families.length}개 계열로 묶입니다(코퍼스는 원시 라벨 ${koreanResponse.rawLabels}종을 가지므로 괄호 변형은 한 기관으로 합칩니다). A등급 ${koreanResponse.tierATotal}건 중 ${koreanResponse.tierAWithAgency}건이 한국 대응 기관을 명시합니다.`}
+          </p>
+
+          <div className="mt-6 space-y-8">
+            <div>
+              <StatHeading
+                title={isEnglish ? 'Agencies by family' : '계열별 기관 대응량'}
+                note={isEnglish
+                  ? 'Patterns answered, grouped by the ministry family of the lead agency. One lead agency per pattern, so the rows partition the corpus.'
+                  : 'Lead agency의 부처 계열별로 묶은 대응 패턴 수. 패턴마다 대표 기관 하나가 있어 행이 코퍼스를 그대로 분할합니다.'}
+              />
+              <BarRows
+                rows={koreanResponse.families.map(f => ({
+                  label: agencyFamilyLabel(f.key, isEnglish),
+                  value: f.patternCount,
+                }))}
+              />
+            </div>
+            <div>
+              <StatHeading
+                title={isEnglish ? 'Most frequent responders' : '가장 자주 대응한 기관'}
+                note={isEnglish
+                  ? 'Patterns answered by agency, count descending; ties break on the earliest dated Korean response. Korea-first = the Korean record predates the global text.'
+                  : '기관별 대응 패턴 수 내림차순, 동률은 가장 이른 한국 응답 연도 기준. 한국 우선 = 한국 기록이 글로벌 문구보다 빠릅니다.'}
+              />
+              <BarRows rows={koreanResponse.agencies.slice(0, 15).map(r => ({
+                label: r.agency + (r.earliestKoreanYear ? ` (${r.earliestKoreanYear})` : ''),
+                value: r.patternCount,
+              }))} />
+              {koreanResponse.agencies.some(r => r.koreaFirst > 0) && (
+                <p className="mt-3 text-sm text-ink-500">
+                  {isEnglish
+                    ? `${koreanResponse.agencies.reduce((s, r) => s + r.koreaFirst, 0)} patterns carry Korea-first evidence: the responding agency acted before the global text was dated.`
+                    : `${koreanResponse.agencies.reduce((s, r) => s + r.koreaFirst, 0)}개 패턴은 한국 우선 증거: 대응 기관이 글로벌 문구 기록 전에 움직였습니다.`}
+                </p>
+              )}
+            </div>
           </div>
         </section>
 
