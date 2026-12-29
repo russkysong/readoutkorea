@@ -183,7 +183,7 @@ function factRows(facts: ResearchFacts, isEnglish: boolean) {
 }
 
 /** One block of standing-standard rows (home section). */
-function OrderBlock({
+function StandardBlock({
   title,
   note,
   items,
@@ -642,7 +642,7 @@ export function HomeContent({ data }: { data: HomeData }) {
                   : '한국 법령과 정책이 채택하는 상설 글로벌 표준 — 협정, 기준, 조약. 한국이 어떻게 대응했는지로 나눕니다.'}
               </p>
               <dl className="mt-5 space-y-4">
-                <OrderBlock
+                <StandardBlock
                   title={isEnglish ? 'Korea set the standard first' : '한국이 먼저 기준을 만들었다'}
                   note={isEnglish ? 'Korea wrote the law before the standard took hold globally.' : '글로벌 기준이 굳어지기 전에 한국이 먼저 법을 만들었습니다.'}
                   items={standards.koreaLed}
@@ -651,7 +651,7 @@ export function HomeContent({ data }: { data: HomeData }) {
                     ? (isEnglish ? `${Math.abs(n)}y Korea first` : `한국 ${Math.abs(n)}년 선행`)
                     : (isEnglish ? 'same year' : '같은 해'))}
                 />
-                <OrderBlock
+                <StandardBlock
                   title={isEnglish ? 'The long waits' : '긴 기다림'}
                   note={isEnglish ? 'Standards 50+ years in the making before Korean law caught up.' : '한국법이 따라잡기까지 50년 이상 걸린 표준들입니다.'}
                   items={standards.longWaits}
