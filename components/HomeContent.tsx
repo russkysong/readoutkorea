@@ -11,6 +11,7 @@ import { matrixKoreaRows } from '@/lib/matrix-korea-proof';
 import { EVIDENCE_LABELS, type ConfidenceTier } from '@/lib/confidence-tier';
 import { NAV, OTHER_PAGES } from '@/lib/navigation';
 import { researchFacts, type ResearchFacts } from '@/lib/research-facts';
+import { deepStateSummary, type DeepStateSummary } from '@/lib/deep-state-orders';
 import type { FacingRecord, HomeData } from '@/lib/home-data';
 
 /* ── How-it-works steps ────────────────────────────────────── */
@@ -181,6 +182,40 @@ function factRows(facts: ResearchFacts, isEnglish: boolean) {
   ];
 }
 
+/** One block of standing-order rows (deep-state section). */
+function OrderBlock({
+  title,
+  note,
+  items,
+  isEnglish,
+  lagFormat,
+}: {
+  title: string;
+  note: string;
+  items: DeepStateSummary['koreaLed'];
+  isEnglish: boolean;
+  lagFormat: (lagYears: number) => string;
+}) {
+  if (items.length === 0) return null;
+  return (
+    <div>
+      <dt className="font-semibold text-ink-100">{title}</dt>
+      <dd className="text-ink-500 text-sm">{note}</dd>
+      <ul className="mt-2 space-y-1.5">
+        {items.map((o) => (
+          <li key={o.id} className="grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-2">
+            <span className="font-mono-num text-ink-500 shrink-0">{lagFormat(o.lagYears)}</span>
+            <span className="min-w-0">
+              <Link href={`/pattern/${o.id}`} className="text-link">{o.title}</Link>
+              {o.koreanLaw && <span className="text-ink-500"> — {o.koreanLaw}</span>}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export function HomeContent({ data }: { data: HomeData }) {
   useEffect(() => {
     // Play the silent walkthrough only while it is visible and motion is welcome.
@@ -211,6 +246,7 @@ export function HomeContent({ data }: { data: HomeData }) {
   const { isEnglish } = useLocale();
   const [latestChange, setLatestChange] = useState<{ date: string; title: string } | null>(null);
   const facts: ResearchFacts = useMemo(() => researchFacts(), []);
+  const orders: DeepStateSummary = useMemo(() => deepStateSummary(), []);
 
   useEffect(() => {
     fetch('/changelog.json')
@@ -584,6 +620,74 @@ export function HomeContent({ data }: { data: HomeData }) {
               <p className="mt-5">
                 <Link href="/ledger" className="text-link">
                   {isEnglish ? 'How these are measured → the Ledger' : '측정 방법 → 원장 보기'}
+                </Link>
+              </p>
+            </>
+          }
+        />
+      </section>
+
+      {/* ═══════ DEEP STATE: the standing orders, grouped by how Korea answered ═══════ */}
+      <section id="deep-state" className="scroll-mt-20">
+        <Spread
+          rule
+          sides="loose"
+          className="pb-14 lg:pb-20"
+          left={
+            <>
+              <PartHead>{isEnglish ? 'The deep state' : '딥 스테이트'}</PartHead>
+              <p className="mt-3 text-ink-400">
+                {isEnglish
+                  ? 'The standing global orders — conventions, standards, treaties — that Korean law and policy copy. Grouped by how Korea answered them.'
+                  : '한국 법령과 정책이 복사하는 상설 글로벌 명령 — 협정, 표준, 조약. 한국이 어떻게 응답했는지로 나눕니다.'}
+              </p>
+              <dl className="mt-5 space-y-4">
+                <OrderBlock
+                  title={isEnglish ? 'Korea led the order' : '한국이 명령을 먼저 따랐다'}
+                  note={isEnglish ? 'Korea wrote the law before the order was issued.' : '명령이 나오기 전에 한국이 먼저 법을 썼습니다.'}
+                  items={orders.koreaLed}
+                  isEnglish={isEnglish}
+                  lagFormat={(n) => (n < 0
+                    ? (isEnglish ? `${Math.abs(n)}y Korea first` : `한국 ${Math.abs(n)}년 선행`)
+                    : (isEnglish ? 'same year' : '같은 해'))}
+                />
+                <OrderBlock
+                  title={isEnglish ? 'The long waits' : '긴 기다림'}
+                  note={isEnglish ? 'Orders 50+ years deep — Korean law arrived late.' : '50년 이상 깊숙한 명령 — 한국법이 늦게 도착했습니다.'}
+                  items={orders.longWaits}
+                  isEnglish={isEnglish}
+                  lagFormat={(n) => (isEnglish ? `${n}y lag` : `${n}년 시차`)}
+                />
+              </dl>
+              <p className="mt-5 text-sm">
+                <Link href="/ledger" className="text-link">
+                  {isEnglish ? `${orders.measured} of ${orders.total} patterns measured → the Ledger` : `${orders.total}건 중 ${orders.measured}건 측정됨 → 원장 보기`}
+                </Link>
+              </p>
+            </>
+          }
+          right={
+            <>
+              <PartHead>{isEnglish ? 'Answered at the signal' : '신호에 즉시 응답'}</PartHead>
+              <p className="mt-3 text-ink-400">
+                {isEnglish
+                  ? 'Orders Korea adopted in the very same year they arrived — the sharpest echoes in the record.'
+                  : '명령이 들어온 해에 그대로 채택한 한국 — 기록에서 가장 예리한 메아리.'}
+              </p>
+              <ul className="mt-4 space-y-2">
+                {orders.sameYear.slice(0, 8).map((o) => (
+                  <li key={o.id} className="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-2">
+                    <span className="font-mono-num text-ink-500">0</span>
+                    <p>
+                      <Link href={`/pattern/${o.id}`} className="text-link">{o.title}</Link>
+                      {o.koreanLaw && <span className="text-ink-500"> — {o.koreanLaw}</span>}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5 text-sm">
+                <Link href="/ledger" className="text-link">
+                  {isEnglish ? `All ${orders.sameYear.length} same-year orders` : `같은 해 명령 ${orders.sameYear.length}건 전체`}
                 </Link>
               </p>
             </>
