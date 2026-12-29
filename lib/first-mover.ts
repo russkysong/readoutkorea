@@ -1,7 +1,7 @@
 /**
  * lib/first-mover.ts — corpus-wide first-mover lag statistics.
  *
- * 560/572 patterns carry a computable global -> Korea lag (EvidenceQA
+ * 562/574 patterns carry a computable global -> Korea lag (EvidenceQA
  * shows it per pattern). This module aggregates the same data into one
  * ledger section: how fast Korea typically adopts, where the outliers
  * are, and which tier-A patterns moved fast.

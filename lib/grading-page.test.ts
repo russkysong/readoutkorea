@@ -30,8 +30,8 @@ describe('How we grade describes the rules the code applies', () => {
     const s = gradeStats();
     expect(Object.values(s.tiers).reduce((a, b) => a + b, 0)).toBe(enrichedPatterns.length);
     expect(Object.values(s.timing).reduce((a, b) => a + b, 0)).toBe(enrichedPatterns.length);
-    expect(s.dated).toBe(560);
-    expect(s.koreanYear2026).toBe(313);
+    expect(s.dated).toBe(562);
+    expect(s.koreanYear2026).toBe(314);
     for (const t of ['A', 'B', 'C', 'D'] as const) {
       expect(enrichedPatterns.find((p) => p.id === s.examples[t].id)?.confidenceTier).toBe(t);
     }

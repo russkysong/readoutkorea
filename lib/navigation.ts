@@ -10,7 +10,7 @@ export interface NavEntry {
   covers?: string[];
 }
 
-export const PATTERN_COUNT = 572;
+export const PATTERN_COUNT = 574;
 export const TIER_A_COUNT = 39;
 
 export const NAV: NavEntry[] = [

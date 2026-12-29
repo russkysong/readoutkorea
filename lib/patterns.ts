@@ -10236,4 +10236,48 @@ export const patterns: Pattern[] = [
     similarityHint: 'Duties to disclose interaction with AI and to mark synthetic or deep-fake content, with stated exceptions → advance notice for high-impact or generative AI, a marking duty for generative output, and a clear notice for hard-to-distinguish virtual sound, image or video, with the method and exceptions left to a decree',
     sourceVerified: false,
   },
+  {
+    id: 'pred-ai-safety-redteaming-1',
+    topic: 'AI Safety Red-Teaming & Evaluation → Korean AI Basic Act Pre-Deployment Testing',
+    globalText:
+      'Frontier-lab safety networks and government institutes — the OpenAI Red Teaming Network, the NIST AI Risk Management Framework, and the UK AI Safety Institute — converge on one mechanism: independent adversarial testing and documented evaluation before a model ships. The EU AI Act turns this into law for general-purpose models (Article 53/55 transparency and systemic-risk duties), and Korea\u2019s AI Basic Act inherits the same vocabulary through its AI trust and transparency provisions.',
+    globalTextKo:
+      '프라이어런 연구소의 레드티밍 네트워크와 정부 기관(NIST AI 리스크 관리 프레임워크, 영국 AI 안전 연구소)은 하나의 메커니즘으로 수렴한다. 모델이 출시되기 전에 독립적인 적대적 테스트와 문서화된 평가를 수행하라는 것이다. EU AI Act는 이를 제53조·제55조의 투명성·고위험 의무로 법제화했고, 한국의 인공지능기본법도 AI 신뢰·투명성 조항을 통해 같은 어휘를 물려받았다.',
+    koreanText:
+      '인공지능기본법(법률 제21311호, 시행 2026.7.21.)은 고영향·생성형 인공지능에 대해 사전 고지·표시 의무(제31조)와 함께 신뢰 기반 AI 생태계 조항을 둔다. 한국은 레드티밍·사전 평가를 별도 법문이 아닌 AI 생태계 조성과 신뢰 확보 의무 안에서 다루며, 시행령 단계에서 평가 기준이 구체화될 전망이다. 원문 대조는 시행령 공포 이후 재확인 필요.',
+    agendaTags: ['EU', 'US', 'MSIT'],
+    relatedKeywords: [
+      'red teaming', 'red-teaming network', 'AI safety', 'pre-deployment evaluation', 'adversarial testing',
+      'NIST AI RMF', 'UK AI Safety Institute', 'EU AI Act systemic risk', 'AI 기본법', '인공지능 안전성', '레드티밍', '사전 평가',
+    ],
+    searchAliases: ['AI safety red teaming Korea', 'AI 기본법 사전 평가 레드티밍', 'pre-deployment testing AI Korea'],
+    globalSource: 'https://www.nist.gov/artificial-intelligence/ai-risk-management-framework',
+    koreanSource: 'https://www.law.go.kr/lsInfoP.do?lsId=014820',
+    koreanSourceLabelKo: '국가법령정보센터 · 인공지능기본법 (법률 제21311호, 시행 2026.7.21.)',
+    date: 'NIST AI RMF 2023.1 → UK AISI 2023.11 → EU AI Act 2024 → 인공지능기본법 시행 2026.7.21.',
+    similarityHint: 'Independent adversarial testing and documented evaluation before shipping, from NIST AI RMF and frontier-lab red-teaming networks → AI Basic Act trust and transparency duties, with concrete evaluation criteria expected at decree level',
+    sourceVerified: false,
+  },
+  {
+    id: 'pred-tokenized-securities-1',
+    topic: 'Tokenized Securities & DLT Settlement → Korean Capital Markets Act Coverage',
+    globalText:
+      'Switzerland\u2019s DLT Act (2021), Japan\u2019s revised FIEA treatment of crypto assets, and the EU DLT Pilot Regime (2023) each rewrite the securities lawbooks so that blockchain-issued instruments can be listed, settled and held electronically. Korea answers the same question inside the existing frame: the Capital Markets Act and the Electronic Securities Act govern dematerialised book-entry securities, and the 2023 FSC working group on tokenized securities maps blockchain issuance onto that frame instead of creating a new DLT statute.',
+    globalTextKo:
+      '스위스의 DLT법(2021), 개정 금융상품거래법상 가상자산 취급(일본), EU의 DLT 파일럿 레짐(2023)은 각각 증권법을 개편해 블록체인으로 발행된 증권 상품의 상장·결제·보관을 가능하게 했다. 한국은 같은 질문을 기존 프레임 안에서 답한다. 자본시장과 금융투자업에 관한 법률과 전자증권법이 계정증권 체계를 관할하며, 2023년 금융위원회 토큰화 증권 태스크포스는 새로운 DLT 법률 대신 기존 증권 프레임 위에 블록체인 발행을 얹는 방향을 택했다.',
+    koreanText:
+      '자본시장과 금융투자업에 관한 법률과 전자증권법: 증권은 부기증권으로 발행·유통되고, 전자증권법상 등록으로 권리가 발생한다. 금융위원회(2023)는 토큰화 증권 태스크포스를 만들어 블록체인 증권 발행을 기존 증권·전자증권 체계에 어떻게 얹을지 검토하며, 자본시장법 개정과 병행 과제로 제시했다. DLT 전용 법률 대신 기존 법 적용 확대라는 경로다.',
+    agendaTags: ['Switzerland', 'EU', 'FSC'],
+    relatedKeywords: [
+      'tokenized securities', 'DLT', 'DLT Act', 'FIEA', 'DLT Pilot Regime', 'Electronic Securities Act',
+      '전자증권법', '자본시장법', '토큰화 증권', '블록체인 증권', 'STO', '금융위원회 토큰화 증권 TF',
+    ],
+    searchAliases: ['tokenized securities Korea Capital Markets Act', '토큰화 증권 자본시장법', 'DLT securities regulation Korea'],
+    globalSource: 'https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime',
+    koreanSource: 'https://www.law.go.kr/법령/자본시장과금융투자업에관한법률',
+    koreanSourceLabelKo: '국가법령정보센터 · 자본시장과 금융투자업에 관한 법률',
+    date: 'Swiss DLT Act 2021 → Japan revised FIEA 2020 → EU DLT Pilot Regime 2023 → Korea FSC tokenized-securities TF 2023',
+    similarityHint: 'Blockchain-native securities statutes (Swiss DLT Act, EU DLT Pilot Regime) → Korea extends the existing Capital Markets Act and Electronic Securities Act frame to tokenized issuance instead of a new DLT law',
+    sourceVerified: false,
+  },
 ];

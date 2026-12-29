@@ -45,3 +45,45 @@ export const FORECAST_REVIEW: Record<string, ForecastReview> = {
 export function passedForecasts<T extends { id: string }>(forecasts: T[]): T[] {
   return forecasts.filter((f) => FORECAST_REVIEW[f.id] === 'passed');
 }
+
+/**
+ * Of the adopted forecasts, which ones the corpus already covered as a pattern
+ * (corroboration) and which the review round promoted into new patterns.
+ * The remaining adopted forecast (pred-quantum-safe-crypto) was already in
+ * the corpus as quantum-nist-1 before the forecasts were written.
+ */
+export const FORECAST_PROMOTION: Record<string, 'corroborated' | 'promoted' | 'pre-existing'> = {
+  'pred-ai-content-labeling': 'corroborated',
+  'pred-crypto-tax-carf': 'corroborated',
+  'pred-ai-medical-device': 'corroborated',
+  'pred-ai-safety-redteaming': 'promoted',
+  'pred-tokenized-securities': 'promoted',
+  'pred-quantum-safe-crypto': 'pre-existing',
+};
+
+/**
+ * The corpus pattern an adopted forecast corroborates: its `-1` id when it
+ * exists in the corpus, else a corpus id given per id.
+ */
+const CORROBORATED_PATTERN_ID: Record<string, string> = {
+  'pred-ai-content-labeling': 'ai-002',
+  'pred-crypto-tax-carf': 'crypto-tax-1',
+  'pred-ai-medical-device': 'imdrf-medical-1',
+};
+
+/**
+ * For every adopted forecast: the corpus pattern it corroborates, plus its
+ * fate (corroborated / promoted / pre-existing). Promoted forecasts resolve
+ * to their own `-1` pattern id when present. Ids with no corpus match and no
+ * mapping are dropped — the map must not point at anything that does not exist.
+ */
+export function promotedPatternIds(corpusIds: Iterable<string>): Record<string, { kind: 'corroborated' | 'promoted' | 'pre-existing'; patternId: string }> {
+  const ids = new Set(corpusIds);
+  const out: Record<string, { kind: 'corroborated' | 'promoted' | 'pre-existing'; patternId: string }> = {};
+  for (const [forecastId, kind] of Object.entries(FORECAST_PROMOTION)) {
+    const candidate =
+      CORROBORATED_PATTERN_ID[forecastId] ?? (ids.has(`${forecastId}-1`) ? `${forecastId}-1` : null);
+    if (candidate && ids.has(candidate)) out[forecastId] = { kind, patternId: candidate };
+  }
+  return out;
+}

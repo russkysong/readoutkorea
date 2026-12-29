@@ -30,6 +30,6 @@ describe('Korean laws behind the All patterns filter', () => {
       expect(l.url, l.name).toMatch(/^https:\/\/www\.law\.go\.kr\//);
       expect(l.name, l.url).not.toMatch(/^(대통령령|시행령|기본법|특별법|보호법|방법)$/);
     }
-    expect(laws.find((l) => l.key === '인공지능기본법')?.ids.length).toBe(19);
+    expect(laws.find((l) => l.key === '인공지능기본법')?.ids.length).toBe(20);
   });
 });

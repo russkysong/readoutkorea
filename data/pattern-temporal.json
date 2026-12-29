@@ -3041,5 +3041,19 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.07.21",
     "firstKoreanMention": "Act 21311 article 31"
+  },
+  "pred-ai-safety-redteaming-1": {
+    "globalYear": 2023,
+    "globalDateLabel": "2023.01",
+    "koreanYear": 2026,
+    "koreanDateLabel": "2026.07.21",
+    "firstKoreanMention": "인공지능기본법 신뢰 기반 생태계 조항"
+  },
+  "pred-tokenized-securities-1": {
+    "globalYear": 2021,
+    "globalDateLabel": "2021.02",
+    "koreanYear": 2023,
+    "koreanDateLabel": "2023",
+    "firstKoreanMention": "금융위원회 토큰화 증권 태스크포스"
   }
 }

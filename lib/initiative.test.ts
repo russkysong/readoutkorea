@@ -54,7 +54,7 @@ describe('initiativeByFamily', () => {
     const rows = initiativeByFamily(corpus);
     const gf = rows.reduce((s, r) => s + r.globalFirst, 0);
     const kf = rows.reduce((s, r) => s + r.koreaFirst, 0);
-    expect(gf).toBe(521); // summariseGaps: global-first patterns
+    expect(gf).toBe(523); // summariseGaps: global-first patterns
     expect(kf).toBe(8);   // summariseGaps: Korea-first patterns
   });
 });
@@ -86,7 +86,7 @@ describe('initiatorsByCategory', () => {
 describe('topicInitiators', () => {
   it('maps each topic to the earliest dated origin family', () => {
     const rows = topicInitiators(corpus);
-    expect(rows.length).toBe(572);
+    expect(rows.length).toBe(574);
     const withInitiator = rows.filter((r) => r.initiator !== null);
     expect(withInitiator.length).toBe(484);
     const ai = rows.find((r) => r.topic === 'AI liability proposal → Product Liability Act article 6');
@@ -107,7 +107,7 @@ describe('corpusInitiative', () => {
     const c = corpusInitiative(corpus);
     expect(c.initiators.length).toBe(15);
     expect(c.byCategory.length).toBe(15);
-    expect(c.topicOrigins.length).toBe(572);
-    expect(c.undated).toBe(12); // temporal pack: 572 - 560 dated
+    expect(c.topicOrigins.length).toBe(574);
+    expect(c.undated).toBe(12); // temporal pack: 574 - 562 dated
   });
 });

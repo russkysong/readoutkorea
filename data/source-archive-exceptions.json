@@ -78,6 +78,8 @@
     "opcw-cwc-national-authority-2",
     "opcw-national-authority-1",
     "ottawa-mine-ban-1",
+    "pred-ai-safety-redteaming-1",
+    "pred-tokenized-securities-1",
     "sendai-drr-1",
     "un-digital-compact-3",
     "un-energy-compacts-1",
@@ -172,6 +174,8 @@
     "fsb-climate-stress-test-fsc": "Exact-URL Wayback availability returned HTTP200 with empty archived_snapshots on2026-10-17 for https://www.ngfs.net/sites/default/files/medias/documents/ngfs_guide_scenario_analysis_final.pdf; https://www.bok.or.kr/fileSrc/portal/196dc7b5941c952d5a9c8b98a92ecc98/2/202403280836434581.pdf. Primary text and/or primary web-reader evidence retained in policyecho-final22 staging; exception concerns archive absence only, not source verification or causal adoption. See policyecho-final22-archive-check.json.",
     "imf-fiscal-transparency-korea": "Exact-URL Wayback availability returned HTTP200 with empty archived_snapshots on2026-10-17 for https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283845&chrClsCd=010202&efYd=20260911. Primary text and/or primary web-reader evidence retained in policyecho-final22 staging; exception concerns archive absence only, not source verification or causal adoption. See policyecho-final22-archive-check.json.",
     "oecd-pillar2-globe-1": "Exact-URL Wayback availability returned HTTP200 with empty archived_snapshots on2026-10-17 for https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=280389&chrClsCd=010202&efYd=20260102. Primary text and/or primary web-reader evidence retained in policyecho-final22 staging; exception concerns archive absence only, not source verification or causal adoption. See policyecho-final22-archive-check.json.",
-    "ottawa-mine-ban-1": "Exact-URL Wayback availability returned HTTP200 with empty archived_snapshots on2026-10-17 for https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=153871&efYd=20140810&chrClsCd=010202. Primary text and/or primary web-reader evidence retained in policyecho-final22 staging; exception concerns archive absence only, not source verification or causal adoption. See policyecho-final22-archive-check.json."
+    "ottawa-mine-ban-1": "Exact-URL Wayback availability returned HTTP200 with empty archived_snapshots on2026-10-17 for https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=153871&efYd=20140810&chrClsCd=010202. Primary text and/or primary web-reader evidence retained in policyecho-final22 staging; exception concerns archive absence only, not source verification or causal adoption. See policyecho-final22-archive-check.json.",
+    "pred-ai-safety-redteaming-1": "Promoted forecast pattern: global side is three live framework pages (artificialintelligenceact.eu article 55, NIST AI RMF, UK AISI) with no Wayback capture probed; Korean side (AI Basic Act) is archived. sourceVerified=false pending global capture.",
+    "pred-tokenized-securities-1": "Promoted forecast pattern: global side cites SIF DLT Act, Japan FSA virtual-currency and ESMA DLT pilot pages (none archived); Korean side (Capital Markets Act) is archived. sourceVerified=false pending global capture."
   }
 }

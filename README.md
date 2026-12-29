@@ -18,7 +18,7 @@ International norms often travel through "soft law" such as recommendations, gui
 
 ## 2. The agenda it follows
 
-The record holds 572 patterns. The figures on this page are from December 2026.
+The record holds 574 patterns. The figures on this page are from December 2026.
 
 | Subject | Patterns | Subject | Patterns |
 |---|---:|---|---:|
@@ -33,7 +33,7 @@ The record holds 572 patterns. The figures on this page are from December 2026.
 
 **The global side.** The global sources come from more than 100 websites. The most common are the European Union (59 patterns), the OECD (39), the World Health Organization (32), the UN human rights office (19), the UN climate convention (16), the Food and Agriculture Organization (15), the International Maritime Organization (14), and the World Trade Organization (13). The Financial Action Task Force, the Bank for International Settlements, the International Labour Organization, and the International Atomic Energy Agency follow with 12 each.
 
-**The Korean side.** Most patterns are about statutes and the rules made under them: 542 of the 572 link to the national law site, [law.go.kr](https://www.law.go.kr/). The agencies named most often include the climate and environment ministry, the Financial Services Commission, the Ministry of Science and ICT, the Ministry of Justice, and the Ministry of Food and Drug Safety. Courts are a small part of the record so far. One pattern is built on a Constitutional Court decision, about immigration detention.
+**The Korean side.** Most patterns are about statutes and the rules made under them: 544 of the 574 link to the national law site, [law.go.kr](https://www.law.go.kr/). The agencies named most often include the climate and environment ministry, the Financial Services Commission, the Ministry of Science and ICT, the Ministry of Justice, and the Ministry of Food and Drug Safety. Courts are a small part of the record so far. One pattern is built on a Constitutional Court decision, about immigration detention.
 
 **The framework.** The home page also arranges the evidence by James P. Kelly III's ten governance networks: advocacy, research, policy, standards-setting, interpretive, explanatory, implementation, assessment, enforcement, and funding.
 
@@ -47,7 +47,7 @@ The [research guide](docs/RESEARCH_PLAYBOOK.md) sets out where to look. It start
 
 ### Step 2. Read the primary sources on both sides
 
-Every pattern links to a global source and a Korean one. The guide asks for both to be opened, for the Korean text to be checked against the official version, and for a clear account of how the idea could have travelled. A pattern can then be marked as having both sources checked. So far, 272 of the 572 carry that mark.
+Every pattern links to a global source and a Korean one. The guide asks for both to be opened, for the Korean text to be checked against the official version, and for a clear account of how the idea could have travelled. A pattern can then be marked as having both sources checked. So far, 272 of the 574 carry that mark.
 
 For 198 of the 272, the same mark is in the draft files or the AI re-check, whose instructions were to open both links first. For the other 74, the records do not show who checked. The mark does not mean that a person read both texts.
 
@@ -121,7 +121,7 @@ The written instructions for the drafting and the re-check name the language mod
 | **Patterns on the same subject** | Links patterns that share tags and keywords | Share of tags in common (Jaccard similarity) | Pattern pages | [`pattern-relationships.ts`](lib/pattern-relationships.ts) |
 | **Co-occurrence estimate** | Guesses how likely one pattern is, given another | Fixed weights for subject, tags, keywords, and years | Pattern pages and downloads | [`dyadic-diffusion.ts`](lib/dyadic-diffusion.ts) |
 | **Origin proximity** | Estimates how close Korea is to a global body | Fixed weights for treaties, trade, culture, and rules | Calculated, not shown | [`gravity-model.ts`](lib/gravity-model.ts) |
-| **Theme groups** | Sorts the patterns into 15 groups by meaning | The same language model, then k-means clustering | Calculated, not shown | [`cluster-themes.py`](scripts/data/cluster-themes.py) |
+| **Theme groups** | Sorts the patterns into meaning groups (k chosen by silhouette score) | The same language model, then k-means clustering | Calculated, not shown | [`cluster-themes.py`](scripts/data/cluster-themes.py) |
 
 None of these nine changes a grade. The first three use a language model. The others are formulas, except theme groups, which use both.
 
@@ -133,7 +133,7 @@ None of these nine changes a grade. The first three use a language model. The ot
 
 **How far the grades depend on AI**
 
-- **Match scores.** Of the 572 scores, 71 come from the AI re-check. Another 351 match the draft files. The drafting instructions told an AI to set those scores, but no record says who filled in each one. Scripts also raised or lowered some draft scores after looking for the terms in the sources. For the other 150, the records do not show who set the score.
+- **Match scores.** Of the 574 scores, 71 come from the AI re-check. Another 351 match the draft files. The drafting instructions told an AI to set those scores, but no record says who filled in each one. Scripts also raised or lowered some draft scores after looking for the terms in the sources. For the other 152, the records do not show who set the score.
 - **Matched terms.** Many were changed after the first draft, and the records do not show who changed them.
 - **Effect.** All 526 patterns in grades B and C rely on these terms and scores. Without them, each would be a D. Grade A rests instead on a recorded link to the global text and on which text came first. The records do not show who recorded each link.
 

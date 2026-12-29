@@ -18,6 +18,8 @@ import {
   shippedWatchlist,
   type ForecastTimelineEntry,
 } from '@/lib/forecast-timeline';
+import { promotedPatternIds } from '@/lib/forecast-review';
+import { patterns } from '@/lib/patterns';
 
 const REVIEW_LABEL: Record<string, { en: string; ko: string }> = {
   passed: { en: 'came true', ko: '적중' },
@@ -205,6 +207,18 @@ function TimelineSection() {
   const timeline = useMemo(() => shippedTimeline(), []);
   const watch = useMemo(() => shippedWatchlist(2027), []);
   const cameReal = timeline.filter((t) => t.review === 'passed' || t.review === 'adopted');
+  const promotions = useMemo(() => {
+    const resolved = promotedPatternIds(patterns.map((p) => p.id));
+    const topics = new Map(patterns.map((p) => [p.id, p.topic] as const));
+    return Object.entries(resolved)
+      .map(([forecastId, r]) => ({ forecastId, ...r, topic: topics.get(r.patternId) ?? r.patternId }))
+      .filter((r) => r.kind !== 'pre-existing')
+      .sort((a, b) => (a.kind === b.kind ? a.forecastId.localeCompare(b.forecastId) : a.kind === 'corroborated' ? -1 : 1));
+  }, []);
+  const PROMOTION_LABEL: Record<string, { en: string; ko: string }> = {
+    corroborated: { en: 'the record already held this', ko: '기록이 이미 담고 있던 것' },
+    promoted: { en: 'entered the record after the forecast', ko: '예측 이후 기록에 들어온 것' },
+  };
 
   return (
     <section aria-labelledby="forecast-timeline" className="pt-14 lg:pt-16">
@@ -228,6 +242,30 @@ function TimelineSection() {
               </a>
               <span aria-hidden className="min-w-4 flex-1 border-b border-dotted border-ink-700" />
               <span className="whitespace-nowrap font-mono-num text-ink-500">{t.writtenOn}</span>
+            </li>
+          ))}
+        </ul>
+
+        {/* adopted forecasts: which ones the record corroborates, which ones became patterns */}
+        <h3 className="mt-10 text-sm text-ink-500">
+          {isEnglish ? 'Where the adopted forecasts stand now' : '채택된 예측의 현재 위치'}
+        </h3>
+        <p className="mt-2 max-w-[42rem] text-sm text-ink-400">
+          {isEnglish
+            ? 'Each forecast marked adopted now points at a place in the record.'
+            : '채택됨으로 표시된 예측은 이제 기록 안에서 자기 위치를 가리킵니다.'}
+        </p>
+        <ul className="mt-2 grid gap-x-8 md:grid-cols-2">
+          {promotions.map((r) => (
+            <li key={r.forecastId} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 border-b border-ink-800/60 py-1.5 text-sm">
+              <a href={`#${r.forecastId}`} className="text-link">
+                {forecastHeadings(predictedPatterns.find((f) => f.id === r.forecastId)?.topic ?? r.forecastId).global}
+              </a>
+              <span aria-hidden className="min-w-4 flex-1 border-b border-dotted border-ink-700" />
+              <a href={`/pattern/${r.patternId}`} className="text-link">
+                {r.topic}
+              </a>
+              <span className="text-ink-500">{PROMOTION_LABEL[r.kind][isEnglish ? 'en' : 'ko']}</span>
             </li>
           ))}
         </ul>

@@ -1,7 +1,7 @@
 {
   "model": "intfloat/multilingual-e5-small",
-  "count": 572,
-  "minCosine": 0.7111,
+  "count": 574,
+  "minCosine": 0.7119,
   "maxCosine": 0.8832,
   "calibrationLo": 0.73,
   "calibrationHi": 0.89,
@@ -32,7 +32,7 @@
           "similarity": 0.827
         }
       ],
-      "score": 72
+      "score": 71
     },
     {
       "id": "covid-1",
@@ -126,15 +126,15 @@
     },
     {
       "id": "state-planning-1",
-      "rawCosine": 0.7612,
+      "rawCosine": 0.7659,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 29
+      "score": 32
     },
     {
       "id": "matrix-1",
-      "rawCosine": 0.7824,
+      "rawCosine": 0.7819,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -166,7 +166,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 56
+      "score": 55
     },
     {
       "id": "who-ihr-1",
@@ -238,7 +238,7 @@
           "similarity": 0.835
         }
       ],
-      "score": 67
+      "score": 66
     },
     {
       "id": "judicial-pressure-1",
@@ -256,7 +256,7 @@
     },
     {
       "id": "nk-semiconductor-1",
-      "rawCosine": 0.8237,
+      "rawCosine": 0.8304,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -266,39 +266,39 @@
           "similarity": 0.845
         }
       ],
-      "score": 65
+      "score": 69
     },
     {
       "id": "nuclear-oscillation-1",
-      "rawCosine": 0.7597,
+      "rawCosine": 0.7734,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 28
+      "score": 36
     },
     {
       "id": "media-pressure-1",
-      "rawCosine": 0.7168,
+      "rawCosine": 0.7194,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 3
+      "score": 4
     },
     {
       "id": "gender-policy-1",
-      "rawCosine": 0.7549,
+      "rawCosine": 0.756,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 25
+      "score": 26
     },
     {
       "id": "cybersecurity-1",
-      "rawCosine": 0.7598,
+      "rawCosine": 0.7569,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 28
+      "score": 26
     },
     {
       "id": "esg-002",
@@ -356,7 +356,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 35
+      "score": 34
     },
     {
       "id": "fatf-001",
@@ -396,15 +396,15 @@
     },
     {
       "id": "dma-platform-1",
-      "rawCosine": 0.8042,
+      "rawCosine": 0.8133,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 54
+      "score": 59
     },
     {
       "id": "ira-battery-1",
-      "rawCosine": 0.7721,
+      "rawCosine": 0.7698,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -414,15 +414,15 @@
           "similarity": 0.855
         }
       ],
-      "score": 35
+      "score": 34
     },
     {
       "id": "ilo-labor-1",
-      "rawCosine": 0.7775,
+      "rawCosine": 0.7771,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 39
+      "score": 38
     },
     {
       "id": "pisa-education-1",
@@ -452,7 +452,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
+      "score": 52
     },
     {
       "id": "pillar-one-1",
@@ -504,15 +504,15 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 36
+      "score": 35
     },
     {
       "id": "quantum-nist-1",
-      "rawCosine": 0.7646,
+      "rawCosine": 0.7493,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 31
+      "score": 22
     },
     {
       "id": "crypto-tax-1",
@@ -530,11 +530,22 @@
     },
     {
       "id": "platform-worker-1",
-      "rawCosine": 0.8082,
+      "rawCosine": 0.8096,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 56
+      "alignedSentences": [
+        {
+          "global": "Article 5 says the contractual relationship between a digital labour platform and a person performing platform work through that platform shall be legally presumed to be an employment relationship where facts indicating direction and control are found.",
+          "korean": "출처 페이지는 플랫폼 종사자 보호법이 아니라 남녀고용평등법이다.",
+          "similarity": 0.826
+        },
+        {
+          "global": "Where the platform seeks to rebut the presumption, it shall be for the platform to prove that the relationship is not an employment relationship.",
+          "korean": "출처 페이지는 플랫폼 종사자 보호법이 아니라 남녀고용평등법이다.",
+          "similarity": 0.82
+        }
+      ],
+      "score": 57
     },
     {
       "id": "defense-nato-1",
@@ -586,7 +597,7 @@
           "similarity": 0.82
         }
       ],
-      "score": 39
+      "score": 38
     },
     {
       "id": "aviation-icao-1",
@@ -594,7 +605,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 61
+      "score": 60
     },
     {
       "id": "space-kasa-1",
@@ -626,7 +637,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 68
+      "score": 67
     },
     {
       "id": "energy-hydrogen-1",
@@ -634,7 +645,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 46
     },
     {
       "id": "consumer-safety-1",
@@ -732,11 +743,11 @@
     },
     {
       "id": "imf-fiscal-1",
-      "rawCosine": 0.7568,
+      "rawCosine": 0.7646,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 27
+      "score": 31
     },
     {
       "id": "unesco-sdg4-1",
@@ -756,11 +767,11 @@
     },
     {
       "id": "icao-corsia-1",
-      "rawCosine": 0.7724,
+      "rawCosine": 0.7692,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 36
+      "score": 33
     },
     {
       "id": "imo-sulphur-1",
@@ -768,7 +779,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 46
     },
     {
       "id": "codex-food-1",
@@ -776,7 +787,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 66
+      "score": 65
     },
     {
       "id": "oecd-beps-1",
@@ -792,7 +803,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 35
+      "score": 34
     },
     {
       "id": "ilo-forced-labor-1",
@@ -828,7 +839,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 38
+      "score": 37
     },
     {
       "id": "unfccc-ndc-1",
@@ -858,7 +869,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 66
+      "score": 65
     },
     {
       "id": "oecd-ai-1",
@@ -890,11 +901,11 @@
     },
     {
       "id": "fsb-macroprudential-1",
-      "rawCosine": 0.784,
+      "rawCosine": 0.7707,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 42
+      "score": 34
     },
     {
       "id": "wco-safe-1",
@@ -910,7 +921,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 8
+      "score": 7
     },
     {
       "id": "mtcr-space-1",
@@ -922,11 +933,11 @@
     },
     {
       "id": "iais-insurance-1",
-      "rawCosine": 0.8035,
+      "rawCosine": 0.8005,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 54
+      "score": 52
     },
     {
       "id": "oecd-crs-1",
@@ -946,11 +957,11 @@
     },
     {
       "id": "eu-nzia-1",
-      "rawCosine": 0.8008,
+      "rawCosine": 0.7981,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 52
+      "score": 50
     },
     {
       "id": "eu-ai-office-1",
@@ -1004,11 +1015,11 @@
     },
     {
       "id": "eu-ai-liability-1",
-      "rawCosine": 0.7592,
+      "rawCosine": 0.7652,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 28
+      "score": 31
     },
     {
       "id": "who-pandemic-agreement-1",
@@ -1038,11 +1049,11 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 27
+      "score": 26
     },
     {
       "id": "foreign-ngo-civil-society-1",
-      "rawCosine": 0.7329,
+      "rawCosine": 0.7348,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1064,7 +1075,7 @@
     },
     {
       "id": "oecd-civic-space-1",
-      "rawCosine": 0.7685,
+      "rawCosine": 0.7689,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1076,7 +1087,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 23
+      "score": 22
     },
     {
       "id": "uncac-anti-corruption-1",
@@ -1132,7 +1143,7 @@
     },
     {
       "id": "eu-kets-1",
-      "rawCosine": 0.7882,
+      "rawCosine": 0.7884,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1148,11 +1159,11 @@
     },
     {
       "id": "weee-rohs-1",
-      "rawCosine": 0.7828,
+      "rawCosine": 0.7809,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 42
+      "score": 40
     },
     {
       "id": "icrp-radiation-1",
@@ -1160,7 +1171,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 38
+      "score": 37
     },
     {
       "id": "ilo-osh-1",
@@ -1202,7 +1213,7 @@
     },
     {
       "id": "mifid-fcpa-1",
-      "rawCosine": 0.7987,
+      "rawCosine": 0.8009,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -1212,19 +1223,19 @@
           "similarity": 0.829
         }
       ],
-      "score": 51
+      "score": 52
     },
     {
       "id": "oecd-anti-bribery-1",
-      "rawCosine": 0.7895,
+      "rawCosine": 0.794,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 48
     },
     {
       "id": "oecd-corp-gov-1",
-      "rawCosine": 0.7673,
+      "rawCosine": 0.7684,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1240,11 +1251,11 @@
     },
     {
       "id": "oecd-mne-1",
-      "rawCosine": 0.7709,
+      "rawCosine": 0.7619,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 35
+      "score": 29
     },
     {
       "id": "stockholm-pops-1",
@@ -1264,11 +1275,11 @@
     },
     {
       "id": "un-plastics-1",
-      "rawCosine": 0.782,
+      "rawCosine": 0.7616,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 41
+      "score": 29
     },
     {
       "id": "ungp-bhr-1",
@@ -1294,17 +1305,17 @@
     },
     {
       "id": "who-palliative-1",
-      "rawCosine": 0.7714,
+      "rawCosine": 0.766,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
           "global": "The page is a WHO activity page on palliative care, not the Global Atlas and not resolution WHA67.19.",
           "korean": "출처 페이지는 호스피스·연명의료결정법이 아니라 의료법이다.",
-          "similarity": 0.826
+          "similarity": 0.831
         }
       ],
-      "score": 35
+      "score": 32
     },
     {
       "id": "wto-gpa-1",
@@ -1324,7 +1335,7 @@
     },
     {
       "id": "budapest-cybercrime-1",
-      "rawCosine": 0.7915,
+      "rawCosine": 0.7918,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -1338,7 +1349,7 @@
     },
     {
       "id": "cat-opcat-torture-1",
-      "rawCosine": 0.7696,
+      "rawCosine": 0.7707,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1364,7 +1375,7 @@
           "similarity": 0.836
         }
       ],
-      "score": 44
+      "score": 43
     },
     {
       "id": "fao-psma-iuu-1",
@@ -1382,11 +1393,11 @@
     },
     {
       "id": "hague-apostille-1",
-      "rawCosine": 0.7549,
+      "rawCosine": 0.752,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 25
+      "score": 23
     },
     {
       "id": "hague-child-abduction-1",
@@ -1418,7 +1429,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 51
+      "score": 50
     },
     {
       "id": "minamata-mercury-1",
@@ -1430,11 +1441,11 @@
     },
     {
       "id": "oecd-crs-aeoi-1",
-      "rawCosine": 0.7902,
+      "rawCosine": 0.7896,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 45
     },
     {
       "id": "oecd-pillar-two-1",
@@ -1454,11 +1465,11 @@
     },
     {
       "id": "ramsar-wetlands-1",
-      "rawCosine": 0.7628,
+      "rawCosine": 0.7643,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 30
+      "score": 31
     },
     {
       "id": "sendai-drr-1",
@@ -1478,11 +1489,11 @@
     },
     {
       "id": "untoc-palermo-1",
-      "rawCosine": 0.7782,
+      "rawCosine": 0.7878,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 39
+      "score": 44
     },
     {
       "id": "upov-plant-variety-1",
@@ -1500,11 +1511,11 @@
     },
     {
       "id": "arms-trade-treaty-1",
-      "rawCosine": 0.7913,
+      "rawCosine": 0.7911,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 46
     },
     {
       "id": "chemical-weapons-cwc-1",
@@ -1528,7 +1539,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 17
+      "score": 16
     },
     {
       "id": "who-patient-safety-1",
@@ -1536,7 +1547,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 57
+      "score": 56
     },
     {
       "id": "who-digital-health-1",
@@ -1552,15 +1563,15 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 30
+      "score": 29
     },
     {
       "id": "who-diabetes-1",
-      "rawCosine": 0.785,
+      "rawCosine": 0.7791,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 43
+      "score": 39
     },
     {
       "id": "who-tb-1",
@@ -1568,7 +1579,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 39
+      "score": 38
     },
     {
       "id": "who-hepatitis-1",
@@ -1576,7 +1587,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 34
+      "score": 33
     },
     {
       "id": "who-rehab-1",
@@ -1628,11 +1639,11 @@
     },
     {
       "id": "fsb-crypto-1",
-      "rawCosine": 0.7752,
+      "rawCosine": 0.7819,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 37
+      "score": 41
     },
     {
       "id": "bis-basel3-endgame-1",
@@ -1640,59 +1651,59 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 24
+      "score": 23
     },
     {
       "id": "wb-bready-1",
-      "rawCosine": 0.7707,
+      "rawCosine": 0.7771,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 38
+    },
+    {
+      "id": "fsb-climate-risk-1",
+      "rawCosine": 0.7723,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
       "score": 35
     },
     {
-      "id": "fsb-climate-risk-1",
-      "rawCosine": 0.7624,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 30
-    },
-    {
       "id": "bis-innovation-hub-1",
-      "rawCosine": 0.7874,
+      "rawCosine": 0.7887,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 44
+      "score": 45
     },
     {
       "id": "bis-blueprint-1",
-      "rawCosine": 0.7574,
+      "rawCosine": 0.7558,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 27
+      "score": 26
     },
     {
       "id": "wb-financial-inclusion-1",
-      "rawCosine": 0.7342,
+      "rawCosine": 0.7327,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 13
+      "score": 12
     },
     {
       "id": "eu-dac6-1",
-      "rawCosine": 0.7703,
+      "rawCosine": 0.7713,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 34
+      "score": 35
     },
     {
       "id": "unfccc-article6-1",
-      "rawCosine": 0.742,
+      "rawCosine": 0.7555,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -1702,11 +1713,11 @@
           "similarity": 0.841
         }
       ],
-      "score": 18
+      "score": 25
     },
     {
       "id": "unfccc-global-stocktake-1",
-      "rawCosine": 0.7946,
+      "rawCosine": 0.796,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -1736,7 +1747,7 @@
     },
     {
       "id": "unfccc-climate-finance-1",
-      "rawCosine": 0.7342,
+      "rawCosine": 0.7343,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1752,15 +1763,15 @@
     },
     {
       "id": "unfccc-gender-action-1",
-      "rawCosine": 0.7147,
+      "rawCosine": 0.7142,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 2
+      "score": 1
     },
     {
       "id": "cbd-nagoya-abs-1",
-      "rawCosine": 0.7944,
+      "rawCosine": 0.7942,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1808,7 +1819,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 18
+      "score": 17
     },
     {
       "id": "basel-ewaste-1",
@@ -1834,11 +1845,11 @@
     },
     {
       "id": "stockholm-pfas-1",
-      "rawCosine": 0.7537,
+      "rawCosine": 0.76,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 25
+      "score": 28
     },
     {
       "id": "rotterdam-pic-1",
@@ -1850,7 +1861,7 @@
     },
     {
       "id": "minamata-mercury-products-1",
-      "rawCosine": 0.7695,
+      "rawCosine": 0.7715,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -1860,15 +1871,15 @@
           "similarity": 0.824
         }
       ],
-      "score": 34
+      "score": 35
     },
     {
       "id": "saicm-chemicals-1",
-      "rawCosine": 0.7754,
+      "rawCosine": 0.7689,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 37
+      "score": 33
     },
     {
       "id": "ilo-asbestos-1",
@@ -1903,7 +1914,7 @@
           "similarity": 0.827
         }
       ],
-      "score": 67
+      "score": 66
     },
     {
       "id": "imo-marpol-1",
@@ -1911,7 +1922,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 60
+      "score": 59
     },
     {
       "id": "imo-sulphur-2020-1",
@@ -1935,7 +1946,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 38
+      "score": 37
     },
     {
       "id": "icao-ltag-1",
@@ -1951,7 +1962,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 61
+      "score": 60
     },
     {
       "id": "icao-security-1",
@@ -1989,7 +2000,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 30
+      "score": 29
     },
     {
       "id": "unfccc-renewable-1",
@@ -2001,11 +2012,11 @@
     },
     {
       "id": "un-energy-hydrogen-1",
-      "rawCosine": 0.7606,
+      "rawCosine": 0.7626,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 29
+      "score": 30
     },
     {
       "id": "unfccc-energy-1",
@@ -2029,15 +2040,15 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 54
+      "score": 53
     },
     {
       "id": "iea-smr-demonstration-1",
-      "rawCosine": 0.7556,
+      "rawCosine": 0.7526,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 26
+      "score": 24
     },
     {
       "id": "irena-renewable-energy-1",
@@ -2049,7 +2060,7 @@
     },
     {
       "id": "itu-ict-development-1",
-      "rawCosine": 0.7728,
+      "rawCosine": 0.7739,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -2057,11 +2068,11 @@
     },
     {
       "id": "itu-cybersecurity-1",
-      "rawCosine": 0.7628,
+      "rawCosine": 0.7654,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 30
+      "score": 31
     },
     {
       "id": "wipo-digital-copyright-1",
@@ -2081,7 +2092,7 @@
     },
     {
       "id": "itu-5g-standards-1",
-      "rawCosine": 0.8059,
+      "rawCosine": 0.8064,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -2093,7 +2104,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 55
+      "score": 54
     },
     {
       "id": "oecd-digital-government-1",
@@ -2115,7 +2126,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 36
+      "score": 35
     },
     {
       "id": "wto-sps-agreement-1",
@@ -2123,7 +2134,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 63
+      "score": 62
     },
     {
       "id": "wto-tbt-agreement-1",
@@ -2139,7 +2150,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 32
+      "score": 31
     },
     {
       "id": "wco-harmonized-system-1",
@@ -2231,7 +2242,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 60
+      "score": 59
     },
     {
       "id": "ilo-occupational-safety-1",
@@ -2291,7 +2302,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 44
+      "score": 43
     },
     {
       "id": "ilo-gender-equality-1",
@@ -2305,7 +2316,7 @@
           "similarity": 0.825
         }
       ],
-      "score": 68
+      "score": 67
     },
     {
       "id": "oecd-long-term-care-1",
@@ -2321,7 +2332,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 56
+      "score": 55
     },
     {
       "id": "oecd-pisa-1",
@@ -2343,11 +2354,11 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 66
+      "score": 65
     },
     {
       "id": "unesco-higher-education-1",
-      "rawCosine": 0.7632,
+      "rawCosine": 0.763,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -2389,7 +2400,7 @@
           "similarity": 0.832
         }
       ],
-      "score": 58
+      "score": 57
     },
     {
       "id": "unesco-education-emergencies-1",
@@ -2419,7 +2430,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 36
+      "score": 35
     },
     {
       "id": "crpd-accessibility-1",
@@ -2427,7 +2438,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 37
+      "score": 36
     },
     {
       "id": "cedaw-gender-violence-1",
@@ -2471,11 +2482,11 @@
     },
     {
       "id": "codex-amr-1",
-      "rawCosine": 0.7825,
+      "rawCosine": 0.7772,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 41
+      "score": 38
     },
     {
       "id": "codex-nutrition-labelling-1",
@@ -2519,15 +2530,15 @@
           "similarity": 0.833
         }
       ],
-      "score": 60
+      "score": 59
     },
     {
       "id": "codex-haccp-1",
-      "rawCosine": 0.7407,
+      "rawCosine": 0.7338,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 17
+      "score": 13
     },
     {
       "id": "oecd-ai-principles-2",
@@ -2539,7 +2550,7 @@
     },
     {
       "id": "budapest-cybercrime-2",
-      "rawCosine": 0.7604,
+      "rawCosine": 0.7615,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -2551,15 +2562,15 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
+      "score": 52
     },
     {
       "id": "imf-fsap-1",
-      "rawCosine": 0.7694,
+      "rawCosine": 0.7751,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 34
+      "score": 37
     },
     {
       "id": "iosco-securities-1",
@@ -2571,19 +2582,19 @@
     },
     {
       "id": "iais-icp-1",
-      "rawCosine": 0.7742,
+      "rawCosine": 0.7687,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 37
+      "score": 33
     },
     {
       "id": "ngfs-climate-risk-1",
-      "rawCosine": 0.7924,
+      "rawCosine": 0.8054,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 55
     },
     {
       "id": "undrr-sendai-1",
@@ -2591,7 +2602,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
+      "score": 52
     },
     {
       "id": "ramsar-wetlands-3",
@@ -2603,27 +2614,27 @@
     },
     {
       "id": "unep-montevideo-1",
-      "rawCosine": 0.7682,
+      "rawCosine": 0.7727,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 33
+      "score": 35
     },
     {
       "id": "imdrf-medical-device-1",
-      "rawCosine": 0.792,
+      "rawCosine": 0.7951,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 49
     },
     {
       "id": "icrp-radiation-3",
-      "rawCosine": 0.7924,
+      "rawCosine": 0.7995,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 51
     },
     {
       "id": "g20-crypto-1",
@@ -2631,7 +2642,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 47
     },
     {
       "id": "wef-fourth-ir-1",
@@ -2683,11 +2694,11 @@
     },
     {
       "id": "itu-5g-1",
-      "rawCosine": 0.7679,
+      "rawCosine": 0.7668,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 33
+      "score": 32
     },
     {
       "id": "itu-ai-governance-1",
@@ -2703,7 +2714,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 49
+      "score": 48
     },
     {
       "id": "nato-cyber-2",
@@ -2744,7 +2755,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 45
     },
     {
       "id": "crc-optional-protocol-1",
@@ -2770,11 +2781,11 @@
     },
     {
       "id": "unclos-continental-shelf-1",
-      "rawCosine": 0.7695,
+      "rawCosine": 0.7682,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 34
+      "score": 33
     },
     {
       "id": "artemis-accords-korea-1",
@@ -2782,7 +2793,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 46
     },
     {
       "id": "eu-dma-korea-1",
@@ -2856,7 +2867,7 @@
     },
     {
       "id": "fatf-proliferation-financing-1",
-      "rawCosine": 0.7392,
+      "rawCosine": 0.7496,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -2866,7 +2877,7 @@
           "similarity": 0.84
         }
       ],
-      "score": 16
+      "score": 22
     },
     {
       "id": "fatf-beneficial-ownership-1",
@@ -2884,7 +2895,7 @@
     },
     {
       "id": "fatf-risk-based-approach-1",
-      "rawCosine": 0.7445,
+      "rawCosine": 0.7635,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -2894,7 +2905,7 @@
           "similarity": 0.83
         }
       ],
-      "score": 19
+      "score": 30
     },
     {
       "id": "imf-article-iv-2",
@@ -2912,11 +2923,11 @@
     },
     {
       "id": "imf-sdds-2",
-      "rawCosine": 0.7624,
+      "rawCosine": 0.7616,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 30
+      "score": 29
     },
     {
       "id": "imf-fiscal-transparency-2",
@@ -2944,7 +2955,7 @@
     },
     {
       "id": "iosco-securities-2",
-      "rawCosine": 0.7682,
+      "rawCosine": 0.7475,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -2954,11 +2965,11 @@
           "similarity": 0.865
         }
       ],
-      "score": 33
+      "score": 21
     },
     {
       "id": "iosco-defi-2",
-      "rawCosine": 0.794,
+      "rawCosine": 0.7935,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -2972,39 +2983,39 @@
     },
     {
       "id": "iosco-esg-disclosure-2",
-      "rawCosine": 0.7464,
+      "rawCosine": 0.7684,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 21
+      "score": 33
     },
     {
       "id": "iosco-mmou-2",
-      "rawCosine": 0.8076,
+      "rawCosine": 0.8098,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 56
+      "score": 57
     },
     {
       "id": "iais-holistic-2",
-      "rawCosine": 0.7818,
+      "rawCosine": 0.768,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 41
+      "score": 33
     },
     {
       "id": "iais-climate-risk-2",
-      "rawCosine": 0.7878,
+      "rawCosine": 0.7854,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 45
+      "score": 43
     },
     {
       "id": "iais-mmou-2",
-      "rawCosine": 0.7826,
+      "rawCosine": 0.7834,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3012,39 +3023,39 @@
     },
     {
       "id": "ngfs-nature-risks-2",
-      "rawCosine": 0.7758,
+      "rawCosine": 0.7755,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 38
+      "score": 37
     },
     {
       "id": "ngfs-net-zero-2",
-      "rawCosine": 0.7716,
+      "rawCosine": 0.7799,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 35
+      "score": 40
     },
     {
       "id": "ngfs-supervision-2",
-      "rawCosine": 0.7574,
+      "rawCosine": 0.7568,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 27
+      "score": 26
     },
     {
       "id": "ngfs-data-2",
-      "rawCosine": 0.8177,
+      "rawCosine": 0.8203,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 62
+      "score": 63
     },
     {
       "id": "undrr-sendai-2",
-      "rawCosine": 0.8133,
+      "rawCosine": 0.8131,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3052,27 +3063,27 @@
     },
     {
       "id": "undrr-sendai-monitor-2",
-      "rawCosine": 0.8015,
+      "rawCosine": 0.7983,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
+      "score": 50
     },
     {
       "id": "undrr-early-warning-2",
-      "rawCosine": 0.7777,
+      "rawCosine": 0.7694,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 39
+      "score": 34
     },
     {
       "id": "undrr-resilient-infra-2",
-      "rawCosine": 0.7383,
+      "rawCosine": 0.7474,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 16
+      "score": 21
     },
     {
       "id": "undrr-national-platform-2",
@@ -3084,27 +3095,27 @@
     },
     {
       "id": "ramsar-inventory-2",
-      "rawCosine": 0.7255,
+      "rawCosine": 0.7347,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 8
+      "score": 13
     },
     {
       "id": "ramsar-restoration-2",
-      "rawCosine": 0.7379,
+      "rawCosine": 0.7403,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 16
+      "score": 17
     },
     {
       "id": "ramsar-regional-center-2",
-      "rawCosine": 0.7372,
+      "rawCosine": 0.7354,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 15
+      "score": 14
     },
     {
       "id": "ramsar-urban-wetlands-2",
@@ -3112,51 +3123,51 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
-    },
-    {
-      "id": "fda-cgmp-2",
-      "rawCosine": 0.8158,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 61
-    },
-    {
-      "id": "fda-fsma-2",
-      "rawCosine": 0.8007,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
       "score": 52
     },
     {
-      "id": "fda-clinical-trials-2",
-      "rawCosine": 0.7547,
+      "id": "fda-cgmp-2",
+      "rawCosine": 0.8359,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 25
+      "score": 72
+    },
+    {
+      "id": "fda-fsma-2",
+      "rawCosine": 0.8043,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 54
+    },
+    {
+      "id": "fda-clinical-trials-2",
+      "rawCosine": 0.7396,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 16
     },
     {
       "id": "imdrf-mdsap-2",
-      "rawCosine": 0.7442,
+      "rawCosine": 0.7417,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 19
+      "score": 17
     },
     {
       "id": "imdrf-udi-2",
-      "rawCosine": 0.7237,
+      "rawCosine": 0.7253,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 7
+      "score": 8
     },
     {
       "id": "imdrf-cybersecurity-2",
-      "rawCosine": 0.7465,
+      "rawCosine": 0.75,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -3166,15 +3177,15 @@
           "similarity": 0.822
         }
       ],
-      "score": 21
+      "score": 22
     },
     {
       "id": "icrp-emergency-2",
-      "rawCosine": 0.7579,
+      "rawCosine": 0.7677,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 27
+      "score": 33
     },
     {
       "id": "icrp-medical-2",
@@ -3188,23 +3199,23 @@
           "similarity": 0.824
         }
       ],
-      "score": 66
+      "score": 65
     },
     {
       "id": "g7-climate-2",
-      "rawCosine": 0.7643,
+      "rawCosine": 0.7723,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 31
+      "score": 35
     },
     {
       "id": "g7-ai-governance-2",
-      "rawCosine": 0.769,
+      "rawCosine": 0.7738,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 34
+      "score": 36
     },
     {
       "id": "g7-economic-security-2",
@@ -3234,7 +3245,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 49
+      "score": 48
     },
     {
       "id": "wef-stakeholder-capitalism-2",
@@ -3246,19 +3257,19 @@
     },
     {
       "id": "unece-wp29-2",
-      "rawCosine": 0.7749,
+      "rawCosine": 0.7719,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 37
+      "score": 35
     },
     {
       "id": "unece-water-convention-2",
-      "rawCosine": 0.7891,
+      "rawCosine": 0.7908,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 45
+      "score": 46
     },
     {
       "id": "unece-aarhus-2",
@@ -3274,7 +3285,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 65
+      "score": 64
     },
     {
       "id": "wipo-budapest-treaty-2",
@@ -3304,7 +3315,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 57
+      "score": 56
     },
     {
       "id": "wto-agriculture-2",
@@ -3312,7 +3323,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 55
+      "score": 54
     },
     {
       "id": "wto-antidumping-2",
@@ -3350,7 +3361,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 57
+      "score": 56
     },
     {
       "id": "wco-data-model-2",
@@ -3362,15 +3373,15 @@
     },
     {
       "id": "itu-radio-regulations-2",
-      "rawCosine": 0.7574,
+      "rawCosine": 0.7599,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 27
+      "score": 28
     },
     {
       "id": "itu-iot-2",
-      "rawCosine": 0.7615,
+      "rawCosine": 0.7609,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3378,11 +3389,11 @@
     },
     {
       "id": "itu-digital-inclusion-2",
-      "rawCosine": 0.7582,
+      "rawCosine": 0.7475,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 27
+      "score": 21
     },
     {
       "id": "eu-gdpr-2",
@@ -3394,11 +3405,11 @@
     },
     {
       "id": "eu-cbam-2",
-      "rawCosine": 0.8264,
+      "rawCosine": 0.8253,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 67
+      "score": 66
     },
     {
       "id": "eu-ai-act-2",
@@ -3452,7 +3463,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 33
+      "score": 32
     },
     {
       "id": "nato-emerging-tech-2",
@@ -3478,7 +3489,7 @@
     },
     {
       "id": "unhcr-statelessness-2",
-      "rawCosine": 0.759,
+      "rawCosine": 0.7595,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3486,11 +3497,11 @@
     },
     {
       "id": "unhcr-asylum-2",
-      "rawCosine": 0.7713,
+      "rawCosine": 0.7756,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 35
+      "score": 37
     },
     {
       "id": "unhcr-resettlement-2",
@@ -3516,11 +3527,11 @@
     },
     {
       "id": "uncitral-transport-2",
-      "rawCosine": 0.8052,
+      "rawCosine": 0.7986,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 55
+      "score": 51
     },
     {
       "id": "opcw-cwc-national-authority-2",
@@ -3536,7 +3547,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 45
     },
     {
       "id": "opcw-cwc-assistance-2",
@@ -3548,15 +3559,15 @@
     },
     {
       "id": "crc-juvenile-justice-2",
-      "rawCosine": 0.7659,
+      "rawCosine": 0.7688,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 32
+      "score": 33
     },
     {
       "id": "crc-child-labor-2",
-      "rawCosine": 0.7739,
+      "rawCosine": 0.7892,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -3566,19 +3577,19 @@
           "similarity": 0.835
         }
       ],
-      "score": 36
+      "score": 45
     },
     {
       "id": "crc-education-2",
-      "rawCosine": 0.7566,
+      "rawCosine": 0.7594,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 26
+      "score": 28
     },
     {
       "id": "cat-national-mechanism-2",
-      "rawCosine": 0.7824,
+      "rawCosine": 0.7818,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3586,11 +3597,11 @@
     },
     {
       "id": "cat-universal-jurisdiction-2",
-      "rawCosine": 0.7709,
+      "rawCosine": 0.7791,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 35
+      "score": 39
     },
     {
       "id": "cat-rehabilitation-2",
@@ -3602,27 +3613,27 @@
     },
     {
       "id": "bbnj-marine-genetic-2",
-      "rawCosine": 0.7637,
+      "rawCosine": 0.7627,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 31
+      "score": 30
     },
     {
       "id": "bbnj-mpa-2",
-      "rawCosine": 0.7727,
+      "rawCosine": 0.7704,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 36
+      "score": 34
     },
     {
       "id": "bbnj-eia-2",
-      "rawCosine": 0.7911,
+      "rawCosine": 0.7985,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 51
     },
     {
       "id": "unclos-territorial-sea-2",
@@ -3642,11 +3653,11 @@
     },
     {
       "id": "unclos-continental-shelf-2",
-      "rawCosine": 0.761,
+      "rawCosine": 0.7591,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 29
+      "score": 28
     },
     {
       "id": "ilo-osh-severe-accident-3",
@@ -3654,7 +3665,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 16
+      "score": 15
     },
     {
       "id": "oecd-digital-gov-data-3",
@@ -3674,23 +3685,23 @@
     },
     {
       "id": "oecd-biotech-3",
-      "rawCosine": 0.7818,
+      "rawCosine": 0.7924,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 41
+      "score": 47
     },
     {
       "id": "unep-circular-economy-3",
-      "rawCosine": 0.7561,
+      "rawCosine": 0.7616,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 26
+      "score": 29
     },
     {
       "id": "fatf-virtual-assets-3",
-      "rawCosine": 0.7929,
+      "rawCosine": 0.7935,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3714,19 +3725,19 @@
     },
     {
       "id": "eu-critical-raw-materials-3",
-      "rawCosine": 0.774,
+      "rawCosine": 0.7737,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 37
+      "score": 36
     },
     {
       "id": "eu-csddd-supply-chain-3",
-      "rawCosine": 0.7868,
+      "rawCosine": 0.792,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 44
+      "score": 47
     },
     {
       "id": "un-digital-compact-3",
@@ -3734,23 +3745,23 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 34
+      "score": 33
     },
     {
       "id": "eu-battery-regulation-3",
-      "rawCosine": 0.7924,
+      "rawCosine": 0.7951,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 49
     },
     {
       "id": "imo-autonomous-ships-3",
-      "rawCosine": 0.8133,
+      "rawCosine": 0.8173,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 59
+      "score": 62
     },
     {
       "id": "oecd-transfer-pricing-1",
@@ -3806,7 +3817,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 10
+      "score": 9
     },
     {
       "id": "iea-kets-reform-1",
@@ -3814,7 +3825,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 45
     },
     {
       "id": "iea-energy-regulator-1",
@@ -3822,7 +3833,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 45
     },
     {
       "id": "iea-public-engagement-1",
@@ -3830,7 +3841,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 47
     },
     {
       "id": "iea-spatial-planning-1",
@@ -3842,19 +3853,19 @@
     },
     {
       "id": "iea-oil-stockpiling-1",
-      "rawCosine": 0.7707,
+      "rawCosine": 0.7857,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 35
+      "score": 43
     },
     {
       "id": "iea-energy-efficiency-1",
-      "rawCosine": 0.794,
+      "rawCosine": 0.7987,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 51
     },
     {
       "id": "wto-dispute-settlement-1",
@@ -3909,19 +3920,25 @@
     },
     {
       "id": "unodc-human-trafficking-1",
-      "rawCosine": 0.7909,
+      "rawCosine": 0.7976,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 46
+      "alignedSentences": [
+        {
+          "global": "These are programme descriptions, not the Palermo Protocol and not a duty that Korea criminalize trafficking.",
+          "korean": "출처 페이지는 인신매매방지법이 아니라 형법이다.",
+          "similarity": 0.824
+        }
+      ],
+      "score": 50
     },
     {
       "id": "fao-plant-genetic-1",
-      "rawCosine": 0.775,
+      "rawCosine": 0.7814,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 37
+      "score": 41
     },
     {
       "id": "wada-code-1",
@@ -3929,7 +3946,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 59
+      "score": 58
     },
     {
       "id": "wada-prohibited-list-1",
@@ -3941,15 +3958,15 @@
     },
     {
       "id": "wada-testing-1",
-      "rawCosine": 0.7566,
+      "rawCosine": 0.7582,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 26
+      "score": 27
     },
     {
       "id": "wada-tue-1",
-      "rawCosine": 0.7152,
+      "rawCosine": 0.7161,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3957,23 +3974,23 @@
     },
     {
       "id": "wada-laboratories-1",
-      "rawCosine": 0.7694,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 34
-    },
-    {
-      "id": "wada-education-1",
-      "rawCosine": 0.7672,
+      "rawCosine": 0.7686,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
       "score": 33
     },
     {
+      "id": "wada-education-1",
+      "rawCosine": 0.771,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 35
+    },
+    {
       "id": "wada-results-management-1",
-      "rawCosine": 0.7969,
+      "rawCosine": 0.7978,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4003,7 +4020,7 @@
     },
     {
       "id": "wada-code-2027-1",
-      "rawCosine": 0.806,
+      "rawCosine": 0.8078,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4013,7 +4030,7 @@
           "similarity": 0.834
         }
       ],
-      "score": 55
+      "score": 56
     },
     {
       "id": "eu-reach-enforcement-decree",
@@ -4033,11 +4050,11 @@
     },
     {
       "id": "eu-gdpr-pipa-enforcement-decree",
-      "rawCosine": 0.7975,
+      "rawCosine": 0.8008,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 50
+      "score": 52
     },
     {
       "id": "cptpp-ecommerce-chapter",
@@ -4045,15 +4062,15 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 36
+      "score": 35
     },
     {
       "id": "unfccc-ndc-enforcement-decree",
-      "rawCosine": 0.7627,
+      "rawCosine": 0.7688,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 30
+      "score": 33
     },
     {
       "id": "icao-sarps-enforcement-decree",
@@ -4071,7 +4088,7 @@
     },
     {
       "id": "codex-food-safety-enforcement-decree",
-      "rawCosine": 0.7813,
+      "rawCosine": 0.7814,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4103,7 +4120,7 @@
     },
     {
       "id": "fatf-travel-rule-fiu-guidance",
-      "rawCosine": 0.7739,
+      "rawCosine": 0.7743,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4117,7 +4134,7 @@
     },
     {
       "id": "gdpr-breach-notification-pipc",
-      "rawCosine": 0.8236,
+      "rawCosine": 0.8241,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4125,11 +4142,11 @@
     },
     {
       "id": "gdpr-cross-border-transfer-pipc",
-      "rawCosine": 0.7804,
+      "rawCosine": 0.7903,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 40
+      "score": 46
     },
     {
       "id": "imdrf-udi-mfds-notice",
@@ -4151,23 +4168,23 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 40
+      "score": 39
     },
     {
       "id": "iso-14001-ks-adoption",
-      "rawCosine": 0.7821,
+      "rawCosine": 0.7898,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 41
+      "score": 45
     },
     {
       "id": "un-plastics-treaty-korea",
-      "rawCosine": 0.7535,
+      "rawCosine": 0.7529,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 25
+      "score": 24
     },
     {
       "id": "kunming-montreal-gbf-korea",
@@ -4179,7 +4196,7 @@
     },
     {
       "id": "oecd-green-budgeting-korea",
-      "rawCosine": 0.7592,
+      "rawCosine": 0.7615,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4189,7 +4206,7 @@
           "similarity": 0.83
         }
       ],
-      "score": 28
+      "score": 29
     },
     {
       "id": "eu-data-act-korea",
@@ -4203,7 +4220,7 @@
           "similarity": 0.821
         }
       ],
-      "score": 64
+      "score": 63
     },
     {
       "id": "oecd-regulatory-policy-korea",
@@ -4215,15 +4232,15 @@
     },
     {
       "id": "un-tax-convention-korea",
-      "rawCosine": 0.7921,
+      "rawCosine": 0.7855,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 47
+      "score": 43
     },
     {
       "id": "undrip-indigenous-1",
-      "rawCosine": 0.7527,
+      "rawCosine": 0.7564,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4233,15 +4250,15 @@
           "similarity": 0.838
         }
       ],
-      "score": 24
+      "score": 26
     },
     {
       "id": "fao-food-security-1",
-      "rawCosine": 0.7725,
+      "rawCosine": 0.782,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 36
+      "score": 41
     },
     {
       "id": "korus-environment-chapter",
@@ -4253,11 +4270,11 @@
     },
     {
       "id": "c40-seoul-climate-action",
-      "rawCosine": 0.7703,
+      "rawCosine": 0.7722,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 34
+      "score": 35
     },
     {
       "id": "gdpr-dpia-pipc-guidance",
@@ -4269,7 +4286,7 @@
     },
     {
       "id": "iaea-safety-enforcement-decree",
-      "rawCosine": 0.8098,
+      "rawCosine": 0.8128,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4279,7 +4296,7 @@
           "similarity": 0.857
         }
       ],
-      "score": 57
+      "score": 59
     },
     {
       "id": "depa-digital-economy",
@@ -4291,15 +4308,15 @@
     },
     {
       "id": "itu-radio-kcc-notice",
-      "rawCosine": 0.738,
+      "rawCosine": 0.7412,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 16
+      "score": 17
     },
     {
       "id": "unep-apell-me-notice",
-      "rawCosine": 0.797,
+      "rawCosine": 0.7963,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4309,23 +4326,23 @@
           "similarity": 0.836
         }
       ],
-      "score": 50
+      "score": 49
     },
     {
       "id": "iaea-radiation-safety-nssc-notice",
-      "rawCosine": 0.764,
+      "rawCosine": 0.7626,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 31
+      "score": 30
     },
     {
       "id": "unfccc-loss-damage-korea",
-      "rawCosine": 0.7408,
+      "rawCosine": 0.7367,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 17
+      "score": 14
     },
     {
       "id": "global-methane-pledge-korea",
@@ -4337,11 +4354,11 @@
     },
     {
       "id": "unfccc-climate-finance-korea",
-      "rawCosine": 0.7409,
+      "rawCosine": 0.7307,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 17
+      "score": 11
     },
     {
       "id": "un-sdg-localization-korea",
@@ -4349,19 +4366,19 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 62
+      "score": 61
     },
     {
       "id": "busan-sdg-localization",
-      "rawCosine": 0.7824,
+      "rawCosine": 0.7735,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 41
+      "score": 36
     },
     {
       "id": "daejeon-sdg-science-city",
-      "rawCosine": 0.7787,
+      "rawCosine": 0.7763,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4371,19 +4388,19 @@
           "similarity": 0.833
         }
       ],
-      "score": 39
+      "score": 38
     },
     {
       "id": "oecd-tax-morale-1",
-      "rawCosine": 0.7458,
+      "rawCosine": 0.7443,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 20
+      "score": 19
     },
     {
       "id": "oecd-beps-treaty-abuse-1",
-      "rawCosine": 0.7731,
+      "rawCosine": 0.7704,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4393,7 +4410,7 @@
           "similarity": 0.828
         }
       ],
-      "score": 36
+      "score": 34
     },
     {
       "id": "crpd-legal-capacity-1",
@@ -4407,11 +4424,11 @@
           "similarity": 0.825
         }
       ],
-      "score": 24
+      "score": 23
     },
     {
       "id": "korus-labor-chapter",
-      "rawCosine": 0.7991,
+      "rawCosine": 0.8009,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4421,7 +4438,7 @@
           "similarity": 0.823
         }
       ],
-      "score": 51
+      "score": 52
     },
     {
       "id": "eu-korea-fta-tbt",
@@ -4433,7 +4450,7 @@
     },
     {
       "id": "korus-financial-services-chapter",
-      "rawCosine": 0.7683,
+      "rawCosine": 0.7686,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4441,11 +4458,11 @@
     },
     {
       "id": "incheon-healthy-city",
-      "rawCosine": 0.7574,
+      "rawCosine": 0.7693,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 27
+      "score": 34
     },
     {
       "id": "eu-circular-economy-enforcement-decree",
@@ -4465,11 +4482,11 @@
     },
     {
       "id": "iso-9001-ks-adoption",
-      "rawCosine": 0.7969,
+      "rawCosine": 0.7907,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 50
+      "score": 46
     },
     {
       "id": "oecd-dac-oda-korea",
@@ -4487,23 +4504,23 @@
     },
     {
       "id": "iso-45001-ks-adoption",
-      "rawCosine": 0.8033,
+      "rawCosine": 0.8135,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 54
+      "score": 59
     },
     {
       "id": "iso-27001-ks-adoption",
-      "rawCosine": 0.7854,
+      "rawCosine": 0.7844,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 43
+      "score": 42
     },
     {
       "id": "codex-ks-adoption",
-      "rawCosine": 0.8317,
+      "rawCosine": 0.8356,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4513,15 +4530,15 @@
           "similarity": 0.827
         }
       ],
-      "score": 70
+      "score": 72
     },
     {
       "id": "iso-22000-ks-adoption",
-      "rawCosine": 0.8027,
+      "rawCosine": 0.8105,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
+      "score": 58
     },
     {
       "id": "oecd-mli-1",
@@ -4545,7 +4562,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 25
+      "score": 24
     },
     {
       "id": "rcep-ecommerce-chapter",
@@ -4553,39 +4570,39 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 55
+      "score": 54
     },
     {
       "id": "basel3-lcr-fss-guidance",
-      "rawCosine": 0.7527,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 24
-    },
-    {
-      "id": "basel3-nsfr-fss-guidance",
-      "rawCosine": 0.742,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 18
-    },
-    {
-      "id": "iosco-market-conduct-fss",
-      "rawCosine": 0.7739,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 36
-    },
-    {
-      "id": "basel3-leverage-ratio-fsc",
-      "rawCosine": 0.7585,
+      "rawCosine": 0.7602,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
       "score": 28
+    },
+    {
+      "id": "basel3-nsfr-fss-guidance",
+      "rawCosine": 0.7617,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 29
+    },
+    {
+      "id": "iosco-market-conduct-fss",
+      "rawCosine": 0.7709,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 34
+    },
+    {
+      "id": "basel3-leverage-ratio-fsc",
+      "rawCosine": 0.7667,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 32
     },
     {
       "id": "basel3-large-exposures-fsc",
@@ -4641,11 +4658,11 @@
     },
     {
       "id": "iec-62304-ks-adoption",
-      "rawCosine": 0.7943,
+      "rawCosine": 0.7971,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 50
     },
     {
       "id": "nato-2percent-korea",
@@ -4657,7 +4674,7 @@
     },
     {
       "id": "itu-t-tta-standards",
-      "rawCosine": 0.7111,
+      "rawCosine": 0.7119,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4665,7 +4682,7 @@
     },
     {
       "id": "iso-13485-ks-adoption",
-      "rawCosine": 0.8,
+      "rawCosine": 0.8017,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4673,7 +4690,7 @@
     },
     {
       "id": "bbnj-high-seas-korea-2",
-      "rawCosine": 0.7824,
+      "rawCosine": 0.7815,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4681,7 +4698,7 @@
     },
     {
       "id": "iec-60601-ks-adoption",
-      "rawCosine": 0.7738,
+      "rawCosine": 0.7792,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4693,14 +4710,14 @@
         {
           "global": "The page says IEC 60601-1-11:2015 applies to basic safety and essential performance of medical electrical equipment used in the home, and that this second edition replaces the 2010 edition.",
           "korean": "IEC 60601을 밝히지는 않는다.",
-          "similarity": 0.827
+          "similarity": 0.824
         }
       ],
-      "score": 36
+      "score": 39
     },
     {
       "id": "oecd-beps-cbcr-1",
-      "rawCosine": 0.7811,
+      "rawCosine": 0.7827,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4718,35 +4735,35 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 52
+      "score": 51
     },
     {
       "id": "c40-gyeonggi-climate",
-      "rawCosine": 0.7857,
+      "rawCosine": 0.7807,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 43
+      "score": 40
     },
     {
       "id": "jeju-carbon-neutral-island",
-      "rawCosine": 0.7507,
+      "rawCosine": 0.7602,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 23
+      "score": 28
     },
     {
       "id": "oecd-beps-map-1",
-      "rawCosine": 0.7613,
+      "rawCosine": 0.7581,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 29
+      "score": 27
     },
     {
       "id": "who-healthy-cities-korea",
-      "rawCosine": 0.7523,
+      "rawCosine": 0.7565,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4756,11 +4773,11 @@
           "similarity": 0.825
         }
       ],
-      "score": 24
+      "score": 26
     },
     {
       "id": "newborn-genomic-1",
-      "rawCosine": 0.7475,
+      "rawCosine": 0.7484,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4768,11 +4785,11 @@
     },
     {
       "id": "ifrs-sustainability-1",
-      "rawCosine": 0.7434,
+      "rawCosine": 0.7423,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 19
+      "score": 18
     },
     {
       "id": "basel-transboundary-waste-1",
@@ -4780,11 +4797,11 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 17
+      "score": 16
     },
     {
       "id": "icao-corsia-2",
-      "rawCosine": 0.7257,
+      "rawCosine": 0.7263,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4800,7 +4817,7 @@
     },
     {
       "id": "iaea-nuclear-safety-standards-1",
-      "rawCosine": 0.7941,
+      "rawCosine": 0.7948,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -4808,11 +4825,11 @@
     },
     {
       "id": "codex-food-safety-1",
-      "rawCosine": 0.8097,
+      "rawCosine": 0.8137,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 57
+      "score": 59
     },
     {
       "id": "unesco-ai-ethics-2",
@@ -4852,11 +4869,11 @@
     },
     {
       "id": "iais-icp-2",
-      "rawCosine": 0.7885,
+      "rawCosine": 0.7983,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 45
+      "score": 50
     },
     {
       "id": "iais-ics-2",
@@ -4868,7 +4885,7 @@
     },
     {
       "id": "ngfs-scenarios-2",
-      "rawCosine": 0.761,
+      "rawCosine": 0.7887,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4878,7 +4895,7 @@
           "similarity": 0.823
         }
       ],
-      "score": 29
+      "score": 45
     },
     {
       "id": "uncitral-insolvency-2",
@@ -4890,11 +4907,11 @@
     },
     {
       "id": "issb-esg-disclosure-3",
-      "rawCosine": 0.801,
+      "rawCosine": 0.8057,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 52
+      "score": 55
     },
     {
       "id": "unfccc-adaptation-3",
@@ -4922,11 +4939,11 @@
     },
     {
       "id": "global-digital-compact-korea",
-      "rawCosine": 0.7963,
+      "rawCosine": 0.8001,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 50
+      "score": 51
     },
     {
       "id": "eu-cbam-korea",
@@ -4958,7 +4975,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 17
+      "score": 16
     },
     {
       "id": "oecd-beps-pillar2-korea",
@@ -4970,11 +4987,11 @@
     },
     {
       "id": "issb-esg-korea",
-      "rawCosine": 0.7988,
+      "rawCosine": 0.8032,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 51
+      "score": 53
     },
     {
       "id": "codex-food-additives-1",
@@ -5008,7 +5025,7 @@
     },
     {
       "id": "eu-crma-korea-resources",
-      "rawCosine": 0.7908,
+      "rawCosine": 0.7861,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -5018,7 +5035,7 @@
           "similarity": 0.849
         }
       ],
-      "score": 46
+      "score": 43
     },
     {
       "id": "ai-high-impact-1",
@@ -5065,15 +5082,15 @@
     },
     {
       "id": "fatf-ubo-registry-1",
-      "rawCosine": 0.7483,
+      "rawCosine": 0.7603,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 22
+      "score": 28
     },
     {
       "id": "fatf-dnfbp-aml-1",
-      "rawCosine": 0.7706,
+      "rawCosine": 0.7845,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -5083,15 +5100,15 @@
           "similarity": 0.836
         }
       ],
-      "score": 35
+      "score": 42
     },
     {
       "id": "who-ihr-nia-1",
-      "rawCosine": 0.7941,
+      "rawCosine": 0.8041,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 54
     },
     {
       "id": "eudi-mobile-rrn-1",
@@ -5103,11 +5120,11 @@
     },
     {
       "id": "oecd-ncp-rbc-2023",
-      "rawCosine": 0.7754,
+      "rawCosine": 0.7831,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 37
+      "score": 42
     },
     {
       "id": "eu-dora-operational-resilience-1",
@@ -5115,7 +5132,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 51
+      "score": 50
     },
     {
       "id": "eu-nis2-cyber-1",
@@ -5129,7 +5146,7 @@
           "similarity": 0.834
         }
       ],
-      "score": 64
+      "score": 63
     },
     {
       "id": "eu-cra-product-cyber-1",
@@ -5143,7 +5160,7 @@
           "similarity": 0.841
         }
       ],
-      "score": 60
+      "score": 59
     },
     {
       "id": "oecd-pillar2-globe-1",
@@ -5169,15 +5186,15 @@
     },
     {
       "id": "singapore-convention-mediation-1",
-      "rawCosine": 0.8028,
+      "rawCosine": 0.8014,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
+      "score": 52
     },
     {
       "id": "ilo-mlc-maritime-labour-1",
-      "rawCosine": 0.8486,
+      "rawCosine": 0.8368,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -5187,7 +5204,7 @@
           "similarity": 0.837
         }
       ],
-      "score": 80
+      "score": 73
     },
     {
       "id": "imo-marpol-annex-vi-1",
@@ -5195,11 +5212,11 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 45
     },
     {
       "id": "iaea-joint-convention-1",
-      "rawCosine": 0.7993,
+      "rawCosine": 0.8011,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -5209,7 +5226,7 @@
           "similarity": 0.83
         }
       ],
-      "score": 51
+      "score": 52
     },
     {
       "id": "att-arms-trade-1",
@@ -5225,7 +5242,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 45
     },
     {
       "id": "crpd-optional-protocol-1",
@@ -5237,7 +5254,7 @@
     },
     {
       "id": "istanbul-convention-violence-1",
-      "rawCosine": 0.7343,
+      "rawCosine": 0.7324,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -5247,7 +5264,7 @@
           "similarity": 0.828
         }
       ],
-      "score": 13
+      "score": 12
     },
     {
       "id": "global-compact-migration-1",
@@ -5265,19 +5282,19 @@
     },
     {
       "id": "un-toc-trafficking-protocol-1",
-      "rawCosine": 0.7763,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 38
-    },
-    {
-      "id": "eiti-extractive-transparency-1",
-      "rawCosine": 0.7734,
+      "rawCosine": 0.7744,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
       "score": 36
+    },
+    {
+      "id": "eiti-extractive-transparency-1",
+      "rawCosine": 0.7689,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 33
     },
     {
       "id": "ifrs17-insurance-1",
@@ -5289,19 +5306,19 @@
     },
     {
       "id": "psd2-open-banking-1",
-      "rawCosine": 0.7904,
+      "rawCosine": 0.7935,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 48
     },
     {
       "id": "fido-passkey-auth-1",
-      "rawCosine": 0.7693,
+      "rawCosine": 0.7685,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 34
+      "score": 33
     },
     {
       "id": "artemis-accords-space-1",
@@ -5317,7 +5334,7 @@
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 28
+      "score": 27
     },
     {
       "id": "wto-trips-ip-1",
@@ -5362,6 +5379,34 @@
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
       "score": 60
+    },
+    {
+      "id": "pred-ai-safety-redteaming-1",
+      "rawCosine": 0.8161,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [
+        {
+          "global": "The EU AI Act turns this into law for general-purpose models (Article 53/55 transparency and systemic-risk duties), and Korea’s AI Basic Act inherits the same vocabulary through its AI trust and transparency provisions.",
+          "korean": "인공지능기본법(법률 제21311호, 시행 2026.7.21.)은 고영향·생성형 인공지능에 대해 사전 고지·표시 의무(제31조)와 함께 신뢰 기반 AI 생태계 조항을 둔다.",
+          "similarity": 0.829
+        }
+      ],
+      "score": 61
+    },
+    {
+      "id": "pred-tokenized-securities-1",
+      "rawCosine": 0.8291,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [
+        {
+          "global": "Korea answers the same question inside the existing frame: the Capital Markets Act and the Electronic Securities Act govern dematerialised book-entry securities, and the 2023 FSC working group on tokenized securities maps blockchain issuance onto that frame instead of creating a new DLT statute.",
+          "korean": "DLT 전용 법률 대신 기존 법 적용 확대라는 경로다.",
+          "similarity": 0.825
+        }
+      ],
+      "score": 68
     }
   ]
 }

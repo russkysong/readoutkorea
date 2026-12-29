@@ -1,7 +1,7 @@
 /**
  * Theme clusters: the corpus partitioned by multilingual-e5-small embeddings
- * (k-means + silhouette, k=15). Every pattern belongs to exactly one cluster —
- * the 15 sizes sum to 572 with zero duplicates.
+ * (k-means + silhouette, k chosen by silhouette score). Every pattern belongs to exactly one cluster —
+ * the cluster sizes sum to the full corpus with zero duplicates.
  *
  * The README lists these clusters as "calculated, not shown"; this module
  * derives the per-cluster evidence the ledger needs (size, tier-A count, top

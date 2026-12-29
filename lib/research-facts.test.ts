@@ -12,7 +12,7 @@ describe('researchFacts', () => {
     expect(facts.lagged).toBeLessThanOrEqual(facts.total);
     expect(facts.medianLagYears).toBeGreaterThanOrEqual(0);
     expect(facts.tierAWithInitiator).toBeLessThanOrEqual(facts.tierAPatterns);
-    expect(facts.clusters).toBe(15);
+    expect(facts.clusters).toBe(14);
   });
 
   it('carries a named study for each playbook citation, each with a DOI or canonical URL', () => {
