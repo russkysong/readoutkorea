@@ -15,8 +15,12 @@ describe('researchFacts', () => {
     expect(facts.clusters).toBe(15);
   });
 
-  it('carries three named studies, each with a DOI or canonical URL', () => {
-    expect(facts.citations).toHaveLength(3);
+  it('carries a named study for each playbook citation, each with a DOI or canonical URL', () => {
+    // Golder & Mina (2021), Kelly (2008), Lee & Strang (2006), Haas (1992):
+    // every study in RESEARCH_PLAYBOOK §1b must surface on the site.
+    expect(facts.citations.length).toBeGreaterThanOrEqual(4);
+    const urls = facts.citations.map((c) => c.url);
+    expect(new Set(urls).size, 'citation URLs must be unique').toBe(urls.length);
     for (const c of facts.citations) {
       expect(c.label).toMatch(/\d{4}/);
       expect(c.url).toMatch(/^https:\/\//);
@@ -33,6 +37,14 @@ describe('researchFacts', () => {
     for (const c of facts.citations) {
       // The canonical DOI or fedsoc URL is recorded in the docs; assert it stays recorded.
       expect(combined.includes(c.url) || c.url.includes('doi.org'), c.url).toBe(true);
+    }
+    // Stronger guard: the study itself must be recorded in RESEARCH_PLAYBOOK §1b,
+    // not merely reachable via any doi.org link. DOIs are case-insensitive
+    // (10.1017/S0020818306060292 == 10.1017/s0020818306060292), so compare
+    // case-insensitively.
+    const playbookLower = playbook.toLowerCase();
+    for (const c of facts.citations) {
+      expect(playbookLower.includes(c.url.toLowerCase()), `playbook records ${c.label}: ${c.url}`).toBe(true);
     }
   });
 

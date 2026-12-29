@@ -76,6 +76,14 @@ const CITATIONS: ResearchCitation[] = [
     supportsKo: '명명된 지식 중개자가 글로벌↔국내 정책 사이 규범을 운반 — 이 기록이 이름 붙인 시작 주체.',
     url: 'https://doi.org/10.1017/S0020818300001442',
   },
+  {
+    label: 'Golder & Mina (2021)',
+    labelKo: 'Golder & Mina (2021)',
+    title: 'Policy Diffusion Research — a canonical survey (Journal of Policy Analysis and Management)',
+    supports: 'The learned-mechanism taxonomy of diffusion methods; this corpus grades which mechanism each adoption ran on.',
+    supportsKo: '확산 방법의 학습 메커니즘 분류 — 이 코퍼스는 각 수용이 어떤 메커니즘으로 움직였는지 등급을 깁니다.',
+    url: 'https://doi.org/10.1002/pam.22339',
+  },
 ];
 
 export function researchFacts(): ResearchFacts {
