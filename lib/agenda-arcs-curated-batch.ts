@@ -233,41 +233,6 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     ],
   },
 
-  'imo-sulphur-2020-1': {
-    purpose:
-      'Cut sulphur in marine fuel globally so shipping air pollution falls — then subsidize cleaner ship tech domestically.',
-    purposeKo:
-      '전 세계 선박 연료 황 함량을 낮춰 대기오염을 줄이고, 국내에서는 친환경 선박 기술을 보급하려는 목적.',
-    startedWhere: 'IMO MARPOL Annex VI Sulphur 2020',
-    startedWhereKo: 'IMO MARPOL 부속서 VI 황 규제 2020',
-    startedHow:
-      'IMO 2020 decision (2016) / cap effective 2020; Korea Eco-Friendly Ships Act 2018 supports alternative propulsion and port infrastructure.',
-    startedHowKo:
-      '2016 IMO 결정·2020 전역 상한; 2018 환경친화적 선박법으로 대체 추진·항만 인프라 지원.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: '2016–2020',
-        title: 'IMO Sulphur 2020 global cap',
-        titleKo: 'IMO 황 함유량 2020 전역 상한',
-        summary: 'Marine fuel sulphur cut from 3.50% to 0.50% m/m globally.',
-        summaryKo: '선박 연료 황 함량 3.50%→0.50% 전역 상한.',
-        where: 'IMO',
-        sourceUrl: 'https://www.imo.org/en/MediaCentre/HotTopics/Pages/Sulphur-2020.aspx',
-      },
-      {
-        kind: 'legislation',
-        year: '2018–2024',
-        title: 'Korea Eco-Friendly Ships Act',
-        titleKo: '환경친화적 선박의 개발 및 보급 촉진에 관한 법률',
-        summary: 'Certification, subsidies, port infrastructure for low/zero-carbon ships.',
-        summaryKo: '친환경 선박 인증·보조금·항만 인프라.',
-        where: 'MOF',
-        sourceUrl:
-          'https://www.law.go.kr/법령/%ED%99%98%EA%B2%BD%EC%B9%9C%ED%99%94%EC%A0%81%20%EC%84%A0%EB%B0%95%EC%9D%98%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EB%B3%B4%EA%B8%89%20%EC%B4%89%EC%A7%84%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0',
-      },
-    ],
-  },
 
   'icao-noise-1': {
     purpose:
@@ -987,106 +952,8 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     ],
   },
 
-  'ilo-asbestos-1': {
-    purpose:
-      'Phase out asbestos exposure through international labour/health standards then a domestic ban and safety management act.',
-    purposeKo:
-      '국제 노동·보건 기준으로 석면 노출을 단계적으로 없애고 국내 금지·안전관리법으로 고정하려는 목적.',
-    startedWhere: 'ILO Asbestos Convention C162 (1986)',
-    startedWhereKo: 'ILO 석면협약 C162(1986)',
-    startedHow:
-      'ILO C162 (1986) → Korea phased ban from 2009 → Asbestos Safety Management Act 2011.',
-    startedHowKo: '1986 ILO C162 → 2009 단계적 금지 → 2011 석면안전관리법.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: '1986',
-        title: 'ILO Asbestos Convention C162',
-        titleKo: 'ILO 석면협약 C162',
-        summary: 'International labour standard on asbestos safety.',
-        summaryKo: '석면 안전에 관한 국제 노동 기준.',
-        where: 'ILO',
-        sourceUrl: 'https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C162',
-      },
-      {
-        kind: 'legislation',
-        year: '2009–2011',
-        title: 'Korea asbestos ban + Asbestos Act',
-        titleKo: '한국 석면 금지·석면안전관리법',
-        summary: 'Phased ban then dedicated safety management statute.',
-        summaryKo: '단계적 금지 후 안전관리 전담법.',
-        where: 'MOEL / ME',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
-  },
 
-  'imo-ballast-water-1': {
-    purpose:
-      'Stop ships from moving invasive species via ballast water — treat or manage ballast before discharge.',
-    purposeKo:
-      '선박 평형수로 침입종이 이동하지 않게 — 배출 전 처리·관리.',
-    startedWhere: 'IMO Ballast Water Management Convention (2004; in force 2017)',
-    startedWhereKo: 'IMO 평형수관리협약(2004; 2017 발효)',
-    startedHow:
-      'BWM Convention 2004/2017 → Korean Marine Environment Management Act path from 2007.',
-    startedHowKo: '2004/2017 BWM → 2007부터 해양환경관리법 경로.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: '2004–2017',
-        title: 'IMO BWM Convention',
-        titleKo: 'IMO 평형수관리협약',
-        summary: 'Global rules for ballast water management and treatment.',
-        summaryKo: '평형수 관리·처리의 글로벌 규칙.',
-        where: 'IMO',
-        sourceUrl: 'https://www.imo.org/en/OurWork/Environment/Pages/BallastWaterManagement.aspx',
-      },
-      {
-        kind: 'legislation',
-        year: '2007–',
-        title: 'Korea Marine Environment Management Act',
-        titleKo: '해양환경관리법',
-        summary: 'Domestic marine environment statute covering ballast controls.',
-        summaryKo: '평형수 통제를 담는 국내 해양환경법.',
-        where: 'MOF',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
-  },
 
-  'imo-marpol-1': {
-    purpose:
-      'Prevent ship-source pollution of the marine environment through MARPOL annexes mirrored in domestic ship safety and environment law.',
-    purposeKo:
-      'MARPOL 부속서를 국내 선박 안전·환경법에 반영해 선박기인 해양오염을 막으려는 목적.',
-    startedWhere: 'IMO MARPOL (1973/78; Annex VI 1997/2005)',
-    startedWhereKo: 'IMO MARPOL(1973/78; 부속서 VI 1997/2005)',
-    startedHow: 'MARPOL + Annex VI → Korean Ship Safety Act updates through 2024.',
-    startedHowKo: 'MARPOL·부속서 VI → 2024까지 선박안전법 반영.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: '1973–2005',
-        title: 'MARPOL Convention + Annex VI',
-        titleKo: 'MARPOL·부속서 VI',
-        summary: 'International convention for prevention of pollution from ships.',
-        summaryKo: '선박기인 오염 방지 국제협약.',
-        where: 'IMO',
-        sourceUrl: 'https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Prevention-of-Pollution-from-Ships-(MARPOL).aspx',
-      },
-      {
-        kind: 'legislation',
-        year: '–2024',
-        title: 'Korea Ship Safety Act alignment',
-        titleKo: '선박안전법 정합',
-        summary: 'Domestic ship safety statute updated for MARPOL obligations.',
-        summaryKo: 'MARPOL 의무를 반영한 국내 선박안전법.',
-        where: 'MOF',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
-  },
 
   'ramsar-wetlands-3': {
     "purpose": "The Ramsar Convention, concluded on 2 February 1971, is about the conservation and wise use of wetlands. Members work together and name important wetlands for a shared list.",
@@ -2204,38 +2071,6 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     ],
   },
 
-  'imo-polar-code-2': {
-    purpose:
-      'Raise ship safety standards for polar waters under the Polar Code and embed them in Korea’s Maritime Safety Act.',
-    purposeKo:
-      '극지운항 선박 안전 기준을 Polar Code로 올리고 해사안전법에 심으려는 목적.',
-    startedWhere: 'IMO Polar Code (2014; in force 2017)',
-    startedWhereKo: 'IMO Polar Code(2014; 2017 발효)',
-    startedHow: 'Polar Code 2014/2017 → Korean Maritime Safety Act 2020.',
-    startedHowKo: '2014/2017 Polar Code → 2020 해사안전법.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: '2014–2017',
-        title: 'IMO Polar Code',
-        titleKo: 'IMO Polar Code',
-        summary: 'Safety and environmental rules for ships in polar waters.',
-        summaryKo: '극지 수역 선박 안전·환경 규칙.',
-        where: 'IMO',
-        sourceUrl: 'https://www.imo.org/en/OurWork/Safety/Pages/Polar-Code.aspx',
-      },
-      {
-        kind: 'legislation',
-        year: '2020',
-        title: 'Korea Maritime Safety Act',
-        titleKo: '해사안전법',
-        summary: 'Domestic maritime safety statute after Polar Code entry.',
-        summaryKo: 'Polar Code 발효 후 국내 해사안전법.',
-        where: 'MOF',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
-  },
 
   'ipcc-mitigation-1': {
     purpose:
@@ -4852,38 +4687,6 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     ],
   },
 
-  'wco-data-model-2': {
-    purpose:
-      'Standardise customs data exchange under the WCO Data Model so UNI-PASS remains a full electronic single window.',
-    purposeKo:
-      'WCO 데이터모델 아래 관세 데이터 교환을 표준화해 UNI-PASS가 전자 단일창구로 유지되게 하려는 목적.',
-    startedWhere: 'WCO Data Model v1 (2002) → v4 (2024)',
-    startedWhereKo: 'WCO 데이터모델 v1(2002)→v4(2024)',
-    startedHow: 'WCO Data Model v1 2002 → UNI-PASS 100% e-clearance 2005 → Data Model v4 2024.',
-    startedHowKo: '2002 WCO DM v1 → 2005 UNI-PASS 100% → 2024 DM v4.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: '2002–2024',
-        title: 'WCO Data Model',
-        titleKo: 'WCO 데이터모델',
-        summary: 'International customs data standard (v1 through v4).',
-        summaryKo: '국제 관세 데이터 표준(v1~v4).',
-        where: 'WCO',
-        sourceUrl: 'https://www.wcoomd.org/',
-      },
-      {
-        kind: 'capability',
-        year: '2005–',
-        title: 'Korea UNI-PASS single window',
-        titleKo: '한국 UNI-PASS 단일창구',
-        summary: 'Full electronic customs clearance system.',
-        summaryKo: '전면 전자통관 시스템.',
-        where: 'KCS',
-        sourceUrl: 'https://www.customs.go.kr/',
-      },
-    ],
-  },
 
   'who-diabetes-1': {
     purpose:

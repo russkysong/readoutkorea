@@ -28,7 +28,7 @@ describe('spaces between words and numbers', () => {
   });
 
   it('are kept in the step-by-step history', () => {
-    const all = arcs as unknown as Record<string, { startedHow?: string; reasoningEcho?: string; stages?: Array<{ title?: string; summary?: string }> }>;
+    const all = arcs.arcs as unknown as Record<string, { startedHow?: string; reasoningEcho?: string; stages?: Array<{ title?: string; summary?: string }> }>;
     expect(
       Object.entries(all).flatMap(([id, a]) =>
         glued(id, [a.startedHow, a.reasoningEcho, ...(a.stages ?? []).flatMap((s) => [s.title, s.summary])]),

@@ -8,6 +8,7 @@
 
 export type AgendaArcStageKind =
   | 'capability'
+  | 'treaty'
   | 'soft_law'
   | 'recommendation'
   | 'pilot'
@@ -65,6 +66,7 @@ export const AGENDA_ARC_STAGE_LABELS: Record<
   { en: string; ko: string }
 > = {
   capability: { en: 'Capability', ko: '역량·기술' },
+  treaty: { en: 'Treaty', ko: '조약' },
   soft_law: { en: 'Soft law', ko: '연성규범' },
   recommendation: { en: 'Recommendation', ko: '권고' },
   pilot: { en: 'Pilot', ko: '시범' },

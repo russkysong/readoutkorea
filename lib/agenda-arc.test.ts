@@ -12,6 +12,7 @@ import {
 
 const KINDS: AgendaArcStageKind[] = [
   'capability',
+  'treaty',
   'soft_law',
   'recommendation',
   'pilot',

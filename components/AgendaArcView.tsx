@@ -24,8 +24,8 @@ export default function AgendaArcView({ arc, isEnglish }: AgendaArcViewProps) {
             ko: '각 패턴의 기존 타임라인·1차 출처로 구축한 코퍼스 백필입니다. 글로벌·한국 목적은 표명된 이유의 비교이며 의도가 아닙니다.',
           }
         : {
-            en: 'Global purpose, Korean purpose, and precursor stages. The reasoning echo is an observation about discourse, not proof of coordination.',
-            ko: '글로벌 목적·한국 목적·법 이전 전구 단계. 추론 에코는 담론 관찰이며 공모의 증거가 아닙니다.',
+            en: 'The main steps on each side, in order. Similar steps do not prove that one side followed the other.',
+            ko: '양쪽의 주요 단계를 시간 순서로 보여 줍니다. 단계가 비슷하다고 해서 한쪽이 다른 쪽을 따랐다는 뜻은 아닙니다.',
           };
 
   // Global column follows UI language. Korean column always leads with domestic
@@ -104,7 +104,7 @@ export default function AgendaArcView({ arc, isEnglish }: AgendaArcViewProps) {
           }
           right={reasoningEcho && (
             <p>
-              <b className="font-semibold">{isEnglish ? 'Shared reasoning' : '추론 에코'}. </b>
+              <b className="font-semibold">{isEnglish ? 'Shared reasoning' : '공통된 논리'}. </b>
               <span className="text-ink-400">{reasoningEcho}</span>
             </p>
           )}
