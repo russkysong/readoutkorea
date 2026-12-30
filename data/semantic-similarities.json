@@ -1820,54 +1820,54 @@
     },
     {
       "id": "ilo-asbestos-1",
-      "rawCosine": 0.762,
+      "rawCosine": 0.75,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 38
+      "score": 32
     },
     {
       "id": "imo-ballast-water-1",
-      "rawCosine": 0.8037,
+      "rawCosine": 0.7548,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 59
+      "score": 34
     },
     {
       "id": "imo-polar-code-2",
-      "rawCosine": 0.8282,
+      "rawCosine": 0.8035,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "The 2026 amendments extend navigation and voyage-planning requirements to fishing vessels 24m or longer, non-trading pleasure yachts 300GT or more, and cargo ships 300–499GT, with polar voyage scope and administration exceptions.",
-          "korean": "부칙은 2026년 이전 건조 관련선박의 2027년 1월 1일 적용과 특정 2026년 이후 건조설비 조건을 구별한다.",
-          "similarity": 0.832
+          "global": "Those built before 2026 have until 1 January 2027.",
+          "korean": "2026년 이전에 건조된 해당 선박은 2027년 1월 1일까지 맞춰야 한다.",
+          "similarity": 0.837
         },
         {
-          "global": "Relevant vessels built before 2026 have a 1 January 2027 deadline.",
-          "korean": "부칙은 2026년 이전 건조 관련선박의 2027년 1월 1일 적용과 특정 2026년 이후 건조설비 조건을 구별한다.",
-          "similarity": 0.828
+          "global": "Changes that apply from 2026 extend the navigation and voyage-planning rules to fishing vessels of 24 metres or longer, private yachts of 300 gross tonnage or more, and cargo ships of 300 to 499 gross tonnage.",
+          "korean": "2025년 12월 31일 시행된 고시 제2025-224호는 24m 이상 어선과 300톤 이상 비상업용 요트, 300~499톤 화물선에 관한 새 국제 규정도 담았다.",
+          "similarity": 0.833
         }
       ],
-      "score": 72
+      "score": 59
     },
     {
       "id": "imo-marpol-1",
-      "rawCosine": 0.8117,
+      "rawCosine": 0.7634,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 64
+      "score": 39
     },
     {
       "id": "imo-sulphur-2020-1",
-      "rawCosine": 0.7956,
+      "rawCosine": 0.7758,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 55
+      "score": 45
     },
     {
       "id": "imo-anti-fouling-1",
@@ -2123,17 +2123,11 @@
     },
     {
       "id": "iaea-safeguards-1",
-      "rawCosine": 0.816,
+      "rawCosine": 0.7948,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [
-        {
-          "global": "This comparison uses the IAEA’s official explanations and status records; it does not certify current Korean compliance or reproduce the full country-specific agreement.",
-          "korean": "IAEA 설명과 국내 조문이 모든 안전조치 의무의 충족 또는 실제 사찰 성과를 입증하는 것은 아니다.",
-          "similarity": 0.845
-        }
-      ],
-      "score": 66
+      "alignedSentences": [],
+      "score": 55
     },
     {
       "id": "iaea-nuclear-security-1",
@@ -2153,11 +2147,11 @@
     },
     {
       "id": "iaea-nuclear-liability-1",
-      "rawCosine": 0.7874,
+      "rawCosine": 0.7756,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 51
+      "score": 45
     },
     {
       "id": "ilo-core-conventions-1",
@@ -2175,27 +2169,33 @@
     },
     {
       "id": "ilo-working-hours-1",
-      "rawCosine": 0.812,
+      "rawCosine": 0.7856,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 64
+      "score": 50
     },
     {
       "id": "ilo-occupational-safety-1",
-      "rawCosine": 0.7943,
+      "rawCosine": 0.793,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 55
+      "alignedSentences": [
+        {
+          "global": "Employers must keep workplaces, machines and substances safe as far as reasonably practicable, provide protective equipment where needed, and prepare for emergencies and first aid.",
+          "korean": "안전에 필요한 인력과 예산을 갖춘 관리체계를 만들고, 사고가 나면 재발방지 대책을 세우고, 정부의 시정명령을 이행해야 한다.",
+          "similarity": 0.843
+        }
+      ],
+      "score": 54
     },
     {
       "id": "ilo-minimum-wage-1",
-      "rawCosine": 0.7816,
+      "rawCosine": 0.7617,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 38
     },
     {
       "id": "ilo-seafarers-1",
@@ -2207,22 +2207,17 @@
     },
     {
       "id": "oecd-pension-1",
-      "rawCosine": 0.8342,
+      "rawCosine": 0.8145,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "OECD’s 2025 Korea country note describes the April 2025 pension reform as incorporating several recommendations of its 2022 Korea Pension Review.",
-          "korean": "국민연금법의 2026년 6월 17일 시행본과 법률 20903호 부칙은 개정안 제출에 그친 상태가 아니라 2025년 4월 2일 개정·2026년 1월 1일 시행 및 경과조치를 확인한다.",
-          "similarity": 0.832
-        },
-        {
-          "global": "This is OECD’s published assessment, not proof that every recommendation was implemented or that all reform decisions had a single cause.",
-          "korean": "재정전망이나OECD평가를 보장된 재정성과·완전한 권고이행으로 확대하지 않는다.",
-          "similarity": 0.831
+          "global": "The OECD says Korea’s April 2025 pension reform took up several recommendations from its 2022 review of Korean pensions.",
+          "korean": "국민연금법 개정안은 2025년 4월 2일 공포돼 2026년 1월 1일 시행됐다.",
+          "similarity": 0.827
         }
       ],
-      "score": 75
+      "score": 65
     },
     {
       "id": "oecd-childcare-1",
@@ -2242,11 +2237,11 @@
     },
     {
       "id": "ilo-gender-equality-1",
-      "rawCosine": 0.8254,
+      "rawCosine": 0.802,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 70
+      "score": 59
     },
     {
       "id": "oecd-long-term-care-1",
@@ -3211,17 +3206,17 @@
     },
     {
       "id": "wipo-design-law-2",
-      "rawCosine": 0.8124,
+      "rawCosine": 0.7933,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "These provisions provide a procedural comparison, not proof that Korea has adopted the treaty or that every Korean rule complies.",
-          "korean": "이 국내 예외와 조약 제7조의 대상 공개 범위도 별도로 비교해야 한다.",
-          "similarity": 0.829
+          "global": "If designers file within 12 months of first showing a design, that showing does not count against it as new.",
+          "korean": "제36조도 디자인을 공개한 뒤 12개월 안에 출원하면 그 공개를 문제 삼지 않는다.",
+          "similarity": 0.825
         }
       ],
-      "score": 64
+      "score": 54
     },
     {
       "id": "wipo-trademark-law-2",
@@ -3279,11 +3274,11 @@
     },
     {
       "id": "wco-data-model-2",
-      "rawCosine": 0.8122,
+      "rawCosine": 0.7695,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 64
+      "score": 42
     },
     {
       "id": "itu-radio-regulations-2",
@@ -3775,11 +3770,11 @@
     },
     {
       "id": "wto-dispute-settlement-1",
-      "rawCosine": 0.774,
+      "rawCosine": 0.7571,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 44
+      "score": 36
     },
     {
       "id": "opcw-cwc-1",
@@ -4739,25 +4734,25 @@
     },
     {
       "id": "unesco-ai-ethics-2",
-      "rawCosine": 0.8422,
+      "rawCosine": 0.8167,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "These are ethical recommendations to compare with the scope and obligation level of each domestic measure, not proof that Korea adopted every UNESCO principle.",
-          "korean": "이 대응만으로 UNESCO 권고가 국내 기준·법률의 원인이라고 단정하지 않는다.",
-          "similarity": 0.83
+          "global": "UNESCO’s 2021 Recommendation on the Ethics of AI says people must always stay responsible for what AI does.",
+          "korean": "한국은 UNESCO 권고보다 앞선 2020년 12월 23일 인공지능 윤리기준을 발표했다.",
+          "similarity": 0.82
         }
       ],
-      "score": 79
+      "score": 66
     },
     {
       "id": "outer-space-treaty-2",
-      "rawCosine": 0.7844,
+      "rawCosine": 0.7923,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 50
+      "score": 54
     },
     {
       "id": "imf-fsap-2",
