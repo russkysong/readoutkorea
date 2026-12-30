@@ -136,14 +136,14 @@ export function inferScorecardFromFields(params: {
   // Temporal precedence. Prefer curated pack years; else parse date texts.
   // When both sides share one year_range, fall back to the span of years:
   // multi-year range ⇒ global precedent predates the Korean echo.
-  const globalYear = explicitYears?.globalYear ?? extractYear(globalDateText);
-  const koreanYear = explicitYears?.koreanYear ?? extractYear(koreanDateText);
+  const globalYear = explicitYears ? explicitYears.globalYear : extractYear(globalDateText);
+  const koreanYear = explicitYears ? explicitYears.koreanYear : extractYear(koreanDateText);
   let temporal: TemporalEvidence = 'unclear';
   if (globalYear && koreanYear && globalYear !== koreanYear) {
     temporal = koreanYear > globalYear ? 'global-first' : 'korea-first';
   } else if (globalYear && koreanYear && globalYear === koreanYear) {
     temporal = 'same-period';
-  } else {
+  } else if (!explicitYears) {
     const years = extractYears(`${globalDateText} ${koreanDateText}`);
     if (years.length > 0) {
       temporal = Math.max(...years) > Math.min(...years) ? 'global-first' : 'same-period';

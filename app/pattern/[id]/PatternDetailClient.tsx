@@ -557,7 +557,7 @@ export default function PatternDetailClient({
             {(timeline?.firstKoreanMention || timeline?.raw) && (
               <Spread
                 className="pt-2"
-                left={timeline.raw && <p className="break-words text-sm text-ink-500">{isEnglish ? 'Dates as recorded: ' : '기록된 날짜: '}{timeline.raw}</p>}
+                left={timeline.raw && <p className="break-words text-sm text-ink-500">{isEnglish ? 'Dates as recorded: ' : '기록된 날짜: '}{(!isEnglish && timeline.rawKo) || timeline.raw}</p>}
                 right={timeline.firstKoreanMention && <p className="text-sm text-ink-500">{isEnglish ? 'First mention in Korea: ' : '국내 최초 언급: '}{timeline.firstKoreanMention}</p>}
               />
             )}

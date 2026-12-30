@@ -23,6 +23,7 @@
     "eu-ai-act-korea",
     "eu-cra-1",
     "eu-crma-korea-resources",
+    "eu-csddd-korea-1",
     "eu-dma-korea-1",
     "eu-dsa-korea-platform",
     "fsb-climate-stress-test-fsc",
@@ -91,6 +92,7 @@
     "unesco-inclusive-education-1",
     "unesco-sdg4-education-1",
     "unesco-tvet-1",
+    "unfccc-ccus-3",
     "unfccc-just-transition-1",
     "unfccc-renewable-1",
     "unhcr-refugee-convention-1",
@@ -175,6 +177,8 @@
     "ottawa-mine-ban-1": "Exact-URL Wayback availability returned HTTP200 with empty archived_snapshots on2026-10-17 for https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=153871&efYd=20140810&chrClsCd=010202. Primary text and/or primary web-reader evidence retained in policyecho-final22 staging; exception concerns archive absence only, not source verification or causal adoption. See policyecho-final22-archive-check.json.",
     "pred-ai-safety-redteaming-1": "The EU page is archived. data/source-archives.json holds no capture of the Korean law page: https://www.law.go.kr/lsInfoP.do?lsId=014820",
     "pred-tokenized-securities-1": "No Wayback capture of the amended Korean act on 2026-12-30: https://www.law.go.kr/법령/주식ㆍ사채등의전자등록에관한법률/(21318,20260203)",
-    "quantum-nist-1": "No Wayback capture of the Korean law page on 2026-12-30: https://www.law.go.kr/법령/양자과학기술및양자산업육성에관한법률"
+    "quantum-nist-1": "No Wayback capture of the Korean law page on 2026-12-30: https://www.law.go.kr/법령/양자과학기술및양자산업육성에관한법률",
+    "eu-csddd-korea-1": "Korean source page has no Wayback capture as of 2026-12-31.",
+    "unfccc-ccus-3": "Korean source page has no Wayback capture as of 2026-12-31."
   }
 }

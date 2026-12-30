@@ -5373,31 +5373,38 @@
       ]
     },
     "eu-csddd-korea-1": {
-      "purpose": "The EU Corporate Sustainability Due Diligence Directive (CSDDD, Directive 2024/1760) requires large companies to identify, prevent, mitigate, and account for adverse human rights and environmental impacts in their own operations, their subsidiaries, and their value chains.",
-      "koreanPurpose": "대한민국은 EU CSDDD 시행에 대응하여 2024년 「중대재해처벌법」의 공급망 적용 확대를 검토하고, 'ESG 공급망 실사 가이드라인'을 제정하였다. 동 가이드라인은 EU CSDDD의 인권·환경 실사(due diligence) 의무를 반영하여 국내 대기업 및 협력사의 공급망 리스크 평가, 인권 영향평가, 시정조치 이행 체계를 규정한다.",
-      "koreanPurposeKo": "대한민국은 EU CSDDD 시행에 대응하여 2024년 「중대재해처벌법」의 공급망 적용 확대를 검토하고, 'ESG 공급망 실사 가이드라인'을 제정하였다. 동 가이드라인은 EU CSDDD의 인권·환경 실사(due diligence) 의무를 반영하여 국내 대기업 및 협력사의 공급망 리스크 평가, 인권 영향평가, 시정조치 이행 체계를 규정한다.",
-      "reasoningEcho": "Observed framing link: EU CSDDD (2024/1760) → 중대재해처벌법 공급망 적용 확대 | EU CSDDD (2024/1760) → 중대재해처벌법 공급망 적용 확대. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: EU CSDDD (2024/1760) → 중대재해처벌법 공급망 적용 확대 | EU CSDDD (2024/1760) → 중대재해처벌법 공급망 적용 확대. 공모 주장이 아님.",
-      "startedWhere": "EU",
-      "startedHow": "2024 EU CSDDD (Dir 2024/1760) → 2024 KR ESG 공급망 실사 가이드라인",
+      "purpose": "The EU’s 2024 directive on corporate sustainability due diligence makes large companies find, prevent and reduce harm to people and the environment in their own work, their subsidiaries and their supply chains. As adopted, it covered EU companies with more than 1,000 employees and €450 million in sales, and foreign companies with that level of sales in the EU. The rules have since been narrowed and delayed.",
+      "purposeKo": "EU의 2024년 기업 지속가능성 실사 지침은 대기업이 자사, 자회사, 공급망에서 생기는 인권·환경 피해를 찾아 막고 줄이도록 한다. 채택 당시에는 직원 1,000명과 매출 4억 5천만 유로를 넘는 EU 기업, 그리고 EU 안에서 그만큼 매출을 올리는 외국 기업이 대상이었다. 이후 적용 범위가 줄고 시기도 늦춰졌다.",
+      "koreanPurpose": "On 8 July 2024 the Korean industry ministry held a seminar on the EU directive. About 100 people from exporters and other companies attended. The ministry promised help for smaller exporters. No Korean law was changed.",
+      "koreanPurposeKo": "산업통상자원부는 2024년 7월 8일 대한상공회의소에서 EU 공급망 실사지침을 주제로 민관합동 세미나를 열었다. 수출기업 등 100여 명이 지침의 내용과 준비 사항을 들었다. 정부는 중소 수출기업이 짧은 기간에 대응력을 갖추도록 돕겠다고 밝혔다. 한국 법을 바꾼 것은 아니다.",
+      "reasoningEcho": "The Korean ministry named the EU directive as the subject of its seminar. The record shows support for exporters, not a matching Korean law.",
+      "reasoningEchoKo": "산업통상자원부는 세미나의 주제로 EU 지침을 직접 들었다. 기록에 있는 것은 수출기업 지원이며, 같은 내용의 한국 법은 아니다.",
+      "startedWhere": "European Union",
+      "startedWhereKo": "유럽연합",
+      "startedHow": "The EU adopted the directive in 2024.",
+      "startedHowKo": "EU가 2024년에 지침을 채택했다.",
       "stages": [
-        {
-          "kind": "soft_law",
-          "year": "2024",
-          "title": "EU CSDDD (Dir 2024/1760)",
-          "summary": "2024 EU CSDDD (Dir 2024/1760)",
-          "where": "EU",
-          "side": "global",
-          "sourceUrl": "https://commission.europa.eu/topics/business-and-industry/doing-business-eu/sustainability-due-diligence-responsible-business/corporate-sustainability-due-diligence_en"
-        },
         {
           "kind": "legislation",
           "year": "2024",
-          "title": "KR ESG 공급망 실사 가이드라인",
-          "summary": "2024 KR ESG 공급망 실사 가이드라인",
+          "title": "EU due diligence directive adopted",
+          "titleKo": "EU 공급망 실사지침 채택",
+          "summary": "Large companies must look for and reduce harm in their supply chains.",
+          "summaryKo": "대기업은 공급망에서 생기는 피해를 찾아 줄여야 한다.",
+          "where": "European Union",
+          "sourceUrl": "https://commission.europa.eu/topics/business-and-industry/doing-business-eu/sustainability-due-diligence-responsible-business/corporate-sustainability-due-diligence_en",
+          "side": "global"
+        },
+        {
+          "kind": "other",
+          "year": "2024",
+          "title": "Industry ministry seminar",
+          "titleKo": "산업통상자원부 세미나",
+          "summary": "The ministry explained the directive to companies and promised help for smaller exporters.",
+          "summaryKo": "산업통상자원부가 기업에 지침을 설명하고 중소 수출기업 지원을 약속했다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/중대재해처벌법"
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/169289/view",
+          "side": "korean"
         }
       ]
     },
@@ -6545,40 +6552,38 @@
       ]
     },
     "icrp-medical-2": {
-      "purpose": "The ICRP Publication 105 (2007) and Publication 135 (2017) provide guidance on radiological protection in medicine, including diagnostic reference levels, justification of medical exposures, and dose management systems.",
-      "purposeKo": "ICRP Publication 105(2007년)와 Publication 135(2017년)는 진단참조준위, 의료피폭의 정당화, 선량관리시스템을 포함한 의료에서의 방사선방호 지침을 제공한다.",
-      "koreanPurpose": "의료법 (법제처) — 「의료법」과 「진단용 방사선 발생장치의 안전관리에 관한 규칙」은 ICRP 의료방사선 지침을 반영하여 진단참조준위(DRL) 설정, 방사선량 기록·관리, 의료방사선 안전관리책임자 지정을 규정한다. 2021년부터 전국 의료기관 방사선량 데이터가 질병관리청에 수집·관리된다.",
-      "koreanPurposeKo": "「의료법」과 「진단용 방사선 발생장치의 안전관리에 관한 규칙」은 ICRP 의료방사선 지침을 반영하여 진단참조준위(DRL) 설정, 방사선량 기록·관리, 의료방사선 안전관리책임자 지정을 규정한다. 2021년부터 전국 의료기관 방사선량 데이터가 질병관리청에 수집·관리된다.",
-      "reasoningEcho": "Observed framing link: ICRP Medical Radiation Protection → 한국 의료방사선 안전관리 | diagnostic reference levels (DRLs) → 진단참조준위 (DRL). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: ICRP Medical Radiation Protection → 한국 의료방사선 안전관리 | diagnostic reference levels (DRLs) → 진단참조준위 (DRL). 공모 주장이 아님.",
-      "startedWhere": "ICRP (International Commission on Radiological Protection)",
-      "startedHow": "2007 ICRP Pub.105 → 2017 Pub.135 → 2021 한국 DRL 전국 수집",
+      "purpose": "The International Commission on Radiological Protection is an independent body of experts. It gives advice on radiological protection in medicine and other fields, including the protection of workers. Its members do not represent their countries or employers.",
+      "purposeKo": "국제방사선방호위원회(ICRP)는 전문가로 이루어진 독립 기구다. 의료를 비롯한 여러 분야의 방사선 방호와 종사자 보호에 관해 조언한다. 위원은 자기 나라나 직장을 대표하지 않는다.",
+      "koreanPurpose": "Article 37 of the Medical Service Act makes hospitals with X-ray equipment register it, meet safety standards, inspect it and protect staff from radiation. The rule was added in 1994. It does not name the ICRP.",
+      "koreanPurposeKo": "「의료법」 제37조는 진단용 방사선 발생장치를 두는 의료기관이 이를 신고하고 안전관리기준에 맞게 운영하도록 한다. 안전관리책임자를 정하고, 장치를 정기적으로 검사하며, 방사선 관계 종사자의 피폭을 관리해야 한다. 이 규정은 1994년 1월 7일 신설되었다. 조문에 ICRP는 나오지 않는다.",
+      "reasoningEcho": "Both aim to keep people safe from medical radiation. The Korean article does not cite the ICRP.",
+      "reasoningEchoKo": "둘 다 의료 방사선으로부터 사람을 보호하려 한다. 한국 조문은 ICRP를 인용하지 않는다.",
+      "startedWhere": "International Commission on Radiological Protection",
+      "startedWhereKo": "국제방사선방호위원회",
+      "startedHow": "The commission issued general recommendations in 1977.",
+      "startedHowKo": "위원회가 1977년에 일반 권고를 냈다.",
       "stages": [
         {
           "kind": "soft_law",
-          "year": "2007",
-          "title": "ICRP Pub.105",
-          "summary": "2007 ICRP Pub.105",
-          "where": "ICRP (International Commission on Radiological Protection)",
-          "side": "global",
-          "sourceUrl": "https://www.icrp.org/"
-        },
-        {
-          "kind": "other",
-          "year": "2017",
-          "title": "Pub.135",
-          "summary": "2017 Pub.135",
-          "where": "ICRP (International Commission on Radiological Protection)",
+          "year": "1977",
+          "title": "ICRP recommendations",
+          "titleKo": "ICRP 권고",
+          "summary": "General advice on protecting people from radiation.",
+          "summaryKo": "방사선으로부터 사람을 보호하기 위한 일반 권고다.",
+          "where": "ICRP",
+          "sourceUrl": "https://www.icrp.org/",
           "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2021",
-          "title": "한국 DRL 전국 수집",
-          "summary": "2021 한국 DRL 전국 수집",
-          "where": "질병관리청 / 식품의약품안전처",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/의료법"
+          "year": "1994",
+          "title": "X-ray equipment rule added",
+          "titleKo": "진단용 방사선 규정 신설",
+          "summary": "Hospitals must register X-ray equipment and meet safety standards.",
+          "summaryKo": "의료기관은 진단용 방사선 장치를 신고하고 안전관리기준을 지켜야 한다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/의료법",
+          "side": "korean"
         }
       ]
     },
@@ -6777,40 +6782,38 @@
       ]
     },
     "wef-stakeholder-capitalism-2": {
-      "purpose": "The WEF's Measuring Stakeholder Capitalism initiative (2020) developed a set of 21 core ESG metrics and disclosures aligned with the SDGs, promoting consistent non-financial reporting across industries.",
-      "purposeKo": "WEF의 이해관계자 자본주의 측정 이니셔티브(2020년)는 SDGs와 정합하는 21개 핵심 ESG 지표 및 공시를 개발하여 산업 전반에 걸친 일관된 비재무 보고를 촉진하였다.",
-      "koreanPurpose": "자본시장과 금융투자업에 관한 법률 (법제처) — 한국은 WEF ESG 지표를 참조하여 금융위원회의 ESG 공시 기준(2024년 초안), 한국거래소의 ESG 정보공개 가이던스, 중소기업 ESG 경영지원 체계를 마련하였다. 2026년부터 상장사 ESG 공시 의무화가 단계적으로 시행된다.",
-      "koreanPurposeKo": "한국은 WEF ESG 지표를 참조하여 금융위원회의 ESG 공시 기준(2024년 초안), 한국거래소의 ESG 정보공개 가이던스, 중소기업 ESG 경영지원 체계를 마련하였다. 2026년부터 상장사 ESG 공시 의무화가 단계적으로 시행된다.",
-      "reasoningEcho": "Observed framing link: WEF Stakeholder Capitalism Metrics → 한국 ESG 공시·경영 | stakeholder capitalism metrics → 이해관계자 자본주의 지표 (ESG 공시). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: WEF Stakeholder Capitalism Metrics → 한국 ESG 공시·경영 | stakeholder capitalism metrics → 이해관계자 자본주의 지표 (ESG 공시). 공모 주장이 아님.",
-      "startedWhere": "WEF (World Economic Forum)",
-      "startedHow": "2020 WEF Stakeholder Capitalism → 2024 한국 ESG 공시 초안 → 2026 시행",
+      "purpose": "In 2020 the World Economic Forum published 21 core measures that companies can use for reporting on how they are run, the environment, people and prosperity. Using them is voluntary.",
+      "purposeKo": "세계경제포럼은 2020년 기업이 경영 원칙, 환경, 사람, 번영에 관해 보고할 때 쓸 수 있는 핵심 지표 21개를 발표했다. 사용 여부는 기업이 정한다.",
+      "koreanPurpose": "The Capital Markets Act was passed in 2007. The article quoted here lets the financial regulator demand documents from major shareholders. It does not mention the World Economic Forum or ESG reporting.",
+      "koreanPurposeKo": "「자본시장과 금융투자업에 관한 법률」은 2007년 제정되었다. 인용한 제36조는 금융위원회가 대주주에게 필요한 자료를 내도록 명할 수 있다고 정한다. 이 조문은 세계경제포럼 지표나 ESG 공시를 다루지 않는다.",
+      "reasoningEcho": "Both concern what companies must show others, but the Korean article is older and has a different purpose.",
+      "reasoningEchoKo": "둘 다 기업이 무엇을 밝혀야 하는지를 다루지만, 한국 조문이 더 먼저 나왔고 목적도 다르다.",
+      "startedWhere": "World Economic Forum",
+      "startedWhereKo": "세계경제포럼",
+      "startedHow": "The World Economic Forum published its measures in 2020.",
+      "startedHowKo": "세계경제포럼이 2020년에 지표를 발표했다.",
       "stages": [
         {
-          "kind": "soft_law",
-          "year": "2020",
-          "title": "WEF Stakeholder Capitalism",
-          "summary": "2020 WEF Stakeholder Capitalism",
-          "where": "WEF (World Economic Forum)",
-          "side": "global",
-          "sourceUrl": "https://www.weforum.org/"
-        },
-        {
-          "kind": "other",
-          "year": "2024",
-          "title": "한국 ESG 공시 초안",
-          "summary": "2024 한국 ESG 공시 초안",
-          "where": "금융위원회 / 한국거래소 / 산업통상자원부",
+          "kind": "legislation",
+          "year": "2007",
+          "title": "Capital Markets Act passed",
+          "titleKo": "자본시장법 제정",
+          "summary": "Article 36 covers demands for documents.",
+          "summaryKo": "제36조는 자료 제출 명령을 다룬다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/자본시장과금융투자업에관한법률",
           "side": "korean"
         },
         {
-          "kind": "legislation",
-          "year": "2026",
-          "title": "시행",
-          "summary": "2026 시행",
-          "where": "금융위원회 / 한국거래소 / 산업통상자원부",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/자본시장과금융투자업에관한법률"
+          "kind": "soft_law",
+          "year": "2020",
+          "title": "World Economic Forum measures",
+          "titleKo": "세계경제포럼 지표",
+          "summary": "A common set of measures for company reporting outside finance.",
+          "summaryKo": "재무 이외의 기업 보고에 쓰는 공통 지표다.",
+          "where": "World Economic Forum",
+          "sourceUrl": "https://www.weforum.org/",
+          "side": "global"
         }
       ]
     },
@@ -11459,17 +11462,6 @@
       "startedHow": "2021 Energy Compacts launch; Korean article 12-5 created 2010-04-12; cited Korean text effective 2026-09-18",
       "stages": []
     },
-    "unfccc-renewable-1": {
-      "purpose": "The UNFCCC explains that the first Global Stocktake concluded at COP28 in 2023. Its decision calls on all Parties to contribute to global efforts in a nationally determined manner, taking account of different national circumstances, pathways and approaches. These efforts include tripling renewable energy capacity globally and doubling the global average annual rate of energy efficiency improvements by 2030.",
-      "purposeKo": "UNFCCC는 제1차 글로벌 이행점검이 2023년 COP28에서 마무리되었다고 설명한다. 이행점검 결정은 각국의 여건·경로·접근방식을 고려하여 국가가 결정하는 방식으로 모든 당사국이 세계적 노력에 기여할 것을 촉구한다. 여기에는 2030년까지 전 세계 재생에너지 용량을 세 배로 늘리고 세계 평균 연간 에너지효율 개선율을 두 배로 높이는 노력이 포함된다.",
-      "koreanPurpose": "「전기사업법」 제31조제4항은 전기판매사업자가 전력시장운영규칙에 따라 열거된 사업자가 생산한 전력을 우선적으로 구매할 수 있다고 정한다. 제3호는 재생에너지 및 해당 조문이 인용하는 연료전지·수소에너지를 이용해 전기를 생산하는 발전사업자를 포함한다. 이는 우선 구매를 허용하는 규정이며 재생에너지 용량 세 배 확대를 의무화하는 규정은 아니다.",
-      "koreanPurposeKo": "「전기사업법」 제31조제4항은 전기판매사업자가 전력시장운영규칙에 따라 열거된 사업자가 생산한 전력을 우선적으로 구매할 수 있다고 정한다. 제3호는 재생에너지 및 해당 조문이 인용하는 연료전지·수소에너지를 이용해 전기를 생산하는 발전사업자를 포함한다. 이는 우선 구매를 허용하는 규정이며 재생에너지 용량 세 배 확대를 의무화하는 규정은 아니다.",
-      "reasoningEcho": "Global renewable capacity expansion / 재생에너지 발전 전력의 우선 구매 허용. Related subject matter; no demonstrated Korean implementation of global tripling. Paired source notes do not establish all original historical or implementation claims.",
-      "reasoningEchoKo": "두 출처의 관련 문구를 비교한다. 원래의 모든 역사·이행·인과 주장이 입증된 것은 아니다.",
-      "startedWhere": "Global and Korean primary sources",
-      "startedHow": "2023 COP28 first Global Stocktake; cited Electric Utility Act text effective 2026-09-18",
-      "stages": []
-    },
     "wada-prohibited-list-1": {
       "purpose": "WADA’s Prohibited List identifies prohibited substances and methods and when they are prohibited. It is updated at least annually and takes effect on 1 January.",
       "purposeKo": "WADA 금지목록은 금지되는 약물·방법과 금지 시기를 명시한다. 적어도 매년 갱신되며 1월 1일 발효된다.",
@@ -12640,6 +12632,42 @@
           "summaryKo": "2025년 1월 21일 공포돼 1년 뒤 시행됐다.",
           "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=282791&chrClsCd=010202&efYd=20260721",
           "side": "korean"
+        }
+      ]
+    },
+    "imf-fsap-2": {
+      "purpose": "The IMF and World Bank began the Financial Sector Assessment Program in 1999. It reviews how stable a country’s financial system is and how well financial supervision works.",
+      "purposeKo": "IMF와 세계은행은 1999년 금융부문평가 프로그램을 시작했다. 한 나라의 금융 체계가 얼마나 안정적인지, 금융감독이 얼마나 잘 이루어지는지 평가한다.",
+      "koreanPurpose": "Korea created a single financial supervisor in a law passed on 31 December 1997. The law brought bank, securities and insurance supervision together. It came before the IMF began its financial sector reviews.",
+      "koreanPurposeKo": "한국의 통합 금융감독 체계는 1997년 12월 31일 제정된 법률로 만들어졌다. 은행·증권·보험 등으로 나뉘어 있던 감독 기능을 한곳으로 모았다. 지금의 이름은 「금융위원회의 설치 등에 관한 법률」이다. IMF의 금융부문평가는 그 뒤인 1999년에 시작되었다.",
+      "reasoningEcho": "Both are about sound financial supervision, but the Korean law came first.",
+      "reasoningEchoKo": "둘 다 건전한 금융감독을 다루지만, 한국 법이 먼저 나왔다.",
+      "startedWhere": "IMF and World Bank",
+      "startedWhereKo": "IMF·세계은행",
+      "startedHow": "The IMF and World Bank began these reviews in 1999.",
+      "startedHowKo": "IMF와 세계은행이 1999년에 평가를 시작했다.",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "1997",
+          "title": "Single financial supervisor created",
+          "titleKo": "통합 금융감독 기구 설립 근거 마련",
+          "summary": "A new law brought bank, securities and insurance supervision together.",
+          "summaryKo": "새 법이 은행·증권·보험 감독을 한곳으로 모았다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/금융위원회의설치등에관한법률",
+          "side": "korean"
+        },
+        {
+          "kind": "soft_law",
+          "year": "1999",
+          "title": "IMF financial sector reviews begin",
+          "titleKo": "IMF 금융부문평가 시작",
+          "summary": "The IMF and World Bank began reviewing national financial systems.",
+          "summaryKo": "IMF와 세계은행이 각국 금융 체계를 평가하기 시작했다.",
+          "where": "IMF",
+          "sourceUrl": "https://www.imf.org/en/Countries/KOR",
+          "side": "global"
         }
       ]
     }

@@ -17,8 +17,8 @@ describe('timeline of dated patterns', () => {
   });
 
   it('reports the figures the record supports', () => {
-    expect(summariseGaps(dated)).toEqual({ total: 557, globalFirst: 491, sameYear: 35, koreaFirst: 31, median: 7 });
-    expect(undated.length).toBe(12);
+    expect(summariseGaps(dated)).toEqual({ total: 543, globalFirst: 476, sameYear: 27, koreaFirst: 40, median: 7 });
+    expect(undated.length).toBe(26);
     expect(buildHomeData().gaps).toEqual(summariseGaps(dated));
   });
 
@@ -34,6 +34,18 @@ describe('timeline of dated patterns', () => {
     for (const [id, row] of Object.entries(patternTemporal as Record<string, Years & { koreanYearBasis?: string }>)) {
       expect(row.koreanYear ?? 0, id).toBeLessThanOrEqual(now);
       if (row.koreanYearBasis) expect(Object.keys(YEAR_BASIS_LABELS), id).toContain(row.koreanYearBasis);
+    }
+  });
+
+  it('states both recorded years in the English and Korean date lines', () => {
+    const rows = patternTemporal as Record<string, Years & { datesKo?: string }>;
+    for (const p of enrichedPatterns) {
+      const row = rows[p.id];
+      if (!row?.datesKo) continue;
+      for (const year of [row.globalYear, row.koreanYear]) if (year) {
+        expect(row.datesKo, p.id).toContain(String(year));
+        expect(p.date, p.id).toContain(String(year));
+      }
     }
   });
 

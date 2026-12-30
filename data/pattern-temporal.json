@@ -8,10 +8,11 @@
   },
   "ai-framework-1": {
     "globalYear": 2024,
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.01.22",
+    "koreanYear": 2025,
     "firstKoreanMention": "National Assembly passage track for 인공지능 기본법",
-    "koreanYearBasis": "enacted"
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU AI법 2024년 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "oecd-ai-1": {
     "globalYear": 2023,
@@ -84,8 +85,9 @@
   },
   "climate-002": {
     "globalYear": 2020,
-    "koreanYear": 2022,
-    "firstKoreanMention": "Climate stress-testing pilots in banking supervision"
+    "koreanYear": 2021,
+    "koreanDateLabel": "2021.12",
+    "datesKo": "NGFS 지침 2020년 → 한국은행 기후 이행리스크 분석 2021년 12월, 공동 스트레스 테스트 결과 2025년 3월 18일"
   },
   "basel-climate-1": {
     "globalYear": 2022,
@@ -119,8 +121,9 @@
   },
   "eu-csddd-korea-1": {
     "globalYear": 2024,
-    "koreanYear": 2025,
-    "firstKoreanMention": "Supply-chain due diligence bill / policy track"
+    "koreanYear": 2024,
+    "koreanDateLabel": "2024.07.08",
+    "datesKo": "EU 공급망 실사지침 2024년 6월 13일 → 산업통상자원부 민관합동 세미나 2024년 7월 8일"
   },
   "oecd-mli-1": {
     "globalYear": 2016,
@@ -142,9 +145,10 @@
   },
   "pillar-one-1": {
     "globalYear": 2021,
-    "koreanYear": 2024,
+    "koreanYear": 1995,
     "firstKoreanMention": "MOEF digital tax / Amount A consultation track",
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "enacted",
+    "datesKo": "OECD 디지털세 합의 2021년 → 국제조세조정에 관한 법률 1995년 제정"
   },
   "crypto-tax-1": {
     "globalYear": 2023,
@@ -198,9 +202,10 @@
   },
   "pisa-education-1": {
     "globalYear": 2000,
-    "koreanYear": 2001,
+    "koreanYear": 1997,
     "firstKoreanMention": "First PISA results used in domestic education reform discourse",
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "enacted",
+    "datesKo": "첫 PISA 2000년 → 교육기본법 1997년 제정"
   },
   "space-kasa-1": {
     "globalYear": 1967,
@@ -215,8 +220,9 @@
     "koreanYearBasis": "amended"
   },
   "detention-1": {
-    "globalYear": 2018,
-    "koreanYear": 2023
+    "globalYear": 2012,
+    "koreanYear": 2023,
+    "datesKo": "유엔난민기구 구금 지침 2012년 → 헌법재판소 결정 2023년 3월 23일, 법 개정 시한 2025년 5월 31일"
   },
   "pandemic-sim-1": {
     "globalYear": 2026,
@@ -226,24 +232,28 @@
     "koreanYearBasis": "in-force"
   },
   "esg-finance-1": {
-    "globalYear": 2020,
+    "globalYear": 2023,
     "koreanYear": 2020,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "ISSB 첫 기준 2023년 → 한국 법 2020년 개정"
   },
   "healthcare-1": {
     "koreanYear": 2020,
-    "globalYear": 1989,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 2020년 개정"
   },
   "soft-power-1": {
-    "globalYear": 2000,
+    "globalYear": 2005,
     "koreanYear": 2020,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "유네스코 문화다양성 협약 2005년 → 한국 법 2020년 개정"
   },
   "cbdc-stablecoin-1": {
-    "globalYear": 2024,
+    "globalYear": 2018,
     "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2018.03.12",
+    "datesKo": "BIS 중앙은행 디지털화폐 보고서 2018년 3월 12일 → 한국 법 조문 2026년 시행"
   },
   "state-planning-1": {
     "globalYear": 2021,
@@ -263,22 +273,24 @@
     "koreanYearBasis": "amended"
   },
   "cbam-1": {
-    "globalYear": 2026,
-    "globalDateLabel": "2026.01",
+    "globalYear": 2023,
     "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "EU 탄소국경조정 규정 2023년, 본격 시행 2026년 1월 1일 → 한국 법 조문 2026년 시행"
   },
   "komsco-pass-1": {
     "firstKoreanMention": "함께 하겠습니다",
     "globalYear": 2015
   },
   "nk-provocation-1": {
-    "globalYear": 2006,
-    "koreanYear": 2023
+    "globalYear": 2023,
+    "koreanYear": 2023,
+    "globalDateLabel": "2023.04.26",
+    "datesKo": "한미 공동성명 2023년 4월 26일 → 한미 핵협의그룹 2023년 7월, 부처 발표 2023년 12월 29일"
   },
   "judicial-pressure-1": {
-    "globalYear": 2017,
-    "koreanYear": 2017
+    "koreanYear": 2017,
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 검찰개혁 2017년 시작"
   },
   "nk-semiconductor-1": {
     "globalYear": 2026,
@@ -292,8 +304,8 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.05.19",
     "firstKoreanMention": "제33조",
-    "globalYear": 2022,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 5월 19일 시행"
   },
   "media-pressure-1": {
     "globalYear": 2006,
@@ -307,8 +319,8 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.09.11",
     "firstKoreanMention": "제4조",
-    "globalYear": 2020,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 9월 11일 시행"
   },
   "cybersecurity-1": {
     "koreanYear": 2026,
@@ -317,16 +329,18 @@
     "koreanYearBasis": "in-force"
   },
   "ai-002": {
-    "globalYear": 2025,
-    "globalDateLabel": "2025.01",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.01",
-    "koreanYearBasis": "enacted"
+    "globalYear": 2024,
+    "koreanYear": 2025,
+    "globalDateLabel": "2024.06.13",
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU AI법 2024년 6월 13일 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "platform-001": {
     "koreanYear": 2026,
-    "globalYear": 2020,
-    "koreanYearBasis": "article-added"
+    "globalYear": 2022,
+    "koreanYearBasis": "article-added",
+    "datesKo": "EU 디지털서비스법 2022년 → 한국 법 조문 2026년 신설"
   },
   "dma-platform-1": {
     "koreanYear": 2026,
@@ -365,12 +379,12 @@
     "koreanYearBasis": "amended"
   },
   "eu-battery-reg-1": {
-    "globalYear": 2025,
-    "globalDateLabel": "2025.08.18",
+    "globalYear": 2023,
     "koreanYear": 2026,
     "koreanDateLabel": "2026.02.19",
     "firstKoreanMention": "제6조",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "EU 배터리 규정 2023년 → 한국 법 조문 2026년 2월 19일 시행"
   },
   "chips-subsidy-1": {
     "globalYear": 2022,
@@ -395,8 +409,9 @@
   },
   "platform-worker-1": {
     "koreanYear": 2007,
-    "globalYear": 2021,
-    "koreanYearBasis": "article-added"
+    "globalYear": 2024,
+    "koreanYearBasis": "article-added",
+    "datesKo": "EU 플랫폼 노동 지침 2024년 → 남녀고용평등법 제12조 2007년 신설, 인용한 조문 2026년 9월 18일 시행"
   },
   "defense-nato-1": {
     "globalYear": 2023,
@@ -412,9 +427,10 @@
     "koreanYearBasis": "in-force"
   },
   "agriculture-sps-1": {
-    "globalYear": 2022,
+    "globalYear": 1995,
     "koreanYear": 2025,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "WTO 위생·식물위생 협정 발효 1995년 → 한국 법 2025년 개정"
   },
   "agriculture-gmo-1": {
     "globalYear": 2000,
@@ -431,9 +447,10 @@
     "koreanYearBasis": "enacted"
   },
   "aviation-icao-1": {
-    "globalYear": 2000,
+    "globalYear": 1997,
     "koreanYear": 2025,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "ICAO 항공안전계획 첫 제안 1997년 → 한국 법 2025년 개정"
   },
   "competition-pcpa-1": {
     "globalYear": 2022,
@@ -453,19 +470,22 @@
     "koreanYear": 2026
   },
   "energy-hydrogen-1": {
-    "globalYear": 2019,
+    "globalYear": 2025,
     "koreanYear": 2025,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "IEA 한국 에너지정책 검토 2025년 → 한국 법 2025년 개정"
   },
   "consumer-safety-1": {
-    "globalYear": 2010,
+    "globalYear": 2020,
     "koreanYear": 2010,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "OECD 소비자 제품안전 권고 2020년 → 제품안전기본법 2010년 제정"
   },
   "pharma-digital-1": {
-    "globalYear": 2025,
+    "globalYear": 2013,
     "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "IMDRF 의료 소프트웨어 정의 2013년 → 한국 법 조문 2026년 시행"
   },
   "automotive-cyber-1": {
     "globalYear": 2020,
@@ -475,9 +495,10 @@
     "koreanYearBasis": "article-added"
   },
   "water-who-1": {
-    "globalYear": 2020,
+    "globalYear": 1984,
     "koreanYear": 2025,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "WHO 첫 먹는물 수질 지침 1984년 → 한국 법 2025년 개정"
   },
   "labor-ei-1": {
     "globalYear": 2002,
@@ -488,14 +509,16 @@
     "koreanYearBasis": "in-force"
   },
   "unesco-heritage-1": {
-    "globalYear": 2020,
+    "globalYear": 1972,
     "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "세계유산협약 1972년, 무형유산협약 2003년 → 한국 법 조문 2026년 시행"
   },
   "who-mental-health-1": {
-    "globalYear": 2023,
+    "globalYear": 2013,
     "koreanYear": 2025,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "WHO 정신건강 행동계획 2013년 → 한국 법 2025년 개정"
   },
   "imf-fiscal-1": {
     "globalYear": 2025,
@@ -506,8 +529,9 @@
     "koreanYearBasis": "in-force"
   },
   "unesco-sdg4-1": {
-    "globalYear": 2022,
-    "koreanYear": 2022
+    "globalYear": 2015,
+    "koreanYear": 2022,
+    "datesKo": "유엔 지속가능발전목표 채택 2015년 → 교육과정 고시 2022년, AI 교과서 승인 2024년, 확대 계획 2028년"
   },
   "iaea-nuclear-1": {
     "koreanYear": 2026,
@@ -517,10 +541,10 @@
     "koreanYearBasis": "in-force"
   },
   "icao-corsia-1": {
-    "globalYear": 2021,
-    "globalDateLabel": "2021–2030",
+    "globalYear": 2018,
     "koreanYear": 2016,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU 토지이용 규정 2018년, 적용 기간 2021~2030년 → 항공안전법 2016년 제정, 인용한 조문 2026년 9월 17일 시행"
   },
   "imo-sulphur-1": {
     "globalYear": 2016,
@@ -537,8 +561,9 @@
   },
   "eu-digital-1": {
     "koreanYear": 2026,
-    "globalYear": 2020,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2022,
+    "koreanYearBasis": "in-force",
+    "datesKo": "EU 디지털서비스법·디지털시장법 2022년 → 한국 법 조문 2026년 시행"
   },
   "imdrf-medical-1": {
     "globalYear": 2013,
@@ -606,7 +631,8 @@
   "ilo-c190-1": {
     "globalYear": 2019,
     "koreanYear": 2007,
-    "koreanYearBasis": "article-added"
+    "koreanYearBasis": "article-added",
+    "datesKo": "협약 채택 2019년 → 남녀고용평등법 제14조의2 2007년 신설, 한국은 협약 미비준"
   },
   "brazil-kr-info-offence-1": {
     "globalYear": 2020,
@@ -619,8 +645,9 @@
     "koreanYear": 2018,
     "koreanDateLabel": "2018.04.19",
     "firstKoreanMention": "제6조",
-    "globalYear": 2020,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2022,
+    "koreanYearBasis": "in-force",
+    "datesKo": "유럽연합 집행위원회 제안 2022년 → 한국 법 조문 2018년 4월 19일 시행"
   },
   "who-pandemic-agreement-1": {
     "globalYear": 2025,
@@ -636,35 +663,41 @@
   },
   "eu-korea-framework-1": {
     "firstKoreanMention": "외교부 누리집",
-    "globalYear": 2019
+    "globalYear": 2010,
+    "globalDateLabel": "2010.05.10",
+    "datesKo": "한·EU 기본협정 서명 2010년 5월 10일, 발효 2014년 6월 1일"
   },
   "foreign-ngo-civil-society-1": {
-    "globalYear": 2014,
-    "globalDateLabel": "2014.12",
+    "globalYear": 2015,
     "koreanYear": 2026,
     "koreanDateLabel": "2026.09.22",
     "firstKoreanMention": "제16조의2",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "2030 의제 채택 2015년 → 한국 법 조문 2026년 9월 22일 시행"
   },
   "who-infodemic-1": {
     "globalYear": 2020,
-    "koreanYear": 2026,
-    "koreanYearBasis": "enacted"
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "WHO 첫 인포데믹 회의 2020년 6월 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "oecd-civic-space-1": {
-    "globalYear": 2026,
-    "globalDateLabel": "2026.06",
+    "globalYear": 2012,
     "koreanYear": 2026,
     "koreanDateLabel": "2026.09.22",
     "firstKoreanMention": "제17조",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2012.02.16",
+    "datesKo": "FATF 권고 2012년 2월 16일, 개정 2026년 6월 → 한국 법 조문 2026년 9월 22일 시행"
   },
   "eu-reach-1": {
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.10.08",
+    "koreanYear": 2013,
     "firstKoreanMention": "제51조",
     "globalYear": 2006,
-    "koreanYearBasis": "in-force"
+    "koreanDateLabel": "2013.06.04",
+    "koreanYearBasis": "amended",
+    "datesKo": "EU 화학물질 규정 2006년 → 화학물질관리법 2013년 6월 4일 전부개정, 인용한 조문 2026년 10월 8일 시행"
   },
   "uncac-anti-corruption-1": {
     "globalYear": 2003,
@@ -767,8 +800,10 @@
   },
   "oecd-ltc-1": {
     "globalYear": 2011,
-    "koreanYear": 2024,
-    "koreanYearBasis": "amended"
+    "koreanYear": 2007,
+    "koreanDateLabel": "2007.04.27",
+    "koreanYearBasis": "enacted",
+    "datesKo": "OECD 장기요양 보고서 2011년 → 노인장기요양보험법 2007년 4월 27일 제정, 2008년 7월 1일 시행"
   },
   "oecd-mne-1": {
     "globalYear": 2023,
@@ -783,28 +818,31 @@
     "koreanYearBasis": "enacted"
   },
   "un-plastics-1": {
-    "globalYear": 2026,
-    "globalDateLabel": "2026.02.07",
+    "globalYear": 2022,
     "koreanYear": 2026,
     "koreanDateLabel": "2026.08.20",
     "firstKoreanMention": "제14조",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "유엔 플라스틱 협약 협상 시작 2022년, 인용한 최근 회의 2026년 2월 7일 → 한국 법 조문 2026년 8월 20일 시행"
   },
   "ungp-bhr-1": {
     "globalYear": 2011,
     "globalDateLabel": "2011.06.16",
     "koreanYear": 2005,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "유엔 인권이사회 결의 2011년 6월 16일 → 국가인권위원회법 제30조 2005년 이미 시행 중, 인용한 조문 2026년 10월 2일 시행"
   },
   "who-air-quality-1": {
     "globalYear": 2021,
     "koreanYear": 2019,
-    "koreanYearBasis": "article-added"
+    "koreanYearBasis": "article-added",
+    "datesKo": "WHO 지침 2021년 9월 22일 → 환경정책기본법 제27조 2019년 신설, 인용한 조문 2026년 1월 2일 시행"
   },
   "who-palliative-1": {
     "koreanYear": 2007,
     "globalYear": 2014,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "글로벌 문서 2014년 → 의료법 제15조 2007년 이미 시행 중, 인용한 조문 2026년 10월 2일 시행"
   },
   "wto-gpa-1": {
     "globalYear": 1994,
@@ -820,29 +858,35 @@
     "globalYear": 2001,
     "globalDateLabel": "2001.11.23",
     "koreanYear": 2001,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "협약 서명 개방 2001년 11월 23일 → 정보통신망법 2001년 1월 개정, 인용한 조문 2026년 10월 2일 시행"
   },
   "cat-opcat-torture-1": {
-    "koreanYear": 2026,
+    "koreanYear": 2007,
     "globalYear": 1984,
-    "koreanYearBasis": "in-force"
+    "koreanDateLabel": "2007.12.21",
+    "koreanYearBasis": "amended",
+    "datesKo": "고문방지협약 1984년, 선택의정서 2002년 → 형집행법 2007년 12월 21일 전부개정, 인용한 조문 2026년 10월 2일 시행"
   },
   "cites-wildlife-1": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.05.12",
-    "globalYear": 1993,
-    "globalDateLabel": "1993.10.07",
-    "koreanYearBasis": "in-force"
+    "globalYear": 1973,
+    "koreanYearBasis": "in-force",
+    "datesKo": "CITES 서명 1973년, 한국 발효 1993년 10월 7일 → 한국 법 조문 2026년 5월 12일 시행"
   },
   "fao-psma-iuu-1": {
     "globalYear": 2009,
-    "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYear": 2013,
+    "koreanDateLabel": "2013.07.30",
+    "koreanYearBasis": "amended",
+    "datesKo": "FAO 항만국조치협정 2009년 11월 22일 → 어획물 적재 선박 전체로 항만국 검색 확대 2013년 7월 30일, 첫 규정 2007년"
   },
   "hague-apostille-1": {
     "koreanYear": 1958,
     "globalYear": 1961,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "협약 1961년 → 민법 1958년 제정, 인용한 조문 2026년 3월 17일 시행"
   },
   "hague-child-abduction-1": {
     "koreanYear": 2013,
@@ -852,7 +896,8 @@
   "iais-insurance-ics-1": {
     "globalYear": 2024,
     "koreanYear": 2010,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "보험자본기준 채택 2024년 → 보험업법 제123조 2010년 이미 시행 중, 인용한 조문 2025년 1월 31일 시행"
   },
   "icao-aviation-safety-1": {
     "globalYear": 2013,
@@ -875,10 +920,11 @@
   "oecd-crs-aeoi-1": {
     "globalYear": 2014,
     "globalDateLabel": "2014.07.15",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.01.02",
+    "koreanYear": 2013,
     "firstKoreanMention": "제12조",
-    "koreanYearBasis": "in-force"
+    "koreanDateLabel": "2013.01.01",
+    "koreanYearBasis": "amended",
+    "datesKo": "OECD 공통보고기준 2014년 7월 15일 → 국제조세조정법에 정기 금융정보 교환 신설 2013년 1월 1일, 현행 제36조"
   },
   "oecd-pillar-two-1": {
     "globalYear": 2021,
@@ -893,17 +939,18 @@
     "koreanYearBasis": "enacted"
   },
   "ramsar-wetlands-1": {
-    "globalYear": 1997,
-    "globalDateLabel": "1997.07.28",
+    "globalYear": 1971,
     "koreanYear": 2025,
     "koreanDateLabel": "2025.10.01",
     "firstKoreanMention": "제8조",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "람사르협약 1971년, 한국 발효 1997년 7월 28일 → 한국 법 조문 2025년 10월 1일 시행"
   },
   "sendai-drr-1": {
     "globalYear": 2015,
     "koreanYear": 2025,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "센다이 프레임워크 2015년 → 재난안전법 2025년 4월 1일 개정, 인용한 조문 2026년 7월 22일 시행"
   },
   "uncitral-insolvency-1": {
     "globalYear": 1997,
@@ -913,21 +960,24 @@
   "untoc-palermo-1": {
     "globalYear": 2000,
     "globalDateLabel": "2000",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.10.02",
+    "koreanYear": 2008,
     "firstKoreanMention": "제14조",
-    "koreanYearBasis": "in-force"
+    "koreanDateLabel": "2008.06.13",
+    "koreanYearBasis": "amended",
+    "datesKo": "유엔 국제조직범죄방지협약 2000년 → 정보통신망법 제14조 2008년 6월 13일 전문개정"
   },
   "upov-plant-variety-1": {
-    "globalYear": 2001,
+    "globalYear": 1991,
     "koreanYear": 2013,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "식물신품종보호협약 1991년 개정, 한국 가입 2002년 → 한국 법 2013년 제정"
   },
   "arms-trade-treaty-1": {
     "globalYear": 2013,
     "globalDateLabel": "2013.04.02",
-    "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYear": 2024,
+    "koreanYearBasis": "article-added",
+    "datesKo": "무기거래조약 2013년 4월 2일 → 대외무역법 제19조의2 2024년 신설, 인용한 조문 2026년 1월 2일 시행"
   },
   "refugee-convention-1": {
     "koreanYear": 2016,
@@ -952,7 +1002,8 @@
   "who-immunization-1": {
     "globalYear": 2020,
     "koreanYear": 2010,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "WHO 의제 2020년 → 감염병예방법 2010년 이미 시행 중, 무료 백신 18종 2023년"
   },
   "who-diabetes-1": {
     "globalYear": 2021,
@@ -964,7 +1015,8 @@
   },
   "who-tb-1": {
     "globalYear": 2014,
-    "koreanYear": 2023
+    "koreanYear": 2023,
+    "datesKo": "WHO 전략 2014년 → 제3차 결핵관리 종합계획 2023년, 2027년까지"
   },
   "who-hepatitis-1": {
     "globalYear": 2022,
@@ -997,13 +1049,15 @@
     "koreanYear": 2025,
     "koreanDateLabel": "2025.04.01",
     "firstKoreanMention": "제18조",
-    "globalYear": 2022,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2023,
+    "koreanYearBasis": "in-force",
+    "datesKo": "ISSB 첫 기준 2023년 → 한국 법 조문 2025년 4월 1일 시행"
   },
   "bis-agora-1": {
-    "globalYear": 2026,
+    "globalYear": 2024,
     "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "BIS 아고라 프로젝트 시작 2024년, 페이지 갱신 2026년 5월 27일 → 한국 법 조문 2026년 시행"
   },
   "fsb-crypto-1": {
     "globalYear": 2023,
@@ -1029,8 +1083,8 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.02",
     "firstKoreanMention": "제8조",
-    "globalYear": 2015,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 1월 2일 시행"
   },
   "bis-innovation-hub-1": {
     "koreanYear": 2026,
@@ -1050,15 +1104,15 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.02",
     "firstKoreanMention": "제3조",
-    "globalYear": 2011,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 1월 2일 시행"
   },
   "eu-dac6-1": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.02",
     "firstKoreanMention": "제57조",
-    "globalYear": 2020,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 1월 2일 시행"
   },
   "unfccc-article6-1": {
     "koreanYear": 2026,
@@ -1075,9 +1129,10 @@
     "koreanYearBasis": "in-force"
   },
   "unfccc-just-transition-1": {
-    "globalYear": 2018,
+    "globalYear": 2022,
     "koreanYear": 2024,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "유엔 작업프로그램 설립 2022년, 세부 합의 2023년 → 한국 법 2024년 개정"
   },
   "unfccc-adaptation-1": {
     "koreanYear": 2026,
@@ -1094,19 +1149,20 @@
     "koreanYearBasis": "in-force"
   },
   "unfccc-tech-mechanism-1": {
-    "globalYear": 2026,
-    "globalDateLabel": "2026.01.27",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.09.26",
+    "globalYear": 2010,
+    "koreanYear": 1994,
+    "koreanDateLabel": "1994.12.22",
     "firstKoreanMention": "제1조",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "enacted",
+    "datesKo": "유엔 기후 기술 메커니즘 설립 2010년 → 환경기술개발 및 지원에 관한 법률 1994년 12월 22일 제정"
   },
   "unfccc-gender-action-1": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.09.11",
     "firstKoreanMention": "제1조",
-    "globalYear": 2021,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2017,
+    "koreanYearBasis": "in-force",
+    "datesKo": "유엔 기후변화 첫 젠더행동계획 2017년 → 한국 법 조문 2026년 9월 11일 시행"
   },
   "cbd-nagoya-abs-1": {
     "globalYear": 2010,
@@ -1118,7 +1174,8 @@
   "cbd-cartagena-biosafety-1": {
     "globalYear": 2000,
     "koreanYear": 2001,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "의정서 채택 2000년, 발효 2003년 → 유전자변형생물체법 2001년 제정, 2024년 개정"
   },
   "unclos-marine-env-1": {
     "koreanYear": 2007,
@@ -1146,7 +1203,8 @@
   "stockholm-pops-management-1": {
     "globalYear": 2001,
     "koreanYear": 2007,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "협약 채택 2001년, 발효 2004년 → 잔류성오염물질 관리법 2007년 제정, 2024년 개정"
   },
   "stockholm-pfas-1": {
     "koreanYear": 2026,
@@ -1186,7 +1244,8 @@
   },
   "imo-polar-code-2": {
     "globalYear": 2014,
-    "koreanYear": 2021
+    "koreanYear": 2021,
+    "datesKo": "극지규칙 채택 2014년·2015년, 발효 2017년 → 한국 첫 기준 2021년, 새 기준 2025년 12월 31일, 기존 선박은 2027년 1월 1일까지"
   },
   "imo-marpol-1": {
     "koreanYear": 2024,
@@ -1196,7 +1255,8 @@
   "imo-sulphur-2020-1": {
     "globalYear": 2016,
     "koreanYear": 2018,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "IMO 결정 2016년, 2020년 1월 1일부터 적용 → 친환경선박법 2018년 12월 31일 제정, 2020년 1월 1일 시행"
   },
   "imo-anti-fouling-1": {
     "globalYear": 2001,
@@ -1223,18 +1283,22 @@
   },
   "icao-security-1": {
     "koreanYear": 2026,
-    "globalYear": 2010,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1974,
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "1974.03.22",
+    "datesKo": "ICAO 부속서 17 채택 1974년 3월 22일 → 한국 법 조문 2026년 시행"
   },
   "un-sdg7-energy-1": {
     "globalYear": 2015,
     "koreanYear": 2006,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "유엔 지속가능발전목표 채택 2015년 → 에너지법 2006년 제정, 2024년 개정"
   },
   "un-energy-compacts-1": {
     "globalYear": 2021,
     "koreanYear": 2010,
-    "koreanYearBasis": "article-added"
+    "koreanYearBasis": "article-added",
+    "datesKo": "에너지 콤팩트 시작 2021년 → 제12조의5 2010년 4월 12일 신설, 인용한 조문 2026년 9월 18일 시행"
   },
   "ipcc-mitigation-1": {
     "globalYear": 2022,
@@ -1243,14 +1307,17 @@
   },
   "unfccc-renewable-1": {
     "globalYear": 2023,
-    "koreanYear": 2024
+    "koreanYear": 2000,
+    "koreanDateLabel": "2000.12.23",
+    "koreanYearBasis": "amended",
+    "datesKo": "제1차 전지구 이행점검 2023년 → 전기사업법 2000년 12월 23일 전부개정, 인용한 조문 2026년 9월 18일 시행"
   },
   "un-energy-hydrogen-1": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.09.18",
     "firstKoreanMention": "제3조",
-    "globalYear": 2021,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 9월 18일 시행"
   },
   "unfccc-energy-1": {
     "globalYear": 2023,
@@ -1278,9 +1345,10 @@
     "koreanYearBasis": "in-force"
   },
   "irena-renewable-energy-1": {
-    "globalYear": 2014,
+    "globalYear": 2009,
     "koreanYear": 2020,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "IRENA 정관 서명 2009년 → 한국 법 2020년 개정"
   },
   "itu-ict-development-1": {
     "globalYear": 2025,
@@ -1293,8 +1361,9 @@
     "koreanYear": 2024,
     "koreanDateLabel": "2024.07.10",
     "firstKoreanMention": "제3조",
-    "globalYear": 2018,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2015,
+    "koreanYearBasis": "in-force",
+    "datesKo": "ITU 첫 사이버보안지수 2015년 → 한국 법 조문 2024년 7월 10일 시행"
   },
   "wipo-digital-copyright-1": {
     "globalYear": 1996,
@@ -1378,17 +1447,20 @@
   "iaea-nuclear-security-1": {
     "globalYear": 2005,
     "koreanYear": 2003,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "글로벌 문서 2005년 → 원자력시설 방호방재법 2003년 제정, 인용한 조문 2026년 1월 1일 시행"
   },
   "mtcr-export-control-1": {
     "koreanYear": 2026,
-    "globalYear": 2001,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1987,
+    "koreanYearBasis": "in-force",
+    "datesKo": "미사일기술통제체제 1987년 → 한국 법 조문 2026년 시행"
   },
   "iaea-nuclear-liability-1": {
     "koreanYear": 1969,
-    "globalYear": 1963,
-    "koreanYearBasis": "enacted"
+    "globalYear": 1997,
+    "koreanYearBasis": "enacted",
+    "datesKo": "원자력 보충배상협약 1997년, 비엔나협약 1963년 → 원자력손해배상법 1969년 제정, 현행 규정 2021년 10월 21일 시행"
   },
   "ilo-core-conventions-1": {
     "globalYear": 1998,
@@ -1408,7 +1480,8 @@
   "ilo-minimum-wage-1": {
     "koreanYear": 1986,
     "globalYear": 1970,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "협약 1970년 → 최저임금법 1986년 제정, 한국 비준 2001년 12월 27일"
   },
   "ilo-seafarers-1": {
     "globalYear": 2006,
@@ -1419,8 +1492,9 @@
   },
   "oecd-pension-1": {
     "koreanYear": 2025,
-    "globalYear": 1995,
-    "koreanYearBasis": "amended"
+    "globalYear": 2022,
+    "koreanYearBasis": "amended",
+    "datesKo": "OECD 한국 연금 검토 2022년 → 한국 연금개혁 2025년 4월 2일, 2026년 1월 1일 시행"
   },
   "oecd-childcare-1": {
     "globalYear": 2024,
@@ -1441,22 +1515,27 @@
     "koreanYearBasis": "amended"
   },
   "oecd-long-term-care-1": {
-    "koreanYear": 2025,
+    "koreanYear": 2007,
     "globalYear": 2022,
-    "koreanYearBasis": "amended"
+    "koreanDateLabel": "2007.04.27",
+    "koreanYearBasis": "enacted",
+    "datesKo": "OECD 한국 검토 2022년 → 노인장기요양보험법 2007년 4월 27일 제정, 2008년 7월 1일 시행"
   },
   "unesco-sdg4-education-1": {
     "globalYear": 2015,
     "koreanYear": 1997,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "유엔 지속가능발전목표 채택 2015년 → 교육기본법 1997년 제정, 디지털 교육 계획 2023년 2월 23일"
   },
   "oecd-pisa-1": {
     "globalYear": 2000,
-    "koreanYear": 2023
+    "koreanYear": 2023,
+    "datesKo": "첫 PISA 2000년 → 한국 개혁안 2023년 6월, 결과 발표 2023년 12월·2024년 6월"
   },
   "unesco-global-citizenship-1": {
     "globalYear": 2015,
-    "koreanYear": 2016
+    "koreanYear": 2016,
+    "datesKo": "유네스코 지침 2015년 → 교육부 사업 2016년, 교육과정 2022년"
   },
   "unesco-higher-education-1": {
     "globalYear": 2019,
@@ -1469,7 +1548,8 @@
   },
   "oecd-education-2030-1": {
     "globalYear": 2015,
-    "koreanYear": 2022
+    "koreanYear": 2022,
+    "datesKo": "글로벌 문서 2015년 → OECD를 인용한 한국 시안 2021년, 확정 교육과정 2022년, 2024~2027년 학년별 적용"
   },
   "unesco-inclusive-education-1": {
     "globalYear": 1994,
@@ -1484,7 +1564,8 @@
   "unesco-education-emergencies-1": {
     "koreanYear": 2021,
     "globalYear": 2007,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "글로벌 문서 2007년 → 원격교육법 2021년 제정, 2022년 3월 25일 시행, 인용한 조문 2026년 9월 11일 시행"
   },
   "crc-op-sale-children-1": {
     "koreanYear": 2026,
@@ -1534,8 +1615,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.08",
     "firstKoreanMention": "제42조",
-    "globalYear": 2006,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2005,
+    "koreanYearBasis": "in-force",
+    "datesKo": "코덱스 항생제 내성 실행규범 2005년 → 한국 법 조문 2026년 10월 8일 시행"
   },
   "codex-nutrition-labelling-1": {
     "koreanYear": 2026,
@@ -1567,8 +1649,10 @@
   "oecd-ai-principles-2": {
     "globalYear": 2019,
     "globalDateLabel": "2019.05",
-    "koreanYear": 2026,
-    "koreanYearBasis": "enacted"
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "OECD AI 원칙 2019년 5월, 갱신 2024년 5월 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "budapest-cybercrime-2": {
     "koreanYear": 2026,
@@ -1588,8 +1672,8 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제25조의3",
-    "globalYear": 2003,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "iosco-securities-1": {
     "globalYear": 1983,
@@ -1630,8 +1714,8 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.02",
     "firstKoreanMention": "제6조",
-    "globalYear": 2012,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 1월 2일 시행"
   },
   "imdrf-medical-device-1": {
     "globalYear": 2011,
@@ -1680,8 +1764,9 @@
   },
   "wco-harmonized-system-2": {
     "koreanYear": 2023,
-    "globalYear": 2024,
-    "koreanYearBasis": "amended"
+    "globalYear": 2022,
+    "koreanYearBasis": "amended",
+    "datesKo": "세계관세기구 품목분류 2022년판 → 한국 법 2023년 개정"
   },
   "itu-5g-1": {
     "globalYear": 1995,
@@ -1694,8 +1779,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.22",
     "firstKoreanMention": "제22조",
-    "globalYear": 2024,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2017,
+    "koreanYearBasis": "in-force",
+    "datesKo": "ITU 첫 AI for Good 회의 2017년 → 한국 법 조문 2026년 1월 22일 시행"
   },
   "eu-gdpr-1": {
     "globalYear": 2016,
@@ -1709,7 +1795,10 @@
   },
   "uncitral-ecommerce-1": {
     "globalYear": 1996,
-    "koreanYear": 2023
+    "koreanYear": 1999,
+    "koreanDateLabel": "1999.02.08",
+    "koreanYearBasis": "enacted",
+    "datesKo": "유엔 전자상거래 모델법 1996년 → 전자거래기본법 1999년 2월 8일 제정"
   },
   "crc-optional-protocol-1": {
     "koreanYear": 2026,
@@ -1787,8 +1876,10 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제4조의2",
-    "globalYear": 2014,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2012,
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2012.02.16",
+    "datesKo": "FATF 권고 2012년 2월 16일 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "fatf-beneficial-ownership-1": {
     "globalYear": 2013,
@@ -1815,18 +1906,21 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.07.22",
     "firstKoreanMention": "제7조",
-    "globalYear": 2018,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1996,
+    "koreanYearBasis": "in-force",
+    "datesKo": "IMF 특별자료공표기준 도입 1996년 → 한국 법 조문 2026년 7월 22일 시행"
   },
   "imf-fiscal-transparency-2": {
     "koreanYear": 2006,
     "globalYear": 2007,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "글로벌 문서 2007년 → 국가재정법 2006년 제정, 인용한 조문 2026년 9월 11일 시행"
   },
   "imf-capital-flows-2": {
     "koreanYear": 2009,
     "globalYear": 2012,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "글로벌 문서 2012년 → 외국환거래법 제17조 2009년 이미 시행 중, 인용한 조문 2026년 1월 2일 시행"
   },
   "iosco-crypto-2": {
     "globalYear": 2023,
@@ -1836,11 +1930,13 @@
     "koreanYearBasis": "in-force"
   },
   "iosco-securities-2": {
-    "globalYear": 2023,
+    "globalYear": 2024,
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제17조",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2024.05.10",
+    "datesKo": "IOSCO 성명 2024년 5월 10일 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "iosco-defi-2": {
     "globalYear": 2023,
@@ -1854,15 +1950,18 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제11조",
-    "globalYear": 2020,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2024,
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2024.05.10",
+    "datesKo": "IOSCO 성명 2024년 5월 10일 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "iosco-mmou-2": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제37조",
-    "globalYear": 2006,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2023,
+    "koreanYearBasis": "in-force",
+    "datesKo": "IOSCO 탈중앙화 금융 보고서 2023년 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "iais-holistic-2": {
     "globalYear": 2025,
@@ -2031,11 +2130,12 @@
     "koreanYearBasis": "in-force"
   },
   "icrp-medical-2": {
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.10.02",
+    "koreanYear": 1994,
     "firstKoreanMention": "제26조",
     "globalYear": 1977,
-    "koreanYearBasis": "in-force"
+    "koreanDateLabel": "1994.01.07",
+    "koreanYearBasis": "article-added",
+    "datesKo": "ICRP 권고 1977년 → 의료법 진단용 방사선 규정 1994년 1월 7일 신설, 현행 제37조"
   },
   "g7-climate-2": {
     "globalYear": 2023,
@@ -2048,10 +2148,11 @@
   "g7-ai-governance-2": {
     "globalYear": 2023,
     "globalDateLabel": "2023.07.14",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.07.21",
+    "koreanYear": 2025,
     "firstKoreanMention": "제5조",
-    "koreanYearBasis": "enacted"
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "G7 페이지 2023년 7월 14일 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "g7-economic-security-2": {
     "globalYear": 2023,
@@ -2071,14 +2172,15 @@
   "wef-global-risks-2": {
     "koreanYear": 2010,
     "globalYear": 2019,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "글로벌 문서 2019년 → 재난안전법 제8조 2010년 이미 시행 중, 인용한 조문 2026년 7월 22일 시행"
   },
   "wef-stakeholder-capitalism-2": {
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.10.02",
+    "koreanYear": 2007,
     "firstKoreanMention": "제36조",
     "globalYear": 2020,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "enacted",
+    "datesKo": "세계경제포럼 지표 2020년 → 자본시장법 2007년 제정"
   },
   "unece-wp29-2": {
     "koreanYear": 2026,
@@ -2154,33 +2256,38 @@
   "wco-ipr-border-2": {
     "globalYear": 2007,
     "koreanYear": 1993,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "세계관세기구 SECURE 2007년 → 관세법 1993년 개정, 2023년 적발 2만 건 이상"
   },
   "wco-data-model-2": {
     "globalYear": 2002,
     "koreanYear": 2000,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "세계관세기구 데이터모델 2002년, 이후 판 2009년·2023년 → 관세법 제327조 2000년 이미 시행 중, 한국 단일창구 2006년"
   },
   "itu-radio-regulations-2": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.02",
     "firstKoreanMention": "제16조의2",
-    "globalYear": 1997,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1995,
+    "koreanYearBasis": "in-force",
+    "datesKo": "ITU 전파규칙 채택 1995년 → 한국 법 조문 2026년 1월 2일 시행"
   },
   "itu-iot-2": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.04.21",
     "firstKoreanMention": "제3조의2",
-    "globalYear": 2015,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2012,
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2012.06.15",
+    "datesKo": "ITU 사물인터넷 권고 2012년 6월 15일 → 한국 법 조문 2026년 4월 21일 시행"
   },
   "itu-digital-inclusion-2": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.22",
     "firstKoreanMention": "제1조",
-    "globalYear": 2015,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 1월 22일 시행"
   },
   "eu-gdpr-2": {
     "globalYear": 2016,
@@ -2189,15 +2296,18 @@
     "koreanYearBasis": "amended"
   },
   "eu-cbam-2": {
-    "globalYear": 2026,
+    "globalYear": 2023,
     "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "EU 탄소국경조정 규정 2023년, 본격 시행 2026년 1월 1일 → 한국 법 조문 2026년 시행"
   },
   "eu-ai-act-2": {
     "globalYear": 2024,
     "globalDateLabel": "2024.03",
-    "koreanYear": 2026,
-    "koreanYearBasis": "enacted"
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU AI법 승인 2024년 3월, 발효 2024년 8월 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "eu-dsa-2": {
     "koreanYear": 2026,
@@ -2210,28 +2320,34 @@
     "koreanYearBasis": "article-added"
   },
   "mtcr-missile-tech-2": {
-    "koreanYear": 2024,
-    "globalYear": 2006,
-    "koreanYearBasis": "amended"
+    "koreanYear": 2006,
+    "globalYear": 1987,
+    "koreanYearBasis": "enacted",
+    "datesKo": "미사일기술통제체제 1987년, 인용한 부속서는 2024년 3월 14일판 → 방위사업법 2006년 제정"
   },
   "mtcr-transshipment-2": {
-    "globalYear": 2018,
+    "globalYear": 2017,
     "koreanYear": 2024,
-    "koreanYearBasis": "article-added"
+    "koreanYearBasis": "article-added",
+    "globalDateLabel": "2017.10.20",
+    "datesKo": "MTCR 더블린 성명 2017년 10월 20일 → 한국 법 조문 2024년 신설"
   },
   "nato-interoperability-2": {
-    "koreanYear": 2024,
-    "globalYear": 2018,
-    "koreanYearBasis": "amended"
+    "koreanYear": 2010,
+    "globalYear": 1951,
+    "koreanDateLabel": "2010.02.04",
+    "koreanYearBasis": "enacted",
+    "datesKo": "NATO 표준화 기구 설립 1951년 → 국방정보화법 2010년 2월 4일 제정"
   },
   "nato-emerging-tech-2": {
     "globalYear": 2021,
     "koreanYear": 2024
   },
   "nato-hybrid-threats-2": {
-    "globalYear": 2022,
-    "koreanYear": 2024,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2015,
+    "koreanYear": 2001,
+    "koreanYearBasis": "enacted",
+    "datesKo": "NATO 하이브리드 전략 2015년 → 정보통신기반 보호법 2001년 제정"
   },
   "unhcr-statelessness-2": {
     "koreanYear": 2016,
@@ -2268,9 +2384,10 @@
     "koreanYearBasis": "in-force"
   },
   "opcw-cwc-export-control-2": {
-    "globalYear": 1996,
-    "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1993,
+    "koreanYear": 2007,
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "화학무기금지협약 서명 1993년, 발효 1997년 → 대외무역법 제19조 2007년 이미 시행 중, 인용한 수출입고시 2026년 9월 1일 시행"
   },
   "opcw-cwc-assistance-2": {
     "globalYear": 1997,
@@ -2281,8 +2398,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제51조",
-    "globalYear": 2007,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1989,
+    "koreanYearBasis": "in-force",
+    "datesKo": "아동권리협약 1989년 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "crc-child-labor-2": {
     "koreanYear": 2026,
@@ -2376,18 +2494,19 @@
     "koreanYearBasis": "in-force"
   },
   "unfccc-ccus-3": {
-    "globalYear": 2025,
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.10.08",
+    "globalYear": 2015,
+    "koreanYear": 2024,
     "firstKoreanMention": "제21조",
-    "koreanYearBasis": "in-force"
+    "globalDateLabel": "2015.12.12",
+    "koreanYearBasis": "enacted",
+    "datesKo": "파리협정 2015년 12월 12일 → 이산화탄소저장활용법 2024년 제정"
   },
   "oecd-biotech-3": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.04.23",
     "firstKoreanMention": "제10조",
-    "globalYear": 2015,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 4월 23일 시행"
   },
   "unep-circular-economy-3": {
     "globalYear": 2024,
@@ -2420,8 +2539,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.09.18",
     "firstKoreanMention": "제16조의2",
-    "globalYear": 2020,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2011,
+    "koreanYearBasis": "in-force",
+    "datesKo": "EU 첫 핵심원자재 목록 2011년 → 한국 법 조문 2026년 9월 18일 시행"
   },
   "eu-csddd-supply-chain-3": {
     "globalYear": 2024,
@@ -2434,8 +2554,10 @@
   "un-digital-compact-3": {
     "globalYear": 2024,
     "globalDateLabel": "2024.09",
-    "koreanYear": 2026,
-    "koreanYearBasis": "enacted"
+    "koreanYear": 2025,
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "유엔 디지털 협약 2024년 9월 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "eu-battery-regulation-3": {
     "koreanYear": 2026,
@@ -2527,13 +2649,14 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.05.28",
     "firstKoreanMention": "제13조",
-    "globalYear": 2015,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 5월 28일 시행"
   },
   "wto-dispute-settlement-1": {
     "globalYear": 1995,
     "koreanYear": 1995,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "WTO 규칙 1995년 → 세계무역기구협정 이행법 1995년 제정, 일본산 식품 분쟁 판정 2019년"
   },
   "opcw-cwc-1": {
     "globalYear": 1993,
@@ -2542,8 +2665,9 @@
     "koreanYearBasis": "enacted"
   },
   "nato-partnership-1": {
-    "globalYear": 2006,
-    "koreanYear": 2012
+    "globalYear": 2005,
+    "koreanYear": 2012,
+    "datesKo": "NATO·한국 대화 2005년 시작 → 첫 협력 프로그램 2012년 9월, 개정 2017년·2019년, 새 프로그램 2023년 7월"
   },
   "opcw-cwc-industry-1": {
     "globalYear": 1993,
@@ -2564,10 +2688,11 @@
     "koreanYearBasis": "in-force"
   },
   "fao-plant-genetic-1": {
-    "globalYear": 2026,
+    "globalYear": 2001,
     "koreanYear": 2024,
     "koreanDateLabel": "2024.06.28",
-    "firstKoreanMention": "제8조"
+    "firstKoreanMention": "제8조",
+    "datesKo": "FAO 식량농업식물유전자원조약 채택 2001년 → 종자산업법 제8조 2024년 6월 28일 시행"
   },
   "wada-code-1": {
     "globalYear": 2003,
@@ -2576,8 +2701,9 @@
     "koreanYearBasis": "amended"
   },
   "wada-prohibited-list-1": {
-    "globalYear": 2026,
-    "koreanYear": 2024
+    "globalYear": 2024,
+    "koreanYear": 2024,
+    "datesKo": "2024년 국제 금지목록 → 한국 국·영문 목록 2024년 1월 1일 시행"
   },
   "wada-testing-1": {
     "firstKoreanMention": "소재지정보",
@@ -2593,11 +2719,15 @@
   },
   "wada-education-1": {
     "firstKoreanMention": "정리하였습니다",
-    "globalYear": 2003
+    "globalYear": 2021,
+    "globalDateLabel": "2021.01.01",
+    "datesKo": "세계반도핑기구 교육 기준 시행 2021년 1월 1일"
   },
   "wada-results-management-1": {
     "firstKoreanMention": "귀 기울이겠습니다",
-    "globalYear": 2003
+    "globalYear": 2021,
+    "globalDateLabel": "2021.01.01",
+    "datesKo": "세계반도핑기구 결과관리 기준 시행 2021년 1월 1일"
   },
   "wada-abp-1": {
     "globalYear": 2009,
@@ -2605,7 +2735,8 @@
   },
   "wada-compliance-1": {
     "koreanYear": 2024,
-    "globalYear": 2024
+    "globalYear": 2024,
+    "datesKo": "세계반도핑기구 기준 2024년 → 한국어판 2024년"
   },
   "wada-code-2027-1": {
     "globalYear": 2027,
@@ -2652,9 +2783,9 @@
   },
   "codex-food-safety-enforcement-decree": {
     "globalYear": 1969,
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.10.08",
-    "koreanYearBasis": "in-force"
+    "koreanYear": 2009,
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "코덱스 식품위생 규범 1969년, 개정 1997년·2003년 → 식품위생법 제48조 2009년 이미 시행 중, 인용한 조문 2026년 10월 8일 시행"
   },
   "korus-ip-enforcement": {
     "globalYear": 2007,
@@ -2678,8 +2809,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제10조의3",
-    "globalYear": 2014,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2019,
+    "koreanYearBasis": "in-force",
+    "datesKo": "FATF 규칙 가상자산 확대 2019년 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "gdpr-breach-notification-pipc": {
     "koreanYear": 2026,
@@ -2701,13 +2833,15 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.02",
     "firstKoreanMention": "대외무역법 제19조 전략물자",
-    "globalYear": 2019,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1978,
+    "koreanYearBasis": "in-force",
+    "datesKo": "원자력공급국그룹 지침 공표 1978년 → 한국 법 조문 2026년 1월 2일 시행"
   },
   "iso-14001-ks-adoption": {
     "globalYear": 2015,
     "koreanYear": 2009,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "ISO 14001:2015, 2026년 새 판으로 대체 → 국가표준기본법 제6조 2009년 이미 시행 중, 인용한 조문 2026년 2월 19일 시행"
   },
   "un-plastics-treaty-korea": {
     "globalYear": 2022,
@@ -2731,13 +2865,15 @@
   "eu-data-act-korea": {
     "globalYear": 2023,
     "koreanYear": 2021,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU 데이터법 2023년 → 데이터산업법 2021년 제정"
   },
   "oecd-regulatory-policy-korea": {
     "globalYear": 2012,
     "globalDateLabel": "2012.03.22",
     "koreanYear": 2010,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "OECD 권고 2012년 3월 22일 → 행정규제기본법 제7조 2010년 이미 시행 중, 인용한 조문 2026년 5월 12일 시행"
   },
   "un-tax-convention-korea": {
     "globalYear": 2023,
@@ -2773,8 +2909,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.08",
     "firstKoreanMention": "제20조의2",
-    "globalYear": 2020,
-    "koreanYearBasis": "article-added"
+    "globalYear": 2005,
+    "koreanYearBasis": "article-added",
+    "datesKo": "C40 설립 2005년 → 한국 법 조문 2026년 신설"
   },
   "gdpr-dpia-pipc-guidance": {
     "globalYear": 2016,
@@ -2785,8 +2922,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.05.19",
     "firstKoreanMention": "제8조",
-    "globalYear": 2011,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2009,
+    "koreanYearBasis": "in-force",
+    "datesKo": "IAEA 안전성평가 기준 2009년, 개정 2016년 → 한국 법 조문 2026년 5월 19일 시행"
   },
   "depa-digital-economy": {
     "globalYear": 2024,
@@ -2808,8 +2946,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.08",
     "firstKoreanMention": "제23조",
-    "globalYear": 2021,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1988,
+    "koreanYearBasis": "in-force",
+    "datesKo": "유엔환경계획 비상대비 프로그램 시작 1988년 → 한국 법 조문 2026년 10월 8일 시행"
   },
   "iaea-radiation-safety-nssc-notice": {
     "koreanYear": 2026,
@@ -2843,15 +2982,16 @@
   "un-sdg-localization-korea": {
     "globalYear": 2015,
     "koreanYear": 2022,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "유엔 지속가능발전목표 채택 2015년 → 지속가능발전기본법 2022년 제정"
   },
   "busan-sdg-localization": {
-    "globalYear": 2026,
-    "globalDateLabel": "2026.12.08-10",
+    "globalYear": 2015,
     "koreanYear": 2022,
     "koreanDateLabel": "2022.07.05",
     "firstKoreanMention": "제5조",
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "유엔 지속가능발전목표 채택 2015년 → 한국 법 2022년 제정"
   },
   "daejeon-sdg-science-city": {
     "koreanYear": 2022,
@@ -2864,15 +3004,16 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제15조",
-    "globalYear": 2015,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "글로벌 페이지에 날짜 없음 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "oecd-beps-treaty-abuse-1": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.01.02",
     "firstKoreanMention": "제5조",
-    "globalYear": 2017,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2015,
+    "koreanYearBasis": "in-force",
+    "datesKo": "OECD 조약남용 방지 보고서 2015년 → 한국 법 조문 2026년 1월 2일 시행"
   },
   "crpd-legal-capacity-1": {
     "globalYear": 2008,
@@ -2907,8 +3048,9 @@
     "koreanYear": 2022,
     "koreanDateLabel": "2022.07.05",
     "firstKoreanMention": "제30조",
-    "globalYear": 2004,
-    "koreanYearBasis": "enacted"
+    "globalYear": 1986,
+    "koreanYearBasis": "enacted",
+    "datesKo": "WHO 건강도시 사업 시작 1986년 → 한국 법 2022년 제정"
   },
   "eu-circular-economy-enforcement-decree": {
     "globalYear": 2008,
@@ -2919,8 +3061,9 @@
     "koreanYear": 2022,
     "koreanDateLabel": "2022.07.05",
     "firstKoreanMention": "지속가능발전 기본법 제8조 지방기본전략",
-    "globalYear": 2017,
-    "koreanYearBasis": "enacted"
+    "globalYear": 1990,
+    "koreanYearBasis": "enacted",
+    "datesKo": "ICLEI 설립 1990년 → 한국 법 2022년 제정"
   },
   "iso-9001-ks-adoption": {
     "koreanYear": 2026,
@@ -3018,15 +3161,19 @@
     "koreanYearBasis": "in-force"
   },
   "fsb-climate-stress-test-fsc": {
-    "globalYear": 2022,
-    "koreanYear": 2024
+    "globalYear": 2020,
+    "koreanYear": 2024,
+    "globalDateLabel": "2020.06",
+    "datesKo": "NGFS 지침 2020년 6월 → 한국 공동 테스트 발표 2024년 3월 28일"
   },
   "ich-gcp-mfds-notice": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.08",
     "firstKoreanMention": "제1조",
-    "globalYear": 2017,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2016,
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2016.11.09",
+    "datesKo": "ICH 임상시험 관리기준 개정 2016년 11월 9일 → 한국 법 조문 2026년 10월 8일 시행"
   },
   "who-air-quality-me-notice": {
     "koreanYear": 2026,
@@ -3093,18 +3240,20 @@
     "koreanYearBasis": "in-force"
   },
   "c40-gyeonggi-climate": {
-    "globalYear": 2030,
+    "globalYear": 2005,
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.08",
     "firstKoreanMention": "제17조",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "C40 설립 2005년, 회원 도시 목표 연도 2030년 → 한국 법 조문 2026년 10월 8일 시행"
   },
   "jeju-carbon-neutral-island": {
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.08",
     "firstKoreanMention": "제36조의3",
-    "globalYear": 2018,
-    "koreanYearBasis": "article-added"
+    "globalYear": 2005,
+    "koreanYearBasis": "article-added",
+    "datesKo": "C40 설립 2005년 → 한국 법 조문 2026년 신설"
   },
   "oecd-beps-map-1": {
     "globalYear": 2017,
@@ -3126,8 +3275,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제2조",
-    "globalYear": 2016,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2021,
+    "koreanYearBasis": "in-force",
+    "datesKo": "영국 신생아 유전체 연구 준비 2021년 시작 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "ifrs-sustainability-1": {
     "koreanYear": 2026,
@@ -3151,11 +3301,11 @@
     "koreanYearBasis": "in-force"
   },
   "wco-safe-framework-1": {
-    "globalYear": 2013,
-    "globalDateLabel": "2013",
+    "globalYear": 2005,
     "koreanYear": 2026,
     "koreanDateLabel": "2026",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "세계관세기구 SAFE 프레임워크 2005년 6월 → 한국 법 조문 2026년 시행"
   },
   "iaea-nuclear-safety-standards-1": {
     "globalYear": 2006,
@@ -3173,12 +3323,13 @@
     "koreanYearBasis": "in-force"
   },
   "unesco-ai-ethics-2": {
-    "globalYear": 2020,
-    "globalDateLabel": "2021.11",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2021.11",
+    "globalYear": 2021,
+    "koreanYear": 2025,
     "firstKoreanMention": "Korea AI Ethics Standards",
-    "koreanYearBasis": "enacted"
+    "globalDateLabel": "2021.11",
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "유네스코 권고 2021년 11월 → 한국 인공지능 윤리기준 2020년 12월 23일, 인공지능기본법 2025년 1월 21일 제정"
   },
   "outer-space-treaty-2": {
     "globalYear": 1967,
@@ -3188,18 +3339,21 @@
     "koreanYearBasis": "amended"
   },
   "imf-fsap-2": {
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.10.02",
+    "koreanYear": 1997,
     "firstKoreanMention": "제35조",
-    "globalYear": 2003,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1999,
+    "koreanDateLabel": "1997.12.31",
+    "koreanYearBasis": "enacted",
+    "datesKo": "IMF 금융부문평가 시작 1999년 → 금융감독기구 설치법 1997년 12월 31일 제정"
   },
   "iais-icp-2": {
     "koreanYear": 2025,
     "koreanDateLabel": "2025.01.31",
     "firstKoreanMention": "제20조",
-    "globalYear": 2016,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2019,
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2019.11",
+    "datesKo": "IAIS 공통체계 채택 2019년 11월 → 한국 법 조문 2025년 1월 31일 시행"
   },
   "iais-ics-2": {
     "globalYear": 2024,
@@ -3225,8 +3379,9 @@
     "koreanYear": 2025,
     "koreanDateLabel": "2025.04.01",
     "firstKoreanMention": "제3조",
-    "globalYear": 2022,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2023,
+    "koreanYearBasis": "in-force",
+    "datesKo": "ISSB 첫 기준 2023년 → 한국 법 조문 2025년 4월 1일 시행"
   },
   "unfccc-adaptation-3": {
     "koreanYear": 2026,
@@ -3239,8 +3394,9 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.03.17",
     "firstKoreanMention": "전자제품등자원순환법 제9조 유해물질 함유기준",
-    "globalYear": 2025,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2023,
+    "koreanYearBasis": "in-force",
+    "datesKo": "바젤협약 전자폐기물 지침 채택 2023년 → 한국 법 조문 2026년 3월 17일 시행"
   },
   "who-pandemic-agreement-korea": {
     "globalYear": 2025,
@@ -3249,23 +3405,25 @@
     "koreanYearBasis": "in-force"
   },
   "global-digital-compact-korea": {
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.01.22",
+    "koreanYear": 2025,
     "firstKoreanMention": "제6조",
     "globalYear": 2024,
-    "koreanYearBasis": "enacted"
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "유엔 디지털 협약 2024년 → 디지털포용법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "eu-cbam-korea": {
-    "globalYear": 2026,
-    "globalDateLabel": "2026.01.01",
+    "globalYear": 2023,
     "koreanYear": 2026,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "datesKo": "EU 탄소국경조정 규정 2023년, 본격 시행 2026년 1월 1일 → 한국 법 조문 2026년 시행"
   },
   "eu-dsa-korea-platform": {
     "globalYear": 2022,
     "globalDateLabel": "2022",
     "koreanYear": 2010,
-    "koreanYearBasis": "in-place-by"
+    "koreanYearBasis": "in-place-by",
+    "datesKo": "EU 디지털서비스법 2022년 → 전기통신사업법 제32조 2010년 이미 시행 중"
   },
   "imf-fiscal-transparency-korea": {
     "globalYear": 2019,
@@ -3286,21 +3444,23 @@
     "koreanYear": 2025,
     "koreanDateLabel": "2025.04.01",
     "firstKoreanMention": "제16조",
-    "globalYear": 2022,
-    "koreanYearBasis": "in-force"
+    "globalYear": 2023,
+    "koreanYearBasis": "in-force",
+    "datesKo": "ISSB 첫 기준 2023년 → 한국 법 조문 2025년 4월 1일 시행"
   },
   "codex-food-additives-1": {
-    "globalYear": 1984,
-    "globalDateLabel": "1984",
+    "globalYear": 1995,
     "koreanYear": 2025,
     "koreanDateLabel": "2025",
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "코덱스 식품첨가물 기준 1995년 → 한국 법 2025년 개정"
   },
   "who-water-quality-me-notice": {
     "globalYear": 2017,
     "globalDateLabel": "2017",
     "koreanYear": 2021,
-    "koreanYearBasis": "amended"
+    "koreanYearBasis": "amended",
+    "datesKo": "WHO 지침 2017년, 비소 안내자료 2022년 → 먹는물 수질기준 규칙 2021년 9월 16일 개정"
   },
   "eu-ai-act-korea": {
     "globalYear": 2024,
@@ -3320,26 +3480,29 @@
   "ai-high-impact-1": {
     "globalYear": 2024,
     "globalDateLabel": "2024.06.13",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.07.21",
+    "koreanYear": 2025,
     "firstKoreanMention": "Act 21311 article 2 item 4",
-    "koreanYearBasis": "enacted"
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU AI법 2024년 6월 13일 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "ai-fria-1": {
     "globalYear": 2024,
     "globalDateLabel": "2024.06.13",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.07.21",
+    "koreanYear": 2025,
     "firstKoreanMention": "Act 21311 article 35",
-    "koreanYearBasis": "enacted"
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU AI법 2024년 6월 13일 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "ai-local-rep-1": {
     "globalYear": 2024,
     "globalDateLabel": "2024.06.13",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.07.21",
+    "koreanYear": 2025,
     "firstKoreanMention": "Act 21311 article 36",
-    "koreanYearBasis": "enacted"
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU AI법 2024년 6월 13일 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "issb-kssb-roadmap-2026": {
     "globalYear": 2023,
@@ -3354,7 +3517,9 @@
   },
   "fatf-dnfbp-aml-1": {
     "firstKoreanMention": "추진할 예정이다",
-    "globalYear": 2013
+    "globalYear": 2012,
+    "globalDateLabel": "2012.02.16",
+    "datesKo": "FATF 권고 2012년 2월 16일"
   },
   "who-ihr-nia-1": {
     "koreanYear": 2026,
@@ -3373,7 +3538,8 @@
   },
   "oecd-ncp-rbc-2023": {
     "firstKoreanMention": "아시아 프로젝트",
-    "globalYear": 2011
+    "globalYear": 2023,
+    "datesKo": "OECD 다국적기업 가이드라인 2023년판"
   },
   "eu-dora-operational-resilience-1": {
     "globalYear": 2022,
@@ -3441,8 +3607,10 @@
     "koreanYear": 2026,
     "koreanDateLabel": "2026.05.19",
     "firstKoreanMention": "제70조",
-    "globalYear": 1956,
-    "koreanYearBasis": "in-force"
+    "globalYear": 1997,
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "1997.09.05",
+    "datesKo": "공동협약 채택 1997년 9월 5일 → 한국 법 조문 2026년 5월 19일 시행"
   },
   "att-arms-trade-1": {
     "globalYear": 2013,
@@ -3454,7 +3622,8 @@
     "globalYear": 1997,
     "globalDateLabel": "1997",
     "koreanYear": 2001,
-    "koreanYearBasis": "enacted"
+    "koreanYearBasis": "enacted",
+    "datesKo": "대인지뢰금지협약 1997년 → 지뢰규제법 2001년 제정, 인용한 조문 2014년 8월 10일 시행"
   },
   "crpd-optional-protocol-1": {
     "globalYear": 2006,
@@ -3465,11 +3634,13 @@
     "koreanYearBasis": "in-force"
   },
   "istanbul-convention-violence-1": {
-    "globalYear": 2026,
+    "globalYear": 2011,
     "koreanYear": 2026,
     "koreanDateLabel": "2026.10.02",
     "firstKoreanMention": "제7조",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "in-force",
+    "globalDateLabel": "2011.05.11",
+    "datesKo": "이스탄불협약 서명 개방 2011년 5월 11일 → 한국 법 조문 2026년 10월 2일 시행"
   },
   "global-compact-migration-1": {
     "globalYear": 2018,
@@ -3550,26 +3721,28 @@
   "kunming-montreal-biodiversity-1": {
     "globalYear": 2022,
     "globalDateLabel": "2022",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2022–26",
+    "koreanYear": 2012,
     "firstKoreanMention": "생물다양성 보전 및 이용에 관한 법률",
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "enacted",
+    "datesKo": "세계 생물다양성 체계 2022년 → 생물다양성법 2012년 제정"
   },
   "ai-basic-act-labeling-transparency-1": {
     "globalYear": 2024,
     "globalDateLabel": "2024.06.13",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.07.21",
+    "koreanYear": 2025,
     "firstKoreanMention": "Act 21311 article 31",
-    "koreanYearBasis": "enacted"
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU AI법 2024년 6월 13일 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "pred-ai-safety-redteaming-1": {
     "globalYear": 2024,
     "globalDateLabel": "2024",
-    "koreanYear": 2026,
-    "koreanDateLabel": "2026.01.22",
+    "koreanYear": 2025,
     "firstKoreanMention": "제32조",
-    "koreanYearBasis": "enacted"
+    "koreanDateLabel": "2025.01.21",
+    "koreanYearBasis": "enacted",
+    "datesKo": "EU AI법 2024년 → 인공지능기본법 2025년 1월 21일 제정, 2026년 1월 22일 시행"
   },
   "pred-tokenized-securities-1": {
     "globalYear": 2021,

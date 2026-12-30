@@ -1793,36 +1793,40 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
   },
 
   'eu-reach-1': {
-    purpose:
-      'Register and evaluate chemicals under REACH/GHS logic so Korea’s K-REACH and Chemicals Control Act close the pre-market chemical gap.',
-    purposeKo:
-      'REACH·GHS 논리로 화학물질을 등록·평가해 화평법·화관법으로 시판 전 화학물질 공백을 메우려는 목적.',
-    startedWhere: 'EU REACH (2007) / UN GHS',
-    startedWhereKo: 'EU REACH(2007)·UN GHS',
-    startedHow: 'EU REACH 2007 / GHS → Korea K-REACH & Chemicals Control Acts enacted 2013, in force 2015.',
-    startedHowKo: '2007 REACH·GHS → 2013 화평법·화관법 제정 → 2015 시행.',
+    purpose: "The EU’s 2006 chemicals regulation, known as REACH, sets rules for registering and restricting chemicals. Its introduction says the Commission started projects with industry experts to prepare guidance, so that agencies, member states, makers, importers and users could meet their duties on time.",
+    purposeKo: "REACH로 불리는 EU의 2006년 화학물질 규정은 화학물질의 등록과 제한에 관한 규칙을 정한다. 도입부는 집행위원회가 업계 전문가와 함께 지침을 준비하는 사업을 시작했다고 설명한다. 관계 기관, 회원국, 제조자, 수입자, 사용자가 제때 의무를 이행하도록 돕기 위해서다.",
+    koreanPurpose: "The Chemicals Control Act was written in 2013 as a full rewrite of an older toxic chemicals law. It covers handling chemicals and responding to accidents. Article 51 requires a hearing before a business permit is cancelled. Registration is covered by another law.",
+    koreanPurposeKo: "「화학물질관리법」은 2013년 6월 4일 옛 「유해화학물질 관리법」을 전부 고쳐 만든 법이다. 화학물질을 관리하고 화학사고에 빠르게 대응하는 것이 목적이다. 인용한 제51조는 유해화학물질 영업허가를 취소할 때 청문을 거치도록 한다. 화학물질 등록은 다른 법이 다룬다.",
+    reasoningEcho: "Both control the risks of chemicals. The Korean article quoted here concerns permits and hearings, not registration.",
+    reasoningEchoKo: "둘 다 화학물질의 위험을 관리한다. 다만 인용한 한국 조문은 등록이 아니라 허가와 청문을 다룬다.",
+    startedWhere: "European Union",
+    startedWhereKo: "유럽연합",
+    startedHow: "The EU adopted REACH in 2006.",
+    startedHowKo: "EU가 2006년에 REACH를 채택했다.",
     stages: [
       {
-        kind: 'legislation',
-        year: '2007–2013',
-        title: 'EU REACH + UN GHS',
-        titleKo: 'EU REACH·UN GHS',
-        summary: 'Chemical registration/evaluation and hazard communication.',
-        summaryKo: '화학물질 등록·평가와 유해성 전달.',
-        where: 'EU / UN',
-        sourceUrl: 'https://eur-lex.europa.eu/eli/reg/2006/1907/oj/eng',
+        kind: "legislation",
+        year: "2006",
+        title: "EU chemicals regulation (REACH)",
+        titleKo: "EU 화학물질 규정(REACH)",
+        summary: "Sets rules for registering and restricting chemicals.",
+        summaryKo: "화학물질의 등록과 제한에 관한 규칙을 정한다.",
+        where: "European Union",
+        sourceUrl: "https://eur-lex.europa.eu/eli/reg/2006/1907/oj/eng",
+        side: "global"
       },
       {
-        kind: 'legislation',
-        year: '2013–2015',
-        title: 'Korea K-REACH + Chemicals Control Act',
-        titleKo: '화평법·화관법',
-        summary: 'Domestic REACH-style and chemicals-control statutes.',
-        summaryKo: '국내 REACH식·화학물질관리법.',
-        where: 'ME',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
+        kind: "legislation",
+        year: "2013",
+        title: "Chemicals Control Act",
+        titleKo: "화학물질관리법",
+        summary: "A full rewrite of the older toxic chemicals law, passed on 4 June 2013.",
+        summaryKo: "옛 유해화학물질 관리법을 2013년 6월 4일 전부 고친 법이다.",
+        where: "Korea",
+        sourceUrl: "https://www.law.go.kr/법령/화학물질관리법",
+        side: "korean"
+      }
+    ]
   },
 
   'fatf-virtual-assets-3': {
@@ -2305,36 +2309,40 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
   },
 
   'uncitral-ecommerce-1': {
-    purpose:
-      'Recognise electronic documents and transferable records so trade paperwork can move digitally under UNCITRAL model-law logic.',
-    purposeKo:
-      'UNCITRAL 모델법 논리로 전자문서·양도성 기록을 인정해 무역 서류가 디지털로 이동하게 하려는 목적.',
-    startedWhere: 'UNCITRAL Model Law on Electronic Commerce (1996) / MLETR',
-    startedWhereKo: 'UNCITRAL 전자상거래 모델법(1996)·MLETR',
-    startedHow: 'UNCITRAL Model Law 1996 → MLETR e-B/L path in Electronic Documents Act 2023.',
-    startedHowKo: '1996 UNCITRAL 모델법 → 2023 전자문서법 MLETR e-B/L.',
+    purpose: "UNCITRAL's Model Law on Electronic Commerce (1996) and Model Law on Electronic Signatures (2001) provide internationally acceptable rules for the legal recognition of electronic communications. The UN Convention on the Use of Electronic Communications in International Contracts (2005) builds on these model laws. UNCITRAL's Model Law on Electronic Transferable Records (MLETR, 2017) enables the legal use of electronic transferable records that are functionally equivalent to paper-based documents.",
+    purposeKo: "유엔 국제상거래법위원회의 전자상거래 모델법(1996년)과 전자서명 모델법(2001년)은 전자 통신을 법적으로 인정하는 국제 규칙을 제시한다. 국제계약에서의 전자 통신 이용에 관한 협약(2005년)은 두 모델법을 바탕으로 한다. 전자양도성기록 모델법(2017년)은 종이 문서와 기능이 같은 전자 기록을 법적으로 쓸 수 있게 한다.",
+    koreanPurpose: "Korea passed its electronic transactions act on 8 February 1999. It said a document keeps its effect even when it is electronic. Article 4(1) of the current act keeps the same principle.",
+    koreanPurposeKo: "「전자거래기본법」은 1999년 2월 8일 제정되어 전자문서가 전자적 형태라는 이유로 문서의 효력을 부인할 수 없다고 정했다. 인증된 전자서명의 효력도 인정했다. 지금은 「전자문서 및 전자거래 기본법」 제4조제1항이 같은 원칙을 둔다.",
+    reasoningEcho: "Both say that a document does not lose legal effect because it is electronic. The record does not show that the Korean act cites the model law.",
+    reasoningEchoKo: "둘 다 전자적 형태라는 이유로 문서의 효력을 부인하지 않는다. 한국 법이 모델법을 인용했다는 기록은 없다.",
+    startedWhere: "UNCITRAL",
+    startedWhereKo: "유엔 국제상거래법위원회",
+    startedHow: "The UN commission adopted its model law in 1996.",
+    startedHowKo: "유엔 국제상거래법위원회가 1996년에 모델법을 채택했다.",
     stages: [
       {
-        kind: 'soft_law',
-        year: '1996–',
-        title: 'UNCITRAL e-commerce / MLETR models',
-        titleKo: 'UNCITRAL 전자상거래·MLETR 모델',
-        summary: 'Model laws for electronic commerce and transferable records.',
-        summaryKo: '전자상거래·양도성 기록 모델법.',
-        where: 'UNCITRAL',
-        sourceUrl: 'https://uncitral.un.org/',
+        kind: "soft_law",
+        year: "1996",
+        title: "UN model law on electronic commerce",
+        titleKo: "유엔 전자상거래 모델법",
+        summary: "A model for giving electronic messages legal effect.",
+        summaryKo: "전자 메시지의 법적 효력을 인정하기 위한 모델이다.",
+        where: "UNCITRAL",
+        sourceUrl: "https://uncitral.un.org/en/texts/ecommerce",
+        side: "global"
       },
       {
-        kind: 'legislation',
-        year: '2023',
-        title: 'Korea Electronic Documents Act (e-B/L)',
-        titleKo: '전자문서법(전자선하증권)',
-        summary: 'Domestic statute reflecting UNCITRAL e-B/L path.',
-        summaryKo: 'UNCITRAL e-B/L 경로를 반영한 국내법.',
-        where: 'MOJ / MOTIE',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
+        kind: "legislation",
+        year: "1999",
+        title: "Electronic transactions act passed",
+        titleKo: "전자거래기본법 제정",
+        summary: "Electronic documents and certified electronic signatures were given legal effect.",
+        summaryKo: "전자문서와 인증된 전자서명의 효력을 인정했다.",
+        where: "Korea",
+        sourceUrl: "https://www.law.go.kr/법령/전자문서및전자거래기본법",
+        side: "korean"
+      }
+    ]
   },
 
   'unclos-continental-shelf-2': {
@@ -2474,70 +2482,77 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
   },
 
   'unfccc-ccus-3': {
-    purpose:
-      'Legalise carbon capture, utilisation and storage as a Paris-aligned mitigation technology with a dedicated CCUS Act.',
-    purposeKo:
-      '파리 정합 완화 기술로 CCUS를 합법화하고 전담 CCUS법으로 고정하려는 목적.',
-    startedWhere: 'Paris Agreement / COP26 CCUS discourse',
-    startedWhereKo: '파리협정·COP26 CCUS 담론',
-    startedHow: 'Paris 2015 → COP26 2021 → Korea CCUS Act Feb 2024 → expected enforcement Feb 2025.',
-    startedHowKo: '2015 파리 → 2021 COP26 → 2024.2 CCUS법 → 2025.2 시행 예정.',
+    purpose: "The Paris Agreement aims to limit global warming. The UN climate convention says greenhouse gas emissions must peak before 2025 and fall 43% by 2030 to hold warming to 1.5°C. The page quoted here does not mention carbon capture.",
+    purposeKo: "파리협정은 지구 온난화를 제한하려는 협정이다. 유엔기후변화협약은 온난화를 1.5°C로 막으려면 온실가스 배출이 2025년 전에 정점에 이르고 2030년까지 43% 줄어야 한다고 설명한다. 인용한 페이지에는 탄소포집이 나오지 않는다.",
+    koreanPurpose: "Korea passed a law on capturing, moving, storing and using carbon dioxide in 2024. It aims to prevent serious harm from the climate crisis.",
+    koreanPurposeKo: "「이산화탄소 포집·수송·저장 및 활용에 관한 법률」은 2024년 제정되었다. 산업활동 등에서 나오는 이산화탄소를 모아 땅속에 저장하거나 산업에 활용하는 데 필요한 사항을 정한다. 기후위기의 심각한 영향을 예방하는 것이 목적이다.",
+    reasoningEcho: "Both aim to limit climate harm. The source page for the Paris Agreement does not mention carbon capture in the sentence quoted here.",
+    reasoningEchoKo: "둘 다 기후 피해를 줄이려 한다. 인용한 파리협정 페이지 문장에는 탄소포집이 나오지 않는다.",
+    startedWhere: "UN climate convention",
+    startedWhereKo: "유엔기후변화협약",
+    startedHow: "Countries adopted the Paris Agreement in 2015.",
+    startedHowKo: "각국이 2015년에 파리협정을 채택했다.",
     stages: [
       {
-        kind: 'capability',
-        year: 'CCUS',
-        title: 'Carbon capture, utilisation and storage',
-        titleKo: '탄소포집·활용·저장(CCUS)',
-        summary: 'Engineering pathways later given a dedicated statute.',
-        summaryKo: '이후 전담법을 받는 공학 경로.',
-        where: 'Industry / UNFCCC discourse',
-        sourceUrl: 'https://unfccc.int/',
+        kind: "treaty",
+        year: "2015",
+        title: "Paris Agreement",
+        titleKo: "파리협정",
+        summary: "Countries agreed to limit global warming.",
+        summaryKo: "각국이 지구 온난화를 제한하기로 했다.",
+        where: "UNFCCC",
+        sourceUrl: "https://unfccc.int/process-and-meetings/the-paris-agreement",
+        side: "global"
       },
       {
-        kind: 'legislation',
-        year: '2024–2025',
-        title: 'Korea CCUS Act',
-        titleKo: '한국 CCUS법',
-        summary: 'Dedicated domestic CCUS statute and enforcement timeline.',
-        summaryKo: '국내 CCUS 전담법과 시행 일정.',
-        where: 'MOTIE / ME',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
+        kind: "legislation",
+        year: "2024",
+        title: "Carbon capture act passed",
+        titleKo: "이산화탄소저장활용법 제정",
+        summary: "Covers capturing carbon dioxide and storing it underground or using it in industry.",
+        summaryKo: "이산화탄소를 모아 땅속에 저장하거나 산업에 활용하는 일을 다룬다.",
+        where: "Korea",
+        sourceUrl: "https://www.law.go.kr/법령/이산화탄소포집ㆍ수송ㆍ저장및활용에관한법률",
+        side: "korean"
+      }
+    ]
   },
 
   'unfccc-renewable-1': {
-    purpose:
-      'Scale renewables under COP28 tripling signals while the Electric Utility Act governs grid and generation rules.',
-    purposeKo:
-      'COP28 재생에너지 3배 신호 아래 재생을 확대하고 전기사업법이 계통·발전 규칙을 규율하게 하려는 목적.',
-    startedWhere: 'COP28 GST renewables tripling signal (2023)',
-    startedWhereKo: 'COP28 GST 재생에너지 3배 신호(2023)',
-    startedHow:
-      'Korea Electric Utility Act revision 2000 → COP28 GST renewables signal 2023 → Act amended 2024.',
-    startedHowKo: '2000 전기사업법 개정 → 2023 COP28 → 2024 법 개정.',
+    purpose: "The UNFCCC explains that the first Global Stocktake concluded at COP28 in 2023. Its decision calls on all Parties to contribute to global efforts in a nationally determined manner, taking account of different national circumstances, pathways and approaches. These efforts include tripling renewable energy capacity globally and doubling the global average annual rate of energy efficiency improvements by 2030.",
+    purposeKo: "UNFCCC는 제1차 글로벌 이행점검이 2023년 COP28에서 마무리되었다고 설명한다. 이행점검 결정은 각국의 여건·경로·접근방식을 고려하여 국가가 결정하는 방식으로 모든 당사국이 세계적 노력에 기여할 것을 촉구한다. 여기에는 2030년까지 전 세계 재생에너지 용량을 세 배로 늘리고 세계 평균 연간 에너지효율 개선율을 두 배로 높이는 노력이 포함된다.",
+    koreanPurpose: "Article 31(4) of the Electric Utility Act lets electricity sellers buy power from listed producers first, including renewable producers. It allows this but does not require renewable capacity to triple. A similar rule for alternative energy was already in the act rewritten in 2000.",
+    koreanPurposeKo: "「전기사업법」 제31조제4항은 전기판매사업자가 전력시장운영규칙에 따라 열거된 사업자가 생산한 전력을 우선적으로 구매할 수 있다고 정한다. 제3호는 재생에너지 및 해당 조문이 인용하는 연료전지·수소에너지를 이용해 전기를 생산하는 발전사업자를 포함한다. 이는 우선 구매를 허용하는 규정이며 재생에너지 용량 세 배 확대를 의무화하는 규정은 아니다.",
+    reasoningEcho: "Both favour renewable power. The Korean rule is older, so it did not come from the 2023 decision.",
+    reasoningEchoKo: "둘 다 재생에너지에 유리하다. 한국 규정이 더 먼저 나왔으므로 2023년 결정에서 온 것은 아니다.",
+    startedWhere: "UN climate convention",
+    startedWhereKo: "유엔기후변화협약",
+    startedHow: "Countries agreed on the first Global Stocktake at COP28 in 2023.",
+    startedHowKo: "각국이 2023년 COP28에서 제1차 이행점검에 합의했다.",
     stages: [
       {
-        kind: 'legislation',
-        year: '2000–2024',
-        title: 'Korea Electric Utility Act',
-        titleKo: '전기사업법',
-        summary: 'Domestic electricity market and utility statute.',
-        summaryKo: '국내 전력시장·전기사업법.',
-        where: 'MOTIE',
-        sourceUrl: 'https://www.law.go.kr/',
+        kind: "legislation",
+        year: "2000",
+        title: "Electric Utility Act rewritten",
+        titleKo: "전기사업법 전부개정",
+        summary: "Electricity sellers could already buy alternative energy first.",
+        summaryKo: "전기판매사업자가 대체에너지 전력을 먼저 살 수 있게 했다.",
+        where: "Korea",
+        sourceUrl: "https://www.law.go.kr/법령/전기사업법",
+        side: "korean"
       },
       {
-        kind: 'recommendation',
-        year: '2023',
-        title: 'COP28 renewables tripling signal',
-        titleKo: 'COP28 재생에너지 3배 신호',
-        summary: 'GST-era political signal to triple renewable capacity.',
-        summaryKo: '재생 용량 3배를 향한 GST기 정치 신호.',
-        where: 'UNFCCC',
-        sourceUrl: 'https://unfccc.int/',
-      },
-    ],
+        kind: "recommendation",
+        year: "2023",
+        title: "First Global Stocktake",
+        titleKo: "제1차 전지구 이행점검",
+        summary: "Calls on countries to help triple renewable capacity worldwide by 2030.",
+        summaryKo: "2030년까지 세계 재생에너지 용량을 세 배로 늘리는 데 기여할 것을 각국에 촉구했다.",
+        where: "UNFCCC",
+        sourceUrl: "https://unfccc.int/",
+        side: "global"
+      }
+    ]
   },
 
   'unhcr-asylum-2': {
@@ -5155,37 +5170,40 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
   },
 
   'oecd-crs-aeoi-1': {
-    purpose:
-      'Automatically exchange financial-account tax information under OECD CRS/MCAA via the International Tax Adjustment Act.',
-    purposeKo:
-      'OECD CRS·MCAA 아래 금융계좌 과세정보를 자동교환하고 국제조세조정법으로 이행하려는 목적.',
-    startedWhere: 'OECD CRS / MCAA (Korea signed 29 Oct 2014; first exchange Sept 2017)',
-    startedWhereKo: 'OECD CRS·MCAA(2014.10.29 서명; 2017.9 첫 교환)',
-    startedHow:
-      'CRS/MCAA 2014–2017 → full revision of International Tax Adjustment Act 2020 (§36 path).',
-    startedHowKo: '2014–2017 CRS/MCAA → 2020 국제조세조정법 전부개정(§36).',
+    purpose: "The OECD Council approved the Common Reporting Standard on 15 July 2014, after a request from the G20. It asks countries to collect account data from their financial institutions and exchange it automatically with other countries every year.",
+    purposeKo: "OECD 이사회는 G20의 요청에 따라 마련한 공통보고기준을 2014년 7월 15일 승인했다. 각국이 금융회사에서 계좌 정보를 받아 해마다 다른 나라와 자동으로 교환하도록 요청한다.",
+    koreanPurpose: "Article 36(6) of the tax act lets Korea ask financial firms for the data it needs to exchange financial information regularly with treaty partners. The rule was added on 1 January 2013.",
+    koreanPurposeKo: "「국제조세조정에 관한 법률」 제36조제6항은 조세조약에 따라 상대국과 금융정보를 정기적으로 교환하는 데 필요한 자료를 금융회사에 요구할 수 있게 한다. 이 규정은 2013년 1월 1일 옛 제31조제3항으로 신설되었다. OECD 이사회가 공통보고기준을 승인한 2014년보다 앞선다.",
+    reasoningEcho: "Both cover regular exchange of financial account data between tax authorities. The Korean rule came a year before the OECD standard.",
+    reasoningEchoKo: "둘 다 세무 당국 사이의 정기적인 금융정보 교환을 다룬다. 한국 규정이 OECD 기준보다 1년 먼저 나왔다.",
+    startedWhere: "OECD",
+    startedWhereKo: "OECD",
+    startedHow: "The OECD Council approved the standard on 15 July 2014.",
+    startedHowKo: "OECD 이사회가 2014년 7월 15일 기준을 승인했다.",
     stages: [
       {
-        kind: 'soft_law',
-        year: '2014–2017',
-        title: 'OECD CRS / MCAA',
-        titleKo: 'OECD CRS·MCAA',
-        summary: 'Common Reporting Standard and multilateral competent-authority agreement.',
-        summaryKo: '공통보고기준과 다자 권한당국 협정.',
-        where: 'OECD',
-        sourceUrl: 'https://www.oecd.org/en/topics/sub-issues/automatic-exchange-of-information.html',
+        kind: "legislation",
+        year: "2013",
+        title: "Regular exchange added to the tax act",
+        titleKo: "정기 금융정보 교환 규정 신설",
+        summary: "Korea could ask financial firms for data to exchange with treaty partners.",
+        summaryKo: "조세조약 상대국과 교환할 자료를 금융회사에 요구할 수 있게 했다.",
+        where: "Korea",
+        sourceUrl: "https://www.law.go.kr/법령/국제조세조정에관한법률",
+        side: "korean"
       },
       {
-        kind: 'legislation',
-        year: '2020',
-        title: 'Korea International Tax Adjustment Act',
-        titleKo: '국제조세조정법',
-        summary: 'Domestic AEOI statute path including §36.',
-        summaryKo: '§36 포함 국내 자동정보교환법.',
-        where: 'NTS / MOEF',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
+        kind: "soft_law",
+        year: "2014",
+        title: "OECD Common Reporting Standard",
+        titleKo: "OECD 공통보고기준",
+        summary: "Calls for yearly exchange of financial account data between countries.",
+        summaryKo: "나라 사이에 금융계좌 정보를 해마다 교환하도록 한다.",
+        where: "OECD",
+        sourceUrl: "https://www.oecd.org/en/topics/sub-issues/automatic-exchange-of-information.html",
+        side: "global"
+      }
+    ]
   },
 
   'pillar-one-1': {

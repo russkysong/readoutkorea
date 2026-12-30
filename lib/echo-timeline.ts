@@ -32,6 +32,8 @@ export type EchoTimelineModel = {
   lagYears: number | null;
   /** Raw text used for parsing (for title/tooltip) */
   raw: string;
+  /** The same dates in Korean, where a Korean version is recorded. */
+  rawKo?: string;
   /** Optional first Korean press / white-paper mention */
   firstKoreanMention?: string;
 };
@@ -42,6 +44,7 @@ export type ExplicitTemporal = {
   koreanYear?: number;
   koreanDateLabel?: string;
   koreanYearBasis?: YearBasis;
+  datesKo?: string;
   firstKoreanMention?: string;
 };
 
@@ -174,6 +177,7 @@ export function buildEchoTimeline(input: {
     korean,
     lagYears,
     raw,
+    rawKo: input.explicit?.datesKo,
     firstKoreanMention: input.explicit?.firstKoreanMention,
   };
 }
