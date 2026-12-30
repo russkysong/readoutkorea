@@ -14,11 +14,10 @@ export const metadata: Metadata = {
     'Global and Korean policy texts side by side, with matched wording, evidence tier and primary sources.',
 };
 
-/* Build-time hero pick — replicates the client's `exactEchoes[0]` ranking:
-   most matched concepts first, then strongest echo. Passing the full pattern as a
-   prop keeps `enrichedPatterns` out of the /ledger client bundle. */
+/* The page is about tier A, so the opening example must be one. Picked at build time
+   to keep `enrichedPatterns` out of the /ledger client bundle. */
 function pickHero(): EnrichedPattern | undefined {
-  return [...enrichedPatterns].sort((a, b) => {
+  return enrichedPatterns.filter((p) => p.confidenceTier === 'A').sort((a, b) => {
     const conceptDelta = b.matchedConcepts.length - a.matchedConcepts.length;
     if (conceptDelta !== 0) return conceptDelta;
     return calculateEchoStrength(b).score - calculateEchoStrength(a).score;

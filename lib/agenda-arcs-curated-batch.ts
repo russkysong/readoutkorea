@@ -1969,7 +1969,7 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     startedWhereKo: 'FATF 권고 15 개정(2019)',
     startedHow:
       'FATF Rec.15 2019 → Travel Rule via Specified Financial Info Act 2022 → Virtual Asset Act 2023.7 → in force 2024.7.',
-    startedHowKo: '2019 권고15 → 2022 특금법 Travel Rule → 2023.7 가상자산법 → 2024.7 시행.',
+    startedHowKo: '2019 권고 15 → 2022 특금법 Travel Rule → 2023.7 가상자산법 → 2024.7 시행.',
     stages: [
       {
         kind: 'soft_law',
@@ -2743,13 +2743,13 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
 
   'wco-harmonized-system-2': {
     purpose:
-      'Classify traded goods under the WCO Harmonized System so customs law stays HS-version aligned (HS2022, RKC).',
+      'Classify traded goods under the WCO Harmonized System so customs law stays HS-version aligned (HS 2022, RKC).',
     purposeKo:
-      'WCO HS로 무역 물품을 분류해 관세법이 HS 버전(HS2022·RKC)에 맞게 유지되게 하려는 목적.',
+      'WCO HS로 무역 물품을 분류해 관세법이 HS 버전(HS 2022·RKC)에 맞게 유지되게 하려는 목적.',
     startedWhere: 'WCO Harmonized System Convention',
     startedWhereKo: 'WCO HS 협약',
-    startedHow: 'WCO HS → HS2022 → Customs Act amendment for RKC 2023.',
-    startedHowKo: 'WCO HS → HS2022 → 2023 RKC 관세법 개정.',
+    startedHow: 'WCO HS → HS 2022 → Customs Act amendment for RKC 2023.',
+    startedHowKo: 'WCO HS → HS 2022 → 2023 RKC 관세법 개정.',
     stages: [
       {
         kind: 'soft_law',
@@ -2766,8 +2766,8 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
         year: '2023',
         title: 'Korea Customs Act HS / RKC alignment',
         titleKo: '관세법 HS·RKC 정합',
-        summary: 'Domestic customs statute updated for HS2022 / RKC.',
-        summaryKo: 'HS2022·RKC에 맞춘 국내 관세법.',
+        summary: 'Domestic customs statute updated for HS 2022 / RKC.',
+        summaryKo: 'HS 2022·RKC에 맞춘 국내 관세법.',
         where: 'KCS / MOEF',
         sourceUrl: 'https://www.law.go.kr/',
       },
@@ -3242,9 +3242,9 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     purpose:
       'Impose a 15% global minimum tax under OECD/G20 Pillar Two so large MNEs cannot erode the tax base via low-tax jurisdictions.',
     purposeKo:
-      'OECD/G20 필라2 아래 15% 글로벌최저한세를 부과해 대기업이 저세율지로 세원을 침식하지 못하게 하려는 목적.',
+      'OECD/G20 필라 2 아래 15% 글로벌최저한세를 부과해 대기업이 저세율지로 세원을 침식하지 못하게 하려는 목적.',
     startedWhere: 'OECD/G20 GloBE Pillar Two Model Rules (2021-12-20)',
-    startedWhereKo: 'OECD/G20 GloBE 필라2 모델규칙(2021-12-20)',
+    startedWhereKo: 'OECD/G20 GloBE 필라 2 모델규칙(2021-12-20)',
     startedHow:
       'Pillar Two Model Rules 2021-12-20 → Korean enactment 2022-12-31 (Act No. 19191).',
     startedHowKo: '2021-12-20 모델규칙 → 2022-12-31 한국 제정(법률 제19191호).',
@@ -3253,7 +3253,7 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
         kind: 'soft_law',
         year: '2021',
         title: 'OECD/G20 Pillar Two Model Rules',
-        titleKo: 'OECD/G20 필라2 모델규칙',
+        titleKo: 'OECD/G20 필라 2 모델규칙',
         summary: 'GloBE global minimum tax model rules.',
         summaryKo: 'GloBE 글로벌최저한세 모델규칙.',
         where: 'OECD',
@@ -3265,7 +3265,7 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
         title: 'Korea international tax adjustment / GloBE',
         titleKo: '국제조세조정법 글로벌최저한세',
         summary: 'Domestic enactment of Pillar Two rules.',
-        summaryKo: '필라2 규칙의 국내 입법.',
+        summaryKo: '필라 2 규칙의 국내 입법.',
         where: 'NTS / MOEF',
         sourceUrl: 'https://www.law.go.kr/',
       },
@@ -4485,21 +4485,21 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
 
   'undrr-sendai-1': {
     purpose:
-      'Reduce disaster risk under the Sendai Framework and MCR2030, including climate amendments to the Disaster Safety Act.',
+      'Reduce disaster risk under the Sendai Framework and MCR 2030, including climate amendments to the Disaster Safety Act.',
     purposeKo:
-      '센다이 프레임워크·MCR2030 아래 재난위험을 줄이고 재난안전법에 기후 개정을 넣으려는 목적.',
-    startedWhere: 'Sendai Framework (2015–2030) / MCR2030',
-    startedWhereKo: '센다이 프레임워크(2015–2030)·MCR2030',
-    startedHow: 'Sendai 2015–2030 → MCR2030 2022 → Disaster Safety Act climate amend 2023.',
-    startedHowKo: '2015–2030 센다이 → 2022 MCR2030 → 2023 재난안전법 기후 개정.',
+      '센다이 프레임워크·MCR 2030 아래 재난위험을 줄이고 재난안전법에 기후 개정을 넣으려는 목적.',
+    startedWhere: 'Sendai Framework (2015–2030) / MCR 2030',
+    startedWhereKo: '센다이 프레임워크(2015–2030)·MCR 2030',
+    startedHow: 'Sendai 2015–2030 → MCR 2030 2022 → Disaster Safety Act climate amend 2023.',
+    startedHowKo: '2015–2030 센다이 → 2022 MCR 2030 → 2023 재난안전법 기후 개정.',
     stages: [
       {
         kind: 'soft_law',
         year: '2015–2022',
-        title: 'Sendai Framework + MCR2030',
-        titleKo: '센다이 프레임워크·MCR2030',
+        title: 'Sendai Framework + MCR 2030',
+        titleKo: '센다이 프레임워크·MCR 2030',
         summary: 'Global DRR framework and Making Cities Resilient 2030.',
-        summaryKo: '글로벌 재난위험경감 틀과 MCR2030.',
+        summaryKo: '글로벌 재난위험경감 틀과 MCR 2030.',
         where: 'UNDRR',
         sourceUrl: 'https://www.undrr.org/implementing-sendai-framework',
       },
@@ -4820,20 +4820,20 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
 
   'wb-financial-inclusion-1': {
     purpose:
-      'Expand financial access under World Bank UFA2020 framing via consumer protection, MyData and inclusion tools.',
+      'Expand financial access under World Bank UFA 2020 framing via consumer protection, MyData and inclusion tools.',
     purposeKo:
-      '세계은행 UFA2020 틀에서 금융소비자보호·마이데이터·포용 도구로 금융접근을 확대하려는 목적.',
+      '세계은행 UFA 2020 틀에서 금융소비자보호·마이데이터·포용 도구로 금융접근을 확대하려는 목적.',
     startedWhere: 'World Bank Universal Financial Access 2020',
-    startedWhereKo: '세계은행 보편적 금융접근(UFA2020)',
+    startedWhereKo: '세계은행 보편적 금융접근(UFA 2020)',
     startedHow:
-      'UFA2020 2013 → Financial Consumer Protection Act 2021 → MyData 2022 → inclusion path ongoing.',
-    startedHowKo: '2013 UFA2020 → 2021 금융소비자보호법 → 2022 마이데이터 → 포용 경로.',
+      'UFA 2020 2013 → Financial Consumer Protection Act 2021 → MyData 2022 → inclusion path ongoing.',
+    startedHowKo: '2013 UFA 2020 → 2021 금융소비자보호법 → 2022 마이데이터 → 포용 경로.',
     stages: [
       {
         kind: 'recommendation',
         year: '2013',
-        title: 'World Bank UFA2020',
-        titleKo: '세계은행 UFA2020',
+        title: 'World Bank UFA 2020',
+        titleKo: '세계은행 UFA 2020',
         summary: 'Universal financial access initiative.',
         summaryKo: '보편적 금융접근 이니셔티브.',
         where: 'World Bank',
@@ -5393,17 +5393,17 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     purpose:
       'Reallocate taxing rights over large digitalised MNEs under OECD Pillar One and prepare Korea’s adaptation.',
     purposeKo:
-      'OECD 필라1 아래 대형 디지털 MNE에 대한 과세권을 재배분하고 한국 적응을 준비하려는 목적.',
+      'OECD 필라 1 아래 대형 디지털 MNE에 대한 과세권을 재배분하고 한국 적응을 준비하려는 목적.',
     startedWhere: 'OECD/G20 Pillar One framework (2021)',
-    startedWhereKo: 'OECD/G20 필라1 프레임워크(2021)',
+    startedWhereKo: 'OECD/G20 필라 1 프레임워크(2021)',
     startedHow: 'Pillar One framework 2021 → Korea adaptation path 2025+.',
-    startedHowKo: '2021 필라1 프레임워크 → 2025+ 한국 적응.',
+    startedHowKo: '2021 필라 1 프레임워크 → 2025+ 한국 적응.',
     stages: [
       {
         kind: 'soft_law',
         year: '2021',
         title: 'OECD Pillar One framework',
-        titleKo: 'OECD 필라1 프레임워크',
+        titleKo: 'OECD 필라 1 프레임워크',
         summary: 'Amount A/B reallocation of taxing rights for large MNEs.',
         summaryKo: '대형 MNE 과세권 재배분(Amount A/B).',
         where: 'OECD',
@@ -5413,9 +5413,9 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
         kind: 'recommendation',
         year: '2025+',
         title: 'Korea Pillar One adaptation path',
-        titleKo: '한국 필라1 적응 경로',
+        titleKo: '한국 필라 1 적응 경로',
         summary: 'Domestic tax-policy adaptation tracking Pillar One.',
-        summaryKo: '필라1을 따르는 국내 조세정책 적응.',
+        summaryKo: '필라 1을 따르는 국내 조세정책 적응.',
         where: 'MOEF / NTS',
         sourceUrl: 'https://www.moef.go.kr/',
       },

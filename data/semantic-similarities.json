@@ -92,7 +92,7 @@
     },
     {
       "id": "soft-power-1",
-      "rawCosine": 0.8036,
+      "rawCosine": 0.7853,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -102,7 +102,7 @@
           "similarity": 0.834
         }
       ],
-      "score": 59
+      "score": 50
     },
     {
       "id": "cbdc-stablecoin-1",
@@ -570,11 +570,11 @@
     },
     {
       "id": "aviation-icao-1",
-      "rawCosine": 0.8153,
+      "rawCosine": 0.8157,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 65
+      "score": 66
     },
     {
       "id": "space-kasa-1",
@@ -1188,7 +1188,7 @@
     },
     {
       "id": "oecd-ltc-1",
-      "rawCosine": 0.7958,
+      "rawCosine": 0.795,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1370,11 +1370,11 @@
     },
     {
       "id": "marrakesh-wipo-1",
-      "rawCosine": 0.7981,
+      "rawCosine": 0.7912,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 57
+      "score": 53
     },
     {
       "id": "minamata-mercury-1",
@@ -1820,42 +1820,42 @@
     },
     {
       "id": "ilo-asbestos-1",
-      "rawCosine": 0.7703,
+      "rawCosine": 0.762,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 42
+      "score": 38
     },
     {
       "id": "imo-ballast-water-1",
-      "rawCosine": 0.8046,
+      "rawCosine": 0.8037,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 60
+      "score": 59
     },
     {
       "id": "imo-polar-code-2",
-      "rawCosine": 0.8256,
+      "rawCosine": 0.8282,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "The2026amendments extend navigation and voyage-planning requirements to fishing vessels24m or longer, non-trading pleasure yachts300GT or more, and cargo ships300–499GT, with polar voyage scope and administration exceptions.",
-          "korean": "부칙은2026년 이전 건조 관련선박의2027년1월1일 적용과 특정2026년 이후 건조설비 조건을 구별한다.",
-          "similarity": 0.83
+          "global": "The 2026 amendments extend navigation and voyage-planning requirements to fishing vessels 24m or longer, non-trading pleasure yachts 300GT or more, and cargo ships 300–499GT, with polar voyage scope and administration exceptions.",
+          "korean": "부칙은 2026년 이전 건조 관련선박의 2027년 1월 1일 적용과 특정 2026년 이후 건조설비 조건을 구별한다.",
+          "similarity": 0.832
         },
         {
-          "global": "Relevant vessels built before2026 have a1January2027deadline.",
-          "korean": "부칙은2026년 이전 건조 관련선박의2027년1월1일 적용과 특정2026년 이후 건조설비 조건을 구별한다.",
-          "similarity": 0.827
+          "global": "Relevant vessels built before 2026 have a 1 January 2027 deadline.",
+          "korean": "부칙은 2026년 이전 건조 관련선박의 2027년 1월 1일 적용과 특정 2026년 이후 건조설비 조건을 구별한다.",
+          "similarity": 0.828
         }
       ],
-      "score": 71
+      "score": 72
     },
     {
       "id": "imo-marpol-1",
-      "rawCosine": 0.8136,
+      "rawCosine": 0.8117,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1863,11 +1863,11 @@
     },
     {
       "id": "imo-sulphur-2020-1",
-      "rawCosine": 0.8057,
+      "rawCosine": 0.7956,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 60
+      "score": 55
     },
     {
       "id": "imo-anti-fouling-1",
@@ -2037,7 +2037,7 @@
     },
     {
       "id": "unesco-ai-education-1",
-      "rawCosine": 0.805,
+      "rawCosine": 0.8051,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -2123,7 +2123,7 @@
     },
     {
       "id": "iaea-safeguards-1",
-      "rawCosine": 0.8224,
+      "rawCosine": 0.816,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -2133,15 +2133,15 @@
           "similarity": 0.845
         }
       ],
-      "score": 69
+      "score": 66
     },
     {
       "id": "iaea-nuclear-security-1",
-      "rawCosine": 0.8104,
+      "rawCosine": 0.8004,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 63
+      "score": 58
     },
     {
       "id": "mtcr-export-control-1",
@@ -2161,21 +2161,21 @@
     },
     {
       "id": "ilo-core-conventions-1",
-      "rawCosine": 0.8281,
+      "rawCosine": 0.8186,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "The ILO’s20April2021 account records Korea ratifying C87,C98 andC29, increasing its then-fundamental ratifications from four to seven.",
+          "global": "The ILO’s 20 April 2021 account records Korea ratifying C87, C98 and C29, increasing its then-fundamental ratifications from four to seven.",
           "korean": "법률 제17864호의 2021년 공식 개정이유는 ILO 결사의 자유 협약 비준 추진에 맞춘 단결권 확대를 명시하므로 그 역사적 입법 연결은 확인된다.",
-          "similarity": 0.83
+          "similarity": 0.824
         }
       ],
-      "score": 72
+      "score": 67
     },
     {
       "id": "ilo-working-hours-1",
-      "rawCosine": 0.8135,
+      "rawCosine": 0.812,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -2183,19 +2183,19 @@
     },
     {
       "id": "ilo-occupational-safety-1",
-      "rawCosine": 0.7972,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 56
-    },
-    {
-      "id": "ilo-minimum-wage-1",
-      "rawCosine": 0.7956,
+      "rawCosine": 0.7943,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
       "score": 55
+    },
+    {
+      "id": "ilo-minimum-wage-1",
+      "rawCosine": 0.7816,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 48
     },
     {
       "id": "ilo-seafarers-1",
@@ -2207,17 +2207,22 @@
     },
     {
       "id": "oecd-pension-1",
-      "rawCosine": 0.8399,
+      "rawCosine": 0.8342,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
+        {
+          "global": "OECD’s 2025 Korea country note describes the April 2025 pension reform as incorporating several recommendations of its 2022 Korea Pension Review.",
+          "korean": "국민연금법의 2026년 6월 17일 시행본과 법률 20903호 부칙은 개정안 제출에 그친 상태가 아니라 2025년 4월 2일 개정·2026년 1월 1일 시행 및 경과조치를 확인한다.",
+          "similarity": 0.832
+        },
         {
           "global": "This is OECD’s published assessment, not proof that every recommendation was implemented or that all reform decisions had a single cause.",
           "korean": "재정전망이나OECD평가를 보장된 재정성과·완전한 권고이행으로 확대하지 않는다.",
           "similarity": 0.831
         }
       ],
-      "score": 78
+      "score": 75
     },
     {
       "id": "oecd-childcare-1",
@@ -2237,21 +2242,15 @@
     },
     {
       "id": "ilo-gender-equality-1",
-      "rawCosine": 0.8275,
+      "rawCosine": 0.8254,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [
-        {
-          "global": "ILO’s2004ratification tables record Korean C100ratification8December1997 andC111ratification4December1998.",
-          "korean": "확인되지 않은 그 연혁 대신 실제 조문·비준·조사 출처를 제시한다.",
-          "similarity": 0.825
-        }
-      ],
-      "score": 72
+      "alignedSentences": [],
+      "score": 70
     },
     {
       "id": "oecd-long-term-care-1",
-      "rawCosine": 0.775,
+      "rawCosine": 0.7745,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -2259,29 +2258,23 @@
     },
     {
       "id": "unesco-sdg4-education-1",
-      "rawCosine": 0.8068,
+      "rawCosine": 0.808,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 61
+      "score": 62
     },
     {
       "id": "oecd-pisa-1",
-      "rawCosine": 0.8603,
+      "rawCosine": 0.8571,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [
-        {
-          "global": "The2022life-satisfaction finding was22% reporting0–4/10, compared with23% in2018; performance, self-reported well-being and beliefs about creativity are distinct measures.",
-          "korean": "창의적 사고의 높은 성취와 일부 고정적 신념, 삶의 만족도 응답을 구분하며 조사상 관련성을 정책 인과관계로 바꾸지 않는다.",
-          "similarity": 0.822
-        }
-      ],
-      "score": 88
+      "alignedSentences": [],
+      "score": 87
     },
     {
       "id": "unesco-global-citizenship-1",
-      "rawCosine": 0.8241,
+      "rawCosine": 0.8245,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -2289,11 +2282,11 @@
     },
     {
       "id": "unesco-higher-education-1",
-      "rawCosine": 0.763,
+      "rawCosine": 0.7607,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 39
+      "score": 37
     },
     {
       "id": "unesco-tvet-1",
@@ -2321,21 +2314,21 @@
     },
     {
       "id": "oecd-adult-skills-1",
-      "rawCosine": 0.8103,
+      "rawCosine": 0.8098,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "Korea participated in2011–2012 and2022–2023; the country note reporting the latter assessment was published on10December2024.",
+          "global": "Korea participated in 2011–2012 and 2022–2023; the country note reporting the latter assessment was published on 10 December 2024.",
           "korean": "2024년 12월 발표된 PIAAC 결과를 2023년 1월 계획의 원인으로 삼거나, OECD 인용만으로 해당 법률이 PIAAC를 직접 수용했다고 단정하지 않는다.",
-          "similarity": 0.832
+          "similarity": 0.831
         }
       ],
       "score": 63
     },
     {
       "id": "unesco-education-emergencies-1",
-      "rawCosine": 0.8141,
+      "rawCosine": 0.8131,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -2345,7 +2338,7 @@
           "similarity": 0.828
         }
       ],
-      "score": 65
+      "score": 64
     },
     {
       "id": "crc-op-sale-children-1",
@@ -2609,11 +2602,17 @@
     },
     {
       "id": "wco-harmonized-system-2",
-      "rawCosine": 0.8053,
+      "rawCosine": 0.8085,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 60
+      "alignedSentences": [
+        {
+          "global": "HS 2022 is the seventh edition, effective 1 January 2022.",
+          "korean": "관세청의 2021년 12월 22일 발표는 HS를 관세법 관세율표로 수용하며 HS 2022를 2022년 1월 1일 0시부터 수출입 물품에 적용한다고 명시했다.",
+          "similarity": 0.826
+        }
+      ],
+      "score": 62
     },
     {
       "id": "itu-5g-1",
@@ -3196,7 +3195,7 @@
     },
     {
       "id": "wipo-patent-law-treaty-2",
-      "rawCosine": 0.8223,
+      "rawCosine": 0.8215,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3204,15 +3203,15 @@
     },
     {
       "id": "wipo-budapest-treaty-2",
-      "rawCosine": 0.7857,
+      "rawCosine": 0.7832,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 50
+      "score": 49
     },
     {
       "id": "wipo-design-law-2",
-      "rawCosine": 0.8123,
+      "rawCosine": 0.8124,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -3234,11 +3233,11 @@
     },
     {
       "id": "wto-agriculture-2",
-      "rawCosine": 0.805,
+      "rawCosine": 0.8067,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 60
+      "score": 61
     },
     {
       "id": "wto-antidumping-2",
@@ -3258,17 +3257,17 @@
     },
     {
       "id": "wco-ecommerce-2",
-      "rawCosine": 0.8248,
+      "rawCosine": 0.8264,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "The WCO Council adopted the cross-border e-commerce framework inJune2018; the verified standards here are from the2022reviewed edition.",
+          "global": "The WCO Council adopted the cross-border e-commerce framework in June 2018; the verified standards here are from the 2022 reviewed edition.",
           "korean": "WCO에 게재된 관세청의 기존 제도 사례는 전자상거래 통관을 위한 관세법 규정이 2000년 12월 29일 마련되었다고 설명한다.",
           "similarity": 0.823
         }
       ],
-      "score": 70
+      "score": 71
     },
     {
       "id": "wco-ipr-border-2",
@@ -3280,11 +3279,11 @@
     },
     {
       "id": "wco-data-model-2",
-      "rawCosine": 0.8077,
+      "rawCosine": 0.8122,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 61
+      "score": 64
     },
     {
       "id": "itu-radio-regulations-2",
@@ -3358,7 +3357,7 @@
     },
     {
       "id": "mtcr-missile-tech-2",
-      "rawCosine": 0.8108,
+      "rawCosine": 0.811,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -3382,11 +3381,11 @@
     },
     {
       "id": "nato-emerging-tech-2",
-      "rawCosine": 0.8115,
+      "rawCosine": 0.813,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 63
+      "score": 64
     },
     {
       "id": "nato-hybrid-threats-2",
@@ -3776,11 +3775,11 @@
     },
     {
       "id": "wto-dispute-settlement-1",
-      "rawCosine": 0.7747,
+      "rawCosine": 0.774,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 45
+      "score": 44
     },
     {
       "id": "opcw-cwc-1",
@@ -4573,11 +4572,11 @@
     },
     {
       "id": "nato-2percent-korea",
-      "rawCosine": 0.818,
+      "rawCosine": 0.8152,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 67
+      "score": 65
     },
     {
       "id": "itu-t-tta-standards",
@@ -4716,11 +4715,11 @@
     },
     {
       "id": "wco-safe-framework-1",
-      "rawCosine": 0.8524,
+      "rawCosine": 0.8504,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 84
+      "score": 83
     },
     {
       "id": "iaea-nuclear-safety-standards-1",
@@ -4740,7 +4739,7 @@
     },
     {
       "id": "unesco-ai-ethics-2",
-      "rawCosine": 0.8386,
+      "rawCosine": 0.8422,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
@@ -4750,15 +4749,15 @@
           "similarity": 0.83
         }
       ],
-      "score": 77
+      "score": 79
     },
     {
       "id": "outer-space-treaty-2",
-      "rawCosine": 0.7907,
+      "rawCosine": 0.7844,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
+      "score": 50
     },
     {
       "id": "imf-fsap-2",
@@ -5137,7 +5136,7 @@
     },
     {
       "id": "ottawa-mine-ban-1",
-      "rawCosine": 0.7895,
+      "rawCosine": 0.7885,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -5221,11 +5220,11 @@
     },
     {
       "id": "artemis-accords-space-1",
-      "rawCosine": 0.7922,
+      "rawCosine": 0.7881,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 54
+      "score": 51
     },
     {
       "id": "cape-town-aircraft-protocol-1",
