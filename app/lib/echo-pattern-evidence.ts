@@ -733,4 +733,76 @@ export const mechanisticEvidenceMap: Record<string, MechanisticEvidence> = {
       },
     ],
   },
+  'wto-trips-ip-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Patent Act, reason for the 1995 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001455',
+        quote: "The act revises provisions that do not fit the TRIPS Agreement so that they match it.",
+        quoteKo: "무역관련지적재산권협정(UR/TRIPs)의 내용과 맞지 아니하는 조항을 동 협정의 내용과 맞도록 개정하여",
+        namesGlobal: "무역관련지적재산권협정(UR/TRIPs)",
+      },
+    ],
+  },
+  'minamata-mercury-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Persistent Pollutants Control Act, reason for the 2016 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=010383',
+        quote: "The change prepares for the Minamata Convention on Mercury, adopted in 2013, to enter into force and lays the ground for applying it in Korea.",
+        quoteKo: "2013년 채택된 「수은에 관한 미나마타협약」의 발효에 대비하고 협약의 국내 이행기반을 구축하기 위하여",
+        namesGlobal: "수은에 관한 미나마타협약",
+      },
+    ],
+  },
+  'unclos-territorial-sea-2': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Territorial Sea Act, reason for the 1995 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001438',
+        quote: "Following the UN Convention on the Law of the Sea, the act sets a contiguous zone within 24 nautical miles of the baseline.",
+        quoteKo: "국제연합해양법협약에 따라 령해기선으로부터 24해리이내 수역에 접속수역을 설정하여",
+        namesGlobal: "국제연합해양법협약",
+      },
+    ],
+  },
+  'wto-antidumping-2': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Customs Act, reason for the 1995 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001556',
+        quote: "The change brings the related Korean rules into line with the WTO Anti-Dumping Agreement.",
+        quoteKo: "국내 관련법규를 세계무역기구의 덤핑방지관세협약과 일치시킴",
+        namesGlobal: "세계무역기구의 덤핑방지관세협약",
+      },
+    ],
+  },
+  'wipo-trademark-law-2': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Trademark Act, reason for the 2001 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001870',
+        quote: "The act takes in the Trademark Law Treaty and the Madrid Protocol, making trademark filing and registration procedures international.",
+        quoteKo: "상표법조약과 마드리드협정에 관한 의정서의 내용을 이 법에 수용함으로써 상표의 출원 및 등록에 관한 절차를 국제화하는 한편",
+        namesGlobal: "상표법조약",
+      },
+    ],
+  },
+  'cbd-biodiversity-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Biodiversity Act, reason for the 2012 law",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011540',
+        quote: "Following the Convention on Biological Diversity, adopted at the 1992 UN conference in Rio, the law pursues policy to protect biodiversity and use biological resources sustainably in a more organized way.",
+        quoteKo: "1992년 유엔환경개발회의(UNCED)에서 채택된 「생물다양성협약(CBD, Convention on Biological Diversity)」에 따라 생물다양성 보전과 생물자원의 지속가능한 이용 정책을 보다 체계적으로 추진하고",
+        namesGlobal: "생물다양성협약(CBD, Convention on Biological Diversity)",
+      },
+    ],
+  },
 };

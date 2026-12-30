@@ -6,6 +6,7 @@ import { useLocale } from '@/lib/locale-context';
 import type { EnrichedPattern } from '@/lib/pattern-enrichment';
 import { archiveMatchQuality } from '@/lib/echo-categories';
 import { EVIDENCE_LABELS } from '@/lib/confidence-tier';
+import { YEAR_BASIS_LABELS } from '@/lib/echo-timeline';
 import TierBadge from '@/components/TierBadge';
 
 // Templated answers rendered from the record's own fields — no generation, no
@@ -145,7 +146,7 @@ export default function EvidenceQA({ pattern, verificationNotes, globalArchived,
                 : '—'}
               {' → '}
               {pattern.echoTimeline.korean
-                ? `${pattern.echoTimeline.korean.dateLabel || pattern.echoTimeline.korean.year} ${isEnglish ? 'Korea' : '한국'}`
+                ? `${pattern.echoTimeline.korean.dateLabel || pattern.echoTimeline.korean.year} ${isEnglish ? 'Korea' : '한국'}${pattern.echoTimeline.korean.basis ? ` (${YEAR_BASIS_LABELS[pattern.echoTimeline.korean.basis][isEnglish ? 'en' : 'ko']})` : ''}`
                 : '—'}
               {pattern.echoTimeline.lagYears != null && (
                 <span className="text-ink-600 ml-2">

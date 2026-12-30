@@ -1986,32 +1986,33 @@
       ]
     },
     "cbd-biodiversity-1": {
-      "purpose": "Carry CBD rules into domestic effect: align Korea Biodiversity Act under CBD / Kunming-Montreal Framework.",
-      "purposeKo": "생물다양성협약(CBD, 1992)과 쿤밍-몬트리올 글로벌 생물다양성 프레임워크(KM-GBF, 2022년 COP15 채택)는 2030년까지 생물다양성 손실을 막고 회복하기 위한 23개 실천목표를 제시하며, 육상·해양의 30%를 보호하는 '30×30' 목표와 나고야의정서(2010)에 따른 유전자원 접근·이익 공유 의무를 포함한다.",
-      "koreanPurpose": "국가법령정보센터 · 생물다양성 보전 및 이용에 관한 법률 — 한국은 1994년 10월 CBD에 가입한 이래, 2012년 2월 「생물다양성 보전 및 이용에 관한 법률」(법률 제11257호, 제7조: 5년 주기 국가전략 수립 의무)을 제정하였고, 2023년 12월 관계부처 합동으로 「제5차 국가생물다양성전략(2024~2028)」을 수립하여 KM-GBF 23개 목표를 국내 21개 실천목표로 구체화하고 2030년까지 국토의 30%를 보호지역·자연공존지역으로 관리하는 '30×30' 목표를 채택하였으며, 나고야의정서 이행을 위한 「유전자원의 접근·이용 및 이익 공유에 관한 법률」(법률 제14839호)을 2017년 8월 17일부터 시행하고 있다.",
-      "koreanPurposeKo": "한국은 1994년 10월 CBD에 가입한 이래, 2012년 2월 「생물다양성 보전 및 이용에 관한 법률」(법률 제11257호, 제7조: 5년 주기 국가전략 수립 의무)을 제정하였고, 2023년 12월 관계부처 합동으로 「제5차 국가생물다양성전략(2024~2028)」을 수립하여 KM-GBF 23개 목표를 국내 21개 실천목표로 구체화하고 2030년까지 국토의 30%를 보호지역·자연공존지역으로 관리하는 '30×30' 목표를 채택하였으며, 나고야의정서 이행을 위한 「유전자원의 접근·이용 및 이익 공유에 관한 법률」(법률 제14839호)을 2017년 8월 17일부터 시행하고 있다.",
-      "reasoningEcho": "Observed framing link: treaty implementation with direct statutory transposition. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty implementation with direct statutory transposition. 공모 주장이 아님.",
-      "startedWhere": "CBD · UN",
-      "startedHow": "1992 CBD / 2022 KM-GBF → 2012 생물다양성법 제정 / 2017 유전자원법 시행 / 2023 제5차 국가전략",
+      "purpose": "The Convention on Biological Diversity was agreed on 22 May 1992 and opened for signature at the Rio Earth Summit that June. Countries agree to protect biodiversity, use it sustainably and share the benefits of genetic resources fairly.",
+      "purposeKo": "생물다양성협약은 1992년 5월 22일 합의되어 그해 6월 리우 지구정상회의에서 서명이 시작되었다. 당사국은 생물다양성을 보전하고 지속가능하게 이용하며 유전자원의 이익을 공평하게 나누기로 한다.",
+      "koreanPurpose": "The Biodiversity Act of February 2012 was made to carry out policy under the Convention on Biological Diversity. The government writes a national strategy every five years. The fifth, from December 2023, takes up the Kunming-Montreal targets of 2022.",
+      "koreanPurposeKo": "2012년 2월 제정된 생물다양성법은 생물다양성협약에 따른 정책을 체계적으로 추진하려고 만들었다. 정부는 5년마다 국가생물다양성전략을 세운다. 2023년 12월의 다섯 번째 전략은 2022년 쿤밍-몬트리올 목표를 반영했다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “Following the Convention on Biological Diversity, adopted at the 1992 UN conference in Rio, the law pursues policy to protect biodiversity and use biological resources sustainably in a more organized way.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “1992년 유엔환경개발회의(UNCED)에서 채택된 「생물다양성협약(CBD, Convention on Biological Diversity)」에 따라 생물다양성 보전과 생물자원의 지속가능한 이용 정책을 보다 체계적으로 추진하고”",
+      "startedWhere": "UN",
+      "startedHow": "1992.05.22 → 2012.02.01",
+      "startedHowKo": "1992.05.22 → 2012.02.01",
       "stages": [
         {
           "kind": "soft_law",
           "year": "1992",
-          "title": "CBD / 2022 KM-GBF",
-          "summary": "1992 CBD / 2022 KM-GBF",
-          "where": "CBD",
+          "title": "Convention on Biological Diversity",
+          "summary": "The Convention on Biological Diversity was agreed on 22 May 1992 and opened for signature at the Rio Earth Summit that June. Countries agree to protect biodiversity, use it sustainably and share the benefits of genetic resources fairly.",
+          "where": "UN",
           "side": "global",
           "sourceUrl": "https://www.cbd.int/gbf"
         },
         {
           "kind": "legislation",
           "year": "2012",
-          "title": "생물다양성법 제정 / 2017 유전자원법 시행 / 2023 제5차 국가전략",
-          "summary": "2012 생물다양성법 제정 / 2017 유전자원법 시행 / 2023 제5차 국가전략",
+          "title": "Korea’s Biodiversity Act",
+          "summary": "The Biodiversity Act of February 2012 was made to carry out policy under the Convention on Biological Diversity. The government writes a national strategy every five years. The fifth, from December 2023, takes up the Kunming-Montreal targets of 2022.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%83%9D%EB%AC%BC%EB%8B%A4%EC%96%91%EC%84%B1%EB%B3%B4%EC%A0%84%EB%B0%8F%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011540"
         }
       ]
     },
@@ -2807,15 +2808,35 @@
       ]
     },
     "minamata-mercury-1": {
-      "purpose": "The Minamata Convention aims to protect human health and the environment from anthropogenic emissions and releases of mercury and mercury compounds. Article 4 requires Parties to prohibit manufacture, import and export of Annex A Part I mercury-added products after their specified phase-out dates, subject to listed exclusions and registered exemptions. Paragraph 2 permits qualifying Parties to use alternative measures or strategies, subject to its conditions and reporting requirements. The article also addresses Annex A Part II products, incorporation into assembled products, products without a known pre-entry-into-force use subject to a risk–benefit exception, listing proposals and review.",
-      "purposeKo": "미나마타협약은 인위적인 수은 및 수은화합물 배출·방출로부터 인간의 건강과 환경을 보호하는 것을 목적으로 한다. 제4조는 부속서 A 제1부 수은첨가제품의 지정된 단계적 퇴출일 이후 제조·수입·수출을 금지하도록 당사국에 요구하되, 명시된 제외 및 등록된 면제를 인정한다. 제2항은 요건을 충족하는 당사국이 조건과 보고의무에 따라 대체 조치·전략을 시행할 수 있도록 한다. 그 밖에 부속서 A 제2부 제품, 조립제품에의 편입, 새로운 용도, 제안 및 검토를 다룬다.",
-      "koreanPurpose": "「잔류성오염물질 관리법」 제1조는 스톡홀름협약 및 미나마타협약의 시행을 위하여 다이옥신, 수은 및 수은화합물 등 잔류성오염물질 관리사항을 정한다고 명시한다. 제13조제3항은 미나마타협약상 수은·수은화합물을 취급제한 물질에 포함하되, 화학물질관리법상 제한·금지물질 및 농약관리법상 농약을 제외한다. 수은 등의 제조·수출입·사용은 협약의 단계적 철폐일과 금지용도 또는 시험·연구·검사 등 대통령령상 용도에 관한 요건을 충족하여야 하며, 염소 알칼리 생산시설에서 발생한 수은은 제조·수출입·사용을 금지한다. 제4항은 관리기준 준수를, 제5항은 해당 수은 수출 시마다 장관 승인을 요구한다. 이 조문은 서명·비준·발효일이나 90일 전 신청·수입국 동의 요건을 입증하지 않는다.",
-      "koreanPurposeKo": "「잔류성오염물질 관리법」 제1조는 스톡홀름협약 및 미나마타협약의 시행을 위하여 다이옥신, 수은 및 수은화합물 등 잔류성오염물질 관리사항을 정한다고 명시한다. 제13조제3항은 미나마타협약상 수은·수은화합물을 취급제한 물질에 포함하되, 화학물질관리법상 제한·금지물질 및 농약관리법상 농약을 제외한다. 수은 등의 제조·수출입·사용은 협약의 단계적 철폐일과 금지용도 또는 시험·연구·검사 등 대통령령상 용도에 관한 요건을 충족하여야 하며, 염소 알칼리 생산시설에서 발생한 수은은 제조·수출입·사용을 금지한다. 제4항은 관리기준 준수를, 제5항은 해당 수은 수출 시마다 장관 승인을 요구한다. 이 조문은 서명·비준·발효일이나 90일 전 신청·수입국 동의 요건을 입증하지 않는다.",
-      "reasoningEcho": "Express domestic implementation purpose naming both Stockholm and Minamata; product restrictions retain treaty exclusions, exemptions and alternative-measure conditions Paired source notes do not establish all original historical or implementation claims.",
-      "reasoningEchoKo": "두 출처의 관련 문구를 비교한다. 원래의 모든 역사·이행·인과 주장이 입증된 것은 아니다.",
-      "startedWhere": "Global and Korean primary sources",
-      "startedHow": "Minamata Convention treaty text; Korean Persistent Pollutants Control Act text effective 2025-10-01",
-      "stages": []
+      "purpose": "The Minamata Convention of October 2013 protects people and the environment from mercury. Countries must stop making and trading listed products that contain mercury after set dates.",
+      "purposeKo": "2013년 10월 미나마타협약은 수은으로부터 사람과 환경을 보호한다. 당사국은 정해진 날짜 이후 목록에 있는 수은 제품의 제조와 수출입을 막아야 한다.",
+      "koreanPurpose": "The January 2016 change to the Persistent Pollutants Control Act added mercury to the law, in preparation for the Minamata Convention. It limits making, trading and using mercury and its compounds. It took effect on 20 February 2020.",
+      "koreanPurposeKo": "2016년 1월 잔류성오염물질 관리법 개정은 미나마타협약을 국내에서 이행할 준비로 수은을 관리 대상에 넣었다. 수은과 수은화합물의 제조, 수출입, 사용을 제한한다. 2020년 2월 20일 시행됐다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “The change prepares for the Minamata Convention on Mercury, adopted in 2013, to enter into force and lays the ground for applying it in Korea.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “2013년 채택된 「수은에 관한 미나마타협약」의 발효에 대비하고 협약의 국내 이행기반을 구축하기 위하여”",
+      "startedWhere": "UN",
+      "startedHow": "2013.10.10 → 2016.01.27",
+      "startedHowKo": "2013.10.10 → 2016.01.27",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2013",
+          "title": "Minamata Convention on Mercury",
+          "summary": "The Minamata Convention of October 2013 protects people and the environment from mercury. Countries must stop making and trading listed products that contain mercury after set dates.",
+          "where": "UN",
+          "side": "global",
+          "sourceUrl": "https://treaties.un.org/doc/Treaties/2013/10/20131010%2011-16%20AM/CTC-XXVII-17.pdf"
+        },
+        {
+          "kind": "legislation",
+          "year": "2016",
+          "title": "Korea’s mercury controls",
+          "summary": "The January 2016 change to the Persistent Pollutants Control Act added mercury to the law, in preparation for the Minamata Convention. It limits making, trading and using mercury and its compounds. It took effect on 20 February 2020.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=010383"
+        }
+      ]
     },
     "outer-space-treaty-1": {
       "purpose": "Carry UN rules into domestic effect: align Korea Space Development Act & KASA under Outer Space Treaty / UN COPUOS.",
@@ -6992,39 +7013,33 @@
       ]
     },
     "wipo-trademark-law-2": {
-      "purpose": "The WIPO Trademark Law Treaty (TLT, 1994) and Singapore Treaty on the Law of Trademarks (2006) harmonize and simplify trademark registration procedures, including application requirements, representation, and renewal.",
-      "purposeKo": "WIPO 상표법조약(TLT, 1994년)과 싱가포르 상표법 조약(2006년)은 출원 요건, 대리, 갱신을 포함한 상표등록 절차를 조화·간소화한다.",
-      "koreanPurpose": "상표법 (법제처) — 한국은 TLT와 싱가포르 조약을 반영하여 상표법상 상표등록 출원 절차를 간소화하고, 전자출원 시스템을 도입하였으며, 상표권 존속기간 갱신제도를 국제기준에 맞추어 운영한다.",
-      "koreanPurposeKo": "한국은 TLT와 싱가포르 조약을 반영하여 상표법상 상표등록 출원 절차를 간소화하고, 전자출원 시스템을 도입하였으며, 상표권 존속기간 갱신제도를 국제기준에 맞추어 운영한다.",
-      "reasoningEcho": "Observed framing link: WIPO Trademark Law Treaty → 상표법 (상표등록절차) | trademark law treaty (TLT) → 상표법조약 (TLT). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: WIPO Trademark Law Treaty → 상표법 (상표등록절차) | trademark law treaty (TLT) → 상표법조약 (TLT). 공모 주장이 아님.",
-      "startedWhere": "WIPO (World Intellectual Property Organization)",
-      "startedHow": "1994 TLT → 2006 Singapore Treaty → 상표법 반영",
+      "purpose": "The Trademark Law Treaty was adopted in Geneva on 27 October 1994. It makes trademark filing and registration simpler and more alike across countries.",
+      "purposeKo": "상표법조약은 1994년 10월 27일 제네바에서 채택되었다. 상표 출원과 등록 절차를 간단하게 하고 나라마다 비슷하게 맞춘다.",
+      "koreanPurpose": "The February 2001 change to the Trademark Act took the Trademark Law Treaty and the Madrid Protocol into Korean law. It also set up a way to apply for international registration from Korea.",
+      "koreanPurposeKo": "2001년 2월 상표법 개정은 상표법조약과 마드리드 의정서의 내용을 국내법에 받아들였다. 국내에서 국제등록을 신청하는 절차도 만들었다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “The act takes in the Trademark Law Treaty and the Madrid Protocol, making trademark filing and registration procedures international.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “상표법조약과 마드리드협정에 관한 의정서의 내용을 이 법에 수용함으로써 상표의 출원 및 등록에 관한 절차를 국제화하는 한편”",
+      "startedWhere": "WIPO",
+      "startedHow": "1994.10.27 → 2001.02.03",
+      "startedHowKo": "1994.10.27 → 2001.02.03",
       "stages": [
         {
           "kind": "soft_law",
           "year": "1994",
-          "title": "TLT",
-          "summary": "1994 TLT",
-          "where": "WIPO (World Intellectual Property Organization)",
+          "title": "Trademark Law Treaty",
+          "summary": "The Trademark Law Treaty was adopted in Geneva on 27 October 1994. It makes trademark filing and registration simpler and more alike across countries.",
+          "where": "WIPO",
           "side": "global",
           "sourceUrl": "https://www.wipo.int/treaties/en/ip/tlt/"
         },
         {
-          "kind": "other",
-          "year": "2006",
-          "title": "Singapore Treaty",
-          "summary": "2006 Singapore Treaty",
-          "where": "WIPO (World Intellectual Property Organization)",
-          "side": "global"
-        },
-        {
           "kind": "legislation",
-          "title": "상표법 반영",
-          "summary": "상표법 반영",
-          "where": "특허청",
+          "year": "2001",
+          "title": "Korea’s trademark filing rules",
+          "summary": "The February 2001 change to the Trademark Act took the Trademark Law Treaty and the Madrid Protocol into Korean law. It also set up a way to apply for international registration from Korea.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/상표법"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001870"
         }
       ]
     },

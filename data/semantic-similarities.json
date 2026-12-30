@@ -1052,17 +1052,11 @@
     },
     {
       "id": "cbd-biodiversity-1",
-      "rawCosine": 0.8471,
+      "rawCosine": 0.7581,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [
-        {
-          "global": "The Convention on Biological Diversity (CBD, 1992) and its Kunming-Montreal Global Biodiversity Framework (KM-GBF, adopted at COP15 in December 2022) set 23 action targets to halt and reverse biodiversity loss by 2030, including the landmark 30x30 target to protect at least 30% of land and oceans, and obligations on access and benefit-sharing of genetic resources under the Nagoya Protocol (2010).",
-          "korean": "한국은 1994년 10월 CBD에 가입한 이래, 2012년 2월 「생물다양성 보전 및 이용에 관한 법률」(법률 제11257호, 제7조: 5년 주기 국가전략 수립 의무)을 제정하였고, 2023년 12월 관계부처 합동으로 「제5차 국가생물다양성전략(2024~2028)」을 수립하여 KM-GBF 23개 목표를 국내 21개 실천목표로 구체화하고 2030년까지 국토의 30%를 보호지역·자연공존지역으로 관리하는 '30×30' 목표를 채택하였으며, 나고야의정서 이행을 위한 「유전자원의 접근·이용 및 이익 공유에 관한 법률」(법률 제14839호)을 2017년 8월 17일부터 시행하고 있다.",
-          "similarity": 0.847
-        }
-      ],
-      "score": 82
+      "alignedSentences": [],
+      "score": 36
     },
     {
       "id": "cptpp-accession-1",
@@ -1378,11 +1372,11 @@
     },
     {
       "id": "minamata-mercury-1",
-      "rawCosine": 0.7816,
+      "rawCosine": 0.7903,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 53
     },
     {
       "id": "oecd-crs-aeoi-1",
@@ -3220,11 +3214,11 @@
     },
     {
       "id": "wipo-trademark-law-2",
-      "rawCosine": 0.8086,
+      "rawCosine": 0.767,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 62
+      "score": 41
     },
     {
       "id": "wto-agriculture-2",
@@ -3236,11 +3230,11 @@
     },
     {
       "id": "wto-antidumping-2",
-      "rawCosine": 0.7505,
+      "rawCosine": 0.7921,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 32
+      "score": 53
     },
     {
       "id": "wto-gpa-2",
@@ -3538,11 +3532,11 @@
     },
     {
       "id": "unclos-territorial-sea-2",
-      "rawCosine": 0.8021,
+      "rawCosine": 0.7677,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 59
+      "score": 41
     },
     {
       "id": "unclos-eez-2",
@@ -5231,17 +5225,17 @@
     },
     {
       "id": "wto-trips-ip-1",
-      "rawCosine": 0.8615,
+      "rawCosine": 0.8195,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "The WTO Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS) sets minimum standards for copyright, patents, trademarks, and enforcement among WTO members.",
-          "korean": "「특허법」·「저작권법」 등 IP 기본법: 보호대상·존속기간·집행 어휘가 TRIPS 최소기준과 병행.",
-          "similarity": 0.848
+          "global": "The TRIPS Agreement, signed on 15 April 1994, sets minimum standards for patents, copyright and trademarks in WTO member countries.",
+          "korean": "1995년 12월 특허법 개정은 TRIPS 협정과 맞지 않는 조항을 고쳤다.",
+          "similarity": 0.822
         }
       ],
-      "score": 89
+      "score": 67
     },
     {
       "id": "paris-ndc-climate-1",

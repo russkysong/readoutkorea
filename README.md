@@ -46,9 +46,9 @@ The [research guide](docs/RESEARCH_PLAYBOOK.md) sets out where to look. It start
 
 ### Step 2. Read the primary sources on both sides
 
-Every pattern links to a global source and a Korean one. The guide asks for both to be opened, for the Korean text to be checked against the official version, and for a clear account of how the idea could have travelled. A pattern can then be marked as having both sources checked. So far, 275 of the 569 carry that mark.
+Every pattern links to a global source and a Korean one. The guide asks for both to be opened, for the Korean text to be checked against the official version, and for a clear account of how the idea could have travelled. A pattern can then be marked as having both sources checked. So far, 276 of the 569 carry that mark.
 
-For 196 of the 275, the same mark is in the draft files or the AI re-check, whose instructions were to open both links first. Another six were checked by AI in December 2026. AI also compared the 40 patterns then in grade A with their sources that month; ten of them left grade A, and 16 patterns later moved up from C, two of which were then merged into patterns already in grade A. For the other 73, the records do not show who checked. The mark does not mean that a person read both texts.
+For 196 of the 276, the same mark is in the draft files or the AI re-check, whose instructions were to open both links first. Another seven were checked by AI in December 2026. AI also compared the 40 patterns then in grade A with their sources that month; ten of them left grade A, and 16 patterns later moved up from C, two of which were then merged into patterns already in grade A. A check of the Korean years then moved six patterns from B to A and 21 from B to C. For the other 73, the records do not show who checked. The mark does not mean that a person read both texts.
 
 ### Step 3. Compare the wording
 
@@ -60,14 +60,14 @@ The test asks which text came first, by year.
 
 | Which came first | Patterns |
 |---|---:|
-| Global text | 517 |
-| Same period | 33 |
+| Global text | 491 |
+| Same period | 36 |
 | Unclear | 11 |
-| Korean text | 8 |
+| Korean text | 31 |
 
 ### Step 5. Look for a documented link
 
-This step asks whether there is a route from one text to the other. The strongest is a Korean source that names the global text, and a test in the code requires the quoted passage from the Korean side to contain that name. Short of that, an official Korean source counts as a weaker link if the grading data marks the pattern as verified, and it has at least two matched terms and a recorded match score of 70 or more out of 100. That verified mark is separate from the one in step 2, and the two do not always agree: 37 of the 120 patterns in grade B lack the step 2 mark.
+This step asks whether there is a route from one text to the other. The strongest is a Korean source that names the global text, and a test in the code requires the quoted passage from the Korean side to contain that name. Short of that, an official Korean source counts as a weaker link if the grading data marks the pattern as verified, and it has at least two matched terms and a recorded match score of 70 or more out of 100. That verified mark is separate from the one in step 2, and the two do not always agree: 25 of the 93 patterns in grade B lack the step 2 mark.
 
 ### Step 6. Grade it from A to D
 
@@ -75,9 +75,9 @@ The same rules are applied to every pattern.
 
 | Grade | Name | What it takes | Patterns |
 |---|---|---|---:|
-| **A** | Verified echo | A recorded documentary link, and the global text came first | 44 |
-| **B** | Probable echo | An official Korean source with matching wording, and the global text came first | 120 |
-| **C** | Suggestive similarity | Some matching wording, but no documented link with the global text first | 398 |
+| **A** | Verified echo | A recorded documentary link, and the global text came first | 50 |
+| **B** | Probable echo | An official Korean source with matching wording, and the global text came first | 93 |
+| **C** | Suggestive similarity | Some matching wording, but no documented link with the global text first | 419 |
 | **D** | Weak signal | No matching wording on record | 7 |
 
 Wording alone never raises a pattern above C. The rules are in [`lib/confidence-tier.ts`](lib/confidence-tier.ts), and [a test](lib/grading-page.test.ts) checks them against the published explanation, [How we grade](https://readoutkorea.russkysong.com/methodology).
@@ -134,7 +134,7 @@ None of these nine changes a grade. The first three use a language model. The ot
 
 - **Match scores.** Of the 569 scores, 65 come from the AI re-check. Another 343 match the draft files. The drafting instructions told an AI to set those scores, but no record says who filled in each one. Scripts also raised or lowered some draft scores after looking for the terms in the sources. AI set another 18 in December 2026. For the other 143, the records do not show who set the score.
 - **Matched terms.** Many were changed after the first draft, and the records do not show who changed them.
-- **Effect.** All 518 patterns in grades B and C rely on these terms and scores. Without them, each would be a D. Grade A rests instead on a recorded link to the global text and on which text came first. An AI checked those links against their sources in December 2026.
+- **Effect.** All 512 patterns in grades B and C rely on these terms and scores. Without them, each would be a D. Grade A rests instead on a recorded link to the global text and on which text came first. An AI checked those links against their sources in December 2026.
 
 **What a person checks.** The process leaves the final review to a person, but the records do not show which patterns a person has read in full. Use the two source links on each pattern page to check one yourself.
 
@@ -162,7 +162,7 @@ None of these nine changes a grade. The first three use a language model. The ot
 A grade records how strong the evidence is that the Korean text follows the global one. It does not show that anyone coordinated it.
 
 - **Wording.** Matching words can come from a shared technical vocabulary, a common source, or translation habits.
-- **Timing.** The Korean year is often the year of the version now in force, not of first adoption. Of the 557 patterns with both years, 311 have a Korean year of 2026. So this test is easy to pass, and a long gap does not mean Korea took that long.
+- **Timing.** The Korean year is often the year of the version now in force, not of first adoption. Of the 557 patterns with both years, 295 have a Korean year of 2026. Each pattern page says which year it shows. So this test is easy to pass, and a long gap does not mean Korea took that long.
 - **Links.** An official Korean source shows that the Korean side is official, not that its authors read the global text. Only a citation shows that. Every pattern in grade A rests on a passage from the Korean side that names the global text, like the one above. Some name it as the reason for a law, and others only list it as an example, so read the passage itself.
 - **Coordination.** Similar wording, timing, and documented links do not establish secret coordination. Soft law travels through observable institutions: standards bodies, agencies, courts, and funders.
 

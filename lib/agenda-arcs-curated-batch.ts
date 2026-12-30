@@ -1154,37 +1154,35 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
   },
 
   'unclos-territorial-sea-2': {
-    purpose:
-      'Set territorial sea breadth and innocent-passage rules under UNCLOS so coastal sovereignty has a clear legal line.',
-    purposeKo:
-      'UNCLOS 아래 영해 폭·무해통항 규칙을 정해 연안 주권의 법적 경계를 명확히 하려는 목적.',
-    startedWhere: 'UNCLOS territorial sea regime (1982)',
-    startedWhereKo: 'UNCLOS 영해 체제(1982)',
-    startedHow:
-      'Korea Territorial Sea Act 1977 → UNCLOS 1982 → ratification and full Act revision 1996.',
-    startedHowKo: '1977 영해법 → 1982 UNCLOS → 1996 비준·전면개정.',
-    stages: [
+    "purpose": "The UN Convention on the Law of the Sea of 10 December 1982 limits the territorial sea to 12 nautical miles. It lets coastal countries enforce customs, tax, immigration and health rules in a contiguous zone of up to 24 nautical miles.",
+    "purposeKo": "1982년 12월 10일 유엔해양법협약은 영해를 12해리까지로 정한다. 연안국은 24해리까지의 접속수역에서 관세, 재정, 출입국, 위생 법규를 집행할 수 있다.",
+    "koreanPurpose": "The December 1995 change to the Territorial Sea Act created a contiguous zone of up to 24 nautical miles. Korea can enforce customs, tax, immigration and health rules there. The 12-mile territorial sea was already in the 1977 law.",
+    "koreanPurposeKo": "1995년 12월 영해법 개정은 24해리까지의 접속수역을 만들었다. 이 수역에서 관세, 재정, 출입국, 보건·위생 법규 위반을 단속할 수 있다. 12해리 영해는 1977년 법에 이미 있었다.",
+    "reasoningEcho": "The official reasons for the Korean change name the global text: “Following the UN Convention on the Law of the Sea, the act sets a contiguous zone within 24 nautical miles of the baseline.”",
+    "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “국제연합해양법협약에 따라 령해기선으로부터 24해리이내 수역에 접속수역을 설정하여”",
+    "startedWhere": "UN",
+    "startedHow": "1982.12.10 → 1995.12.06",
+    "startedHowKo": "1982.12.10 → 1995.12.06",
+    "stages": [
       {
-        kind: 'legislation',
-        year: '1977',
-        title: 'Korea Territorial Sea Act (pre-UNCLOS)',
-        titleKo: '영해법(UNCLOS 이전)',
-        summary: 'Domestic territorial sea statute before UNCLOS ratification.',
-        summaryKo: 'UNCLOS 비준 전 국내 영해법.',
-        where: 'Korea',
-        sourceUrl: 'https://www.law.go.kr/',
+        "kind": "soft_law",
+        "year": "1982",
+        "title": "UN Law of the Sea Convention",
+        "summary": "The UN Convention on the Law of the Sea of 10 December 1982 limits the territorial sea to 12 nautical miles. It lets coastal countries enforce customs, tax, immigration and health rules in a contiguous zone of up to 24 nautical miles.",
+        "where": "UN",
+        "side": "global",
+        "sourceUrl": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part2.htm"
       },
       {
-        kind: 'soft_law',
-        year: '1982–1996',
-        title: 'UNCLOS + Korea ratification / Act revision',
-        titleKo: 'UNCLOS·비준·영해법 개정',
-        summary: 'UNCLOS territorial sea rules; Korea revises Act on ratification.',
-        summaryKo: 'UNCLOS 영해 규칙; 비준과 함께 영해법 개정.',
-        where: 'UNCLOS / MOFA',
-        sourceUrl: 'https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf',
-      },
-    ],
+        "kind": "legislation",
+        "year": "1995",
+        "title": "Korea’s 24-mile contiguous zone",
+        "summary": "The December 1995 change to the Territorial Sea Act created a contiguous zone of up to 24 nautical miles. Korea can enforce customs, tax, immigration and health rules there. The 12-mile territorial sea was already in the 1977 law.",
+        "where": "Korea",
+        "side": "korean",
+        "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001438"
+      }
+    ]
   },
 
   'unfccc-global-stocktake-1': {
@@ -4791,37 +4789,35 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
   },
 
   'wto-antidumping-2': {
-    purpose:
-      'Apply anti-dumping duties under the WTO Anti-Dumping Agreement through continuous Customs Act revisions and active investigations.',
-    purposeKo:
-      'WTO 반덤핑협정 아래 관세법 지속 개정과 활발한 조사로 덤핑방지관세를 적용하려는 목적.',
-    startedWhere: 'WTO Anti-Dumping Agreement (1994)',
-    startedWhereKo: 'WTO 반덤핑협정(1994)',
-    startedHow:
-      'WTO ADA 1994 → WTO launch 1995 → Customs Act anti-dumping clauses continuously revised → 200+ investigations by 2024.',
-    startedHowKo: '1994 ADA → 1995 WTO → 관세법 덤핑방지 조항 지속 개정 → 2024까지 200건+.',
-    stages: [
+    "purpose": "The WTO Anti-Dumping Agreement of 1994 sets rules for acting against dumping, when a product is exported below its normal price at home. Duties are allowed only after an investigation shows harm to local industry.",
+    "purposeKo": "1994년 WTO 반덤핑협정은 수출품을 자국 정상가격보다 싸게 파는 덤핑에 대응하는 규칙을 정한다. 조사를 거쳐 국내산업의 피해가 확인되어야 관세를 매길 수 있다.",
+    "koreanPurpose": "The December 1995 change to the Customs Act matched Korea’s anti-dumping duty rules to the WTO agreement. Duties could now cover producers and producing countries as well as exporters, to stop dumping by detour. Korea already had anti-dumping duties before this.",
+    "koreanPurposeKo": "1995년 12월 관세법 개정은 덤핑방지관세 규정을 WTO 협약에 맞췄다. 수출자와 수출국뿐 아니라 생산자와 생산국에도 관세를 매길 수 있게 해 우회 덤핑을 막았다. 덤핑방지관세 제도는 그전에도 있었다.",
+    "reasoningEcho": "The official reasons for the Korean change name the global text: “The change brings the related Korean rules into line with the WTO Anti-Dumping Agreement.”",
+    "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “국내 관련법규를 세계무역기구의 덤핑방지관세협약과 일치시킴”",
+    "startedWhere": "WTO",
+    "startedHow": "1994.04.15 → 1995.12.06",
+    "startedHowKo": "1994.04.15 → 1995.12.06",
+    "stages": [
       {
-        kind: 'soft_law',
-        year: '1994–1995',
-        title: 'WTO Anti-Dumping Agreement',
-        titleKo: 'WTO 반덤핑협정',
-        summary: 'Multilateral rules for anti-dumping investigations and duties.',
-        summaryKo: '반덤핑 조사·관세의 다자 규칙.',
-        where: 'WTO',
-        sourceUrl: 'https://www.wto.org/english/tratop_e/adp_e/adp_e.htm',
+        "kind": "soft_law",
+        "year": "1994",
+        "title": "WTO Anti-Dumping Agreement",
+        "summary": "The WTO Anti-Dumping Agreement of 1994 sets rules for acting against dumping, when a product is exported below its normal price at home. Duties are allowed only after an investigation shows harm to local industry.",
+        "where": "WTO",
+        "side": "global",
+        "sourceUrl": "https://www.wto.org/english/tratop_e/adp_e/adp_e.htm"
       },
       {
-        kind: 'enforcement',
-        year: 'ongoing–2024',
-        title: 'Korea anti-dumping system',
-        titleKo: '한국 덤핑방지관세 제도',
-        summary: 'Customs Act path and 200+ investigations by 2024.',
-        summaryKo: '관세법 경로와 2024까지 200건+ 조사.',
-        where: 'KTC / KCS',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
+        "kind": "legislation",
+        "year": "1995",
+        "title": "Korea’s anti-dumping duty rules",
+        "summary": "The December 1995 change to the Customs Act matched Korea’s anti-dumping duty rules to the WTO agreement. Duties could now cover producers and producing countries as well as exporters, to stop dumping by detour. Korea already had anti-dumping duties before this.",
+        "where": "Korea",
+        "side": "korean",
+        "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001556"
+      }
+    ]
   },
 
   'wto-gpa-2': {

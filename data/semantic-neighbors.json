@@ -2197,8 +2197,8 @@
           "score": 0.8814
         },
         {
-          "id": "wipo-trademark-law-2",
-          "score": 0.8759
+          "id": "wto-trips-ip-1",
+          "score": 0.8771
         },
         {
           "id": "korus-ip-enforcement",
@@ -3059,16 +3059,16 @@
           "score": 0.9192
         },
         {
-          "id": "cbd-biodiversity-1",
-          "score": 0.9154
-        },
-        {
           "id": "bbnj-marine-genetic-2",
           "score": 0.9084
         },
         {
           "id": "bbnj-mpa-2",
           "score": 0.9079
+        },
+        {
+          "id": "cbd-biodiversity-1",
+          "score": 0.904
         },
         {
           "id": "ilo-labor-1",
@@ -3081,27 +3081,27 @@
       "neighbors": [
         {
           "id": "kunming-montreal-gbf-korea",
-          "score": 0.941
+          "score": 0.9323
         },
         {
           "id": "kunming-montreal-biodiversity-1",
-          "score": 0.9319
-        },
-        {
-          "id": "bbnj-high-seas-1",
-          "score": 0.9154
+          "score": 0.9172
         },
         {
           "id": "cbd-nagoya-abs-1",
-          "score": 0.9083
+          "score": 0.9162
         },
         {
-          "id": "upov-plant-variety-1",
-          "score": 0.8915
+          "id": "bbnj-high-seas-1",
+          "score": 0.904
         },
         {
-          "id": "ngfs-net-zero-2",
-          "score": 0.8896
+          "id": "fao-plant-genetic-1",
+          "score": 0.8891
+        },
+        {
+          "id": "cites-wildlife-1",
+          "score": 0.8882
         }
       ]
     },
@@ -3875,16 +3875,16 @@
           "score": 0.9025
         },
         {
-          "id": "minamata-mercury-1",
-          "score": 0.8987
-        },
-        {
           "id": "basel-hazardous-waste-1",
           "score": 0.8983
         },
         {
           "id": "eu-korea-fta-sps",
           "score": 0.8961
+        },
+        {
+          "id": "crc-op-sale-children-1",
+          "score": 0.8951
         }
       ]
     },
@@ -3941,8 +3941,8 @@
           "score": 0.8854
         },
         {
-          "id": "minamata-mercury-1",
-          "score": 0.8853
+          "id": "minamata-mercury-products-1",
+          "score": 0.8852
         }
       ]
     },
@@ -4067,27 +4067,27 @@
       "neighbors": [
         {
           "id": "minamata-mercury-products-1",
-          "score": 0.9276
+          "score": 0.9256
         },
         {
           "id": "imo-ballast-1",
-          "score": 0.9034
+          "score": 0.8976
         },
         {
           "id": "stockholm-pops-1",
-          "score": 0.9013
+          "score": 0.8969
         },
         {
-          "id": "basel-hazardous-waste-1",
-          "score": 0.8998
+          "id": "stockholm-pops-management-1",
+          "score": 0.8913
         },
         {
           "id": "imo-ballast-water-1",
-          "score": 0.899
+          "score": 0.891
         },
         {
-          "id": "cites-wildlife-1",
-          "score": 0.8987
+          "id": "stockholm-pfas-1",
+          "score": 0.8886
         }
       ]
     },
@@ -4314,12 +4314,12 @@
           "score": 0.8922
         },
         {
-          "id": "cbd-biodiversity-1",
-          "score": 0.8915
-        },
-        {
           "id": "stockholm-pops-1",
           "score": 0.8886
+        },
+        {
+          "id": "cat-opcat-torture-1",
+          "score": 0.8879
         }
       ]
     },
@@ -4650,10 +4650,6 @@
           "score": 0.8938
         },
         {
-          "id": "minamata-mercury-1",
-          "score": 0.892
-        },
-        {
           "id": "stockholm-pops-1",
           "score": 0.8912
         },
@@ -4668,6 +4664,10 @@
         {
           "id": "who-air-quality-1",
           "score": 0.8897
+        },
+        {
+          "id": "minamata-mercury-products-1",
+          "score": 0.8871
         }
       ]
     },
@@ -5198,7 +5198,7 @@
       "neighbors": [
         {
           "id": "cbd-biodiversity-1",
-          "score": 0.9083
+          "score": 0.9162
         },
         {
           "id": "fao-plant-genetic-1",
@@ -5242,12 +5242,12 @@
           "score": 0.8758
         },
         {
-          "id": "cbd-biodiversity-1",
-          "score": 0.8737
-        },
-        {
           "id": "fao-plant-genetic-1",
           "score": 0.8725
+        },
+        {
+          "id": "cbd-biodiversity-1",
+          "score": 0.871
         }
       ]
     },
@@ -5392,7 +5392,7 @@
         },
         {
           "id": "minamata-mercury-1",
-          "score": 0.8874
+          "score": 0.8913
         }
       ]
     },
@@ -5463,7 +5463,7 @@
         },
         {
           "id": "minamata-mercury-1",
-          "score": 0.9276
+          "score": 0.9256
         },
         {
           "id": "stockholm-pfas-1",
@@ -6166,16 +6166,16 @@
           "score": 0.8777
         },
         {
-          "id": "wipo-trademark-law-2",
-          "score": 0.8772
-        },
-        {
-          "id": "wto-trips-ip-1",
-          "score": 0.8741
-        },
-        {
           "id": "korus-ip-enforcement",
           "score": 0.8705
+        },
+        {
+          "id": "wipo-patent-law-treaty-2",
+          "score": 0.8699
+        },
+        {
+          "id": "wco-ipr-border-2",
+          "score": 0.8624
         }
       ]
     },
@@ -6369,12 +6369,12 @@
           "score": 0.8897
         },
         {
-          "id": "wto-trips-ip-1",
-          "score": 0.8854
-        },
-        {
           "id": "wto-gpa-1",
           "score": 0.8847
+        },
+        {
+          "id": "wto-trips-ip-1",
+          "score": 0.8827
         },
         {
           "id": "korus-ip-enforcement",
@@ -8014,6 +8014,14 @@
           "score": 0.9021
         },
         {
+          "id": "wto-trips-ip-1",
+          "score": 0.8891
+        },
+        {
+          "id": "wipo-trademark-law-2",
+          "score": 0.8846
+        },
+        {
           "id": "korus-ip-enforcement",
           "score": 0.8772
         },
@@ -8024,14 +8032,6 @@
         {
           "id": "nato-partnership-1",
           "score": 0.8685
-        },
-        {
-          "id": "cptpp-accession-1",
-          "score": 0.8661
-        },
-        {
-          "id": "wipo-design-law-2",
-          "score": 0.8661
         }
       ]
     },
@@ -8320,8 +8320,8 @@
           "score": 0.8966
         },
         {
-          "id": "unclos-marine-env-1",
-          "score": 0.8822
+          "id": "cbd-biodiversity-1",
+          "score": 0.8833
         }
       ]
     },
@@ -9936,12 +9936,12 @@
           "score": 0.9021
         },
         {
-          "id": "wipo-trademark-law-2",
-          "score": 0.8983
-        },
-        {
           "id": "wipo-budapest-treaty-2",
           "score": 0.893
+        },
+        {
+          "id": "wipo-trademark-law-2",
+          "score": 0.8897
         },
         {
           "id": "who-abortion-care-medical-1",
@@ -9994,16 +9994,16 @@
           "score": 0.8905
         },
         {
+          "id": "wipo-trademark-law-2",
+          "score": 0.8871
+        },
+        {
           "id": "upov-plant-variety-1",
           "score": 0.8855
         },
         {
           "id": "outer-space-treaty-1",
           "score": 0.8839
-        },
-        {
-          "id": "cedaw-gender-violence-1",
-          "score": 0.8835
         }
       ]
     },
@@ -10011,28 +10011,28 @@
       "id": "wipo-trademark-law-2",
       "neighbors": [
         {
+          "id": "wto-trips-ip-1",
+          "score": 0.9003
+        },
+        {
           "id": "wipo-patent-law-treaty-2",
-          "score": 0.8983
+          "score": 0.8897
+        },
+        {
+          "id": "korus-ip-enforcement",
+          "score": 0.8887
         },
         {
           "id": "wipo-design-law-2",
-          "score": 0.8821
+          "score": 0.8871
         },
         {
-          "id": "wipo-digital-copyright-1",
-          "score": 0.8772
+          "id": "wipo-patent-1",
+          "score": 0.8846
         },
         {
           "id": "wipo-copyright-1",
-          "score": 0.8759
-        },
-        {
-          "id": "wipo-budapest-treaty-2",
-          "score": 0.8635
-        },
-        {
-          "id": "wto-trips-ip-1",
-          "score": 0.863
+          "score": 0.8715
         }
       ]
     },
@@ -10069,28 +10069,28 @@
       "id": "wto-antidumping-2",
       "neighbors": [
         {
-          "id": "wto-scm-agreement-1",
-          "score": 0.8821
-        },
-        {
           "id": "wto-agriculture-2",
-          "score": 0.8812
-        },
-        {
-          "id": "wto-dispute-settlement-1",
-          "score": 0.8781
+          "score": 0.8891
         },
         {
           "id": "wto-trade-facilitation-1",
-          "score": 0.8737
+          "score": 0.8789
         },
         {
-          "id": "un-arms-trade-treaty-1",
-          "score": 0.869
+          "id": "wto-dispute-settlement-1",
+          "score": 0.8775
         },
         {
-          "id": "mtcr-export-control-1",
-          "score": 0.866
+          "id": "wco-harmonized-system-2",
+          "score": 0.8762
+        },
+        {
+          "id": "basel-hazardous-waste-1",
+          "score": 0.8745
+        },
+        {
+          "id": "wto-scm-agreement-1",
+          "score": 0.8741
         }
       ]
     },
@@ -11056,27 +11056,27 @@
       "neighbors": [
         {
           "id": "unclos-eez-2",
-          "score": 0.8949
-        },
-        {
-          "id": "unclos-continental-shelf-2",
-          "score": 0.8905
+          "score": 0.9293
         },
         {
           "id": "unclos-continental-shelf-1",
-          "score": 0.8803
+          "score": 0.8844
         },
         {
-          "id": "unclos-marine-env-1",
-          "score": 0.879
-        },
-        {
-          "id": "imo-ballast-1",
-          "score": 0.8745
+          "id": "unclos-continental-shelf-2",
+          "score": 0.8839
         },
         {
           "id": "bbnj-high-seas-1",
-          "score": 0.8742
+          "score": 0.8787
+        },
+        {
+          "id": "unclos-marine-env-1",
+          "score": 0.8781
+        },
+        {
+          "id": "imo-ballast-1",
+          "score": 0.8758
         }
       ]
     },
@@ -11085,7 +11085,7 @@
       "neighbors": [
         {
           "id": "unclos-territorial-sea-2",
-          "score": 0.8949
+          "score": 0.9293
         },
         {
           "id": "bbnj-high-seas-1",
@@ -11133,7 +11133,7 @@
           "score": 0.8952
         },
         {
-          "id": "unclos-territorial-sea-2",
+          "id": "imo-ballast-1",
           "score": 0.8905
         }
       ]
@@ -11917,7 +11917,7 @@
         },
         {
           "id": "wto-antidumping-2",
-          "score": 0.8781
+          "score": 0.8775
         }
       ]
     },
@@ -12090,8 +12090,8 @@
           "score": 0.8891
         },
         {
-          "id": "eu-korea-fta-sps",
-          "score": 0.888
+          "id": "cbd-biodiversity-1",
+          "score": 0.8891
         }
       ]
     },
@@ -12592,6 +12592,10 @@
       "id": "korus-ip-enforcement",
       "neighbors": [
         {
+          "id": "wto-trips-ip-1",
+          "score": 0.911
+        },
+        {
           "id": "korus-labor-chapter",
           "score": 0.8955
         },
@@ -12600,20 +12604,16 @@
           "score": 0.892
         },
         {
+          "id": "wipo-trademark-law-2",
+          "score": 0.8887
+        },
+        {
           "id": "wto-tbt-agreement-1",
           "score": 0.8789
         },
         {
           "id": "marrakesh-wipo-1",
           "score": 0.8788
-        },
-        {
-          "id": "wipo-patent-1",
-          "score": 0.8772
-        },
-        {
-          "id": "ilo-labor-1",
-          "score": 0.8748
         }
       ]
     },
@@ -12887,7 +12887,7 @@
         },
         {
           "id": "cbd-biodiversity-1",
-          "score": 0.941
+          "score": 0.9323
         },
         {
           "id": "cbd-nagoya-abs-1",
@@ -13031,10 +13031,6 @@
           "score": 0.8975
         },
         {
-          "id": "cbd-biodiversity-1",
-          "score": 0.8862
-        },
-        {
           "id": "unhcr-statelessness-2",
           "score": 0.8844
         },
@@ -13045,6 +13041,10 @@
         {
           "id": "ungp-bhr-1",
           "score": 0.8816
+        },
+        {
+          "id": "cbd-biodiversity-1",
+          "score": 0.88
         },
         {
           "id": "unclos-continental-shelf-2",
@@ -16022,10 +16022,6 @@
           "score": 0.8858
         },
         {
-          "id": "minamata-mercury-1",
-          "score": 0.8764
-        },
-        {
           "id": "iaea-safeguards-1",
           "score": 0.8752
         },
@@ -16035,6 +16031,10 @@
         },
         {
           "id": "wipo-patent-law-treaty-2",
+          "score": 0.8724
+        },
+        {
+          "id": "nuclear-oscillation-1",
           "score": 0.8724
         }
       ]
@@ -16333,28 +16333,28 @@
       "id": "wto-trips-ip-1",
       "neighbors": [
         {
-          "id": "wto-tbt-agreement-1",
-          "score": 0.8854
-        },
-        {
-          "id": "wipo-digital-copyright-1",
-          "score": 0.8741
-        },
-        {
-          "id": "wipo-copyright-1",
-          "score": 0.8706
-        },
-        {
           "id": "korus-ip-enforcement",
-          "score": 0.8651
-        },
-        {
-          "id": "wco-ipr-border-2",
-          "score": 0.8643
+          "score": 0.911
         },
         {
           "id": "wipo-trademark-law-2",
-          "score": 0.863
+          "score": 0.9003
+        },
+        {
+          "id": "wipo-patent-1",
+          "score": 0.8891
+        },
+        {
+          "id": "wto-tbt-agreement-1",
+          "score": 0.8827
+        },
+        {
+          "id": "wipo-patent-law-treaty-2",
+          "score": 0.8825
+        },
+        {
+          "id": "wipo-copyright-1",
+          "score": 0.8771
         }
       ]
     },
@@ -16396,7 +16396,7 @@
         },
         {
           "id": "cbd-biodiversity-1",
-          "score": 0.9319
+          "score": 0.9172
         },
         {
           "id": "cbd-nagoya-abs-1",

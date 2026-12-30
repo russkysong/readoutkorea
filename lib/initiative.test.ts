@@ -46,7 +46,7 @@ describe('initiativeByFamily', () => {
     const un = initiativeByFamily(corpus).find((r) => r.family === 'UN');
     expect(un).toBeDefined();
     expect(un!.firstYear).toBe(1947);
-    expect(un!.globalFirst).toBe(114);
+    expect(un!.globalFirst).toBe(110);
     expect(un!.patternCount).toBe(116);
   });
 
@@ -54,8 +54,8 @@ describe('initiativeByFamily', () => {
     const rows = initiativeByFamily(corpus);
     const gf = rows.reduce((s, r) => s + r.globalFirst, 0);
     const kf = rows.reduce((s, r) => s + r.koreaFirst, 0);
-    expect(gf).toBe(517); // summariseGaps: global-first patterns
-    expect(kf).toBe(8);   // summariseGaps: Korea-first patterns
+    expect(gf).toBe(491); // summariseGaps: global-first patterns
+    expect(kf).toBe(31);  // summariseGaps: Korea-first patterns
   });
 });
 
@@ -96,7 +96,7 @@ describe('topicInitiators', () => {
   it('reports korea-first topics and sorts by topic', () => {
     const rows = topicInitiators(corpus);
     const kf = rows.filter((r) => r.koreaFirst > 0);
-    expect(kf.length).toBe(8);
+    expect(kf.length).toBe(31);
     const topics = rows.map((r) => r.topic);
     expect(topics).toEqual([...topics].sort((a, b) => a.localeCompare(b)));
   });

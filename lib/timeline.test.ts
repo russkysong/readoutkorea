@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
+import contentDate from '@/data/content-date.json';
 import patternTemporal from '@/data/pattern-temporal.json';
 import { buildHomeData } from '@/lib/home-data';
+import { YEAR_BASIS_LABELS } from '@/lib/echo-timeline';
 import { enrichedPatterns } from '@/lib/pattern-enrichment';
 import { sortDated, splitByDates, summariseGaps, timeAxis, type Years } from '@/lib/timeline';
 
@@ -15,7 +17,7 @@ describe('timeline of dated patterns', () => {
   });
 
   it('reports the figures the record supports', () => {
-    expect(summariseGaps(dated)).toEqual({ total: 557, globalFirst: 517, sameYear: 32, koreaFirst: 8, median: 9 });
+    expect(summariseGaps(dated)).toEqual({ total: 557, globalFirst: 491, sameYear: 35, koreaFirst: 31, median: 7 });
     expect(undated.length).toBe(12);
     expect(buildHomeData().gaps).toEqual(summariseGaps(dated));
   });
@@ -24,6 +26,14 @@ describe('timeline of dated patterns', () => {
     for (const { pattern, globalYear, koreanYear, gap } of dated) {
       const onPage = pattern.echoTimeline;
       expect([onPage?.global?.year, onPage?.korean?.year, onPage?.lagYears], pattern.id).toEqual([globalYear, koreanYear, gap]);
+    }
+  });
+
+  it('dates the Korean side by something that has happened, with a known label', () => {
+    const now = new Date(contentDate.date).getFullYear();
+    for (const [id, row] of Object.entries(patternTemporal as Record<string, Years & { koreanYearBasis?: string }>)) {
+      expect(row.koreanYear ?? 0, id).toBeLessThanOrEqual(now);
+      if (row.koreanYearBasis) expect(Object.keys(YEAR_BASIS_LABELS), id).toContain(row.koreanYearBasis);
     }
   });
 

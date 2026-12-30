@@ -16,6 +16,7 @@ import CopyCitation from '@/components/CopyCitation';
 import AgendaArcView from '@/components/AgendaArcView';
 import { gapLabel, langOf, Spread, TextStatusLabel } from '@/components/Facing';
 import { EVIDENCE_LABELS } from '@/lib/confidence-tier';
+import { YEAR_BASIS_LABELS } from '@/lib/echo-timeline';
 import { facingTitle } from '@/lib/facing-title';
 import { highlightPaired, pairLetter } from '@/lib/highlight-paired';
 import { sourceSide } from '@/lib/source-side';
@@ -286,6 +287,7 @@ export default function PatternDetailClient({
   const title = facingTitle(pattern);
   const citeAs = { id, title: pattern.echoTitle || pattern.topic, dateText: pattern.yearRange || pattern.date };
   const timeline = pattern.echoTimeline;
+  const basis = timeline?.korean?.basis && YEAR_BASIS_LABELS[timeline.korean.basis][isEnglish ? 'en' : 'ko'];
   const origin = (pattern.echoOrigin.length > 0 ? pattern.echoOrigin : pattern.agendaTags).join(', ');
   const tierLabel = (isEnglish ? EVIDENCE_LABELS.tier[pattern.confidenceTier].en : EVIDENCE_LABELS.tier[pattern.confidenceTier].ko).split(' — ')[0];
   const unmatched = pattern.confidenceTier === 'D' && pattern.matchedConcepts.length === 0;
@@ -368,7 +370,7 @@ export default function PatternDetailClient({
             <>
               <p lang={langOf(title.right)} className="facing-title break-words">{title.right}</p>
               <p className="mt-4 text-ink-500">
-                {[title.agency, timeline?.korean?.dateLabel ?? timeline?.korean?.year].filter(Boolean).join(', ')}
+                {[title.agency, timeline?.korean?.dateLabel ?? timeline?.korean?.year].filter(Boolean).join(', ')}{basis && ` (${basis})`}
               </p>
             </>
           }
@@ -548,7 +550,7 @@ export default function PatternDetailClient({
                   className="spread-dated py-2"
                   left={side === 'global' ? entry : undefined}
                   centre={<span className="font-semibold text-ink-100">{point!.dateLabel || point!.year}</span>}
-                  right={side === 'korean' ? entry : undefined}
+                  right={side === 'korean' ? <>{entry}{basis && !/[제개]정\)$/.test(isEnglish ? point!.labelEn : point!.labelKo) && <span className="text-ink-500"> ({basis})</span>}</> : undefined}
                 />
               );
             })}

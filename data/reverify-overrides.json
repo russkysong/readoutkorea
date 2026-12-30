@@ -427,14 +427,15 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Kunming-Montreal",
-        "korean": "생물다양성"
+        "global": "Convention on Biological Diversity",
+        "korean": "생물다양성협약"
       },
       {
-        "global": "Global Biodiversity Framework",
-        "korean": "보전"
+        "global": "biodiversity",
+        "korean": "생물다양성"
       }
-    ]
+    ],
+    "yearRange": "1992–2012"
   },
   "cptpp-accession-1": {
     "confidence": 48,
@@ -925,17 +926,14 @@
     "matchedConcepts": [
       {
         "global": "Minamata Convention",
-        "korean": "수은"
+        "korean": "미나마타협약"
       },
       {
         "global": "mercury",
-        "korean": "잔류성오염물질"
-      },
-      {
-        "global": "Korea",
-        "korean": "비준"
+        "korean": "수은"
       }
-    ]
+    ],
+    "yearRange": "2013–2016"
   },
   "oecd-crs-aeoi-1": {
     "confidence": 84,

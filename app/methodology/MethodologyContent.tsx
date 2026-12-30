@@ -81,7 +81,7 @@ export default function MethodologyContent({ stats }: { stats: GradeStats }) {
           checks={`Which text came first, by year? In ${t.globalFirst} patterns the global text is earlier, in ${t.samePeriod} the two fall in the same period, in ${t.koreaFirst} Korea is earlier, and in ${t.unclear} the timing is unclear.`}
           limit={
             <>
-              The Korean year is often the year of the version now in force, not of first adoption: {stats.koreanYear2026} of the {stats.dated} patterns with both years have a Korean year of 2026. So passing this test is easy, and a long gap does not mean Korea took that long. See the{' '}
+              The Korean year is often the year of the version now in force, not of first adoption: {stats.koreanYear2026} of the {stats.dated} patterns with both years have a Korean year of 2026. Each pattern page says which year it shows. So passing this test is easy, and a long gap does not mean Korea took that long. See the{' '}
               <Link href="/tracker?view=timeline" className="text-link">timeline</Link>.
             </>
           }

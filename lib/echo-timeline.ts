@@ -3,10 +3,22 @@
  * Used by EchoTimeline (pattern detail). Prefer explicit temporal packs when present.
  */
 
+/** What a Korean year stands for. Absent when it is simply the date of the event the page describes. */
+export type YearBasis = 'in-force' | 'amended' | 'enacted' | 'article-added' | 'in-place-by';
+
+export const YEAR_BASIS_LABELS: Record<YearBasis, { en: string; ko: string }> = {
+  'in-force': { en: 'version in force', ko: '현행 시행본' },
+  amended: { en: 'amended', ko: '개정' },
+  enacted: { en: 'law passed', ko: '법 제정' },
+  'article-added': { en: 'article added', ko: '조문 신설' },
+  'in-place-by': { en: 'already in place', ko: '이미 시행 중' },
+};
+
 export type EchoTimelinePoint = {
   year: number;
   /** Optional finer date label e.g. 2026.01.22 */
   dateLabel?: string;
+  basis?: YearBasis;
   role: 'global' | 'korean';
   labelEn: string;
   labelKo: string;
@@ -29,6 +41,7 @@ export type ExplicitTemporal = {
   globalDateLabel?: string;
   koreanYear?: number;
   koreanDateLabel?: string;
+  koreanYearBasis?: YearBasis;
   firstKoreanMention?: string;
 };
 
@@ -127,7 +140,7 @@ export function buildEchoTimeline(input: {
   koreanLabelKo?: string;
   explicit?: ExplicitTemporal;
 }): EchoTimelineModel {
-  const raw = [input.date, input.yearRange].filter(Boolean).join(' · ');
+  const raw = [...new Set([input.date, input.yearRange])].filter(Boolean).join(' · ');
   const parsed = parseEchoYears(input.date, input.yearRange, input.explicit);
 
   const global: EchoTimelinePoint | null = parsed.globalYear
@@ -145,6 +158,7 @@ export function buildEchoTimeline(input: {
     ? {
         year: parsed.koreanYear,
         dateLabel: parsed.koreanDateLabel,
+        basis: input.explicit?.koreanYearBasis,
         role: 'korean',
         labelEn: input.koreanLabelEn || 'Korean law / policy',
         labelKo: input.koreanLabelKo || '한국 법령·정책',
