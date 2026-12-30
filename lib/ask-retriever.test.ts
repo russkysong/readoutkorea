@@ -18,7 +18,7 @@ const RETRIEVAL_EVALS: [string, string[]][] = [
   ['Why is the CBDC digital currency pattern cbdc-1 linked to its Korean source?', ['cbdc-1']],
   ['What is weak or unverifiable in the IEA energy regulator pattern?', ['iea-energy-regulator-1']],
   ['Does semantic similarity prove the North Korea provocation response pattern was caused by the global agenda?', ['nk-provocation-1']],
-  ['Why is the AI misinformation laws pattern linked to Korean law?', ['ai-1']],
+  ['Why is the AI-generated content labels pattern linked to the EU AI Act?', ['ai-1']],
   ['Why is the COVID policy response pattern linked to its Korean counterpart?', ['covid-1']],
   ['Why is the digital ID DPI pattern linked to Korean policy?', ['digitalid-1', 'digital-id-2', 'komsco-pass-1']],
   ['Why is the ESG climate disclosure pattern linked to Korean rules?', ['esg-1', 'esg-finance-1', 'esg-mandate-1']],
@@ -32,7 +32,7 @@ const RETRIEVAL_EVALS: [string, string[]][] = [
   ['Why is the EU deforestation regulation pattern linked to Korea?', ['eudr-deforestation-1']],
   ['Why is the semiconductor supply chain sovereignty pattern linked to Korea?', ['nk-semiconductor-1']],
   ['What is weak in the WTO dispute settlement pattern?', ['wto-dispute-settlement-1']],
-  ['Why is the OPCW chemical weapons convention pattern linked to Korea?', ['opcw-cwc-1', 'chemical-weapons-cwc-1', 'opcw-cwc-national-authority-2', 'opcw-cwc-industry-1']],
+  ['Why is the OPCW chemical weapons convention pattern linked to Korea?', ['opcw-cwc-1', 'opcw-cwc-industry-1']],
   ['What is weak or unverifiable in the NATO partnership pattern?', ['nato-partnership-1']],
 ];
 

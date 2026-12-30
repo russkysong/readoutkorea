@@ -66,8 +66,8 @@ describe('Evidence coherence safeguards', () => {
     const base = getEnrichedPattern(id)!;
     const pattern = { ...base, evidenceScorecard: { ...base.evidenceScorecard, temporal: 'unclear' as const } };
     const html = renderToStaticMarkup(createElement(EchoEvidenceBriefSSR, { pattern }));
-    expect(html).toContain('Timing unclear');
-    expect(html).not.toContain('Global agenda precedes');
+    expect(html).toContain('Dates are unclear');
+    expect(html).not.toContain('The global text came first');
   });
 
   it('rejects sentence-length matches without shared concepts', () => {

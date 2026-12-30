@@ -15,10 +15,10 @@ describe('EchoEvidenceBrief SSR HTML', () => {
     expect(html).toContain('Echo Evidence Brief');
     expect(html).not.toContain('data-verbatim-quote');
     expect(html).not.toContain('then adopted Korean text');
-    expect(html).toContain('Global precedent precedes Korea');
+    expect(html).toContain('The global text came first');
     expect(html).toContain('Echo pathway');
     expect(html).toContain('Vocabulary bridge');
-    expect(html).toContain('86% of responding central banks');
+    expect(html).toContain('the BIS is pleased to provide advice to the Bank of Korea');
     expect(html).toContain('예금 토큰과 같은 다양한 민간 디지털 통화들을 아우를 수 있는 디지털화폐 네트워크를 시범 구축하였습니다');
 
     const globalMatch = html.match(/data-source-note="global"[^>]*>([^<]+)</);

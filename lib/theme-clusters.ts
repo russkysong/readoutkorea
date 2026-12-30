@@ -3,11 +3,8 @@
  * (k-means + silhouette, k chosen by silhouette score). Every pattern belongs to exactly one cluster —
  * the cluster sizes sum to the full corpus with zero duplicates.
  *
- * The README lists these clusters as "calculated, not shown"; this module
- * derives the per-cluster evidence the ledger needs (size, tier-A count, top
- * origin families, named programs, representative pattern) so the thesis
- * claim — each cluster is one global-instrument-to-Korean-law mapping — is
- * visible on the page.
+ * This module derives what the ledger shows per cluster: size, tier-A count,
+ * top origin families, named programs and representative pattern.
  *
  * Everything is derived from data/themes.json + the enriched corpus, so
  * `npm run check-data` catches drift and nothing needs hand-editing.
@@ -24,6 +21,24 @@ import patternTemporal from '@/data/pattern-temporal.json';
 type TemporalRow = { globalYear?: number; koreanYear?: number };
 const TEMPORAL = patternTemporal as Record<string, TemporalRow>;
 
+/** Plain names for the groups, keyed by representative pattern. A test fails when a regrouping leaves one unnamed. */
+const GROUP_NAMES: Record<string, { en: string; ko: string }> = {
+  'unhcr-refugee-convention-1': { en: 'Rights, work and refugees', ko: '인권·노동·난민' },
+  'arms-trade-treaty-1': { en: 'Trade, weapons and space', ko: '무역·무기·우주' },
+  'unfccc-ndc-1': { en: 'Climate change', ko: '기후변화' },
+  'imo-ballast-water-1': { en: 'Oceans and pollution', ko: '바다·오염' },
+  'ifrs-sustainability-1': { en: 'Company reporting and insurance', ko: '기업 공시·보험' },
+  'wco-safe-framework-1': { en: 'Safety and customs', ko: '안전·세관' },
+  'oecd-crs-1': { en: 'Banking and tax', ko: '은행·세금' },
+  'who-pandemic-agreement-3': { en: 'Public health', ko: '공중보건' },
+  'unesco-sdg4-education-1': { en: 'Education and public services', ko: '교육·공공서비스' },
+  'ai-framework-1': { en: 'AI and digital rules', ko: 'AI·디지털 규칙' },
+  'iaea-nuclear-1': { en: 'Energy and nuclear safety', ko: '에너지·원자력 안전' },
+  'codex-food-1': { en: 'Food safety', ko: '식품 안전' },
+  'imdrf-medical-1': { en: 'Medical devices', ko: '의료기기' },
+  'wada-code-1': { en: 'Anti-doping in sport', ko: '스포츠 도핑 방지' },
+};
+
 /** Raw cluster record as stored in data/themes.json. */
 interface RawCluster {
   id: number;
@@ -38,6 +53,8 @@ interface RawCluster {
 export interface ThemeClusterStat {
   id: number;
   label: string;
+  /** The plain name readers see. */
+  name: { en: string; ko: string };
   /** The representative pattern's echo title — the canonical instance. */
   representativeTitle: string;
   /** The representative pattern's id — links the cluster to its canonical record. */
@@ -123,6 +140,7 @@ export function themeClusterStats(
     stats.push({
       id: c.id,
       label: c.label,
+      name: GROUP_NAMES[c.representativeId] ?? { en: c.label, ko: c.label },
       representativeTitle: rep?.echoTitle ?? c.representativeId,
       representativeId: c.representativeId,
       size: members.length || c.size,

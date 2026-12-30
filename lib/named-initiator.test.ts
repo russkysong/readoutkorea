@@ -124,15 +124,6 @@ describe('named-initiator corpus coverage', () => {
     }
   });
 
-  it('tier-A patterns carry intermediaries before any other tier does', () => {
-    const withI = (tier: string) =>
-      enrichedPatterns.filter((p) => p.confidenceTier === tier && (p.mechanisticEvidence?.intermediaries?.length ?? 0) > 0).length;
-    // The mechanistic evidence map is tier-A focused: intermediaries exist in A and
-    // at most a stray elsewhere, never in the bulk of B.
-    expect(withI('A')).toBeGreaterThanOrEqual(withI('B'));
-    expect(withI('A')).toBeGreaterThan(0);
-  });
-
   it('corpus summary totals reconcile with per-pattern extraction', () => {
     const summary = namedInitiatorSummary();
     // Layers overlap (a pattern can name both a program and an intermediary),

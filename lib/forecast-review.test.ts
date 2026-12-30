@@ -15,7 +15,7 @@ describe('forecast review', () => {
 
   it('puts only passed forecasts on Home', () => {
     const shown = buildHomeData().forecasts;
-    expect(shown.length).toBe(7);
+    expect(shown.length).toBe(8);
     for (const f of shown) expect(FORECAST_REVIEW[f.id], f.id).toBe('passed');
   });
 });
@@ -48,10 +48,10 @@ describe('forecast promotion links', () => {
   });
 
   it('drops an entry whose target is missing from the corpus', () => {
-    const resolved = promotedPatternIds(['ai-002', 'pred-ai-safety-redteaming-1']);
+    const resolved = promotedPatternIds(['ai-002', 'pred-tokenized-securities-1']);
     expect(resolved).toEqual({
       'pred-ai-content-labeling': { kind: 'corroborated', patternId: 'ai-002' },
-      'pred-ai-safety-redteaming': { kind: 'promoted', patternId: 'pred-ai-safety-redteaming-1' },
+      'pred-tokenized-securities': { kind: 'promoted', patternId: 'pred-tokenized-securities-1' },
     });
   });
 });

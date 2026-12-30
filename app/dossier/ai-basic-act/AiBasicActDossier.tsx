@@ -105,7 +105,7 @@ export default function AiBasicActDossier() {
             </dl>
             <p className="mt-2 text-ink-500">
               {isEnglish
-                ? 'Tier A is the strongest documented link. Tier C is suggestive similarity only.'
+                ? 'Tier A is the strongest documented link. Tier C only means the wording is similar.'
                 : 'A등급은 문서화된 연결이 가장 강한 패턴, C등급은 암시적 유사성입니다.'}
             </p>
           </TrustRailBlock>

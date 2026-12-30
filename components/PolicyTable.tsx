@@ -1,5 +1,6 @@
 'use client';
 
+import { influenceRouteNames } from '@/lib/influence-routes';
 import Link from 'next/link';
 import { useState, useMemo, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
@@ -25,20 +26,6 @@ type PolicyTableProps = {
   laws?: LawEntry[];
 };
 
-const kellyFilters = [
-  { id: 'all', labelEn: 'All networks', labelKo: '전체 네트워크' },
-  { id: 'Advocacy networks', labelEn: 'Advocacy', labelKo: '옹호' },
-  { id: 'Research networks', labelEn: 'Research', labelKo: '연구' },
-  { id: 'Litigation networks', labelEn: 'Litigation', labelKo: '소송' },
-  { id: 'Civil-society networks', labelEn: 'Civil society', labelKo: '시민사회' },
-  { id: 'Faith-based networks', labelEn: 'Faith-based', labelKo: '신앙' },
-  { id: 'Social enterprise', labelEn: 'Social enterprise', labelKo: '사회기업' },
-  { id: 'State networks', labelEn: 'State', labelKo: '국가' },
-  { id: 'Intergovernmental networks', labelEn: 'Intergovernmental', labelKo: '정부간' },
-  { id: 'Hybrid networks', labelEn: 'Hybrid', labelKo: '하이브리드' },
-  { id: 'Funding & infrastructure', labelEn: 'Funding and infrastructure', labelKo: '자금' },
-];
-
 export function PolicyTable({ seedQuery, seedCategory, laws = [] }: PolicyTableProps) {
   const { isEnglish } = useLocale();
   const searchParams = useSearchParams();
@@ -46,7 +33,6 @@ export function PolicyTable({ seedQuery, seedCategory, laws = [] }: PolicyTableP
   // Query lives in the site header; this list reads `?q=` (and optional seedQuery deep-link).
   const urlQuery = searchParams.get('q') ?? seedQuery ?? '';
 
-  const [filter, setFilter] = useState('all');
   const [categoryFilter, setCategoryFilter] = useState(initialCategory);
   const [query, setQuery] = useState(urlQuery);
   const [lawFilter, setLawFilter] = useState(searchParams.get('law') ?? 'all');
@@ -63,7 +49,6 @@ export function PolicyTable({ seedQuery, seedCategory, laws = [] }: PolicyTableP
   const normalizedQuery = query.trim();
   const filtered = useMemo(() => {
     let result = patterns;
-    if (filter !== 'all') result = result.filter(p => p.agendaTags.includes(filter));
     if (categoryFilter !== 'all') result = result.filter(p => p.echoCategory === categoryFilter);
     if (law) {
       const ids = new Set(law.ids);
@@ -89,7 +74,7 @@ export function PolicyTable({ seedQuery, seedCategory, laws = [] }: PolicyTableP
       return a.topic.localeCompare(b.topic);
     });
     return result;
-  }, [patterns, filter, categoryFilter, law, normalizedQuery, sortBy, keywordIndex]);
+  }, [patterns, categoryFilter, law, normalizedQuery, sortBy, keywordIndex]);
 
   const updateURL = (newQuery: string, newCategory: string, newLaw = lawFilter) => {
     const params = new URLSearchParams();
@@ -106,13 +91,13 @@ export function PolicyTable({ seedQuery, seedCategory, laws = [] }: PolicyTableP
     <div className="mt-6">
       <div className="flex flex-wrap items-end gap-x-5 gap-y-3">
         <label className="text-sm text-ink-500">
-          <span className="mb-1 block">{isEnglish ? 'Policy area' : '정책 분야'}</span>
+          <span className="mb-1 block">{isEnglish ? 'Topic' : '주제'}</span>
           <select
             value={categoryFilter}
             onChange={e => { setCategoryFilter(e.target.value); updateURL(query, e.target.value); }}
             className={selectClass}
           >
-            <option value="all">{isEnglish ? 'All policy areas' : '전체 분야'}</option>
+            <option value="all">{isEnglish ? 'All topics' : '전체 주제'}</option>
             {ECHO_CATEGORIES.map(cat => (
               <option key={cat.id} value={cat.id}>{isEnglish ? cat.labelEn : cat.labelKo}</option>
             ))}
@@ -137,19 +122,11 @@ export function PolicyTable({ seedQuery, seedCategory, laws = [] }: PolicyTableP
           </label>
         )}
         <label className="text-sm text-ink-500">
-          <span className="mb-1 block">{isEnglish ? 'Governance network' : '거버넌스 네트워크'}</span>
-          <select value={filter} onChange={e => setFilter(e.target.value)} className={selectClass}>
-            {kellyFilters.map(f => (
-              <option key={f.id} value={f.id}>{isEnglish ? f.labelEn : f.labelKo}</option>
-            ))}
-          </select>
-        </label>
-        <label className="text-sm text-ink-500">
           <span className="mb-1 block">{isEnglish ? 'Sort by' : '정렬'}</span>
           <select value={sortBy} onChange={e => setSortBy(e.target.value as typeof sortBy)} className={selectClass}>
-            <option value="topic">{isEnglish ? 'Topic' : '주제'}</option>
+            <option value="topic">{isEnglish ? 'Title' : '제목'}</option>
             <option value="confidence">{isEnglish ? 'Confidence' : '신뢰도'}</option>
-            <option value="category">{isEnglish ? 'Policy area' : '정책 분야'}</option>
+            <option value="category">{isEnglish ? 'Topic' : '주제'}</option>
           </select>
         </label>
         <button
@@ -269,7 +246,7 @@ function PatternRecord({
           : <span className="font-semibold text-signal-warning">{isEnglish ? 'Draft' : '초안'}</span>}
         <span>{echoCategoryLabel(item.echoCategory, isEnglish)}</span>
         <span className="min-w-0 font-mono-num">{item.yearRange || item.date}</span>
-        {item.influenceMechanism.length > 0 && <span>{item.influenceMechanism.slice(0, 2).join(', ')}</span>}
+        {item.influenceMechanism.length > 0 && <span>{influenceRouteNames(item.influenceMechanism, isEnglish).slice(0, 2).join(', ')}</span>}
         {item.agendaArcStages != null && item.agendaArcStages > 0 && (
           <span>{item.agendaArcStages} {isEnglish ? 'agenda stages' : '의제 단계'}{arcNote}</span>
         )}

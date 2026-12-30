@@ -114,18 +114,25 @@
     ]
   },
   "who-ihr-1": {
-    "confidence": 48,
+    "confidence": 80,
     "verified": true,
     "matchedConcepts": [
       {
         "global": "International Health Regulations",
-        "korean": "질병관리청"
+        "korean": "국제보건규칙"
       },
       {
-        "global": "in force 19 September 2025",
-        "korean": "IHR 2025.09 발효"
+        "global": "quarantine",
+        "korean": "검역"
       }
-    ]
+    ],
+    "origin": [
+      "WHO"
+    ],
+    "koreanAgency": [
+      "질병관리청"
+    ],
+    "yearRange": "2005–2009"
   },
   "cbam-1": {
     "confidence": 42,
@@ -208,18 +215,25 @@
     ]
   },
   "climate-001": {
-    "confidence": 38,
+    "confidence": 80,
     "verified": true,
     "matchedConcepts": [
       {
         "global": "climate scenarios",
-        "korean": "한국은행"
+        "korean": "기후 시나리오"
       },
       {
-        "global": "stress testing",
-        "korean": "기후"
+        "global": "physical risks",
+        "korean": "물리적 기후위험"
       }
-    ]
+    ],
+    "origin": [
+      "NGFS"
+    ],
+    "koreanAgency": [
+      "한국은행"
+    ],
+    "yearRange": "2017–2021"
   },
   "dma-platform-1": {
     "confidence": 42,
@@ -306,18 +320,25 @@
     ]
   },
   "basel-climate-1": {
-    "confidence": 38,
+    "confidence": 75,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "climate risk",
-        "korean": "금융감독원"
+        "global": "climate-related financial risks",
+        "korean": "기후리스크"
       },
       {
-        "global": "Basel Committee",
-        "korean": "은행"
+        "global": "supervision",
+        "korean": "감독원칙"
       }
-    ]
+    ],
+    "origin": [
+      "BIS"
+    ],
+    "koreanAgency": [
+      "금융감독원"
+    ],
+    "yearRange": "2022"
   },
   "export-control-1": {
     "confidence": 34,
@@ -338,12 +359,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Post-Quantum Cryptography",
-        "korean": "한국인터넷진흥원"
+        "global": "quantum computers",
+        "korean": "양자컴퓨팅"
       },
       {
-        "global": "ML-KEM",
-        "korean": "암호"
+        "global": "cryptography",
+        "korean": "암호기술"
       }
     ]
   },
@@ -570,18 +591,21 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "foreign public officials",
-        "korean": "외국공무원"
+        "global": "OECD Anti-Bribery Convention",
+        "korean": "뇌물방지협약"
       },
       {
-        "global": "bribery",
-        "korean": "뇌물"
-      },
-      {
-        "global": "Korea",
-        "korean": "국제상거래"
+        "global": "recommendations",
+        "korean": "권고"
       }
-    ]
+    ],
+    "origin": [
+      "OECD"
+    ],
+    "koreanAgency": [
+      "법무부"
+    ],
+    "yearRange": "2018–2021"
   },
   "oecd-corp-gov-1": {
     "confidence": 70,
@@ -1103,24 +1127,6 @@
       }
     ]
   },
-  "chemical-weapons-cwc-1": {
-    "confidence": 88,
-    "verified": true,
-    "matchedConcepts": [
-      {
-        "global": "Chemical Weapons Convention",
-        "korean": "화학무기"
-      },
-      {
-        "global": "prohibition",
-        "korean": "금지"
-      },
-      {
-        "global": "OPCW",
-        "korean": "특정화학물질"
-      }
-    ]
-  },
   "refugee-convention-1": {
     "confidence": 76,
     "verified": true,
@@ -1178,18 +1184,21 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Crypto-Asset Reporting Framework (CARF)",
-        "korean": "가상자산보고체계"
+        "global": "crypto transactions",
+        "korean": "암호화자산 거래"
       },
       {
-        "global": "automatic exchange of tax information",
-        "korean": "자동 교환"
-      },
-      {
-        "global": "crypto-assets",
-        "korean": "가상자산"
+        "global": "exchange information",
+        "korean": "교환"
       }
-    ]
+    ],
+    "origin": [
+      "OECD"
+    ],
+    "koreanAgency": [
+      "재정경제부"
+    ],
+    "yearRange": "2023–2026"
   },
   "pisa-education-1": {
     "confidence": 80,
@@ -1309,15 +1318,15 @@
     "matchedConcepts": [
       {
         "global": "global minimum tax",
-        "korean": "글로벌 최저한세"
+        "korean": "글로벌최저한세"
       },
       {
-        "global": "Pillar Two",
-        "korean": "Pillar Two"
+        "global": "Administrative Guidance",
+        "korean": "행정지침"
       },
       {
         "global": "15%",
-        "korean": "15%"
+        "korean": "100분의 15"
       }
     ]
   },
@@ -1370,50 +1379,29 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "arm's length pricing",
-        "korean": "정상가격 산출방법"
+        "global": "transfer pricing",
+        "korean": "이전가격"
       },
       {
-        "global": "transfer pricing guidelines",
-        "korean": "이전가격 문서화 가이드라인"
-      },
-      {
-        "global": "related-party transactions",
-        "korean": "국제조세조정법 제4~9조"
+        "global": "Guidelines",
+        "korean": "이전가격과세지침"
       }
     ]
   },
   "oecd-tax-admin-3-1": {
-    "confidence": 95,
+    "confidence": 50,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "digital tax administration",
-        "korean": "국세행정 디지털 전환 로드맵"
-      },
-      {
-        "global": "AI-driven risk assessment",
-        "korean": "AI 기반 세무조사 선정"
-      },
-      {
-        "global": "real-time data sharing",
-        "korean": "실시간 소득파악 인프라(RTI)"
+        "global": "digital transformation of tax administration",
+        "korean": "AI 대전환"
       }
     ]
   },
   "iaea-energy-1": {
-    "confidence": 95,
+    "confidence": 30,
     "verified": true,
-    "matchedConcepts": [
-      {
-        "global": "nuclear power programme",
-        "korean": "전원개발사업(원자력)"
-      },
-      {
-        "global": "peaceful uses of nuclear energy",
-        "korean": "전원개발에 관한 특례법"
-      }
-    ]
+    "matchedConcepts": []
   },
   "iea-energy-regulator-1": {
     "confidence": 55,
@@ -1504,34 +1492,34 @@
     ]
   },
   "opcw-cwc-1": {
-    "confidence": 57,
+    "confidence": 80,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "chemical weapons prohibition",
-        "korean": "화학무기금지법"
+        "global": "chemical weapons",
+        "korean": "화학무기"
       },
       {
-        "global": "industry facility verification",
-        "korean": "OPCW 사찰 수검"
-      },
-      {
-        "global": "declaration of scheduled chemicals",
-        "korean": "특정화학물질 제조·수출입 신고"
+        "global": "develop, produce, stockpile",
+        "korean": "개발ㆍ생산ㆍ비축ㆍ사용 금지"
       }
     ]
   },
   "opcw-cwc-industry-1": {
-    "confidence": 53,
+    "confidence": 80,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "chemical facility declaration",
-        "korean": "특정화학물질 취급업체 정기 신고"
+        "global": "inspection",
+        "korean": "국제사찰"
       },
       {
-        "global": "on-site inspection",
-        "korean": "OPCW 현장 사찰 수검"
+        "global": "chemicals",
+        "korean": "특정화학물질"
+      },
+      {
+        "global": "declare",
+        "korean": "신고"
       }
     ]
   },
@@ -1686,40 +1674,46 @@
     ]
   },
   "un-crc-1": {
-    "confidence": 0,
+    "confidence": 80,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "rights of the child",
-        "korean": "아동의 권리(아동복지법 제4조)"
+        "global": "Convention on the Rights of the Child",
+        "korean": "아동의 권리에 관한 협약"
       },
       {
-        "global": "protection from abuse",
-        "korean": "신체적·정서적 학대 금지(제17조)"
-      },
-      {
-        "global": "child abuse punishment",
-        "korean": "아동학대범죄 처벌 특례법"
+        "global": "measures",
+        "korean": "시책"
       }
-    ]
+    ],
+    "origin": [
+      "UN"
+    ],
+    "koreanAgency": [
+      "보건복지부"
+    ],
+    "yearRange": "1989–2011"
   },
   "cedaw-gender-1": {
-    "confidence": 0,
+    "confidence": 80,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "elimination of discrimination against women",
-        "korean": "여성차별철폐(양성평등기본법)"
+        "global": "CEDAW",
+        "korean": "유엔여성차별철폐협약"
       },
       {
-        "global": "equality in legislation (Art. 2)",
-        "korean": "입법·정책 의무(제2·3조 구체화)"
-      },
-      {
-        "global": "advancement of women (Art. 3)",
-        "korean": "양성평등정책기본계획"
+        "global": "report",
+        "korean": "이행보고서"
       }
-    ]
+    ],
+    "origin": [
+      "UN"
+    ],
+    "koreanAgency": [
+      "성평등가족부"
+    ],
+    "yearRange": "1979–2014"
   },
   "weee-rohs-1": {
     "confidence": 60,
@@ -1756,5 +1750,54 @@
         "korean": "청각장애인 등 대체자료(제33조의2)"
       }
     ]
+  },
+  "pred-ai-safety-redteaming-1": {
+    "confidence": 75,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "assess and mitigate risks",
+        "korean": "위험을 식별ㆍ평가ㆍ완화"
+      },
+      {
+        "global": "serious incidents",
+        "korean": "안전사고"
+      },
+      {
+        "global": "cumulative computation",
+        "korean": "누적 연산량"
+      }
+    ]
+  },
+  "pred-tokenized-securities-1": {
+    "confidence": 60,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "distributed ledger",
+        "korean": "분산원장"
+      }
+    ]
+  },
+  "maritime-recycling-1": {
+    "confidence": 85,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "hazardous materials",
+        "korean": "유해물질"
+      },
+      {
+        "global": "recycling yards",
+        "korean": "재활용시설"
+      }
+    ],
+    "origin": [
+      "IMO"
+    ],
+    "koreanAgency": [
+      "해양수산부"
+    ],
+    "yearRange": "2009–2026"
   }
 }

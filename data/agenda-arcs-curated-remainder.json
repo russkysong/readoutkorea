@@ -1,45 +1,39 @@
 {
   "generatedAt": "2026-07-20",
-  "count": 327,
+  "count": 354,
   "note": "Promoted with dual global/Korean purpose, stage sides, and reasoning echo from existing pattern fields only. Hand-curated batch and echo agenda_arc still win. Not a claim of coordination.",
   "arcs": {
     "ai-1": {
-      "purpose": "The EU AI Act (Regulation 2024/1689) requires providers of high-risk and generative AI systems to ensure transparency — including clear labeling when users interact with AI-generated text, audio, image, or video.",
-      "purposeKo": "EU AI법(규정 2024/1689)은 고위험·생성형 AI 시스템 제공자에게 투명성을 요구하며, 사용자가 AI 생성 텍스트·음성·이미지·영상과 상호작용할 때 명확한 라벨링을 포함한다.",
-      "koreanPurpose": "국가법령정보센터 · 인공지능기본법 — 「인공지능기본법」(2025.1.21 공포, 2026.1.22 시행): AI 생성 콘텐츠 라벨링 의무, 허위조작정보(딥페이크) 관련 조항, 과태료. EU AI법 Article 50 투명성 의무와 동일한 \"라벨링·투명성\" 어휘를 한국 법령 조문으로 전환.",
-      "koreanPurposeKo": "「인공지능기본법」(2025.1.21 공포, 2026.1.22 시행): AI 생성 콘텐츠 라벨링 의무, 허위조작정보(딥페이크) 관련 조항, 과태료. EU AI법 Article 50 투명성 의무와 동일한 \"라벨링·투명성\" 어휘를 한국 법령 조문으로 전환.",
-      "reasoningEcho": "Global purpose leads with “The EU AI Act (Regulation 2024/1689) requires providers of high-risk and generative AI systems to e…”; Korean purpose leads with “「인공지능기본법」(2025.1.21 공포, 2026.1.22 시행): AI 생성 콘텐츠 라벨링 의무, 허위조작정보(딥페이크) 관련 조항, 과태료.”. Framing comparison only.",
-      "reasoningEchoKo": "글로벌 목적은 “The EU AI Act (Regulation 2024/1689) requires providers of high-risk and generative AI systems to e…”, 한국 목적은 “「인공지능기본법」(2025.1.21 공포, 2026.1.22 시행): AI 생성 콘텐츠 라벨링 의무, 허위조작정보(딥페이크) 관련 조항, 과태료.”로 시작. 프레이밍 비교만.",
-      "startedWhere": "EU · UN · WEF",
-      "startedHow": "2024 passage → 2026.01.22 enforcement (verify on law.go.kr)",
+      "purpose": "Article 50(2) of the EU AI Act requires providers of generative AI to mark synthetic audio, images, video and text so that it can be detected as artificial.",
+      "purposeKo": "EU AI법 제50조제2항은 생성형 AI 제공자가 합성 음성·이미지·영상·텍스트를 인공적으로 만든 것임을 알 수 있게 표시하도록 한다.",
+      "koreanPurpose": "Article 31 of the AI Framework Act requires AI businesses to label generative AI output.",
+      "koreanPurposeKo": "「인공지능기본법」 제31조는 인공지능사업자가 생성형 인공지능의 결과물에 그 사실을 표시하도록 한다.",
+      "reasoningEcho": "The Korean guideline lists the EU rule as a foreign example, next to laws of other countries. It does not say Korea copied it.",
+      "reasoningEchoKo": "한국 지침은 EU 규정을 다른 나라 법과 나란히 해외 사례로 소개한다. 그대로 따랐다고 밝히지는 않는다.",
+      "startedWhere": "EU",
+      "startedHow": "EU AI Act 2024.06.13 → AI Framework Act 2025.01.21, in force 2026.01.22",
       "stages": [
         {
-          "kind": "capability",
-          "side": "global",
-          "title": "AI / generative media capability",
-          "titleKo": "AI·생성 미디어 역량",
-          "summary": "Pattern text references AI or generative-media capability that later regulation addresses.",
-          "summaryKo": "패턴 본문이 이후 규제가 다루는 AI·생성 미디어 역량을 언급.",
-          "where": "EU",
-          "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
-        },
-        {
-          "kind": "soft_law",
+          "kind": "legislation",
           "year": "2024",
-          "title": "passage",
-          "summary": "2024 passage",
+          "title": "EU AI Act, Article 50",
+          "titleKo": "EU AI법 제50조",
+          "summary": "Article 50(2) of the EU AI Act requires providers of generative AI to mark synthetic audio, images, video and text so that it can be detected as artificial.",
+          "summaryKo": "EU AI법 제50조제2항은 생성형 AI 제공자가 합성 음성·이미지·영상·텍스트를 인공적으로 만든 것임을 알 수 있게 표시하도록 한다.",
           "where": "EU",
           "side": "global",
           "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
         },
         {
-          "kind": "enforcement",
-          "year": "2026.01",
-          "title": "enforcement (verify on law.go.kr)",
-          "summary": "2026.01.22 enforcement (verify on law.go.kr)",
-          "where": "EU",
+          "kind": "legislation",
+          "year": "2025",
+          "title": "AI Framework Act, Article 31",
+          "titleKo": "인공지능기본법 제31조",
+          "summary": "Article 31 of the AI Framework Act requires AI businesses to label generative AI output.",
+          "summaryKo": "「인공지능기본법」 제31조는 인공지능사업자가 생성형 인공지능의 결과물에 그 사실을 표시하도록 한다.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EA%B8%B0%EB%B3%B8%EB%B2%95"
+          "sourceUrl": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법"
         }
       ]
     },
@@ -356,31 +350,36 @@
       ]
     },
     "who-ihr-1": {
-      "purpose": "Amended International Health Regulations enter into force in September 2025, reshaping global pandemic preparedness and national health sovereignty.",
-      "purposeKo": "2025년 9월 개정 국제보건규칙(IHR)이 발효되며, 글로벌 팬데믹 대비와 국가 보건 주권이 재편된다.",
-      "koreanPurpose": "질병관리청(KDCA) — WHO 개정 국제보건규칙(IHR) 2025.09 발효 — 한국 질병관리청·보건복지부 대응 체계 조정(공식 회의록·지침 확인).",
-      "koreanPurposeKo": "WHO 개정 국제보건규칙(IHR) 2025.09 발효 — 한국 질병관리청·보건복지부 대응 체계 조정(공식 회의록·지침 확인).",
-      "reasoningEcho": "Global purpose leads with “Amended International Health Regulations enter into force in September 2025, reshaping global pande…”; Korean purpose leads with “WHO 개정 국제보건규칙(IHR) 2025.09 발효 — 한국 질병관리청·보건복지부 대응 체계 조정(공식 회의록·지침 확인).”. Framing comparison only.",
-      "reasoningEchoKo": "글로벌 목적은 “Amended International Health Regulations enter into force in September 2025, reshaping global pande…”, 한국 목적은 “WHO 개정 국제보건규칙(IHR) 2025.09 발효 — 한국 질병관리청·보건복지부 대응 체계 조정(공식 회의록·지침 확인).”로 시작. 프레이밍 비교만.",
+      "purpose": "The International Health Regulations (2005) are binding rules on how countries detect, report and respond to health risks that can cross borders.",
+      "purposeKo": "국제보건규칙(2005)은 국경을 넘을 수 있는 보건 위험을 각국이 발견하고 알리고 대응하는 방법을 정한 구속력 있는 규칙이다.",
+      "koreanPurpose": "The 2009 rewrite of the Infectious Disease Control Act added a category of diseases under WHO surveillance because the International Health Regulations had widened their scope.",
+      "koreanPurposeKo": "2009년 전부개정된 「감염병의 예방 및 관리에 관한 법률」은 국제보건규칙의 관리 대상이 넓어진 데 맞춰 ‘세계보건기구 감시대상 감염병’을 새로 두었다.",
+      "reasoningEcho": "The official reason for the 2009 law names the International Health Regulations.",
+      "reasoningEchoKo": "2009년 개정이유가 국제보건규칙을 직접 언급한다.",
       "startedWhere": "WHO",
-      "startedHow": "2025.06 entry into force → Korea adaptation ongoing",
+      "startedHow": "International Health Regulations 2005 → Infectious Disease Control Act 2009.12.29, in force 2010.12.30",
       "stages": [
         {
-          "kind": "soft_law",
-          "year": "2025.06",
-          "title": "entry into force",
-          "summary": "2025.06 entry into force",
+          "kind": "legislation",
+          "year": "2005",
+          "title": "International Health Regulations (2005)",
+          "titleKo": "국제보건규칙(2005)",
+          "summary": "The International Health Regulations (2005) are binding rules on how countries detect, report and respond to health risks that can cross borders.",
+          "summaryKo": "국제보건규칙(2005)은 국경을 넘을 수 있는 보건 위험을 각국이 발견하고 알리고 대응하는 방법을 정한 구속력 있는 규칙이다.",
           "where": "WHO",
           "side": "global",
-          "sourceUrl": "https://www.who.int/news/item/19-09-2025-amended-international-health-regulations-enter-into-force"
+          "sourceUrl": "https://www.who.int/health-topics/international-health-regulations"
         },
         {
           "kind": "legislation",
-          "title": "Korea adaptation ongoing",
-          "summary": "Korea adaptation ongoing",
+          "year": "2009",
+          "title": "Infectious Disease Control Act rewrite",
+          "titleKo": "감염병예방법",
+          "summary": "The 2009 rewrite of the Infectious Disease Control Act added a category of diseases under WHO surveillance because the International Health Regulations had widened their scope.",
+          "summaryKo": "2009년 전부개정된 「감염병의 예방 및 관리에 관한 법률」은 국제보건규칙의 관리 대상이 넓어진 데 맞춰 ‘세계보건기구 감시대상 감염병’을 새로 두었다.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.kdca.go.kr/"
+          "sourceUrl": "https://www.law.go.kr/법령/감염병의예방및관리에관한법률"
         }
       ]
     },
@@ -740,42 +739,36 @@
       ]
     },
     "climate-001": {
-      "purpose": "Network for Greening the Financial System (NGFS) provides central banks with climate scenarios, stress testing methodologies, and climate-related disclosure guidance to integrate climate risks into monetary policy and financial stability frameworks.",
-      "purposeKo": "금융시스템 녹화 네트워크(NGFS)가 중앙은행에 기후 시나리오, 스트레스 테스트 방법론, 기후 관련 공시 지침을 제공하여 기후 리스크를 통화정책과 금융안정 프레임워크에 통합한다.",
-      "koreanPurpose": "한국은행 · 기후 리스크 보고서 — 한국은행: NGFS 시나리오 기반 기후 스트레스 테스트 실시, 기후리스크 전담팀 설치, 외환보유고 ESG 자산 편입 및 석탄·화석연료 배제, 기후 시나리오 분석 강화.",
-      "koreanPurposeKo": "한국은행: NGFS 시나리오 기반 기후 스트레스 테스트 실시, 기후리스크 전담팀 설치, 외환보유고 ESG 자산 편입 및 석탄·화석연료 배제, 기후 시나리오 분석 강화.",
-      "reasoningEcho": "Observed framing link: epistemic community — NGFS echo. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: epistemic community — NGFS echo. 공모 주장이 아님.",
-      "startedWhere": "NGFS · BIS",
-      "startedHow": "2021 NGFS membership → 2025 climate stress test",
+      "purpose": "The Network for Greening the Financial System (NGFS), a group of central banks and supervisors, publishes climate scenarios for testing financial risk.",
+      "purposeKo": "녹색금융협의체(NGFS)는 중앙은행과 감독기구의 모임으로, 금융 위험을 살피는 데 쓰는 기후 시나리오를 낸다.",
+      "koreanPurpose": "The Bank of Korea used NGFS climate scenarios to study how physical climate risk affects the economy, industry output and financial stability.",
+      "koreanPurposeKo": "한국은행은 NGFS 기후 시나리오를 써서 물리적 기후위험이 실물경제와 산업 생산, 금융안정에 미치는 영향을 분석했다.",
+      "reasoningEcho": "The Bank of Korea names the NGFS scenarios as an input to its study.",
+      "reasoningEchoKo": "한국은행이 NGFS 시나리오를 분석에 썼다고 밝힌다.",
+      "startedWhere": "NGFS",
+      "startedHow": "NGFS founded 2017 → Bank of Korea climate risk work from 2021",
       "stages": [
         {
-          "kind": "capability",
-          "side": "global",
-          "title": "Climate risk analytics capability",
-          "titleKo": "기후 리스크 분석 역량",
-          "summary": "Pattern text references climate scenario / stress-testing analytics.",
-          "summaryKo": "패턴 본문이 기후 시나리오·스트레스 테스트 분석을 언급.",
-          "where": "NGFS",
-          "sourceUrl": "https://www.ngfs.net"
-        },
-        {
           "kind": "soft_law",
-          "year": "2021",
-          "title": "NGFS membership",
-          "summary": "2021 NGFS membership",
+          "year": "2017",
+          "title": "NGFS climate scenarios",
+          "titleKo": "NGFS 기후 시나리오",
+          "summary": "The Network for Greening the Financial System (NGFS), a group of central banks and supervisors, publishes climate scenarios for testing financial risk.",
+          "summaryKo": "녹색금융협의체(NGFS)는 중앙은행과 감독기구의 모임으로, 금융 위험을 살피는 데 쓰는 기후 시나리오를 낸다.",
           "where": "NGFS",
           "side": "global",
-          "sourceUrl": "https://www.ngfs.net"
+          "sourceUrl": "https://www.ngfs.net/ngfs-scenarios-portal/"
         },
         {
-          "kind": "pilot",
-          "year": "2025",
-          "title": "climate stress test",
-          "summary": "2025 climate stress test",
-          "where": "NGFS",
+          "kind": "other",
+          "year": "2021",
+          "title": "Bank of Korea climate risk study",
+          "titleKo": "기후변화 연구",
+          "summary": "The Bank of Korea used NGFS climate scenarios to study how physical climate risk affects the economy, industry output and financial stability.",
+          "summaryKo": "한국은행은 NGFS 기후 시나리오를 써서 물리적 기후위험이 실물경제와 산업 생산, 금융안정에 미치는 영향을 분석했다.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.bok.or.kr"
+          "sourceUrl": "https://www.bok.or.kr/eng/main/contents.do?menuNo=400506"
         }
       ]
     },
@@ -811,33 +804,36 @@
       ]
     },
     "csddd-001": {
-      "purpose": "EU Corporate Sustainability Due Diligence Directive (CSDDD) requires companies to conduct due diligence on human rights and environmental impacts throughout their global value chains.",
-      "purposeKo": "EU 기업 지속가능성 실사 지침(CSDDD)이 기업에 글로벌 가치사슬 전반에 걸친 인권·환경 실사를 의무화한다.",
-      "koreanPurpose": "산업통상부 · EU 공급망실사지침 참고자료 — 「공급망 실사 법안」 논의 (2025~2026): 기업의 글로벌 공급망 내 인권 침해 및 환경 파괴 예방 의무 도입을 위한 법안 발의 및 검토.",
-      "koreanPurposeKo": "「공급망 실사 법안」 논의 (2025~2026): 기업의 글로벌 공급망 내 인권 침해 및 환경 파괴 예방 의무 도입을 위한 법안 발의 및 검토.",
-      "reasoningEcho": "Observed framing link: emulation — CSDDD supply chain echo (pending). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: emulation — CSDDD supply chain echo (pending). 공모 주장이 아님.",
-      "startedWhere": "EU (CSDDD)",
-      "startedHow": "2024 EU CSDDD → 2025-2026 Korea discussion phase",
-      "startedHowKo": "Directive + Domestic Legislation (pending) · emulation, coercion via standards, market pressure",
+      "purpose": "The EU directive on corporate sustainability due diligence requires large companies to find and address human rights and environmental harm in their own operations and supply chains.",
+      "purposeKo": "EU 공급망 실사지침은 큰 기업이 자사와 공급망에서 생기는 인권·환경 피해를 찾아 바로잡도록 한다.",
+      "koreanPurpose": "The industry ministry has held briefings on the directive for Korean companies since 2024.",
+      "koreanPurposeKo": "산업통상부는 2024년부터 이 지침에 대비한 기업 설명회를 열었다.",
+      "reasoningEcho": "The ministry’s notices name the directive. They concern exporters who must follow EU law, not a Korean law based on it.",
+      "reasoningEchoKo": "부처 보도자료가 이 지침을 직접 언급한다. EU법을 따라야 하는 수출기업 지원이며, 이를 본뜬 국내 법률은 아니다.",
+      "startedWhere": "EU",
+      "startedHow": "EU directive 2024.06.13 → industry ministry briefings from 2024.11",
       "stages": [
         {
-          "kind": "soft_law",
+          "kind": "legislation",
           "year": "2024",
-          "title": "EU CSDDD",
-          "summary": "2024 EU CSDDD",
-          "where": "EU (CSDDD)",
+          "title": "EU Directive 2024/1760",
+          "titleKo": "EU 공급망 실사지침",
+          "summary": "The EU directive on corporate sustainability due diligence requires large companies to find and address human rights and environmental harm in their own operations and supply chains.",
+          "summaryKo": "EU 공급망 실사지침은 큰 기업이 자사와 공급망에서 생기는 인권·환경 피해를 찾아 바로잡도록 한다.",
+          "where": "EU",
           "side": "global",
-          "sourceUrl": "https://eur-lex.europa.eu/eli/dir/2024/1760"
+          "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1760"
         },
         {
-          "kind": "legislation",
-          "year": "2025-2026",
-          "title": "Korea discussion phase",
-          "summary": "2025-2026 Korea discussion phase",
-          "where": "국회",
+          "kind": "other",
+          "year": "2024",
+          "title": "Industry ministry briefings",
+          "titleKo": "보도자료",
+          "summary": "The industry ministry has held briefings on the directive for Korean companies since 2024.",
+          "summaryKo": "산업통상부는 2024년부터 이 지침에 대비한 기업 설명회를 열었다.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.assembly.go.kr"
+          "sourceUrl": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172507/view"
         }
       ]
     },
@@ -1080,42 +1076,36 @@
       ]
     },
     "basel-climate-1": {
-      "purpose": "Carry BIS rules into domestic effect: align Korean Banking Supervision under BIS Basel III Climate Risk.",
-      "purposeKo": "바젤위원회가 은행 기후 리스크 원칙(필러 1/2)을 확정하며, 한국 감독당국은 기후 노출에 대한 자본적정성 및 리스크가중치 지침을 조정함.",
-      "koreanPurpose": "금융감독원 — 금융감독원·한국은행 은행권 기후 리스크 관리 가이드라인, Basel 기후 원칙 이행: 국제 은행 규제가 국내 은행 감독에 직접 투영.",
-      "koreanPurposeKo": "금융감독원·한국은행 은행권 기후 리스크 관리 가이드라인, Basel 기후 원칙 이행: 국제 은행 규제가 국내 은행 감독에 직접 투영.",
-      "reasoningEcho": "Observed framing link: prudential regulation echo — Basel III climate. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: prudential regulation echo — Basel III climate. 공모 주장이 아님.",
+      "purpose": "In June 2022 the Basel Committee published principles for how banks should manage, and supervisors should oversee, climate-related financial risk.",
+      "purposeKo": "바젤은행감독위원회는 2022년 6월 은행의 기후 관련 금융위험 관리와 감독에 관한 원칙을 발표했다.",
+      "koreanPurpose": "In September 2022 the Financial Supervisory Service set up a working group with Korean banks, insurers and others to prepare climate stress tests.",
+      "koreanPurposeKo": "금융감독원은 2022년 9월 국내 은행과 보험사 등이 참여하는 기후 시나리오 공동작업반을 꾸려 기후 스트레스테스트를 준비했다.",
+      "reasoningEcho": "The Korean notice names the Basel principles three months after they came out. It is about stress tests, not capital rules.",
+      "reasoningEchoKo": "한국 보도자료는 원칙이 나온 지 석 달 뒤 이를 언급한다. 자본규제가 아니라 스트레스테스트에 관한 내용이다.",
       "startedWhere": "BIS",
-      "startedHow": "2024 Basel climate principles → 2025 Korea banking supervision update",
+      "startedHow": "Basel principles 2022.06.15 → Financial Supervisory Service 2022.09.19",
       "stages": [
         {
-          "kind": "capability",
-          "side": "global",
-          "title": "Climate risk analytics capability",
-          "titleKo": "기후 리스크 분석 역량",
-          "summary": "Pattern text references climate scenario / stress-testing analytics.",
-          "summaryKo": "패턴 본문이 기후 시나리오·스트레스 테스트 분석을 언급.",
-          "where": "BIS",
-          "sourceUrl": "https://www.bis.org/bcbs/publ/d532.htm"
-        },
-        {
           "kind": "soft_law",
-          "year": "2024",
-          "title": "Basel climate principles",
-          "summary": "2024 Basel climate principles",
+          "year": "2022",
+          "title": "Basel climate risk principles",
+          "titleKo": "바젤위원회 기후위험 원칙",
+          "summary": "In June 2022 the Basel Committee published principles for how banks should manage, and supervisors should oversee, climate-related financial risk.",
+          "summaryKo": "바젤은행감독위원회는 2022년 6월 은행의 기후 관련 금융위험 관리와 감독에 관한 원칙을 발표했다.",
           "where": "BIS",
           "side": "global",
           "sourceUrl": "https://www.bis.org/bcbs/publ/d532.htm"
         },
         {
-          "kind": "legislation",
-          "year": "2025",
-          "title": "Korea banking supervision update",
-          "summary": "2025 Korea banking supervision update",
+          "kind": "other",
+          "year": "2022",
+          "title": "Climate stress test working group",
+          "titleKo": "보도자료",
+          "summary": "In September 2022 the Financial Supervisory Service set up a working group with Korean banks, insurers and others to prepare climate stress tests.",
+          "summaryKo": "금융감독원은 2022년 9월 국내 은행과 보험사 등이 참여하는 기후 시나리오 공동작업반을 꾸려 기후 스트레스테스트를 준비했다.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.fss.or.kr/"
+          "sourceUrl": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=56844&menuNo=200218"
         }
       ]
     },
@@ -1159,91 +1149,100 @@
       ]
     },
     "quantum-nist-1": {
-      "purpose": "Carry US rules into domestic effect: align Korea under NIST Post-Quantum Cryptography.",
-      "purposeKo": "NIST가 양자내성암호 표준(ML-KEM, ML-DSA, SLH-DSA)을 확정하며, 한국 KISA 및 조달청은 국내 표준과 이전 로드맵을 정렬함.",
-      "koreanPurpose": "한국인터넷진흥원(KISA) — KISA 양자내성암호 기술 로드맵, NIST PQC 알고리즘 채택 및 국내 표준화: 미국 표준의 국내 보안 정책 직접 이식.",
-      "koreanPurposeKo": "KISA 양자내성암호 기술 로드맵, NIST PQC 알고리즘 채택 및 국내 표준화: 미국 표준의 국내 보안 정책 직접 이식.",
-      "reasoningEcho": "Observed framing link: standards-setting echo — NIST → KISA alignment. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: standards-setting echo — NIST → KISA alignment. 공모 주장이 아님.",
+      "purpose": "Help organizations move to cryptography that can resist quantum computers.",
+      "purposeKo": "각 기관이 양자컴퓨터에도 안전한 암호로 전환하도록 돕는다.",
+      "koreanPurpose": "Protect critical information infrastructure from quantum security threats.",
+      "koreanPurposeKo": "주요정보통신기반시설의 양자보안 위협에 대응한다.",
+      "reasoningEcho": "Both respond to the same threat. The Korean article does not cite NIST.",
+      "reasoningEchoKo": "두 문서는 같은 위협에 대응한다. 한국 조문은 NIST를 인용하지 않는다.",
       "startedWhere": "US",
-      "startedHow": "2024 NIST finalization → 2025 Korea PQC roadmap",
+      "startedHow": "2024 NIST standards → 2026 Quantum Science and Technology Act, Article 18-2",
       "stages": [
         {
           "kind": "soft_law",
           "year": "2024",
-          "title": "NIST finalization",
-          "summary": "2024 NIST finalization",
+          "title": "NIST standards",
+          "titleKo": "NIST 표준",
+          "summary": "NIST released its three main post-quantum standards.",
+          "summaryKo": "NIST가 주요 양자내성암호 표준 세 개를 발표했다.",
           "where": "US",
           "side": "global",
           "sourceUrl": "https://csrc.nist.gov/projects/post-quantum-cryptography"
         },
         {
           "kind": "legislation",
-          "year": "2025",
-          "title": "Korea PQC roadmap",
-          "summary": "2025 Korea PQC roadmap",
+          "year": "2026",
+          "title": "Quantum security article",
+          "titleKo": "양자보안 조항",
+          "summary": "Article 18-2 took effect on November 20, 2026.",
+          "summaryKo": "제18조의2가 2026년 11월 20일 시행되었다.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.kisa.or.kr/"
+          "sourceUrl": "https://www.law.go.kr/법령/양자과학기술및양자산업육성에관한법률"
         }
       ]
     },
     "crypto-tax-1": {
-      "purpose": "Carry OECD rules into domestic effect: align Korean Crypto Asset Taxation under OECD CARF.",
-      "purposeKo": "OECD 가상자산보고체계(CARF)가 암호화폐 거래 정보의 자동 교환을 설정하며, 한국은 글로벌 최저기준에 맞춰 가상자산 과세를 유예 및 재시행 논의함.",
-      "koreanPurpose": "기획재정부 — 기획재정부·국세청 가상자산 과세(2025 재시행 논의), OECD CARF 정보 교환: 글로벌 암호화폐 과세 조화가 국내 세법 개편의 외부 기준.",
-      "koreanPurposeKo": "기획재정부·국세청 가상자산 과세(2025 재시행 논의), OECD CARF 정보 교환: 글로벌 암호화폐 과세 조화가 국내 세법 개편의 외부 기준.",
-      "reasoningEcho": "Observed framing link: tax harmonization — OECD CARF echo. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: tax harmonization — OECD CARF echo. 공모 주장이 아님.",
+      "purpose": "Let tax authorities exchange information on crypto transactions automatically.",
+      "purposeKo": "과세당국이 암호화자산 거래 정보를 자동으로 교환하게 한다.",
+      "koreanPurpose": "Support the regular exchange of tax information with treaty partners.",
+      "koreanPurposeKo": "조세조약 상대국과 정기적으로 과세 정보를 교환한다.",
+      "reasoningEcho": "The Korean notice names CARF and tells companies to follow it.",
+      "reasoningEchoKo": "한국 고시는 CARF를 명시하고 사업자가 이를 따르도록 한다.",
       "startedWhere": "OECD",
-      "startedHow": "2022 OECD CARF → 2025 Korea virtual asset tax debate",
+      "startedHow": "2023 OECD standard → 2026 International Tax Adjustment Act, Article 36(6)",
       "stages": [
         {
-          "kind": "capability",
-          "side": "global",
-          "title": "Virtual-asset market rails",
-          "titleKo": "가상자산 시장 레일",
-          "summary": "Pattern text references crypto/virtual-asset rails that soft law later covers.",
-          "summaryKo": "패턴 본문이 이후 연성규범이 다루는 가상자산 레일을 언급.",
-          "where": "OECD",
-          "sourceUrl": "https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en.html"
-        },
-        {
           "kind": "soft_law",
-          "year": "2022",
-          "title": "OECD CARF",
-          "summary": "2022 OECD CARF",
+          "year": "2023",
+          "title": "OECD standard",
+          "titleKo": "OECD 기준",
+          "summary": "The OECD Council added CARF to its recommended standards on June 8, 2023.",
+          "summaryKo": "OECD 이사회가 2023년 6월 8일 권고 기준에 CARF를 포함했다.",
           "where": "OECD",
           "side": "global",
-          "sourceUrl": "https://www.oecd.org/en/publications/international-standards-for-automatic-exchange-of-information-in-tax-matters_896d79d1-en.html"
+          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0407"
         },
         {
           "kind": "legislation",
-          "year": "2025",
-          "title": "Korea virtual asset tax debate",
-          "summary": "2025 Korea virtual asset tax debate",
+          "year": "2026",
+          "title": "Crypto data exchange",
+          "titleKo": "암호화자산 정보 교환",
+          "summary": "Article 36(6) has covered crypto transactions since January 1, 2026.",
+          "summaryKo": "제36조제6항이 2026년 1월 1일부터 암호화자산 거래에 적용된다.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.mof.go.kr/"
+          "sourceUrl": "https://www.law.go.kr/법령/국제조세조정에관한법률"
+        },
+        {
+          "kind": "legislation",
+          "year": "2026",
+          "title": "Ministry notice names CARF",
+          "titleKo": "고시에 CARF 명시",
+          "summary": "Article 2 of the notice, in force since January 2, 2026, requires it to be read in line with CARF.",
+          "summaryKo": "2026년 1월 2일 시행된 고시 제2조는 고시를 CARF에 부합하게 해석하도록 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000273080"
         }
       ]
     },
     "maritime-recycling-1": {
-      "purpose": "The IMO Hong Kong Convention entered into force on 26 June 2025. It requires ship-specific hazardous-material inventories, surveys, authorized recycling facilities for Party-flag ships, facility operating plans and vessel-specific recycling plans.",
-      "purposeKo": "The IMO Hong Kong Convention entered into force on 26 June 2025. It requires ship-specific hazardous-material inventories, surveys, authorized recycling facilities for Party-flag ships, facility operating plans and vessel-specific recycling plans.",
-      "koreanPurpose": "국제선박재활용법(법률 제21512호, 2026.3.31 제정, 2027.4.1 시행 예정)은 홍콩협약 이행을 목적으로 한다. 국제항해 대한민국 선박 500톤 이상과 재활용시설에 적용하며 외국선박은 열거된 조항만 적용한다. 비상업 공공선박·해양사고 수습 해체 등 예외가 있다. 유해물질목록 작성·검인·유지·비치, 시설인증과 재활용계획 승인을 규정한다. 제17조제5항은 계획 승인을 해양환경관리법 제111조 신고로 간주한다. 협약 당사국 지위는 이 법만으로 확인되지 않는다.",
-      "koreanPurposeKo": "국제선박재활용법(법률 제21512호, 2026.3.31 제정, 2027.4.1 시행 예정)은 홍콩협약 이행을 목적으로 한다. 국제항해 대한민국 선박 500톤 이상과 재활용시설에 적용하며 외국선박은 열거된 조항만 적용한다. 비상업 공공선박·해양사고 수습 해체 등 예외가 있다. 유해물질목록 작성·검인·유지·비치, 시설인증과 재활용계획 승인을 규정한다. 제17조제5항은 계획 승인을 해양환경관리법 제111조 신고로 간주한다. 협약 당사국 지위는 이 법만으로 확인되지 않는다.",
-      "reasoningEcho": "Observed framing link: treaty implementation — IMO maritime regulation echo. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty implementation — IMO maritime regulation echo. 공모 주장이 아님.",
+      "purpose": "The IMO adopted the Hong Kong Convention in May 2009. Ships must carry a list of the hazardous materials on board, and recycling yards must be authorized. It entered into force on 26 June 2025.",
+      "purposeKo": "IMO는 2009년 5월 홍콩협약을 채택했다. 선박은 유해물질 목록을 갖추어야 하고, 재활용시설은 승인을 받아야 한다. 협약은 2025년 6월 26일 발효했다.",
+      "koreanPurpose": "The ship recycling law of 31 March 2026 was written to bring the Hong Kong Convention into Korean law. Lists of hazardous materials must be approved, and recycling yards must be certified. It takes effect on 1 April 2027.",
+      "koreanPurposeKo": "2026년 3월 31일 제정된 선박재활용법은 홍콩협약의 내용을 국내법에 반영하려고 만들었다. 유해물질 목록을 검인받게 하고, 재활용시설은 인증을 받게 한다. 2027년 4월 1일 시행한다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “The law reflects the rules of the Hong Kong Convention, adopted by the IMO in May 2009, so that Korea complies with it and protects health, property and the environment.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “2009년 5월 국제해사기구(IMO)가 채택한 「2009년 안전하고 환경친화적인 선박재활용을 위한 홍콩 국제협약」에서 규정하고 있는 사항을 국내법 제정을 통하여 반영함으로써 협약을 준수하고 국민의 건강 및 재산과 환경을 보호하려는 것임”",
       "startedWhere": "IMO",
-      "startedHow": "HKC effective 2025-06-26; Korean law enacted 2026-03-31, effective 2027-04-01",
-      "startedHowKo": "국내법은 제정되었으나 2027.4.1 시행 예정",
+      "startedHow": "2009.05.15 → 2026.03.31",
+      "startedHowKo": "2009.05.15 → 2026.03.31",
       "stages": [
         {
-          "kind": "other",
-          "year": "2025",
-          "title": "HKC entry into force",
-          "summary": "The IMO Hong Kong Convention entered into force on 26 June 2025. It requires ship-specific hazardous-material inventories, surveys, authorized recycling facilities for Party-flag ships, facility operating plans and vessel-specific recycling plans.",
+          "kind": "soft_law",
+          "year": "2009",
+          "title": "IMO Hong Kong Convention",
+          "summary": "The IMO adopted the Hong Kong Convention in May 2009. Ships must carry a list of the hazardous materials on board, and recycling yards must be authorized. It entered into force on 26 June 2025.",
           "where": "IMO",
           "side": "global",
           "sourceUrl": "https://www.imo.org/en/ourwork/environment/pages/ship-recycling.aspx"
@@ -1251,49 +1250,42 @@
         {
           "kind": "legislation",
           "year": "2026",
-          "title": "Domestic enactment; effect scheduled 2027",
-          "summary": "국제선박재활용법(법률 제21512호, 2026.3.31 제정, 2027.4.1 시행 예정)은 홍콩협약 이행을 목적으로 한다. 국제항해 대한민국 선박 500톤 이상과 재활용시설에 적용하며 외국선박은 열거된 조항만 적용한다. 비상업 공공선박·해양사고 수습 해체 등 예외가 있다. 유해물질목록 작성·검인·유지·비치, 시설인증과 재활용계획 승인을 규정한다. 제17조제5항은 계획 승인을 해양환경관리법 제111조 신고로 간주한다. 협약 당사국 지위는 이 법만으로 확인되지 않는다.",
-          "where": "대한민국",
+          "title": "Ship recycling law",
+          "summary": "The ship recycling law of 31 March 2026 was written to bring the Hong Kong Convention into Korean law. Lists of hazardous materials must be approved, and recycling yards must be certified. It takes effect on 1 April 2027.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=00&joNo=0001&lsId=&lsiSeq=285209&urlMode=lsScJoRltInfoR"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=015094"
         }
       ]
     },
     "childcare-ecec-1": {
-      "purpose": "OECD and international early childhood education frameworks promote integration of childcare and kindergarten systems, extended hours, workforce standardization, and curriculum unity to close equity gaps and support female labor force participation.",
-      "purposeKo": "OECD 및 국제 유아교육 프레임워크가 보육·유치원 통합, 시간연장, 인력 표준화, 교과과정 통일을 통해 형평성 격차 해소와 여성 경제활동 참여를 촉진한다.",
-      "koreanPurpose": "교육부(유보통합) — 「유아교육법」·「영유아보육법」 통합(2022~2027): 교육부로 보육시설 이관(2025). 0~5세 통합형 유보통합센터·누리과정 확대.",
-      "koreanPurposeKo": "「유아교육법」·「영유아보육법」 통합(2022~2027): 교육부로 보육시설 이관(2025). 0~5세 통합형 유보통합센터·누리과정 확대.",
-      "reasoningEcho": "Observed framing link: policy learning — OECD early childhood template echo. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: policy learning — OECD early childhood template echo. 공모 주장이 아님.",
+      "purpose": "The 2006 OECD report Starting Strong II advises countries to put early childhood education and care under one lead ministry. It reviewed twenty countries, Korea among them.",
+      "purposeKo": "2006년 OECD 보고서 「Starting Strong II」는 유아교육과 보육을 한 주무 부처에 맡기도록 권한다. 한국을 포함한 20개국을 검토했다.",
+      "koreanPurpose": "The 2023 amendment to the Government Organization Act moved childcare from the health ministry to the education ministry.",
+      "koreanPurposeKo": "2023년 12월 26일 개정된 「정부조직법」은 보건복지부가 맡던 영유아 보육을 교육부로 옮겼다.",
+      "reasoningEcho": "Both put childcare and early education under one ministry. The OECD and the education ministry held a seminar on this in Seoul in 2015. The stated reason for the 2023 amendment does not mention the OECD.",
+      "reasoningEchoKo": "둘 다 보육과 유아교육을 한 부처에 모은다. OECD와 교육부는 2015년 서울에서 이 주제로 세미나를 열었다. 2023년 개정 이유에는 OECD가 나오지 않는다.",
       "startedWhere": "OECD",
-      "startedHow": "2022 integration plan → 2025 childcare transfer → ongoing",
-      "startedHowKo": "OECD Framework + National Integration Plan · policy learning, epistemic community, norm diffusion",
+      "startedHow": "OECD report 2006.09.14 → Government Organization Act amended 2023.12.26, in force 2024.06.27",
+      "startedHowKo": "OECD 보고서 2006.09.14 → 「정부조직법」 개정 2023.12.26, 시행 2024.06.27",
       "stages": [
         {
           "kind": "soft_law",
-          "year": "2022",
-          "title": "integration plan",
-          "summary": "2022 integration plan",
+          "year": "2006",
+          "title": "OECD, Starting Strong II",
+          "summary": "The 2006 OECD report Starting Strong II advises countries to put early childhood education and care under one lead ministry. It reviewed twenty countries, Korea among them.",
           "where": "OECD",
           "side": "global",
-          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0346"
+          "sourceUrl": "https://www.oecd.org/en/publications/starting-strong-ii_9789264035461-en.html"
         },
         {
-          "kind": "other",
-          "year": "2025",
-          "title": "childcare transfer",
-          "summary": "2025 childcare transfer",
-          "where": "OECD",
-          "side": "global"
-        },
-        {
-          "kind": "soft_law",
-          "title": "ongoing",
-          "summary": "ongoing",
-          "where": "OECD",
+          "kind": "legislation",
+          "year": "2023",
+          "title": "Government Organization Act, amended",
+          "summary": "The 2023 amendment moved childcare from the health ministry to the education ministry.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.moe.go.kr/"
+          "sourceUrl": "https://www.law.go.kr/법령/정부조직법"
         }
       ]
     },
@@ -1471,80 +1463,70 @@
       ]
     },
     "oecd-beps-1": {
-      "purpose": "The OECD Inclusive Framework on BEPS 2.0 Pillar Two introduces a global minimum effective tax rate of 15% for large multinational enterprises through the Income Inclusion Rule (IIR) and Undertaxed Profits Rule (UTPR); member jurisdictions transpose the GloBE Model Rules into dom…",
-      "purposeKo": "OECD 포괄적틀(BEPS 2.0) 기둥2가 대형다국적기업에 대해 수익포함규칙(IIR)·과소과세이익규칙(UTPR)을 통해 15% 글로벌 최소실효세율을 도입하며, 회원국은 GloBE 모델규칙을 국내 국제조세조정법률로 이행한다.",
-      "koreanPurpose": "기획재정부(국제조세) — 「국제조세조정에 관한 법률」 개정(2022.12.23): IIR·UTPR 도입, 2024년 회계연도부터 적용(연결매출 €750M 이상 MNE). 2023.12.31 추가개정: UTPR 2025년 시행 연기.",
-      "koreanPurposeKo": "「국제조세조정에 관한 법률」 개정(2022.12.23): IIR·UTPR 도입, 2024년 회계연도부터 적용(연결매출 €750M 이상 MNE). 2023.12.31 추가개정: UTPR 2025년 시행 연기.",
-      "reasoningEcho": "Observed framing link: regulatory emulation — OECD GloBE model rules + Korean international tax act. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: regulatory emulation — OECD GloBE model rules + Korean international tax act. 공모 주장이 아님.",
+      "purpose": "The OECD global minimum tax makes large multinational groups pay at least 15% tax on their profits in every country where they operate.",
+      "purposeKo": "OECD 글로벌최저한세는 큰 다국적기업이 사업하는 나라마다 이익의 15% 이상을 세금으로 내도록 한다.",
+      "koreanPurpose": "The International Tax Adjustment Act introduced the global minimum tax at the end of 2022.",
+      "koreanPurposeKo": "「국제조세조정에 관한 법률」은 2022년 말 글로벌최저한세를 도입했다.",
+      "reasoningEcho": "Official reasons for the amendments name the OECD guidance.",
+      "reasoningEchoKo": "개정이유가 OECD 행정지침을 직접 언급한다.",
       "startedWhere": "OECD",
-      "startedHow": "2022 enactment → 2024 amendments → 2025 enforcement decrees",
-      "startedHowKo": "OECD Inclusive Framework GloBE + International Tax Adjustment Act · standard-setting, regulatory emulation, epistemic community",
+      "startedHow": "OECD model rules 2021.12 → International Tax Adjustment Act 2022.12, later OECD guidance added",
       "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2021",
+          "title": "OECD global minimum tax rules",
+          "titleKo": "OECD 글로벌최저한세 규칙",
+          "summary": "The OECD global minimum tax makes large multinational groups pay at least 15% tax on their profits in every country where they operate.",
+          "summaryKo": "OECD 글로벌최저한세는 큰 다국적기업이 사업하는 나라마다 이익의 15% 이상을 세금으로 내도록 한다.",
+          "where": "OECD",
+          "side": "global",
+          "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/global-minimum-tax.html"
+        },
         {
           "kind": "legislation",
           "year": "2022",
-          "title": "enactment",
-          "summary": "2022 enactment",
-          "where": "OECD",
-          "side": "global",
-          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0442"
-        },
-        {
-          "kind": "other",
-          "year": "2024",
-          "title": "amendments",
-          "summary": "2024 amendments",
-          "where": "OECD",
-          "side": "global"
-        },
-        {
-          "kind": "enforcement",
-          "year": "2025",
-          "title": "enforcement decrees",
-          "summary": "2025 enforcement decrees",
-          "where": "OECD",
+          "title": "International Tax Adjustment Act",
+          "titleKo": "국제조세조정법",
+          "summary": "The International Tax Adjustment Act introduced the global minimum tax at the end of 2022.",
+          "summaryKo": "「국제조세조정에 관한 법률」은 2022년 말 글로벌최저한세를 도입했다.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.mof.go.kr/"
+          "sourceUrl": "https://www.law.go.kr/법령/국제조세조정에관한법률"
         }
       ]
     },
     "wipo-copyright-1": {
-      "purpose": "The WIPO Copyright Treaty (WCT) and WIPO Performances and Phonograms Treaty (WPPT) set international norms for copyright in the digital environment, including rights of public transmission, anti-circumvention, rights management information, and safe harbours; contracting parties…",
-      "purposeKo": "WIPO 저작권조약(WCT) 및 공연·음반조약(WPPT)이 디지털 환경에서의 저작권 국제규범(공중송신권·기술보호조치·권리관리정보·안전항구)을 설정하며, 계약당사국은 국내 저작권법을 개정하여 이행한다.",
-      "koreanPurpose": "문화체육관광부(저작권정책) — 저작권법 개정: 2003년(WCT), 2006년(WPPT) 국내 이행. 2024.2.27 법률 제20358호: 학점인정 교육기관 수업용 복제·배포·송신 허용 확대.",
-      "koreanPurposeKo": "저작권법 개정: 2003년(WCT), 2006년(WPPT) 국내 이행. 2024.2.27 법률 제20358호: 학점인정 교육기관 수업용 복제·배포·송신 허용 확대.",
-      "reasoningEcho": "Observed framing link: norm diffusion — WIPO internet treaties + Korean copyright act amendments. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: norm diffusion — WIPO internet treaties + Korean copyright act amendments. 공모 주장이 아님.",
+      "purpose": "The two 1996 WIPO treaties (WCT and WPPT) set rules for copyright online, including protection for technical locks on digital works.",
+      "purposeKo": "1996년 WIPO의 두 조약(WCT·WPPT)은 디지털 저작물의 기술적 보호조치 등 온라인 저작권 규칙을 정했다.",
+      "koreanPurpose": "The Copyright Act was rewritten on 28 December 2006 and took effect on 29 June 2007.",
+      "koreanPurposeKo": "2006년 12월 28일 전부개정된 「저작권법」은 2007년 6월 29일 시행되었다.",
+      "reasoningEcho": "The ministry’s notice names the WPPT as a reason for the rewrite.",
+      "reasoningEchoKo": "문화관광부 보도자료가 개정 목적으로 WPPT 가입을 든다.",
       "startedWhere": "WIPO",
-      "startedHow": "2004 WCT → 2009 WPPT → 2024-2026 amendments",
-      "startedHowKo": "WIPO Internet Treaties + Copyright Act Amendments · norm diffusion, regulatory emulation, standard-setting",
+      "startedHow": "WIPO treaties 1996.12.20 → Copyright Act 2006.12.28, in force 2007.06.29",
       "stages": [
         {
-          "kind": "soft_law",
-          "year": "2004",
-          "title": "WCT",
-          "summary": "2004 WCT",
+          "kind": "legislation",
+          "year": "1996",
+          "title": "WIPO Performances and Phonograms Treaty",
+          "titleKo": "WIPO 실연·음반조약",
+          "summary": "The two 1996 WIPO treaties (WCT and WPPT) set rules for copyright online, including protection for technical locks on digital works.",
+          "summaryKo": "1996년 WIPO의 두 조약(WCT·WPPT)은 디지털 저작물의 기술적 보호조치 등 온라인 저작권 규칙을 정했다.",
           "where": "WIPO",
           "side": "global",
-          "sourceUrl": "https://www.wipo.int/wipolex/en/treaties/textdetails/127"
+          "sourceUrl": "https://www.wipo.int/wipolex/en/text/295578"
         },
         {
-          "kind": "other",
-          "year": "2009",
-          "title": "WPPT",
-          "summary": "2009 WPPT",
-          "where": "WIPO",
-          "side": "global"
-        },
-        {
-          "kind": "soft_law",
-          "year": "2024-2026",
-          "title": "amendments",
-          "summary": "2024-2026 amendments",
-          "where": "WIPO",
+          "kind": "legislation",
+          "year": "2006",
+          "title": "Copyright Act rewrite",
+          "titleKo": "보도자료",
+          "summary": "The Copyright Act was rewritten on 28 December 2006 and took effect on 29 June 2007.",
+          "summaryKo": "2006년 12월 28일 전부개정된 「저작권법」은 2007년 6월 29일 시행되었다.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.mcst.go.kr/"
+          "sourceUrl": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=8780"
         }
       ]
     },
@@ -1626,40 +1608,36 @@
       ]
     },
     "eu-cra-1": {
-      "purpose": "Carry EU rules into domestic effect: align Korea ICT Product Security under EU Cyber Resilience Act.",
-      "purposeKo": "EU 사이버 복원력법(규정 2024/2849)은 디지털 요소가 있는 제품의 제조자·개발자에게 설계 단계 사이버보안, 취약점 처리, 적합성 평가 의무를 부과한다.",
-      "koreanPurpose": "국가법령정보센터 · 정보통신망 이용촉진 및 정보보호 등에 관한 법률 — 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 및 KISA 제품·서비스 보안 가이드: EU CRA가 한국 ICT 수출기업의 보안 인증·취약점 공시 체계 정렬 압력으로 작동. Korea recalibrated via export-market compliance rather than verbatim CRA transposition.",
-      "koreanPurposeKo": "「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 및 KISA 제품·서비스 보안 가이드: EU CRA가 한국 ICT 수출기업의 보안 인증·취약점 공시 체계 정렬 압력으로 작동. Korea recalibrated via export-market compliance rather than verbatim CRA transposition.",
-      "reasoningEcho": "Observed framing link: regulatory emulation — EU product-security extraterritoriality + Korean network/product security law. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: regulatory emulation — EU product-security extraterritoriality + Korean network/product security law. 공모 주장이 아님.",
+      "purpose": "The EU Cyber Resilience Act makes makers of connected products find, record and fix security weaknesses for products sold in the EU.",
+      "purposeKo": "EU 사이버복원력법(CRA)은 EU에서 파는 디지털 제품의 제조자가 보안 취약점을 찾아 기록하고 고치도록 한다.",
+      "koreanPurpose": "In September 2026 the Korea Internet & Security Agency (KISA) offered security companies training and testing for weaknesses, saying demand had grown because of rules such as the EU Cyber Resilience Act.",
+      "koreanPurposeKo": "한국인터넷진흥원(KISA)은 2026년 9월 보안 제품 개발 기업에 취약점 점검 교육과 시험 환경을 제공하면서, EU 사이버복원력법 등으로 취약점 관리 요구가 커졌다고 밝혔다.",
+      "reasoningEcho": "KISA names the EU law as one reason for its programme. No Korean law based on it was found.",
+      "reasoningEchoKo": "KISA가 사업 배경으로 EU법을 직접 든다. 이를 본뜬 국내 법률은 찾지 못했다.",
       "startedWhere": "EU",
-      "startedHow": "2024 CRA adoption → 2027-2029 phased application → Korea export-compliance alignment ongoing",
-      "startedHowKo": "EU CRA + Network Act + KISA product security guidance · regulatory emulation, coercive harmonization",
+      "startedHow": "EU Cyber Resilience Act 2024.10.23 → KISA programme 2026.09.15",
       "stages": [
         {
-          "kind": "soft_law",
+          "kind": "legislation",
           "year": "2024",
-          "title": "CRA adoption",
-          "summary": "2024 CRA adoption",
+          "title": "EU Cyber Resilience Act",
+          "titleKo": "EU 사이버복원력법",
+          "summary": "The EU Cyber Resilience Act makes makers of connected products find, record and fix security weaknesses for products sold in the EU.",
+          "summaryKo": "EU 사이버복원력법(CRA)은 EU에서 파는 디지털 제품의 제조자가 보안 취약점을 찾아 기록하고 고치도록 한다.",
           "where": "EU",
           "side": "global",
           "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847"
         },
         {
           "kind": "other",
-          "year": "2027-2029",
-          "title": "phased application",
-          "summary": "2027-2029 phased application",
-          "where": "EU",
-          "side": "global"
-        },
-        {
-          "kind": "legislation",
-          "title": "Korea export-compliance alignment ongoing",
-          "summary": "Korea export-compliance alignment ongoing",
-          "where": "과학기술정보통신부",
+          "year": "2026",
+          "title": "KISA security testing programme",
+          "titleKo": "보도자료",
+          "summary": "In September 2026 the Korea Internet & Security Agency (KISA) offered security companies training and testing for weaknesses, saying demand had grown because of rules such as the EU Cyber Resilience Act.",
+          "summaryKo": "한국인터넷진흥원(KISA)은 2026년 9월 보안 제품 개발 기업에 취약점 점검 교육과 시험 환경을 제공하면서, EU 사이버복원력법 등으로 취약점 관리 요구가 커졌다고 밝혔다.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%A7%9D%EB%B2%95"
+          "sourceUrl": "https://www.kisa.or.kr/402/form?postSeq=2636"
         }
       ]
     },
@@ -1726,42 +1704,36 @@
       ]
     },
     "brazil-kr-info-offence-1": {
-      "purpose": "Brazil's PL 2630 (2023–2024 fake news / platform accountability bill) establishes duties for platforms on illegal content, transparency reports, and judicial takedown procedures — a Latin American template for information offence governance.",
-      "purposeKo": "브라질 PL 2630(2023–2024 가짜뉴스·플랫폼 책임 법안)은 불법 콘텐츠, 투명성 보고, 사법 삭제 절차에 대한 플랫폼 의무를 설정하는 라틴아메리카형 정보 범죄 거버넌스 템플릿이다.",
-      "koreanPurpose": "국가법령정보센터 · 인공지능기본법 — 「인공지능기본법」 허위조작정보·AI 라벨링 조항 + 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」: 한국은 AI 생성물 중심 규율. Comparative mapping only — no claim of coordination.",
-      "koreanPurposeKo": "「인공지능기본법」 허위조작정보·AI 라벨링 조항 + 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」: 한국은 AI 생성물 중심 규율. Comparative mapping only — no claim of coordination.",
-      "reasoningEcho": "Observed framing link: comparative institutional mapping — Brazil PL 2630 ↔ Korea AI/information-offence statutes. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: comparative institutional mapping — Brazil PL 2630 ↔ Korea AI/information-offence statutes. 공모 주장이 아님.",
+      "purpose": "Brazil’s Bill 2630, introduced in 2020, would set duties for large platforms on transparency and false information.",
+      "purposeKo": "브라질 법안 2630호는 2020년 발의되었고, 대형 플랫폼에 투명성과 허위정보 관련 의무를 두려는 내용이다.",
+      "koreanPurpose": "Article 44-7(2) of the Network Act bans spreading false or manipulated information in order to cause harm or gain unfairly.",
+      "koreanPurposeKo": "「정보통신망법」 제44조의7제2항은 손해를 끼칠 의도나 부당한 이익을 얻을 목적으로 허위조작정보를 유통하는 행위를 금지한다.",
+      "reasoningEcho": "This is a comparison only. No link between the two was found.",
+      "reasoningEchoKo": "비교를 위한 항목이다. 둘 사이의 연결은 찾지 못했다.",
       "startedWhere": "Brazil",
-      "startedHow": "Comparative: Brazil PL 2630 ↔ AI Framework Act + Network Act — via comparative mapping",
-      "startedHowKo": "Comparative: Brazil PL 2630 ↔ AI Framework Act + Network Act · comparative mapping",
+      "startedHow": "Brazil Bill 2630 2020.07.03 → Network Act, Article 44-7(2), 2026.01.06",
       "stages": [
         {
-          "kind": "capability",
-          "side": "global",
-          "title": "AI / generative media capability",
-          "titleKo": "AI·생성 미디어 역량",
-          "summary": "Pattern text references AI or generative-media capability that later regulation addresses.",
-          "summaryKo": "패턴 본문이 이후 규제가 다루는 AI·생성 미디어 역량을 언급.",
+          "kind": "legislation",
+          "year": "2020",
+          "title": "Brazil, Bill 2630/2020",
+          "titleKo": "브라질 법안 2630호",
+          "summary": "Brazil’s Bill 2630, introduced in 2020, would set duties for large platforms on transparency and false information.",
+          "summaryKo": "브라질 법안 2630호는 2020년 발의되었고, 대형 플랫폼에 투명성과 허위정보 관련 의무를 두려는 내용이다.",
           "where": "Brazil",
-          "sourceUrl": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347820"
-        },
-        {
-          "kind": "soft_law",
           "side": "global",
-          "title": "Comparative: Brazil PL 2630 ↔ AI Framework Act + Network Act",
-          "summary": "Brazil's PL 2630 (2023–2024 fake news / platform accountability bill) establishes duties for platforms on illegal content, transparency reports, and judicial takedown procedures — a Latin American template for information offence governance.",
-          "where": "Brazil",
-          "sourceUrl": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347820"
+          "sourceUrl": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735"
         },
         {
           "kind": "legislation",
+          "year": "2026",
+          "title": "Network Act, Article 44-7(2)",
+          "titleKo": "정보통신망법 제44조의7",
+          "summary": "Article 44-7(2) of the Network Act bans spreading false or manipulated information in order to cause harm or gain unfairly.",
+          "summaryKo": "「정보통신망법」 제44조의7제2항은 손해를 끼칠 의도나 부당한 이익을 얻을 목적으로 허위조작정보를 유통하는 행위를 금지한다.",
+          "where": "Korea",
           "side": "korean",
-          "title": "국가법령정보센터 · 인공지능기본법",
-          "summary": "「인공지능기본법」 허위조작정보·AI 라벨링 조항 + 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」: 한국은 AI 생성물 중심 규율.",
-          "summaryKo": "「인공지능기본법」 허위조작정보·AI 라벨링 조항 + 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」: 한국은 AI 생성물 중심 규율.",
-          "where": "과학기술정보통신부",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EA%B8%B0%EB%B3%B8%EB%B2%95"
+          "sourceUrl": "https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률"
         }
       ]
     },
@@ -2264,32 +2236,33 @@
       ]
     },
     "oecd-anti-bribery-1": {
-      "purpose": "Carry OECD rules into domestic effect: align Korea Foreign Bribery Act & Enforcement Gap under OECD Anti-Bribery Convention.",
-      "purposeKo": "1997년 채택된 OECD 국제상거래에 있어서 외국공무원에 대한 뇌물 제공행위 방지를 위한 협약은 자국 기업 및 국민이 해외에서 외국 공무원에게 뇌물을 제공하는 행위를 범죄로 규정하도록 가입국에 의무를 부과한다.",
-      "koreanPurpose": "국가법령정보센터 · 국제상거래에 있어서 외국공무원에 대한 뇌물방지법 — 한국은 1999년 OECD 협약을 비준하고 이행입법으로서 「국제상거래에 있어서 외국공무원에 대한 뇌물방지법」(법률 제5588호, 1998년 12월 28일 제정, 1999년 2월 15일 시행)을 마련하였다. 동법 제3조는 외국 공무원에 대한 뇌물 약속·공여 행위를 5년 이하 징역 또는 이익의 2~5배 벌금으로 처벌하며, 법인도 처벌 대상이다.",
-      "koreanPurposeKo": "한국은 1999년 OECD 협약을 비준하고 이행입법으로서 「국제상거래에 있어서 외국공무원에 대한 뇌물방지법」(법률 제5588호, 1998년 12월 28일 제정, 1999년 2월 15일 시행)을 마련하였다. 동법 제3조는 외국 공무원에 대한 뇌물 약속·공여 행위를 5년 이하 징역 또는 이익의 2~5배 벌금으로 처벌하며, 법인도 처벌 대상이다.",
-      "reasoningEcho": "Observed framing link: treaty implementation — direct legislative transposition with enforcement deficit. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty implementation — direct legislative transposition with enforcement deficit. 공모 주장이 아님.",
-      "startedWhere": "OECD · UNCAC · FATF · G20",
-      "startedHow": "1997 global instrument → 1998/1999 Korean enactment",
+      "purpose": "In December 2018 the OECD adopted its Phase 4 report on Korea. The report evaluates how Korea applies the OECD Anti-Bribery Convention and makes recommendations.",
+      "purposeKo": "2018년 12월 OECD는 한국에 대한 4단계 보고서를 채택했다. 보고서는 한국이 OECD 뇌물방지협약을 어떻게 이행하는지 평가하고 권고한다.",
+      "koreanPurpose": "The October 2021 change gives companies the same time limit for charges as individuals in foreign bribery cases. The official reasons say it carries out the OECD’s 2018 recommendation.",
+      "koreanPurposeKo": "2021년 10월 개정은 외국공무원 뇌물 사건에서 법인에도 개인과 같은 공소시효를 적용한다. 개정이유는 OECD가 2018년 뇌물방지협약 평가에서 한 권고를 이행하려는 것이라고 밝힌다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “In the 2018 Phase 4 evaluation, the OECD recommended extending the time limit for charging companies to match the one for individuals.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “2018년 OECD는 우리나라에 대한 뇌물방지협약 4단계 평가에서 법인에 적용되는 공소시효를 자연인에 적용되는 공소시효와 동등한 수준으로 연장할 것을 권고하였으며”",
+      "startedWhere": "OECD",
+      "startedHow": "2018.12.13 → 2021.10.08",
+      "startedHowKo": "2018.12.13 → 2021.10.08",
       "stages": [
         {
           "kind": "soft_law",
-          "year": "1997",
-          "title": "global instrument",
-          "summary": "1997 global instrument",
+          "year": "2018",
+          "title": "OECD 2018 bribery review of Korea",
+          "summary": "In December 2018 the OECD adopted its Phase 4 report on Korea. The report evaluates how Korea applies the OECD Anti-Bribery Convention and makes recommendations.",
           "where": "OECD",
           "side": "global",
           "sourceUrl": "https://www.oecd.org/en/publications/implementing-the-oecd-anti-bribery-convention-phase-4-report-korea_643e0385-en.html"
         },
         {
           "kind": "legislation",
-          "year": "1998",
-          "title": "Korean enactment",
-          "summary": "1998/1999 Korean enactment",
+          "year": "2021",
+          "title": "Longer time limit for charging companies",
+          "summary": "The October 2021 change gives companies the same time limit for charges as individuals in foreign bribery cases. The official reasons say it carries out the OECD’s 2018 recommendation.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EA%B5%AD%EC%A0%9C%EC%83%81%EA%B1%B0%EB%9E%98%EC%97%90%20%EC%9E%88%EC%96%B4%EC%84%9C%20%EC%99%B8%EA%B5%AD%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%87%8C%EB%AC%BC%EB%B0%A9%EC%A7%80%EB%B2%95"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001350"
         }
       ]
     },
@@ -2393,32 +2366,36 @@
       ]
     },
     "un-crc-1": {
-      "purpose": "Carry UN rules into domestic effect: align Korea Child Welfare & Child Abuse Punishment Acts under UN CRC.",
-      "purposeKo": "유엔아동권리협약(CRC)은 1989년 11월 20일 채택·1990년 9월 2일 발효된 역사상 가장 많은 국가가 비준한 인권조약으로, 아동복지·학대 방지·소년사법·참여권 등 전 분야에 걸쳐 당사국의 구속력 있는 의무를 규정하며 UN 아동권리위원회의 정기 검토를 통해 이행이 감독된다.",
-      "koreanPurpose": "국가법령정보센터 · 아동복지법 (법률 제16248호, 2019) — 한국은 1991년 11월 20일 CRC를 비준하였으며, 아동복지법(법률 제11002호, 2011년 전부개정) 제4조 제6항에서 유엔아동권리협약에서 규정한 아동의 권리 및 복지 증진을 위한 시책 수립·시행 의무를 명문화하고 제17조에서 신체적·정서적 학대 금지를 규정하였다. 2013년 칠곡 계모 아동학대 사망사건을 계기로 아동학대범죄의 처벌 등에 관한 특례법(법률 제12341호, 2014년 1월 28일 공포·동년 9월 29일 시행)이 제정되어 신고의무·긴급임시조치·피해아동 보호명령을 도입하였고, 아동복지법 일부개정(법률 제16248호, 2019년 1월 15일 공포·동년 7월 16일 시행)으로 아동권리보장원이 설립되었으며, 2021년 정인…",
-      "koreanPurposeKo": "한국은 1991년 11월 20일 CRC를 비준하였으며, 아동복지법(법률 제11002호, 2011년 전부개정) 제4조 제6항에서 유엔아동권리협약에서 규정한 아동의 권리 및 복지 증진을 위한 시책 수립·시행 의무를 명문화하고 제17조에서 신체적·정서적 학대 금지를 규정하였다. 2013년 칠곡 계모 아동학대 사망사건을 계기로 아동학대범죄의 처벌 등에 관한 특례법(법률 제12341호, 2014년 1월 28일 공포·동년 9월 29일 시행)이 제정되어 신고의무·긴급임시조치·피해아동 보호명령을 도입하였고, 아동복지법 일부개정(법률 제16248호, 2019년 1월 15일 공포·동년 7월 16일 시행)으로 아동권리보장원이 설립되었으며, 2021년 정인…",
-      "reasoningEcho": "Global agenda “UN CRC” vs Korean path “Korea Child Welfare & Child Abuse Punishment Acts” — compare stated rationales; not proof of intent.",
-      "reasoningEchoKo": "글로벌 의제 “UN CRC”와 한국 경로 “Korea Child Welfare & Child Abuse Punishment Acts” — 표명된 이유 비교이며 의도의 증거가 아님.",
-      "startedWhere": "UN · CRC",
-      "startedHow": "1989 UN CRC 채택 / 1991 한국 비준 → 2011 아동복지법 전부개정 / 2014 아동학대처벌특례법 / 2019 아동권리보장원 설립",
+      "purpose": "The UN Convention on the Rights of the Child (1989) requires countries to take all appropriate measures to put children’s rights into practice.",
+      "purposeKo": "유엔 「아동의 권리에 관한 협약」(1989)은 당사국이 아동의 권리를 실현하는 데 필요한 모든 조치를 하도록 한다.",
+      "koreanPurpose": "Korea ratified the convention in 1991.",
+      "koreanPurposeKo": "한국은 1991년 협약을 비준했다.",
+      "reasoningEcho": "The act names the convention.",
+      "reasoningEchoKo": "법률이 협약을 직접 언급한다.",
+      "startedWhere": "UN",
+      "startedHow": "Convention 1989.11.20 → Korea ratifies 1991 → Child Welfare Act rewritten 2011",
       "stages": [
         {
-          "kind": "soft_law",
+          "kind": "legislation",
           "year": "1989",
-          "title": "UN CRC 채택 / 1991 한국 비준",
-          "summary": "1989 UN CRC 채택 / 1991 한국 비준",
-          "where": "Korea",
-          "side": "korean",
+          "title": "UN Convention on the Rights of the Child",
+          "titleKo": "아동의 권리에 관한 협약",
+          "summary": "The UN Convention on the Rights of the Child (1989) requires countries to take all appropriate measures to put children’s rights into practice.",
+          "summaryKo": "유엔 「아동의 권리에 관한 협약」(1989)은 당사국이 아동의 권리를 실현하는 데 필요한 모든 조치를 하도록 한다.",
+          "where": "UN",
+          "side": "global",
           "sourceUrl": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child"
         },
         {
           "kind": "legislation",
           "year": "2011",
-          "title": "아동복지법 전부개정 / 2014 아동학대처벌특례법 / 2019 아동권리보장원 설립",
-          "summary": "2011 아동복지법 전부개정 / 2014 아동학대처벌특례법 / 2019 아동권리보장원 설립",
+          "title": "Child Welfare Act, Article 4(6)",
+          "titleKo": "아동복지법 제4조",
+          "summary": "Korea ratified the convention in 1991.",
+          "summaryKo": "한국은 1991년 협약을 비준했다.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%95%84%EB%8F%99%EB%B3%B5%EC%A7%80%EB%B2%95"
+          "sourceUrl": "https://www.law.go.kr/법령/아동복지법"
         }
       ]
     },
@@ -2611,48 +2588,36 @@
       ]
     },
     "cedaw-gender-1": {
-      "purpose": "Carry UN rules into domestic effect: align Korea Framework Act on Gender Equality under CEDAW.",
-      "purposeKo": "여성에 대한 모든 형태의 차별철폐에 관한 협약(CEDAW)은 1979년 12월 18일 유엔 총회 결의 제34/180호로 채택되어 1981년 9월 3일 발효되었다.",
-      "koreanPurpose": "국가법령정보센터 · 양성평등기본법 (법률 제12698호) — 대한민국은 1984년 12월 27일 CEDAW를 비준하여 1985년 1월부터 국내법과 같은 효력을 가졌다(헌법 제6조 제1항). 협약 제2·3조의 입법·정책 의무는 「여성발전기본법」(법률 제5136호, 1995.",
-      "koreanPurposeKo": "대한민국은 1984년 12월 27일 CEDAW를 비준하여 1985년 1월부터 국내법과 같은 효력을 가졌다(헌법 제6조 제1항). 협약 제2·3조의 입법·정책 의무는 「여성발전기본법」(법률 제5136호, 1995.",
-      "reasoningEcho": "Observed framing link: treaty ratification → framework statute transposition. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty ratification → framework statute transposition. 공모 주장이 아님.",
+      "purpose": "CEDAW, the 1979 UN convention on discrimination against women, requires countries to end discrimination and to report regularly on progress.",
+      "purposeKo": "유엔여성차별철폐협약(CEDAW, 1979)은 당사국이 여성 차별을 없애고 이행 상황을 정기적으로 보고하도록 한다.",
+      "koreanPurpose": "Korea ratified the convention in 1984.",
+      "koreanPurposeKo": "한국은 1984년 협약을 비준했다.",
+      "reasoningEcho": "The act names the convention in two articles.",
+      "reasoningEchoKo": "법률의 두 조문이 협약을 직접 언급한다.",
       "startedWhere": "UN",
-      "startedHow": "1979 UN adoption (in force 1981) → 1984 Korean ratification → 1995 여성발전기본법 → 2014/2015 양성평등기본법",
+      "startedHow": "Convention 1979.12.18 → Korea ratifies 1984 → Framework Act on Gender Equality 2014.05.28, in force 2015.07.01",
       "stages": [
         {
-          "kind": "soft_law",
+          "kind": "legislation",
           "year": "1979",
-          "title": "UN adoption (in force 1981)",
-          "summary": "1979 UN adoption (in force 1981)",
+          "title": "UN convention on discrimination against women (CEDAW)",
+          "titleKo": "여성차별철폐협약",
+          "summary": "CEDAW, the 1979 UN convention on discrimination against women, requires countries to end discrimination and to report regularly on progress.",
+          "summaryKo": "유엔여성차별철폐협약(CEDAW, 1979)은 당사국이 여성 차별을 없애고 이행 상황을 정기적으로 보고하도록 한다.",
           "where": "UN",
           "side": "global",
           "sourceUrl": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-elimination-all-forms-discrimination-against-women"
         },
         {
           "kind": "legislation",
-          "year": "1984",
-          "title": "Korean ratification",
-          "summary": "1984 Korean ratification",
-          "where": "Korea",
-          "side": "korean"
-        },
-        {
-          "kind": "legislation",
-          "year": "1995",
-          "title": "여성발전기본법",
-          "summary": "1995 여성발전기본법",
-          "where": "Korea",
-          "side": "korean"
-        },
-        {
-          "kind": "legislation",
           "year": "2014",
-          "title": "양성평등기본법",
-          "summary": "2014/2015 양성평등기본법",
+          "title": "Framework Act on Gender Equality",
+          "titleKo": "양성평등기본법 제11조·제40조",
+          "summary": "Korea ratified the convention in 1984.",
+          "summaryKo": "한국은 1984년 협약을 비준했다.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/LSW//lsSideInfoP.do?chrClsCd=010201&lsiSeq=154260&urlMode=lsRvsDocInfoR"
+          "sourceUrl": "https://www.law.go.kr/법령/양성평등기본법"
         }
       ]
     },
@@ -3413,50 +3378,33 @@
       ]
     },
     "wto-trade-facilitation-1": {
-      "purpose": "Carry WTO rules into domestic effect: align Korea Customs Act Reform under WTO Trade Facilitation Agreement.",
-      "purposeKo": "2017년 발효된 WTO 무역원활화협정(TFA)은 상품의 이동·반출·통관을 신속화하는 것을 목표로 한다.",
-      "koreanPurpose": "국가법령정보센터 - 관세법 — 대한민국은 '관세법'을 통해 WTO TFA를 국내 이행하였다. 2018년 '관세법' 개정으로 전자통관시스템(UNI-PASS)을 법제화하고, 2020년 '수출입 안전관리 우수업체 공인 및 관리에 관한 고시'(AEO)를 통해 통관 절차 간소화를 추진하였다.",
-      "koreanPurposeKo": "대한민국은 '관세법'을 통해 WTO TFA를 국내 이행하였다. 2018년 '관세법' 개정으로 전자통관시스템(UNI-PASS)을 법제화하고, 2020년 '수출입 안전관리 우수업체 공인 및 관리에 관한 고시'(AEO)를 통해 통관 절차 간소화를 추진하였다.",
-      "reasoningEcho": "Observed framing link: WTO Trade Facilitation Agreement → Korea Customs Act Reform | Trade Facilitation Agreement (TFA) → 관세법 전자통관시스템(UNI-PASS). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: WTO Trade Facilitation Agreement → Korea Customs Act Reform | Trade Facilitation Agreement (TFA) → 관세법 전자통관시스템(UNI-PASS). 공모 주장이 아님.",
-      "startedWhere": "WTO (World Trade Organization)",
-      "startedHow": "2017 WTO TFA entry into force → 2015 Korea ratification → 2018 Customs Act amendment",
+      "purpose": "WTO members concluded the Trade Facilitation Agreement in Bali in December 2013. It aims to speed up the movement, release and clearance of goods. It entered into force on 22 February 2017.",
+      "purposeKo": "WTO 회원국은 2013년 12월 발리에서 무역원활화협정 협상을 마쳤다. 상품의 이동과 반출, 통관을 빠르게 하려는 협정이다. 2017년 2월 22일 발효했다.",
+      "koreanPurpose": "The December 2014 change to the Customs Act lets importers ask for a second review of advance decisions on customs value and tariff codes. It also requires a basic plan for easier trade. The official reasons say this carries out the WTO agreement.",
+      "koreanPurposeKo": "2014년 12월 관세법 개정은 과세가격과 품목분류 사전심사 결과를 다시 심사받을 수 있게 했다. 무역원활화 기본계획도 세우게 했다. 개정이유는 WTO 무역원활화협정을 국내에서 이행하기 위한 것이라고 밝힌다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “To carry out the WTO Trade Facilitation Agreement, which requires a review procedure, the act adds a review of advance decisions on customs value.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “재심사 절차를 마련하도록 의무화하고 있는 세계무역기구 무역원활화협정의 국내적 이행을 위하여 과세가격 사전심사에 대한 재심사 절차를 마련함”",
+      "startedWhere": "WTO",
+      "startedHow": "2013.12 → 2014.12.23",
+      "startedHowKo": "2013.12 → 2014.12.23",
       "stages": [
         {
-          "kind": "capability",
-          "side": "global",
-          "title": "Digital identity / credential rails",
-          "titleKo": "디지털 신원·자격증명 레일",
-          "summary": "Pattern text references digital identity or wallet-style credential capability.",
-          "summaryKo": "패턴 본문이 디지털 신원·지갑형 자격증명 역량을 언급.",
-          "where": "WTO (World Trade Organization)",
-          "sourceUrl": "https://www.wto.org/english/tratop_e/tradfa_e/tradfa_e.htm"
-        },
-        {
           "kind": "soft_law",
-          "year": "2017",
-          "title": "WTO TFA entry into force",
-          "summary": "2017 WTO TFA entry into force",
-          "where": "WTO (World Trade Organization)",
+          "year": "2013",
+          "title": "WTO Trade Facilitation Agreement",
+          "summary": "WTO members concluded the Trade Facilitation Agreement in Bali in December 2013. It aims to speed up the movement, release and clearance of goods. It entered into force on 22 February 2017.",
+          "where": "WTO",
           "side": "global",
           "sourceUrl": "https://www.wto.org/english/tratop_e/tradfa_e/tradfa_e.htm"
         },
         {
           "kind": "legislation",
-          "year": "2015",
-          "title": "Korea ratification",
-          "summary": "2015 Korea ratification",
-          "where": "관세청 (Korea Customs Service)",
+          "year": "2014",
+          "title": "Customs decisions can be reviewed",
+          "summary": "The December 2014 change to the Customs Act lets importers ask for a second review of advance decisions on customs value and tariff codes. It also requires a basic plan for easier trade. The official reasons say this carries out the WTO agreement.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EA%B4%80%EC%84%B8%EB%B2%95"
-        },
-        {
-          "kind": "legislation",
-          "year": "2018",
-          "title": "Customs Act amendment",
-          "summary": "2018 Customs Act amendment",
-          "where": "WTO (World Trade Organization)",
-          "side": "global"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001556"
         }
       ]
     },
@@ -3573,39 +3521,33 @@
       ]
     },
     "wco-harmonized-system-1": {
-      "purpose": "Carry WCO rules into domestic effect: align Korea Tariff Classification under WCO Harmonized System Convention.",
-      "purposeKo": "WCO 통일상품명 및 부호체계에 관한 국제협약(HS 협약)은 무역상품 분류를 위한 표준화된 체계를 제공한다.",
-      "koreanPurpose": "국가법령정보센터 - 관세법 — 대한민국은 '관세법' 별표 관세율표를 통해 HS 협약을 이행하고 있다. 관세청은 HS 품목분류를 관리하며, 2022년 HS 2022 개정을 국내 관세율표에 반영하였다.",
-      "koreanPurposeKo": "대한민국은 '관세법' 별표 관세율표를 통해 HS 협약을 이행하고 있다. 관세청은 HS 품목분류를 관리하며, 2022년 HS 2022 개정을 국내 관세율표에 반영하였다.",
-      "reasoningEcho": "Observed framing link: WCO Harmonized System Convention → Korea Tariff Classification | HS Convention (Harmonized System) → 관세법 별표 관세율표. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: WCO Harmonized System Convention → Korea Tariff Classification | HS Convention (Harmonized System) → 관세법 별표 관세율표. 공모 주장이 아님.",
-      "startedWhere": "WCO (World Customs Organization)",
-      "startedHow": "1988 HS Convention → Korea accession → HS 2022 domestic implementation",
+      "purpose": "The Harmonized System Convention, signed in Brussels on 14 June 1983, gives countries one shared system for classifying traded goods. It entered into force on 1 January 1988.",
+      "purposeKo": "1983년 6월 14일 브뤼셀에서 작성된 통일상품명 및 부호체계 협약(HS 협약)은 무역 상품을 분류하는 공통 체계를 제공한다. 1988년 1월 1일 발효했다.",
+      "koreanPurpose": "The December 1987 change to the Customs Act moved Korea’s tariff table to the Harmonized System. The official reasons say it prepares for the convention taking effect on 1 January 1988.",
+      "koreanPurposeKo": "1987년 12월 관세법 개정은 관세율표의 상품 분류를 HS 협약의 체계로 바꾸었다. 개정이유는 1988년 1월 1일 발효할 협약의 국내 시행에 대비한 것이라고 밝힌다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “As the Harmonized System Convention was due to take effect on 1 January 1988, the act changes the classification in the tariff table to prepare for it.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “통일상품명및부호체계에관한국제협약이 1988년 1월 1일부터 발효될 예정으로 있어 이에 맞추어 동 협약의 국내시행에 대비하여 관세율표의 상품분류체계를”",
+      "startedWhere": "WCO",
+      "startedHow": "1983.06.14 → 1987.12.04",
+      "startedHowKo": "1983.06.14 → 1987.12.04",
       "stages": [
         {
           "kind": "soft_law",
-          "year": "1988",
-          "title": "HS Convention",
-          "summary": "1988 HS Convention",
-          "where": "WCO (World Customs Organization)",
+          "year": "1983",
+          "title": "Harmonized System Convention",
+          "summary": "The Harmonized System Convention, signed in Brussels on 14 June 1983, gives countries one shared system for classifying traded goods. It entered into force on 1 January 1988.",
+          "where": "WCO",
           "side": "global",
           "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview.aspx"
         },
         {
-          "kind": "other",
-          "title": "Korea accession",
-          "summary": "Korea accession",
-          "where": "관세청 (Korea Customs Service)",
+          "kind": "legislation",
+          "year": "1987",
+          "title": "Korea’s tariff codes",
+          "summary": "The December 1987 change to the Customs Act moved Korea’s tariff table to the Harmonized System. The official reasons say it prepares for the convention taking effect on 1 January 1988.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EA%B4%80%EC%84%B8%EB%B2%95"
-        },
-        {
-          "kind": "soft_law",
-          "year": "2022",
-          "title": "HS 2022 domestic implementation",
-          "summary": "HS 2022 domestic implementation",
-          "where": "WCO (World Customs Organization)",
-          "side": "global"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001556"
         }
       ]
     },
@@ -4013,40 +3955,33 @@
       ]
     },
     "ilo-seafarers-1": {
-      "purpose": "Carry ILO rules into domestic effect: align Korea Seafarers Act under ILO Maritime Labour Convention.",
-      "purposeKo": "ILO 해사노동협약(2006, MLC)은 SOLAS·MARPOL·STCW와 함께 국제해사법의 '제4의 기둥'이다.",
-      "koreanPurpose": "국가법령정보센터 - 선원법 — 대한민국은 '선원법'을 통해 ILO MLC를 국내 이행하고 있다. 2015년 선원법 전면 개정으로 MLC 기준을 반영하고, 해양수산부가 선원 근로감독을 실시한다.",
-      "koreanPurposeKo": "대한민국은 '선원법'을 통해 ILO MLC를 국내 이행하고 있다. 2015년 선원법 전면 개정으로 MLC 기준을 반영하고, 해양수산부가 선원 근로감독을 실시한다.",
-      "reasoningEcho": "Observed framing link: ILO Maritime Labour Convention → Korea Seafarers Act | Maritime Labour Convention (MLC 2006) → 선원법 전면 개정 (2015). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: ILO Maritime Labour Convention → Korea Seafarers Act | Maritime Labour Convention (MLC 2006) → 선원법 전면 개정 (2015). 공모 주장이 아님.",
-      "startedWhere": "ILO (International Labour Organization)",
-      "startedHow": "2006 MLC adoption → 2014 Korea ratification → 2015 Seafarers Act comprehensive revision",
+      "purpose": "The ILO adopted the Maritime Labour Convention on 23 February 2006. It sets minimum standards for seafarers’ working and living conditions.",
+      "purposeKo": "ILO는 2006년 2월 23일 해사노동협약을 채택했다. 선원의 근로와 생활 조건에 관한 최저기준을 정한다.",
+      "koreanPurpose": "The August 2011 rewrite of the Seafarers Act set the working and living standards Korea needed to ratify the Maritime Labour Convention. The official reasons name the convention.",
+      "koreanPurposeKo": "2011년 8월 선원법 전부개정은 해사노동협약 비준에 필요한 선원의 근로와 생활 기준을 정했다. 개정이유가 협약의 이름을 직접 밝힌다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “The act sets the working and living standards needed at home for ratifying the Maritime Labour Convention, 2006, adopted by the ILO.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “2006년 국제노동기구(ILO)에서 채택한 선원의 근로 및 생활기준을 담은 「2006년 해사노동협약」의 국제발효와 협약비준을 위하여 국내 시행에 필요한 선원의 근로 및 생활기준 등을 정하고”",
+      "startedWhere": "ILO",
+      "startedHow": "2006.02.23 → 2011.08.04",
+      "startedHowKo": "2006.02.23 → 2011.08.04",
       "stages": [
         {
           "kind": "soft_law",
           "year": "2006",
-          "title": "MLC adoption",
-          "summary": "2006 MLC adoption",
-          "where": "ILO (International Labour Organization)",
+          "title": "ILO Maritime Labour Convention",
+          "summary": "The ILO adopted the Maritime Labour Convention on 23 February 2006. It sets minimum standards for seafarers’ working and living conditions.",
+          "where": "ILO",
           "side": "global",
           "sourceUrl": "https://www.ilo.org/global/standards/maritime-labour-convention/lang--en/index.htm"
         },
         {
           "kind": "legislation",
-          "year": "2014",
-          "title": "Korea ratification",
-          "summary": "2014 Korea ratification",
-          "where": "해양수산부 (Ministry of Oceans and Fisheries)",
+          "year": "2011",
+          "title": "Rewritten Seafarers Act",
+          "summary": "The August 2011 rewrite of the Seafarers Act set the working and living standards Korea needed to ratify the Maritime Labour Convention. The official reasons name the convention.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%84%A0%EC%9B%90%EB%B2%95"
-        },
-        {
-          "kind": "legislation",
-          "year": "2015",
-          "title": "Seafarers Act comprehensive revision",
-          "summary": "2015 Seafarers Act comprehensive revision",
-          "where": "ILO (International Labour Organization)",
-          "side": "global"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001740"
         }
       ]
     },
@@ -4090,71 +4025,64 @@
       ]
     },
     "oecd-childcare-1": {
-      "purpose": "OECD’s2024Korea survey recommends improving access to quality public childcare where shortages exist, while preserving the qualifications in the cited research about employment and fertility. It also recommends better monitoring, integrated governance and quality standards. Those statements describe2024conditions and recommendations, not current agency assignments or proof that childcare alone raises fertility. They can be compared with domestic public-establishment, evaluation and delegated subsidy rules; direct OECD causation or complete implementation is not certified.",
-      "purposeKo": "OECD의2024년 한국조사는 질 높은 공공보육이 부족한 지역의 접근성 확대를 권고하며 고용·출산 관련 연구의 조건과 상관관계 표현을 유지한다. 관리·평가·통합거버넌스·질 기준 개선도 권고한다. 이는2024년의 설명이지 현재 부처 관할이나 보육만으로 출산율을 높인다는 인과 확인이 아니다. 국내 설치·평가·위임된 지원 규정과 비교하되 직접OECD원인·완전한 이행을 단정하지 않는다.",
-      "koreanPurpose": "영유아보육법 제12조는 취약지역 우선설치·심의 및 공동주택 국공립운영의 조건·예외를, 제30조는 정기평가·지원·평가결과 공개와 후속 절차를 정한다. 제34조는 무상보육의 내용·범위를 시행령에 위임하고 비용·예산·추가지원 조건을 정한다. 유아교육법 제19조의 평가와 제24조의 취학 직전3년 무상교육·위임범위·비용·일부 유치원 적용 제외도 구별한다(두 법2026년5월19일 시행본). 교육부의2026년3월3일 발표는2025년7월5세 대상 추가비용 지원을2026년4~5세로 확대한다고 설명하며 모든0~5세가2025년부터 처음 무상화됐다는 뜻이 아니다. 국회예산정책처 평가는2017년 설정된2022년 국공립어린이집 이용률40% 목표와 실제2022년25.3%·2023년28.3%를 구별한다. 이는 시설개수 비중이 아니다. 국공립·직장·사회복지법인을 합산한 공공보육 이용률은 별도 정의로2023년 약40%이며2024년 대책의2027년50% 목표도 달성실적과 구별된다. 따라서 확인한 법령·연령별 지원·이용률 정의로 기존2023계획·시설비중 주장을 고치며 전면적인 무비용·목표달성·출산성과를 단정하지 않는다.",
-      "koreanPurposeKo": "영유아보육법 제12조는 취약지역 우선설치·심의 및 공동주택 국공립운영의 조건·예외를, 제30조는 정기평가·지원·평가결과 공개와 후속 절차를 정한다. 제34조는 무상보육의 내용·범위를 시행령에 위임하고 비용·예산·추가지원 조건을 정한다. 유아교육법 제19조의 평가와 제24조의 취학 직전3년 무상교육·위임범위·비용·일부 유치원 적용 제외도 구별한다(두 법2026년5월19일 시행본). 교육부의2026년3월3일 발표는2025년7월5세 대상 추가비용 지원을2026년4~5세로 확대한다고 설명하며 모든0~5세가2025년부터 처음 무상화됐다는 뜻이 아니다. 국회예산정책처 평가는2017년 설정된2022년 국공립어린이집 이용률40% 목표와 실제2022년25.3%·2023년28.3%를 구별한다. 이는 시설개수 비중이 아니다. 국공립·직장·사회복지법인을 합산한 공공보육 이용률은 별도 정의로2023년 약40%이며2024년 대책의2027년50% 목표도 달성실적과 구별된다. 따라서 확인한 법령·연령별 지원·이용률 정의로 기존2023계획·시설비중 주장을 고치며 전면적인 무비용·목표달성·출산성과를 단정하지 않는다.",
-      "reasoningEcho": "Qualifiedquality/access recommendations compared with publicestablishment,evaluation anddelegatedsupport;agegroups,utilizationdenominators andtargets distinguished",
-      "reasoningEchoKo": "국제권고·국내설치평가·위임지원·연령별추가비용과이용률정의를구별하며달성·직접인과를단정하지 않는다.",
-      "startedWhere": "OECD/Korea",
-      "startedHow": "2017targetfor2022utilization;2025Julyage5→2026age4–5support;currentstatutes2026-05-19",
+      "purpose": "The OECD's July 2024 survey of Korea advises stricter quality rules for private childcare, better access to public childcare and longer opening hours. It says public childcare reduces the financial burden of having children.",
+      "purposeKo": "2024년 7월 OECD 한국경제보고서는 민간 보육의 질 기준을 강화하고, 공공보육을 더 쉽게 이용하게 하며, 운영 시간을 늘리라고 권고한다. 공공보육이 자녀 양육의 경제적 부담을 줄인다고도 설명한다.",
+      "koreanPurpose": "The education ministry began free education and childcare support for 5-year-olds in July 2025 and extended it to ages 4 and 5 in 2026. It covers extra costs parents were paying at kindergartens and daycare centers. The ministry says it follows a presidential pledge and a national policy task, and doesn't mention the OECD.",
+      "koreanPurposeKo": "교육부는 2025년 7월 5세 무상교육·보육 지원을 시작했고, 2026년에는 4~5세로 넓혔다. 학부모가 유치원과 어린이집에 추가로 내던 비용을 지원한다. 교육부는 대통령 공약과 국정과제에 따른 조치라고 설명하며, OECD는 언급하지 않는다.",
+      "reasoningEcho": "Both aim to ease the cost of raising children. The OECD's main advice is about quality, access and hours, while Korea's support is about cost. In July 2024 the government said it would consult the survey's advice, but the ministry's announcement of this support does not mention it.",
+      "reasoningEchoKo": "둘 다 자녀 양육 부담을 줄이려 한다. OECD의 주된 권고는 질과 접근성, 운영 시간에 관한 것이고, 한국의 지원은 비용에 관한 것이다. 정부는 2024년 7월 이 보고서의 권고를 정책에 참고하겠다고 했지만, 교육부의 지원 발표에는 보고서가 나오지 않는다.",
+      "startedWhere": "OECD",
+      "startedHow": "OECD survey 2024.07.11 → support for age 5 from 2025.07, ages 4 and 5 from 2026.03",
+      "startedHowKo": "OECD 보고서 2024.07.11 → 5세 지원 2025.07, 4~5세 지원 2026.03",
       "stages": [
         {
           "kind": "recommendation",
           "year": "2024",
-          "title": "Quality/access recommendations",
-          "summary": "HistoricalOECDcontext;qualifiedcorrelations",
+          "title": "OECD Economic Survey of Korea",
+          "summary": "The OECD's July 2024 survey of Korea advises stricter quality rules for private childcare, better access to public childcare and longer opening hours. It says public childcare reduces the financial burden of having children.",
           "where": "OECD",
           "side": "global",
           "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/07/oecd-economic-surveys-korea-2024_9343c046/c243e16a-en.pdf"
         },
         {
           "kind": "other",
-          "year": "2026",
-          "title": "Age-specific support expansion",
-          "summary": "2025July5yearolds→2026age4–5 additionalfees",
-          "where": "Korea/MOE",
-          "side": "korean",
-          "sourceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=105471&lev=0&m=020402&s=moe"
-        },
-        {
-          "kind": "legislation",
-          "year": "2026",
-          "title": "Qualified domestic provisions",
-          "summary": "CurrentMay19versions;publicestablishment/evaluation/delegatedsupport",
+          "year": "2025",
+          "title": "Free support for ages 4 and 5",
+          "summary": "The education ministry began the support for age 5 in July 2025 and extended it to ages 4 and 5 in 2026.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286057&chrClsCd=010202&efYd=20260519"
+          "sourceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=105471&lev=0&m=020402&s=moe"
         }
       ]
     },
     "unhcr-refugee-convention-1": {
-      "purpose": "The1951Refugee Convention Article1 defines refugees with inclusion, cessation and exclusion provisions. Article33(1) prohibits expulsion or return to frontiers where life or freedom would be threatened for the listed grounds;33(2) specifies its security/particularly-serious-crime exception. The1967Protocol ArticleI removes the1951dateline and applies Convention2–34, preserving the qualifications on existing geographic declarations. CATArticle3 separately prohibits transfer where substantial grounds indicate torture danger and requires consideration of relevant factors; the RefugeeConvention exception must not be generalized to this separate text. Korea’s official promulgation records Conventiondeposit3December1992/entry3March1993. The UNProtocoldepositary records3December1992accession and authenticVIII provides entry ondeposit for lateraccessions; conflictingUNTSmetadata remains documented, not treated as a correctedrecord. These are textual mappings, not case determinations or a certificate of current implementation.",
-      "purposeKo": "1951년 난민협약 제1조는 난민의 포함·지위종료·제외를 정한다. 제33조제1항은 열거한 사유로 생명·자유가 위협받을 국가 경계로의 추방·송환을 금지하고 제2항은 국가안보·특히 중대한 범죄 관련 예외를 정한다. 1967년 의정서 제I조는1951년 시한을 제거하고 협약 제2–34조 적용과 기존 지리적 선언의 조건을 유지한다. 고문방지협약 제3조는 고문 위험을 믿을 상당한 근거가 있는 국가로의 송환 등을 별도로 금지하고 관련 고려사항을 정한다. 난민협약 예외를 이 별도 조문에 일반화하지 않는다. 공식 국내 공포문은 협약의1992년12월3일 기탁·1993년3월3일 발효를, UN 의정서 기탁표는1992년12월3일 가입을 기록한다. 의정서 제VIII조는 이후 가입국의 기탁일 발효를 정하지만 다른 UNTS 메타데이터의 상충하는 발효일은 기록 수정으로 단정하지 않는다. 이는 조문 대응이지 개별사건·현재 완전한 이행의 확인이 아니다.",
-      "koreanPurpose": "현행 난민법 제2조는 난민·인도적체류자·신청자를 각각 정의하며 신청 절차·불복 상태를 구별한다. 제3조는 난민인정자·인도적체류자·난민신청자를 대상으로 난민협약 제33조와 고문방지협약 제3조에 따른 본인의 의사에 반하는 강제송환 금지를 명시한다(2016년12월20일 시행본). 따라서 국내 대상과 국제 조문의 서로 다른 적용범위·조건을 유지하여 비교해야 한다. 공식 제정이유는 법률11298호의2012년2월10일 제정·2013년7월1일 시행을 기록하고 국제법·국내법 조화를 위한 인정절차·처우 규정을 설명한다. 2013년 제정이라는 기존 설명은 제정과 시행을 구별하여 고친다. 실제 처분의 적법성·보호성과·모든 협약 의무 충족을 이 대응만으로 단정하지 않는다.",
-      "koreanPurposeKo": "현행 난민법 제2조는 난민·인도적체류자·신청자를 각각 정의하며 신청 절차·불복 상태를 구별한다. 제3조는 난민인정자·인도적체류자·난민신청자를 대상으로 난민협약 제33조와 고문방지협약 제3조에 따른 본인의 의사에 반하는 강제송환 금지를 명시한다(2016년12월20일 시행본). 따라서 국내 대상과 국제 조문의 서로 다른 적용범위·조건을 유지하여 비교해야 한다. 공식 제정이유는 법률11298호의2012년2월10일 제정·2013년7월1일 시행을 기록하고 국제법·국내법 조화를 위한 인정절차·처우 규정을 설명한다. 2013년 제정이라는 기존 설명은 제정과 시행을 구별하여 고친다. 실제 처분의 적법성·보호성과·모든 협약 의무 충족을 이 대응만으로 단정하지 않는다.",
-      "reasoningEcho": "Fulldefinition/exclusions,Convention33 andseparateCAT3 compared with domestic2/3;enactment,commencement anddeposit distinct;metadata conflict documented",
-      "reasoningEchoKo": "정의·제외·난민협약33·고문방지협약3·국내대상을 구별하고 제정·시행 및협약기탁·발효를 구별한다.",
-      "startedWhere": "UN/Korea",
-      "startedHow": "1992-12-03 Conventiondeposit/Protocolaccession;1993-03-03 Conventionentry;2012-02-10Actenactment/2013-07-01commencement",
+      "purpose": "The Refugee Convention of 28 July 1951 defines who is a refugee and bars countries from sending refugees back to danger. Its 1967 Protocol removed the original time limit.",
+      "purposeKo": "1951년 7월 28일 난민협약은 누가 난민인지 정하고, 난민을 위험한 곳으로 돌려보내지 못하게 한다. 1967년 의정서는 원래 있던 시간 제한을 없앴다.",
+      "koreanPurpose": "The Refugee Act of February 2012 sets out how refugees are recognized and treated. The official reasons say refugees still lacked convention rights after Korea joined in 1992, and that the law brings Korean and international law into line.",
+      "koreanPurposeKo": "2012년 2월 제정된 난민법은 난민 인정 절차와 처우를 정한다. 제정이유는 한국이 1992년 난민협약과 의정서에 가입한 뒤에도 난민이 협약의 권리를 누리지 못했다고 지적하고, 국제법과 국내법을 맞추려 한다고 밝힌다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “By setting out how refugees are recognized and treated, the law brings Korean law into line with the Refugee Convention and other international law.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “난민인정절차 및 난민 등의 처우에 관하여 구체적으로 규정함으로써 「난민의 지위에 관한 협약」 등 국제법과 국내법의 조화를 꾀하고”",
+      "startedWhere": "UN",
+      "startedHow": "1951.07.28 → 2012.02.10",
+      "startedHowKo": "1951.07.28 → 2012.02.10",
       "stages": [
         {
-          "kind": "other",
-          "year": "1992",
-          "title": "Korean conventiondeposit",
-          "summary": "3December1992deposit/3March1993entry perofficialpromulgation",
-          "where": "UN/Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/LSW/trtyMInfoP.do?trtySeq=176"
+          "kind": "soft_law",
+          "year": "1951",
+          "title": "Refugee Convention",
+          "summary": "The Refugee Convention of 28 July 1951 defines who is a refugee and bars countries from sending refugees back to danger. Its 1967 Protocol removed the original time limit.",
+          "where": "UN",
+          "side": "global",
+          "sourceUrl": "https://www.ohchr.org/sites/default/files/Documents/ProfessionalInterest/refugees.pdf"
         },
         {
           "kind": "legislation",
           "year": "2012",
-          "title": "Refugee Act enacted",
-          "summary": "10February2012enactment/1July2013commencement;explicitinternationalharmony purpose",
+          "title": "Korea’s Refugee Act",
+          "summary": "The Refugee Act of February 2012 sets out how refugees are recognized and treated. The official reasons say refugees still lacked convention rights after Korea joined in 1992, and that the law brings Korean and international law into line.",
           "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=011546&lsRvsGubun=all"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011546"
         }
       ]
     },
@@ -4596,50 +4524,6 @@
           "where": "대한민국",
           "side": "korean",
           "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283889&chrClsCd=010202&efYd=20260911"
-        }
-      ]
-    },
-    "oecd-early-childhood-1": {
-      "purpose": "Carry OECD rules into domestic effect: align Korea Early Childhood Education Reform under OECD Starting Strong.",
-      "purposeKo": "OECD Starting Strong 시리즈는 영유아 교육·보육(ECEC)에 관한 비교 분석과 정책 권고를 제공한다.",
-      "koreanPurpose": "국가법령정보센터 - 유아교육법 — 대한민국은 '유아교육법'과 '영유아보육법'에 따라 ECEC 정책을 추진하고 있다. 2023년 '유보통합' 정책을 추진하여 유치원과 어린이집의 관리 체계를 교육부로 일원화하고, 2025년부터 0-5세 무상교육·보육을 단계적으로 확대 시행 중이다.",
-      "koreanPurposeKo": "대한민국은 '유아교육법'과 '영유아보육법'에 따라 ECEC 정책을 추진하고 있다. 2023년 '유보통합' 정책을 추진하여 유치원과 어린이집의 관리 체계를 교육부로 일원화하고, 2025년부터 0-5세 무상교육·보육을 단계적으로 확대 시행 중이다.",
-      "reasoningEcho": "Observed framing link: OECD Starting Strong → Korea Early Childhood Education Reform | OECD Starting Strong (ECEC) → 유아교육법·영유아보육법. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: OECD Starting Strong → Korea Early Childhood Education Reform | OECD Starting Strong (ECEC) → 유아교육법·영유아보육법. 공모 주장이 아님.",
-      "startedWhere": "OECD (Organisation for Economic Co-operation and Development)",
-      "startedHow": "OECD Starting Strong → Korea ECEC policy → 2023 integration reform → 2025 free ECEC",
-      "stages": [
-        {
-          "kind": "soft_law",
-          "title": "OECD Starting Strong",
-          "summary": "OECD Starting Strong",
-          "where": "OECD (Organisation for Economic Co-operation and Development)",
-          "side": "global",
-          "sourceUrl": "https://www.oecd.org/en/topics/early-childhood-education-and-care.html"
-        },
-        {
-          "kind": "other",
-          "title": "Korea ECEC policy",
-          "summary": "Korea ECEC policy",
-          "where": "교육부 (Ministry of Education)",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EB%B2%95"
-        },
-        {
-          "kind": "other",
-          "year": "2023",
-          "title": "integration reform",
-          "summary": "2023 integration reform",
-          "where": "OECD (Organisation for Economic Co-operation and Development)",
-          "side": "global"
-        },
-        {
-          "kind": "soft_law",
-          "year": "2025",
-          "title": "free ECEC",
-          "summary": "2025 free ECEC",
-          "where": "OECD (Organisation for Economic Co-operation and Development)",
-          "side": "global"
         }
       ]
     },
@@ -8075,40 +7959,36 @@
       ]
     },
     "opcw-cwc-1": {
-      "purpose": "Carry OPCW rules into domestic effect: align Korea Chemical Weapons Prohibition Act under OPCW Chemical Weapons Convention.",
-      "purposeKo": "OPCW가 관리하는 화학무기금지협약(CWC)은 화학무기의 개발·생산·비축·사용을 금지한다.",
-      "koreanPurpose": "국가법령정보센터 - 화학무기금지법 — 대한민국은 2006년 '화학무기의 금지를 위한 특정화학물질의 제조·수출입 규제 등에 관한 법률'(화학무기금지법)을 제정하여 CWC를 국내 이행하고 있다. 동법은 특정화학물질의 제조·수출입 신고, OPCW 사찰 수검, 국가이행보고서 제출 의무를 규정한다.",
-      "koreanPurposeKo": "대한민국은 2006년 '화학무기의 금지를 위한 특정화학물질의 제조·수출입 규제 등에 관한 법률'(화학무기금지법)을 제정하여 CWC를 국내 이행하고 있다. 동법은 특정화학물질의 제조·수출입 신고, OPCW 사찰 수검, 국가이행보고서 제출 의무를 규정한다.",
-      "reasoningEcho": "Observed framing link: OPCW Chemical Weapons Convention → Korea Chemical Weapons Prohibition Act | https //www → https //www. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: OPCW Chemical Weapons Convention → Korea Chemical Weapons Prohibition Act | https //www → https //www. 공모 주장이 아님.",
+      "purpose": "The Chemical Weapons Convention (1993) bans developing, making, stockpiling and using chemical weapons, and requires each country to pass laws to enforce the ban.",
+      "purposeKo": "화학무기금지협약(1993)은 화학무기의 개발·생산·비축·사용을 금지하고, 각국이 이를 시행할 법을 만들도록 한다.",
+      "koreanPurpose": "Korea passed its chemical weapons act on 16 August 1996 while preparing to join the convention.",
+      "koreanPurposeKo": "한국은 협약 가입을 준비하며 1996년 8월 16일 화학무기 금지법을 제정했고, 이 법은 1997년 4월 29일 시행되었다.",
+      "reasoningEcho": "The reason for the 1996 act and Article 1 of the current act both name the convention.",
+      "reasoningEchoKo": "1996년 제정이유와 현행법 제1조가 모두 협약을 직접 언급한다.",
       "startedWhere": "OPCW (Organisation for the Prohibition of Chemical Weapons)",
-      "startedHow": "1997 CWC entry into force → 1997 Korea ratification → 2006 Chemical Weapons Prohibition Act",
+      "startedHow": "Convention signed 1993 → Korean act 1996.08.16, in force 1997.04.29",
       "stages": [
         {
-          "kind": "soft_law",
-          "year": "1997",
-          "title": "CWC entry into force",
-          "summary": "1997 CWC entry into force",
+          "kind": "legislation",
+          "year": "1993",
+          "title": "Chemical Weapons Convention",
+          "titleKo": "화학무기금지협약",
+          "summary": "The Chemical Weapons Convention (1993) bans developing, making, stockpiling and using chemical weapons, and requires each country to pass laws to enforce the ban.",
+          "summaryKo": "화학무기금지협약(1993)은 화학무기의 개발·생산·비축·사용을 금지하고, 각국이 이를 시행할 법을 만들도록 한다.",
           "where": "OPCW (Organisation for the Prohibition of Chemical Weapons)",
           "side": "global",
           "sourceUrl": "https://www.opcw.org/chemical-weapons-convention"
         },
         {
           "kind": "legislation",
-          "year": "1997",
-          "title": "Korea ratification",
-          "summary": "1997 Korea ratification",
-          "where": "외교부 (Ministry of Foreign Affairs)",
+          "year": "1996",
+          "title": "Chemical weapons act",
+          "titleKo": "화학무기금지법 제1조",
+          "summary": "Korea passed its chemical weapons act on 16 August 1996 while preparing to join the convention.",
+          "summaryKo": "한국은 협약 가입을 준비하며 1996년 8월 16일 화학무기 금지법을 제정했고, 이 법은 1997년 4월 29일 시행되었다.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.mofa.go.kr/www/brd/m_3988/list.do"
-        },
-        {
-          "kind": "legislation",
-          "year": "2006",
-          "title": "Chemical Weapons Prohibition Act",
-          "summary": "2006 Chemical Weapons Prohibition Act",
-          "where": "OPCW (Organisation for the Prohibition of Chemical Weapons)",
-          "side": "global"
+          "sourceUrl": "https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률"
         }
       ]
     },
@@ -8161,38 +8041,36 @@
       ]
     },
     "opcw-cwc-industry-1": {
-      "purpose": "Carry OPCW rules into domestic effect: align Korea Chemical Industry Declaration System under OPCW CWC Industry Verification.",
-      "purposeKo": "OPCW는 CWC 산업 검증 체제를 관리하며, 당사국이 일정 기준 이상의 특정화학물질을 생산·가공·소비하는 화학산업 시설을 신고하도록 요구한다.",
-      "koreanPurpose": "국가법령정보센터 - 화학무기금지법 — 대한민국은 '화학무기금지법'에 따라 전국의 화학산업 시설 중 특정화학물질 취급 업체를 OPCW에 정기 신고하고 있다. 2024년 기준 약 200개 업체가 신고 대상이며, OPCW 사찰단의 정기 현장 사찰을 수검하고 있다.",
-      "koreanPurposeKo": "대한민국은 '화학무기금지법'에 따라 전국의 화학산업 시설 중 특정화학물질 취급 업체를 OPCW에 정기 신고하고 있다. 2024년 기준 약 200개 업체가 신고 대상이며, OPCW 사찰단의 정기 현장 사찰을 수검하고 있다.",
-      "reasoningEcho": "Observed framing link: OPCW CWC Industry Verification → Korea Chemical Industry Declaration System | https //www → https //www. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: OPCW CWC Industry Verification → Korea Chemical Industry Declaration System | https //www → https //www. 공모 주장이 아님.",
+      "purpose": "The Chemical Weapons Convention has countries declare plants that handle listed chemicals and accept international inspections.",
+      "purposeKo": "화학무기금지협약은 각국이 특정 화학물질을 다루는 시설을 신고하고 국제사찰을 받도록 한다.",
+      "koreanPurpose": "Korea’s chemical weapons act controls making and trading listed chemicals, and has companies report their plans and output every year.",
+      "koreanPurposeKo": "한국의 화학무기금지법은 특정화학물질의 제조와 수출입을 규제하고, 기업이 해마다 계획과 실적을 신고하게 한다.",
+      "reasoningEcho": "The act defines inspections by reference to the convention.",
+      "reasoningEchoKo": "법률이 협약에 따른 사찰을 직접 정의한다.",
       "startedWhere": "OPCW (Organisation for the Prohibition of Chemical Weapons)",
-      "startedHow": "1997 CWC → Korea Chemical Weapons Prohibition Act → ongoing annual declarations",
+      "startedHow": "Convention signed 1993 → Korean act 1996.08.16, in force 1997.04.29",
       "stages": [
         {
-          "kind": "soft_law",
-          "year": "1997",
-          "title": "CWC",
-          "summary": "1997 CWC",
+          "kind": "legislation",
+          "year": "1993",
+          "title": "Chemical Weapons Convention inspections",
+          "titleKo": "화학무기금지협약 사찰",
+          "summary": "The Chemical Weapons Convention has countries declare plants that handle listed chemicals and accept international inspections.",
+          "summaryKo": "화학무기금지협약은 각국이 특정 화학물질을 다루는 시설을 신고하고 국제사찰을 받도록 한다.",
           "where": "OPCW (Organisation for the Prohibition of Chemical Weapons)",
           "side": "global",
-          "sourceUrl": "https://www.opcw.org/industry-inspections"
+          "sourceUrl": "https://www.opcw.org/chemical-weapons-convention"
         },
         {
           "kind": "legislation",
-          "title": "Korea Chemical Weapons Prohibition Act",
-          "summary": "Korea Chemical Weapons Prohibition Act",
-          "where": "산업통상자원부 (Ministry of Trade, Industry and Energy)",
+          "year": "1996",
+          "title": "Chemical weapons act, inspection rules",
+          "titleKo": "화학무기금지법 제2조",
+          "summary": "Korea’s chemical weapons act controls making and trading listed chemicals, and has companies report their plans and output every year.",
+          "summaryKo": "한국의 화학무기금지법은 특정화학물질의 제조와 수출입을 규제하고, 기업이 해마다 계획과 실적을 신고하게 한다.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.mofa.go.kr/www/brd/m_3988/list.do"
-        },
-        {
-          "kind": "soft_law",
-          "title": "ongoing annual declarations",
-          "summary": "ongoing annual declarations",
-          "where": "OPCW (Organisation for the Prohibition of Chemical Weapons)",
-          "side": "global"
+          "sourceUrl": "https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률"
         }
       ]
     },
@@ -8630,40 +8508,33 @@
       ]
     },
     "korus-ip-enforcement": {
-      "purpose": "KORUS FTA Chapter 18 requires Korea to provide strong IPR enforcement including statutory damages for copyright infringement (Art.",
-      "purposeKo": "한미FTA 제18장은 한국이 저작권 침해에 대한 법정손해배상(제18.10조), 세관공무원의 침해의심물품 직권억류 권한(제18.11조), 극장 내 캠코딩에 대한 형사처벌(제18.5조), 암호화된 위성신호 보호(제18.7조) 등 강력한 IPR 집행을 제공할 것을 요구한다.",
-      "koreanPurpose": "저작권법 (국가법령정보센터) — 한미FTA 이행을 위한 저작권법 개정(2011)은 KORUS IP 챕터를 국내법에 반영하여, 법정손해배상제도 도입(저작권법 제125조의2, 최대 1천만원→5천만원), 상영중인 영화의 녹화·복제 금지 및 위반시 1년 이하 징역(제104조의6), 세관장의 저작권 침해물품 통관보류 권한(제235조의2), 암호화된 방송신호 무단복호화 금지(제104조의8)를 규정했다.",
-      "koreanPurposeKo": "한미FTA 이행을 위한 저작권법 개정(2011)은 KORUS IP 챕터를 국내법에 반영하여, 법정손해배상제도 도입(저작권법 제125조의2, 최대 1천만원→5천만원), 상영중인 영화의 녹화·복제 금지 및 위반시 1년 이하 징역(제104조의6), 세관장의 저작권 침해물품 통관보류 권한(제235조의2), 암호화된 방송신호 무단복호화 금지(제104조의8)를 규정했다.",
-      "reasoningEcho": "Observed framing link: KORUS FTA Chapter 18 (IPR Enforcement) → 저작권법 개정 (Copyright Act Amendment for KORUS) | intellectual property → 저작권. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: KORUS FTA Chapter 18 (IPR Enforcement) → 저작권법 개정 (Copyright Act Amendment for KORUS) | intellectual property → 저작권. 공모 주장이 아님.",
-      "startedWhere": "KORUS FTA",
-      "startedHow": "KORUS FTA signed 2007/amended 2010 → Korea Copyright Act amended 2011 → Further amendments 2016, 2021",
+      "purpose": "The United States and South Korea signed their free trade agreement on 30 June 2007. It entered into force on 15 March 2012.",
+      "purposeKo": "미국과 한국은 2007년 6월 30일 자유무역협정에 서명했다. 협정은 2012년 3월 15일 발효했다.",
+      "koreanPurpose": "The December 2011 change to the Copyright Act made the changes needed for the Korea–US trade agreement. It added fair use and set damages, and counted temporary storage as copying. It took effect on 15 March 2012, the same day as the agreement.",
+      "koreanPurposeKo": "2011년 12월 저작권법 개정은 한미 자유무역협정의 이행에 필요한 규정을 바꾸었다. 공정이용 제도와 법정손해배상을 도입하고, 일시적 저장도 복제로 보았다. 협정이 발효한 2012년 3월 15일 함께 시행됐다.",
+      "reasoningEcho": "The official reasons for the Korean change name the global text: “Following the Korea–US Free Trade Agreement, the act counts temporary storage as copying, adds fair use and set damages, and changes other rules needed to carry out the agreement.”",
+      "reasoningEchoKo": "한국의 제정·개정이유가 글로벌 문서를 직접 밝힌다: “「대한민국과 미합중국 간의 자유무역협정 및 대한민국과 미합중국 간의 자유무역협정에 관한 서한교환」의 합의사항에 따라 일시적 저장의 복제 인정, 저작물의 공정한 이용제도 도입, 위조라벨 배포행위 등 저작권자 권리침해 행위 금지 및 법정손해배상제도의 도입 등 협정의 이행에 필요한 관련 규정을 개정함으로써”",
+      "startedWhere": "Korea–US trade agreement",
+      "startedHow": "2007.06.30 → 2011.12.02",
+      "startedHowKo": "2007.06.30 → 2011.12.02",
       "stages": [
         {
           "kind": "soft_law",
           "year": "2007",
-          "title": "KORUS FTA signed 2007/amended 2010",
-          "summary": "KORUS FTA signed 2007/amended 2010",
-          "where": "KORUS FTA",
+          "title": "Korea–US trade agreement",
+          "summary": "The United States and South Korea signed their free trade agreement on 30 June 2007. It entered into force on 15 March 2012.",
+          "where": "Korea–US trade agreement",
           "side": "global",
           "sourceUrl": "https://ustr.gov/trade-agreements/free-trade-agreements/korus-fta"
         },
         {
           "kind": "legislation",
           "year": "2011",
-          "title": "Korea Copyright Act amended 2011",
-          "summary": "Korea Copyright Act amended 2011",
-          "where": "문화체육관광부 (Ministry of Culture, Sports and Tourism)",
+          "title": "Copyright Act changes",
+          "summary": "The December 2011 change to the Copyright Act made the changes needed for the Korea–US trade agreement. It added fair use and set damages, and counted temporary storage as copying. It took effect on 15 March 2012, the same day as the agreement.",
+          "where": "Korea",
           "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/저작권법"
-        },
-        {
-          "kind": "soft_law",
-          "year": "2016",
-          "title": "Further amendments 2016, 2021",
-          "summary": "Further amendments 2016, 2021",
-          "where": "KORUS FTA",
-          "side": "global"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000798"
         }
       ]
     },
@@ -10280,48 +10151,36 @@
       ]
     },
     "oecd-mli-1": {
-      "purpose": "Carry OECD rules into domestic effect: align Korea Tax Treaty Network Reform under OECD Multilateral Instrument (MLI).",
-      "purposeKo": "2017년 서명된 OECD 조세조약 관련 BEPS 방지 조치 이행을 위한 다자협약(MLI)은 국가들이 양자 조세조약을 신속히 수정하여 조약 남용 방지, 고정사업장 규칙, 분쟁 해결 등 BEPS 조약 관련 조치를 이행할 수 있도록 한다.",
-      "koreanPurpose": "국제조세조정에 관한 법률 (국가법령정보센터) — 대한민국은 2017년 6월 MLI에 서명하고 2020년 9월 국회 비준을 거쳐 2021년 1월 발효하였으며, 2024년 현재 100개국 이상과의 조세조약에 MLI를 적용하여 조약 남용 방지(주요목적기준 PPT), 고정사업장(PE) 회피 방지, 중재를 통한 분쟁 해결 조항을 도입하였다.",
-      "koreanPurposeKo": "대한민국은 2017년 6월 MLI에 서명하고 2020년 9월 국회 비준을 거쳐 2021년 1월 발효하였으며, 2024년 현재 100개국 이상과의 조세조약에 MLI를 적용하여 조약 남용 방지(주요목적기준 PPT), 고정사업장(PE) 회피 방지, 중재를 통한 분쟁 해결 조항을 도입하였다.",
-      "reasoningEcho": "Observed framing link: OECD Multilateral Instrument (MLI) → Korea Tax Treaty Network Reform | topics countries → https //www. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: OECD Multilateral Instrument (MLI) → Korea Tax Treaty Network Reform | topics countries → https //www. 공모 주장이 아님.",
+      "purpose": "The OECD’s multilateral convention, adopted on 24 November 2016, changes many tax treaties at once to stop companies shifting profits.",
+      "purposeKo": "2016년 11월 24일 채택된 OECD 다자협약은 기업의 소득이전을 막기 위해 여러 조세조약을 한꺼번에 고친다.",
+      "koreanPurpose": "The National Assembly approved the convention on 10 December 2019.",
+      "koreanPurposeKo": "한국은 2019년 12월 10일 국회 동의를 받아 2020년 5월 13일 비준서를 맡겼고, 협약은 2020년 9월 1일 한국에서 발효되었다(조약 제2459호).",
+      "reasoningEcho": "Korea joined the convention itself, so the Korean text is the treaty.",
+      "reasoningEchoKo": "한국이 협약에 직접 가입했으므로 한국 문서가 곧 조약이다.",
       "startedWhere": "OECD",
-      "startedHow": "2017 OECD MLI signed → 2017 Korea MLI signature → 2020 ratification → 2021 entry into force",
+      "startedHow": "Convention 2016.11.24 → in force for Korea 2020.09.01",
       "stages": [
         {
-          "kind": "soft_law",
-          "year": "2017",
-          "title": "OECD MLI signed",
-          "summary": "2017 OECD MLI signed",
+          "kind": "legislation",
+          "year": "2016",
+          "title": "OECD multilateral tax treaty convention",
+          "titleKo": "OECD 다자협약",
+          "summary": "The OECD’s multilateral convention, adopted on 24 November 2016, changes many tax treaties at once to stop companies shifting profits.",
+          "summaryKo": "2016년 11월 24일 채택된 OECD 다자협약은 기업의 소득이전을 막기 위해 여러 조세조약을 한꺼번에 고친다.",
           "where": "OECD",
           "side": "global",
-          "sourceUrl": "https://www.oecd.org/en/topics/multilateral-instrument.html"
-        },
-        {
-          "kind": "other",
-          "year": "2017",
-          "title": "Korea MLI signature",
-          "summary": "2017 Korea MLI signature",
-          "where": "기획재정부 (MOEF)",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EA%B5%AD%EC%A0%9C%EC%A1%B0%EC%84%B8%EC%A1%B0%EC%A0%95%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0"
+          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0432"
         },
         {
           "kind": "legislation",
           "year": "2020",
-          "title": "ratification",
-          "summary": "2020 ratification",
-          "where": "OECD",
-          "side": "global"
-        },
-        {
-          "kind": "soft_law",
-          "year": "2021",
-          "title": "entry into force",
-          "summary": "2021 entry into force",
-          "where": "OECD",
-          "side": "global"
+          "title": "Treaty No. 2459",
+          "titleKo": "조약 제2459호",
+          "summary": "The National Assembly approved the convention on 10 December 2019.",
+          "summaryKo": "한국은 2019년 12월 10일 국회 동의를 받아 2020년 5월 13일 비준서를 맡겼고, 협약은 2020년 9월 1일 한국에서 발효되었다(조약 제2459호).",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/LSW/trtyInfoR.do?trtySeq=14553"
         }
       ]
     },
@@ -11475,6 +11334,946 @@
       "startedWhere": "Global and Korean primary sources",
       "startedHow": "1997 Mine Ban Convention; Korean cited text effective2014-08-10",
       "stages": []
+    },
+    "pred-tokenized-securities-1": {
+      "purpose": "Give securities kept on a distributed ledger a legal basis.",
+      "purposeKo": "분산원장으로 관리하는 증권에 법적 근거를 둔다.",
+      "koreanPurpose": "Allow securities to be registered and managed on a distributed ledger.",
+      "koreanPurposeKo": "분산원장을 이용한 증권의 전자등록과 관리를 허용한다.",
+      "reasoningEcho": "Both give legal recognition to securities kept on a distributed ledger.",
+      "reasoningEchoKo": "두 제도 모두 분산원장으로 관리하는 증권을 법으로 인정한다.",
+      "startedWhere": "Switzerland",
+      "startedHow": "2021 Swiss ledger-based securities → 2023 EU DLT Pilot Regime → 2026 Electronic Securities Act amendment",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2021",
+          "title": "Swiss ledger-based securities",
+          "titleKo": "스위스 원장 기반 증권",
+          "summary": "Swiss law has allowed them since February 1, 2021.",
+          "summaryKo": "스위스 법이 2021년 2월 1일부터 허용한다.",
+          "where": "Switzerland",
+          "side": "global",
+          "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_973_d"
+        },
+        {
+          "kind": "pilot",
+          "year": "2023",
+          "title": "EU DLT Pilot Regime",
+          "titleKo": "EU 분산원장기술 시범 제도",
+          "summary": "The regime has applied since March 23, 2023.",
+          "summaryKo": "2023년 3월 23일부터 적용되고 있다.",
+          "where": "EU",
+          "side": "global",
+          "sourceUrl": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime"
+        },
+        {
+          "kind": "legislation",
+          "year": "2026",
+          "title": "Electronic Securities Act amendment",
+          "titleKo": "전자증권법 개정",
+          "summary": "The new articles were added on February 3, 2026 and take effect on February 4, 2027.",
+          "summaryKo": "2026년 2월 3일 신설된 조문이 2027년 2월 4일 시행된다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/주식ㆍ사채등의전자등록에관한법률/(21318,20260203)"
+        }
+      ]
+    },
+    "pred-ai-safety-redteaming-1": {
+      "purpose": "Find and reduce the systemic risks of general-purpose AI models.",
+      "purposeKo": "범용 AI 모델의 시스템적 위험을 찾아 줄인다.",
+      "koreanPurpose": "Ensure the safety of the most advanced AI systems.",
+      "koreanPurposeKo": "최첨단 인공지능시스템의 안전성을 확보한다.",
+      "reasoningEcho": "Both measure training computation and require risk assessment and incident handling. Only the EU text requires adversarial testing.",
+      "reasoningEchoKo": "두 법 모두 학습 연산량을 기준으로 삼고 위험 평가와 사고 대응을 요구한다. 적대적 테스트는 EU 법만 요구한다.",
+      "startedWhere": "EU",
+      "startedHow": "2024 EU AI Act → 2026 AI Basic Act, Article 32 → 2026 ministry notice",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2024",
+          "title": "EU AI Act",
+          "titleKo": "EU AI법",
+          "summary": "Articles 51 and 55 set the threshold and duties for AI models with systemic risk.",
+          "summaryKo": "제51조와 제55조가 시스템적 위험이 있는 AI 모델의 기준과 의무를 정한다.",
+          "where": "EU",
+          "side": "global",
+          "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+        },
+        {
+          "kind": "legislation",
+          "year": "2026",
+          "title": "AI Basic Act, Article 32",
+          "titleKo": "인공지능기본법 제32조",
+          "summary": "The article took effect on January 22, 2026.",
+          "summaryKo": "2026년 1월 22일 시행되었다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
+        },
+        {
+          "kind": "soft_law",
+          "year": "2026",
+          "title": "Ministry notice on AI safety",
+          "titleKo": "인공지능 안전성 확보 고시",
+          "summary": "The notice took effect on December 17, 2026.",
+          "summaryKo": "2026년 12월 17일 시행되었다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/행정규칙/인공지능안전성확보의무의이행방법등에관한고시"
+        }
+      ]
+    },
+    "cbdc-1": {
+      "purpose": "The Bank for International Settlements (BIS) surveys central banks on digital currency and advised the Bank of Korea on the design of its pilot.",
+      "purposeKo": "국제결제은행(BIS)은 중앙은행 디지털화폐 현황을 조사하고, 한국은행 시범사업의 설계를 자문했다.",
+      "koreanPurpose": "The Bank of Korea built a pilot network in which banks issue deposit tokens backed by a wholesale digital currency.",
+      "koreanPurposeKo": "한국은행은 기관용 디지털화폐를 기반으로 은행이 예금 토큰을 발행하는 디지털화폐 네트워크를 시범 구축했다.",
+      "reasoningEcho": "The joint report says the Bank of Korea set out its own approach after considering the BIS’s input.",
+      "reasoningEchoKo": "공동보고서는 한국은행이 BIS의 의견을 검토한 뒤 자체 방안을 마련했다고 밝힌다.",
+      "startedWhere": "BIS",
+      "startedHow": "BIS survey 2021.01 → joint report 2023.10 → public test 2025.04",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2021",
+          "title": "BIS and Bank of Korea joint report",
+          "titleKo": "BIS·한국은행 공동보고서",
+          "summary": "The Bank for International Settlements (BIS) surveys central banks on digital currency and advised the Bank of Korea on the design of its pilot.",
+          "summaryKo": "국제결제은행(BIS)은 중앙은행 디지털화폐 현황을 조사하고, 한국은행 시범사업의 설계를 자문했다.",
+          "where": "BIS",
+          "side": "global",
+          "sourceUrl": "https://www.bis.org/publ/othp77.htm"
+        },
+        {
+          "kind": "pilot",
+          "year": "2023",
+          "title": "Project Hangang test",
+          "titleKo": "디지털화폐",
+          "summary": "The Bank of Korea built a pilot network in which banks issue deposit tokens backed by a wholesale digital currency.",
+          "summaryKo": "한국은행은 기관용 디지털화폐를 기반으로 은행이 예금 토큰을 발행하는 디지털화폐 네트워크를 시범 구축했다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.bok.or.kr/portal/submain/submain/cbdc.do?menuNo=201136"
+        }
+      ]
+    },
+    "digitalid-1": {
+      "purpose": "The World Bank describes digital identification as one part of digital public infrastructure: shared systems that public and private services can both use.",
+      "purposeKo": "세계은행은 디지털 신원확인을 디지털 공공 인프라의 하나로 설명한다.",
+      "koreanPurpose": "Article 10-2 of the Electronic Government Act lets agencies issue a mobile ID with the same effect as the physical card.",
+      "koreanPurposeKo": "「전자정부법」 제10조의2는 행정기관이 실물 신분증과 효력이 같은 모바일신분증을 발급할 수 있게 한다.",
+      "reasoningEcho": "Both treat digital ID as shared public infrastructure. No Korean source naming the World Bank text was found.",
+      "reasoningEchoKo": "둘 다 디지털 신분증을 공용 기반으로 다룬다. 세계은행 문서를 언급한 한국 자료는 찾지 못했다.",
+      "startedWhere": "World Bank",
+      "startedHow": "World Bank digital ID work from 2016 → Electronic Government Act, Article 10-2, 2026.02.27",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2016",
+          "title": "World Bank on digital public infrastructure",
+          "titleKo": "세계은행 디지털 공공 인프라",
+          "summary": "The World Bank describes digital identification as one part of digital public infrastructure: shared systems that public and private services can both use.",
+          "summaryKo": "세계은행은 디지털 신원확인을 디지털 공공 인프라의 하나로 설명한다.",
+          "where": "World Bank",
+          "side": "global",
+          "sourceUrl": "https://www.worldbank.org/ext/en/topic/digital-and-ai/digital-public-infrastructure-and-services"
+        },
+        {
+          "kind": "legislation",
+          "year": "2026",
+          "title": "Electronic Government Act, Article 10-2",
+          "titleKo": "전자정부법 제10조의2",
+          "summary": "Article 10-2 of the Electronic Government Act lets agencies issue a mobile ID with the same effect as the physical card.",
+          "summaryKo": "「전자정부법」 제10조의2는 행정기관이 실물 신분증과 효력이 같은 모바일신분증을 발급할 수 있게 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/전자정부법"
+        }
+      ]
+    },
+    "esg-1": {
+      "purpose": "Article 4 of the Paris Agreement asks each country to set a climate target every five years, each one going further than the last.",
+      "purposeKo": "파리협정 제4조는 각국이 5년마다 온실가스 감축목표를 내고, 새 목표가 이전보다 나아가도록 한다.",
+      "koreanPurpose": "Article 8(4) of the Carbon Neutrality Act has the government review its emission targets every five years in light of the Paris Agreement and change them under the progression principle in Article 4.",
+      "koreanPurposeKo": "「탄소중립기본법」 제8조제4항은 정부가 파리협정 등 국내외 여건을 고려해 중장기감축목표를 5년마다 재검토하고, 필요하면 협정 제4조의 진전의 원칙에 따라 바꾸도록 한다.",
+      "reasoningEcho": "The Korean act names the Paris Agreement and its Article 4.",
+      "reasoningEchoKo": "한국 법률이 파리협정과 그 제4조를 직접 언급한다.",
+      "startedWhere": "UN",
+      "startedHow": "Paris Agreement 2015.12.12 → Carbon Neutrality Act 2021.09.24",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2015",
+          "title": "Paris Agreement, Article 4",
+          "titleKo": "파리협정 제4조",
+          "summary": "Article 4 of the Paris Agreement asks each country to set a climate target every five years, each one going further than the last.",
+          "summaryKo": "파리협정 제4조는 각국이 5년마다 온실가스 감축목표를 내고, 새 목표가 이전보다 나아가도록 한다.",
+          "where": "UN",
+          "side": "global",
+          "sourceUrl": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+        },
+        {
+          "kind": "legislation",
+          "year": "2021",
+          "title": "Carbon Neutrality Act, Article 8(4)",
+          "titleKo": "탄소중립기본법 제8조",
+          "summary": "Article 8(4) of the Carbon Neutrality Act has the government review its emission targets every five years in light of the Paris Agreement and change them under the progression principle in Article 4.",
+          "summaryKo": "「탄소중립기본법」 제8조제4항은 정부가 파리협정 등 국내외 여건을 고려해 중장기감축목표를 5년마다 재검토하고, 필요하면 협정 제4조의 진전의 원칙에 따라 바꾸도록 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법"
+        }
+      ]
+    },
+    "fatf-001": {
+      "purpose": "The FATF travel rule asks virtual asset businesses to pass on who is sending and who is receiving a transfer.",
+      "purposeKo": "FATF 트래블룰은 가상자산사업자가 가상자산을 이전할 때 보내는 사람과 받는 사람의 정보를 함께 넘기도록 한다.",
+      "koreanPurpose": "Article 10-10 of the decree requires a virtual asset business moving KRW 1 million or more to another business to give the names and wallet addresses of both customers.",
+      "koreanPurposeKo": "「특정금융정보법 시행령」 제10조의10은 가상자산사업자가 100만원 이상을 다른 사업자에게 이전할 때 보내는 고객과 받는 고객의 성명과 가상자산주소를 제공하도록 한다.",
+      "reasoningEcho": "The reason for the 2020 act names the FATF standards. It does not mention the travel rule by name.",
+      "reasoningEchoKo": "2020년 개정이유가 FATF 국제기준을 언급한다. 트래블룰이라는 이름은 나오지 않는다.",
+      "startedWhere": "FATF (Financial Action Task Force)",
+      "startedHow": "FATF crypto standard 2019 → act 2020.03.24 → decree, Article 10-10, 2021.03.23",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2019",
+          "title": "FATF Recommendations 15 and 16",
+          "titleKo": "FATF 권고 15·16",
+          "summary": "The FATF travel rule asks virtual asset businesses to pass on who is sending and who is receiving a transfer.",
+          "summaryKo": "FATF 트래블룰은 가상자산사업자가 가상자산을 이전할 때 보내는 사람과 받는 사람의 정보를 함께 넘기도록 한다.",
+          "where": "FATF (Financial Action Task Force)",
+          "side": "global",
+          "sourceUrl": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+        },
+        {
+          "kind": "legislation",
+          "year": "2021",
+          "title": "Financial Transaction Reports Act decree, Article 10-10",
+          "titleKo": "특정금융정보법 시행령 제10조의10",
+          "summary": "Article 10-10 of the decree requires a virtual asset business moving KRW 1 million or more to another business to give the names and wallet addresses of both customers.",
+          "summaryKo": "「특정금융정보법 시행령」 제10조의10은 가상자산사업자가 100만원 이상을 다른 사업자에게 이전할 때 보내는 고객과 받는 고객의 성명과 가상자산주소를 제공하도록 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률시행령"
+        }
+      ]
+    },
+    "fatf-crypto-1": {
+      "purpose": "FATF Recommendation 15 asks countries to license or register virtual asset businesses and hold them to anti-money-laundering rules.",
+      "purposeKo": "FATF 권고 15는 각국이 가상자산사업자를 인허가하거나 등록하게 하고 자금세탁방지 의무를 지우도록 한다.",
+      "koreanPurpose": "The 2020 amendment to the Financial Transaction Reports Act requires virtual asset businesses to register and follow anti-money-laundering rules.",
+      "koreanPurposeKo": "2020년 개정된 「특정금융정보법」은 가상자산사업자에게 신고 의무와 자금세탁방지 의무를 두었다.",
+      "reasoningEcho": "The official reason for the amendment names FATF.",
+      "reasoningEchoKo": "개정이유가 FATF를 직접 언급한다.",
+      "startedWhere": "FATF",
+      "startedHow": "FATF crypto standard 2019 → Financial Transaction Reports Act 2020.03.24, in force 2021.03.25",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2019",
+          "title": "FATF Recommendation 15",
+          "titleKo": "FATF 권고 15",
+          "summary": "FATF Recommendation 15 asks countries to license or register virtual asset businesses and hold them to anti-money-laundering rules.",
+          "summaryKo": "FATF 권고 15는 각국이 가상자산사업자를 인허가하거나 등록하게 하고 자금세탁방지 의무를 지우도록 한다.",
+          "where": "FATF",
+          "side": "global",
+          "sourceUrl": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+        },
+        {
+          "kind": "legislation",
+          "year": "2020",
+          "title": "Financial Transaction Reports Act amendment",
+          "titleKo": "특정금융정보법",
+          "summary": "The 2020 amendment to the Financial Transaction Reports Act requires virtual asset businesses to register and follow anti-money-laundering rules.",
+          "summaryKo": "2020년 개정된 「특정금융정보법」은 가상자산사업자에게 신고 의무와 자금세탁방지 의무를 두었다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률"
+        }
+      ]
+    },
+    "competition-pcpa-1": {
+      "purpose": "The EU Digital Markets Act sets rules in advance for the largest online platforms, such as a ban on ranking their own services above rivals.",
+      "purposeKo": "EU 디지털시장법(DMA)은 가장 큰 온라인 플랫폼이 지킬 규칙을 미리 정한다.",
+      "koreanPurpose": "In January 2024 the Fair Trade Commission described a planned platform competition act aimed at a few dominant platforms.",
+      "koreanPurposeKo": "공정거래위원회는 2024년 1월 소수의 독과점 플랫폼을 규율하는 「(가칭)플랫폼 공정경쟁 촉진법」을 추진한다고 설명했다.",
+      "reasoningEcho": "The research service discusses the DMA by name. The commission’s own statement does not mention it.",
+      "reasoningEchoKo": "국회입법조사처는 DMA를 직접 다룬다. 공정거래위원회 설명에는 DMA가 나오지 않는다.",
+      "startedWhere": "EU",
+      "startedHow": "EU Digital Markets Act 2022.09.14 → Fair Trade Commission statement 2024.01.02",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2022",
+          "title": "EU Digital Markets Act",
+          "titleKo": "EU 디지털시장법",
+          "summary": "The EU Digital Markets Act sets rules in advance for the largest online platforms, such as a ban on ranking their own services above rivals.",
+          "summaryKo": "EU 디지털시장법(DMA)은 가장 큰 온라인 플랫폼이 지킬 규칙을 미리 정한다.",
+          "where": "EU",
+          "side": "global",
+          "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925"
+        },
+        {
+          "kind": "other",
+          "year": "2024",
+          "title": "Planned platform competition act",
+          "titleKo": "정책브리핑",
+          "summary": "In January 2024 the Fair Trade Commission described a planned platform competition act aimed at a few dominant platforms.",
+          "summaryKo": "공정거래위원회는 2024년 1월 소수의 독과점 플랫폼을 규율하는 「(가칭)플랫폼 공정경쟁 촉진법」을 추진한다고 설명했다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.korea.kr/briefing/actuallyView.do?newsId=148924309"
+        }
+      ]
+    },
+    "automotive-cyber-1": {
+      "purpose": "UN Regulation No. 155 requires carmakers to run an approved cybersecurity management system before a vehicle type can be approved.",
+      "purposeKo": "유엔 규정 제155호(UN R155)는 자동차 제작사가 승인받은 사이버보안 관리체계를 갖춰야 차량 형식승인을 받을 수 있게 한다.",
+      "koreanPurpose": "Article 30-9 of the Motor Vehicle Management Act requires carmakers to have their cybersecurity management system certified by the transport minister.",
+      "koreanPurposeKo": "「자동차관리법」 제30조의9는 자동차제작자가 사이버보안 관리체계를 세워 국토교통부장관의 인증을 받도록 한다.",
+      "reasoningEcho": "The ministry’s own analysis names UN R155 as the standard it followed.",
+      "reasoningEchoKo": "국토교통부 분석서가 따른 기준으로 UN R155를 직접 든다.",
+      "startedWhere": "UNECE",
+      "startedHow": "UN R155 2020.06 → Motor Vehicle Management Act 2024.02.13, in force 2025.08.14",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2020",
+          "title": "UN Regulation No. 155",
+          "titleKo": "유엔 규정 제155호",
+          "summary": "UN Regulation No. 155 requires carmakers to run an approved cybersecurity management system before a vehicle type can be approved.",
+          "summaryKo": "유엔 규정 제155호(UN R155)는 자동차 제작사가 승인받은 사이버보안 관리체계를 갖춰야 차량 형식승인을 받을 수 있게 한다.",
+          "where": "UNECE",
+          "side": "global",
+          "sourceUrl": "https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security"
+        },
+        {
+          "kind": "legislation",
+          "year": "2024",
+          "title": "Motor Vehicle Management Act, Article 30-9",
+          "titleKo": "자동차관리법 제30조의9",
+          "summary": "Article 30-9 of the Motor Vehicle Management Act requires carmakers to have their cybersecurity management system certified by the transport minister.",
+          "summaryKo": "「자동차관리법」 제30조의9는 자동차제작자가 사이버보안 관리체계를 세워 국토교통부장관의 인증을 받도록 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/자동차관리법"
+        }
+      ]
+    },
+    "basel-banking-1": {
+      "purpose": "Basel III is the Basel Committee’s set of minimum capital and liquidity rules for banks, agreed after the 2007–09 financial crisis.",
+      "purposeKo": "바젤Ⅲ는 2007–09년 금융위기 이후 바젤은행감독위원회가 정한 은행의 최소 자본·유동성 기준이다.",
+      "koreanPurpose": "Article 34(3) of the Banking Act requires the Financial Services Commission to reflect the BIS’s supervisory principles when it sets prudential standards.",
+      "koreanPurposeKo": "「은행법」 제34조제3항은 금융위원회가 경영지도기준을 정할 때 국제결제은행이 권고하는 감독 원칙을 충분히 반영하도록 한다.",
+      "reasoningEcho": "Both the act and the reason for its 2016 amendment name the Basel standard-setters.",
+      "reasoningEchoKo": "법률 조문과 2016년 개정이유가 모두 바젤 기준을 만든 기구를 언급한다.",
+      "startedWhere": "BIS",
+      "startedHow": "Basel III 2010.12 → Banking Act amendment 2016.03.29",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2010",
+          "title": "Basel III",
+          "titleKo": "바젤Ⅲ",
+          "summary": "Basel III is the Basel Committee’s set of minimum capital and liquidity rules for banks, agreed after the 2007–09 financial crisis.",
+          "summaryKo": "바젤Ⅲ는 2007–09년 금융위기 이후 바젤은행감독위원회가 정한 은행의 최소 자본·유동성 기준이다.",
+          "where": "BIS",
+          "side": "global",
+          "sourceUrl": "https://www.bis.org/bcbs/basel3.htm"
+        },
+        {
+          "kind": "legislation",
+          "year": "2016",
+          "title": "Banking Act amendment",
+          "titleKo": "은행법 제34조",
+          "summary": "Article 34(3) of the Banking Act requires the Financial Services Commission to reflect the BIS’s supervisory principles when it sets prudential standards.",
+          "summaryKo": "「은행법」 제34조제3항은 금융위원회가 경영지도기준을 정할 때 국제결제은행이 권고하는 감독 원칙을 충분히 반영하도록 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/은행법"
+        }
+      ]
+    },
+    "imo-sulphur-1": {
+      "purpose": "The International Maritime Organization cut the sulphur allowed in ship fuel from 3.5% to 0.5% from 1 January 2020, by amending the MARPOL convention.",
+      "purposeKo": "국제해사기구(IMO)는 해양오염방지협약(MARPOL)을 개정해 2020년 1월 1일부터 선박연료유의 황함유량 한도를 3.5%에서 0.5%로 낮췄다.",
+      "koreanPurpose": "The 2019 amendment to the Marine Environment Management Act decree (Article 42) set the limit at 0.5%, and 0.1% in emission control areas.",
+      "koreanPurposeKo": "2019년 개정된 「해양환경관리법 시행령」 제42조는 선박연료유의 황함유량을 0.5% 이하로, 황산화물배출규제해역에서는 0.1% 이하로 정했다.",
+      "reasoningEcho": "The official reason for the amendment says it reflects the change to the convention.",
+      "reasoningEchoKo": "개정이유가 협약 개정사항을 반영한다고 밝힌다.",
+      "startedWhere": "IMO",
+      "startedHow": "IMO decision 2016.10 → decree amended 2019, limit from 2020.01.01",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2016",
+          "title": "IMO 2020 sulphur limit",
+          "titleKo": "IMO 황함유량 기준",
+          "summary": "The International Maritime Organization cut the sulphur allowed in ship fuel from 3.5% to 0.5% from 1 January 2020, by amending the MARPOL convention.",
+          "summaryKo": "국제해사기구(IMO)는 해양오염방지협약(MARPOL)을 개정해 2020년 1월 1일부터 선박연료유의 황함유량 한도를 3.5%에서 0.5%로 낮췄다.",
+          "where": "IMO",
+          "side": "global",
+          "sourceUrl": "https://www.imo.org/en/mediacentre/hottopics/pages/sulphur-2020.aspx"
+        },
+        {
+          "kind": "legislation",
+          "year": "2019",
+          "title": "Marine Environment Management Act decree",
+          "titleKo": "해양환경관리법 시행령 제42조",
+          "summary": "The 2019 amendment to the Marine Environment Management Act decree (Article 42) set the limit at 0.5%, and 0.1% in emission control areas.",
+          "summaryKo": "2019년 개정된 「해양환경관리법 시행령」 제42조는 선박연료유의 황함유량을 0.5% 이하로, 황산화물배출규제해역에서는 0.1% 이하로 정했다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/해양환경관리법시행령"
+        }
+      ]
+    },
+    "codex-food-1": {
+      "purpose": "The Codex Alimentarius Commission, run by the FAO and WHO, sets international food standards.",
+      "purposeKo": "FAO와 WHO가 운영하는 국제식품규격위원회(코덱스)는 국제 식품 기준을 정한다.",
+      "koreanPurpose": "Article 7-2(2) of the Food Sanitation Act requires the food safety minister to consider Codex standards when recommending limits for foods that have no standard yet.",
+      "koreanPurposeKo": "「식품위생법」 제7조의2제2항은 식품의약품안전처장이 아직 기준이 없는 식품의 권장규격을 정할 때 국제식품규격위원회의 규격을 고려하도록 한다.",
+      "reasoningEcho": "The act names the Codex Commission. The duty covers recommended limits only, not all food standards.",
+      "reasoningEchoKo": "법률이 국제식품규격위원회를 직접 언급한다. 모든 식품 기준이 아니라 권장규격에만 적용된다.",
+      "startedWhere": "FAO",
+      "startedHow": "Codex Commission 1963 → Food Sanitation Act, Article 7-2, 2011.06.07",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "1963",
+          "title": "Codex Alimentarius",
+          "titleKo": "코덱스 식품 기준",
+          "summary": "The Codex Alimentarius Commission, run by the FAO and WHO, sets international food standards.",
+          "summaryKo": "FAO와 WHO가 운영하는 국제식품규격위원회(코덱스)는 국제 식품 기준을 정한다.",
+          "where": "FAO",
+          "side": "global",
+          "sourceUrl": "https://www.fao.org/fao-who-codexalimentarius/en/"
+        },
+        {
+          "kind": "legislation",
+          "year": "2011",
+          "title": "Food Sanitation Act, Article 7-2",
+          "titleKo": "식품위생법 제7조의2",
+          "summary": "Article 7-2(2) of the Food Sanitation Act requires the food safety minister to consider Codex standards when recommending limits for foods that have no standard yet.",
+          "summaryKo": "「식품위생법」 제7조의2제2항은 식품의약품안전처장이 아직 기준이 없는 식품의 권장규격을 정할 때 국제식품규격위원회의 규격을 고려하도록 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/식품위생법"
+        }
+      ]
+    },
+    "unfccc-ndc-1": {
+      "purpose": "The Paris Agreement asks every country to submit national emission targets and keep raising them.",
+      "purposeKo": "파리협정은 모든 나라가 국가 온실가스 감축목표(NDC)를 내고 계속 높이도록 한다.",
+      "koreanPurpose": "The Carbon Neutrality Act writes the 2050 carbon neutrality goal and interim targets into law.",
+      "koreanPurposeKo": "「탄소중립기본법」은 2050년 탄소중립과 중장기감축목표를 법에 두었다.",
+      "reasoningEcho": "The act names the Paris Agreement and its Article 4.",
+      "reasoningEchoKo": "법률이 파리협정과 그 제4조를 직접 언급한다.",
+      "startedWhere": "UNFCCC",
+      "startedHow": "Paris Agreement 2015.12.12 → Carbon Neutrality Act 2021.09.24",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2015",
+          "title": "Paris Agreement national targets",
+          "titleKo": "파리협정 국가 감축목표",
+          "summary": "The Paris Agreement asks every country to submit national emission targets and keep raising them.",
+          "summaryKo": "파리협정은 모든 나라가 국가 온실가스 감축목표(NDC)를 내고 계속 높이도록 한다.",
+          "where": "UNFCCC",
+          "side": "global",
+          "sourceUrl": "https://unfccc.int/process-and-meetings/the-paris-agreement/nationally-determined-contributions-ndcs"
+        },
+        {
+          "kind": "legislation",
+          "year": "2021",
+          "title": "Carbon Neutrality Act",
+          "titleKo": "탄소중립기본법 제8조",
+          "summary": "The Carbon Neutrality Act writes the 2050 carbon neutrality goal and interim targets into law.",
+          "summaryKo": "「탄소중립기본법」은 2050년 탄소중립과 중장기감축목표를 법에 두었다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법"
+        }
+      ]
+    },
+    "imdrf-medical-1": {
+      "purpose": "The International Medical Device Regulators Forum (IMDRF) published shared definitions for software that is itself a medical device in 2013.",
+      "purposeKo": "국제의료기기규제당국자포럼(IMDRF)은 2013년 그 자체로 의료기기인 소프트웨어의 공통 정의를 냈다.",
+      "koreanPurpose": "Article 2 of the Digital Medical Products Act defines software that is part of a digital medical device or is one by itself.",
+      "koreanPurposeKo": "「디지털의료제품법」 제2조는 디지털의료기기의 일부이거나 그 자체로 디지털의료기기인 소프트웨어를 따로 정의한다.",
+      "reasoningEcho": "The definitions are similar. No Korean source naming the IMDRF text as the basis for this act was found.",
+      "reasoningEchoKo": "정의가 비슷하다. 이 법의 근거로 IMDRF 문서를 언급한 한국 자료는 찾지 못했다.",
+      "startedWhere": "IMDRF",
+      "startedHow": "IMDRF definitions 2013.12.18 → Digital Medical Products Act 2024.01.23, in force 2025.01.24",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2013",
+          "title": "IMDRF definitions of medical software",
+          "titleKo": "IMDRF 의료용 소프트웨어 정의",
+          "summary": "The International Medical Device Regulators Forum (IMDRF) published shared definitions for software that is itself a medical device in 2013.",
+          "summaryKo": "국제의료기기규제당국자포럼(IMDRF)은 2013년 그 자체로 의료기기인 소프트웨어의 공통 정의를 냈다.",
+          "where": "IMDRF",
+          "side": "global",
+          "sourceUrl": "https://www.imdrf.org/documents/software-medical-device-samd-key-definitions"
+        },
+        {
+          "kind": "legislation",
+          "year": "2024",
+          "title": "Digital Medical Products Act",
+          "titleKo": "디지털의료제품법 제2조",
+          "summary": "Article 2 of the Digital Medical Products Act defines software that is part of a digital medical device or is one by itself.",
+          "summaryKo": "「디지털의료제품법」 제2조는 디지털의료기기의 일부이거나 그 자체로 디지털의료기기인 소프트웨어를 따로 정의한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/디지털의료제품법"
+        }
+      ]
+    },
+    "oecd-ai-1": {
+      "purpose": "The OECD defines an AI system as a machine-based system that infers from its inputs how to produce outputs such as predictions, recommendations or decisions.",
+      "purposeKo": "OECD는 인공지능시스템을 입력을 바탕으로 예측·추천·결정 같은 결과물을 추론하는 기계 기반 시스템으로 정의한다.",
+      "koreanPurpose": "Article 2 of the AI Framework Act defines an AI system as one with varying autonomy and adaptiveness that infers predictions, recommendations and decisions.",
+      "koreanPurposeKo": "「인공지능기본법」 제2조제2호는 인공지능시스템을 다양한 수준의 자율성과 적응성을 가지고 예측·추천·결정 등의 결과물을 추론하는 시스템으로 정의한다.",
+      "reasoningEcho": "The official guideline names the OECD report as a source of the definition.",
+      "reasoningEchoKo": "정부 지침이 정의의 근거로 OECD 보고서를 직접 든다.",
+      "startedWhere": "OECD",
+      "startedHow": "OECD updated definition 2023.11 → AI Framework Act 2025.01.21, in force 2026.01.22",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2023",
+          "title": "OECD definition of an AI system",
+          "titleKo": "OECD 인공지능시스템 정의",
+          "summary": "The OECD defines an AI system as a machine-based system that infers from its inputs how to produce outputs such as predictions, recommendations or decisions.",
+          "summaryKo": "OECD는 인공지능시스템을 입력을 바탕으로 예측·추천·결정 같은 결과물을 추론하는 기계 기반 시스템으로 정의한다.",
+          "where": "OECD",
+          "side": "global",
+          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+        },
+        {
+          "kind": "legislation",
+          "year": "2025",
+          "title": "AI Framework Act, Article 2",
+          "titleKo": "인공지능기본법 제2조",
+          "summary": "Article 2 of the AI Framework Act defines an AI system as one with varying autonomy and adaptiveness that infers predictions, recommendations and decisions.",
+          "summaryKo": "「인공지능기본법」 제2조제2호는 인공지능시스템을 다양한 수준의 자율성과 적응성을 가지고 예측·추천·결정 등의 결과물을 추론하는 시스템으로 정의한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법"
+        }
+      ]
+    },
+    "who-fctc-1": {
+      "purpose": "Article 11 of the WHO Framework Convention on Tobacco Control calls for large health warnings on tobacco packs, changed from time to time.",
+      "purposeKo": "세계보건기구 담배규제기본협약 제11조는 담뱃갑에 큰 건강 경고를 넣고 주기적으로 바꾸도록 한다.",
+      "koreanPurpose": "When it replaced the pictures and warnings on cigarette packs in December 2020, the health ministry pointed to the Article 11 guidelines, which advise regular changes.",
+      "koreanPurposeKo": "보건복지부는 2020년 12월 담뱃갑 경고그림과 문구를 새로 바꾸면서 협약 제11조 지침이 주기적 교체를 권고한다는 점을 들었다.",
+      "reasoningEcho": "The ministry’s notice names Article 11 of the convention.",
+      "reasoningEchoKo": "보건복지부 보도자료가 협약 제11조를 직접 언급한다.",
+      "startedWhere": "WHO",
+      "startedHow": "WHO convention in force 2005 → picture warnings 2016.12.23 → new warnings 2020.12.21",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2005",
+          "title": "WHO tobacco convention, Article 11",
+          "titleKo": "담배규제기본협약 제11조",
+          "summary": "Article 11 of the WHO Framework Convention on Tobacco Control calls for large health warnings on tobacco packs, changed from time to time.",
+          "summaryKo": "세계보건기구 담배규제기본협약 제11조는 담뱃갑에 큰 건강 경고를 넣고 주기적으로 바꾸도록 한다.",
+          "where": "WHO",
+          "side": "global",
+          "sourceUrl": "https://fctc.who.int/"
+        },
+        {
+          "kind": "other",
+          "year": "2020",
+          "title": "New warnings on cigarette packs",
+          "titleKo": "보도자료",
+          "summary": "When it replaced the pictures and warnings on cigarette packs in December 2020, the health ministry pointed to the Article 11 guidelines, which advise regular changes.",
+          "summaryKo": "보건복지부는 2020년 12월 담뱃갑 경고그림과 문구를 새로 바꾸면서 협약 제11조 지침이 주기적 교체를 권고한다는 점을 들었다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156428251"
+        }
+      ]
+    },
+    "wco-safe-1": {
+      "purpose": "The World Customs Organization adopted the SAFE Framework in June 2005.",
+      "purposeKo": "세계관세기구(WCO)는 2005년 6월 무역안전 표준틀(SAFE Framework)을 채택했다.",
+      "koreanPurpose": "Under Article 255-2 of the Customs Act, the customs commissioner certifies companies that meet security standards.",
+      "koreanPurposeKo": "「관세법」 제255조의2에 따라 관세청장은 안전관리 기준을 충족한 업체를 수출입 안전관리 우수업체로 공인한다.",
+      "reasoningEcho": "Both the decree and the customs notice name the WCO; the notice names the SAFE Framework.",
+      "reasoningEchoKo": "시행령과 관세청 고시가 모두 세계관세기구를 언급하며, 고시는 표준틀 이름까지 적는다.",
+      "startedWhere": "WCO",
+      "startedHow": "SAFE Framework 2005.06 → Customs Act decree, Article 259-2, 2009.02.04",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2005",
+          "title": "WCO SAFE Framework",
+          "titleKo": "WCO 무역안전 표준틀",
+          "summary": "The World Customs Organization adopted the SAFE Framework in June 2005.",
+          "summaryKo": "세계관세기구(WCO)는 2005년 6월 무역안전 표준틀(SAFE Framework)을 채택했다.",
+          "where": "WCO",
+          "side": "global",
+          "sourceUrl": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
+        },
+        {
+          "kind": "legislation",
+          "year": "2009",
+          "title": "Customs Act trusted trader rules",
+          "titleKo": "관세법 제255조의2",
+          "summary": "Under Article 255-2 of the Customs Act, the customs commissioner certifies companies that meet security standards.",
+          "summaryKo": "「관세법」 제255조의2에 따라 관세청장은 안전관리 기준을 충족한 업체를 수출입 안전관리 우수업체로 공인한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/관세법"
+        }
+      ]
+    },
+    "oecd-crs-1": {
+      "purpose": "Under the OECD Common Reporting Standard, banks identify accounts held by foreign residents and tax authorities exchange the data every year.",
+      "purposeKo": "OECD 공통보고기준(CRS)에 따라 금융회사는 외국 거주자의 계좌를 확인하고, 과세당국은 그 정보를 해마다 주고받는다.",
+      "koreanPurpose": "Under Article 36 of the International Tax Adjustment Act, financial companies hand over data on foreign residents’ accounts for exchange with partner countries.",
+      "koreanPurposeKo": "「국제조세조정에 관한 법률」 제36조에 따라 금융회사는 외국 거주자의 금융정보를 제출하고 과세당국은 이를 상대국과 교환한다.",
+      "reasoningEcho": "The Korean notice tells companies to follow the OECD standard by name.",
+      "reasoningEchoKo": "한국 고시가 OECD 공통보고기준을 이름으로 들어 따르도록 한다.",
+      "startedWhere": "OECD",
+      "startedHow": "OECD standard 2014.07.15 → first exchange 2017 → notice now in force, 2026",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2014",
+          "title": "OECD Common Reporting Standard",
+          "titleKo": "OECD 공통보고기준",
+          "summary": "Under the OECD Common Reporting Standard, banks identify accounts held by foreign residents and tax authorities exchange the data every year.",
+          "summaryKo": "OECD 공통보고기준(CRS)에 따라 금융회사는 외국 거주자의 계좌를 확인하고, 과세당국은 그 정보를 해마다 주고받는다.",
+          "where": "OECD",
+          "side": "global",
+          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0407"
+        },
+        {
+          "kind": "legislation",
+          "year": "2017",
+          "title": "Financial account exchange notice",
+          "titleKo": "금융정보자동교환 이행규정 제2조",
+          "summary": "Under Article 36 of the International Tax Adjustment Act, financial companies hand over data on foreign residents’ accounts for exchange with partner countries.",
+          "summaryKo": "「국제조세조정에 관한 법률」 제36조에 따라 금융회사는 외국 거주자의 금융정보를 제출하고 과세당국은 이를 상대국과 교환한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000273078"
+        }
+      ]
+    },
+    "eu-ai-office-1": {
+      "purpose": "The EU AI Office, inside the European Commission, oversees general-purpose AI models and helps carry out the EU AI Act.",
+      "purposeKo": "EU AI사무국은 유럽연합 집행위원회 안에서 범용 AI 모델을 감독하고 EU AI법의 이행을 돕는다.",
+      "koreanPurpose": "Article 7 of the AI Framework Act sets up a national AI strategy committee under the president to decide main policies.",
+      "koreanPurposeKo": "「인공지능기본법」 제7조는 대통령 소속 국가인공지능전략위원회를 두어 주요 정책을 심의·의결하게 한다.",
+      "reasoningEcho": "Both create central bodies for AI. Their powers differ, and no Korean source saying one was modelled on the other was found.",
+      "reasoningEchoKo": "둘 다 AI를 맡는 중앙 기구를 둔다. 권한은 서로 다르며, EU를 본떴다고 밝힌 한국 자료는 찾지 못했다.",
+      "startedWhere": "EU",
+      "startedHow": "EU AI Office decision 2024.01.24 → AI Framework Act 2025.01.21, in force 2026.01.22",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2024",
+          "title": "EU AI Office",
+          "titleKo": "EU AI사무국",
+          "summary": "The EU AI Office, inside the European Commission, oversees general-purpose AI models and helps carry out the EU AI Act.",
+          "summaryKo": "EU AI사무국은 유럽연합 집행위원회 안에서 범용 AI 모델을 감독하고 EU AI법의 이행을 돕는다.",
+          "where": "EU",
+          "side": "global",
+          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/ai-office"
+        },
+        {
+          "kind": "legislation",
+          "year": "2025",
+          "title": "AI Framework Act, Articles 7 and 12",
+          "titleKo": "인공지능기본법 제7조·제12조",
+          "summary": "Article 7 of the AI Framework Act sets up a national AI strategy committee under the president to decide main policies.",
+          "summaryKo": "「인공지능기본법」 제7조는 대통령 소속 국가인공지능전략위원회를 두어 주요 정책을 심의·의결하게 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법"
+        }
+      ]
+    },
+    "oecd-transfer-pricing-1": {
+      "purpose": "The OECD Transfer Pricing Guidelines say companies in the same group should price deals with each other as unrelated companies would.",
+      "purposeKo": "OECD 이전가격과세지침은 같은 그룹의 회사끼리 거래할 때도 남남인 회사 사이의 가격을 적용하도록 한다.",
+      "koreanPurpose": "The May 2006 amendment to the International Tax Adjustment Act wrote the newly revised OECD Transfer Pricing Guidelines into Korean tax law.",
+      "koreanPurposeKo": "2006년 5월 개정된 「국제조세조정에 관한 법률」은 새로 고친 OECD 이전가격과세지침을 국내 세법에 반영해 이전가격세제를 고쳤다.",
+      "reasoningEcho": "The official reason for the amendment names the OECD guidelines.",
+      "reasoningEchoKo": "개정이유가 OECD 지침을 직접 언급한다.",
+      "startedWhere": "OECD",
+      "startedHow": "OECD guidelines 1995.07.13 → International Tax Adjustment Act 2006.05.24",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "1995",
+          "title": "OECD Transfer Pricing Guidelines",
+          "titleKo": "OECD 이전가격과세지침",
+          "summary": "The OECD Transfer Pricing Guidelines say companies in the same group should price deals with each other as unrelated companies would.",
+          "summaryKo": "OECD 이전가격과세지침은 같은 그룹의 회사끼리 거래할 때도 남남인 회사 사이의 가격을 적용하도록 한다.",
+          "where": "OECD",
+          "side": "global",
+          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0279"
+        },
+        {
+          "kind": "legislation",
+          "year": "2006",
+          "title": "International Tax Adjustment Act amendment",
+          "titleKo": "국제조세조정법",
+          "summary": "The May 2006 amendment to the International Tax Adjustment Act wrote the newly revised OECD Transfer Pricing Guidelines into Korean tax law.",
+          "summaryKo": "2006년 5월 개정된 「국제조세조정에 관한 법률」은 새로 고친 OECD 이전가격과세지침을 국내 세법에 반영해 이전가격세제를 고쳤다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/국제조세조정에관한법률"
+        }
+      ]
+    },
+    "oecd-vat-guidelines-1": {
+      "purpose": "The OECD International VAT/GST Guidelines (2016) say VAT on services sold across borders should be charged where the customer is.",
+      "purposeKo": "OECD 국제 부가가치세 가이드라인(2016)은 국경을 넘는 용역의 부가가치세를 소비자가 있는 나라에서 매기도록 한다.",
+      "koreanPurpose": "The December 2018 amendment to the VAT Act extended tax on foreign digital services to cloud computing, advertising and brokerage from 1 July 2019.",
+      "koreanPurposeKo": "2018년 12월 개정된 「부가가치세법」은 해외 사업자의 과세 대상 전자적 용역을 클라우드컴퓨팅·광고·중개용역까지 넓혔다.",
+      "reasoningEcho": "The finance ministry names the OECD guidelines and EU rules as standards it considered.",
+      "reasoningEchoKo": "기획재정부가 고려한 국제 기준으로 OECD 가이드라인과 EU 지침을 든다.",
+      "startedWhere": "OECD",
+      "startedHow": "OECD guidelines 2016.09.27 → VAT Act 2018.12, in force 2019.07.01",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2016",
+          "title": "OECD VAT Guidelines",
+          "titleKo": "OECD 부가가치세 가이드라인",
+          "summary": "The OECD International VAT/GST Guidelines (2016) say VAT on services sold across borders should be charged where the customer is.",
+          "summaryKo": "OECD 국제 부가가치세 가이드라인(2016)은 국경을 넘는 용역의 부가가치세를 소비자가 있는 나라에서 매기도록 한다.",
+          "where": "OECD",
+          "side": "global",
+          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0430"
+        },
+        {
+          "kind": "legislation",
+          "year": "2018",
+          "title": "VAT Act amendment",
+          "titleKo": "정책브리핑",
+          "summary": "The December 2018 amendment to the VAT Act extended tax on foreign digital services to cloud computing, advertising and brokerage from 1 July 2019.",
+          "summaryKo": "2018년 12월 개정된 「부가가치세법」은 해외 사업자의 과세 대상 전자적 용역을 클라우드컴퓨팅·광고·중개용역까지 넓혔다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.korea.kr/briefing/actuallyView.do?newsId=148861850"
+        }
+      ]
+    },
+    "oecd-tax-admin-3-1": {
+      "purpose": "The OECD’s Tax Administration 3.0 report (December 2020) describes a future where paying tax becomes a seamless part of everyday systems.",
+      "purposeKo": "OECD 「세정 3.0」 보고서(2020년 12월)는 납세가 일상 시스템 안에서 자연스럽게 이뤄지는 미래를 그린다.",
+      "koreanPurpose": "In 2025 the National Tax Service said it would start AI-based tax services in 2028, covering taxpayer help, fair taxation and administration.",
+      "koreanPurposeKo": "국세청은 2025년 납세서비스·공정 과세·세정 역량 분야에서 과제를 개발해 2028년부터 AI 국세행정 서비스를 시작하겠다고 밝혔다.",
+      "reasoningEcho": "Both plan a digital tax service. No Korean source naming the OECD report as the basis was found.",
+      "reasoningEchoKo": "둘 다 세정의 디지털 전환을 다룬다. OECD 보고서를 근거로 든 한국 자료는 찾지 못했다.",
+      "startedWhere": "OECD",
+      "startedHow": "OECD report 2020.12.08 → National Tax Service plan 2025",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2020",
+          "title": "OECD Tax Administration 3.0",
+          "titleKo": "OECD 세정 3.0",
+          "summary": "The OECD’s Tax Administration 3.0 report (December 2020) describes a future where paying tax becomes a seamless part of everyday systems.",
+          "summaryKo": "OECD 「세정 3.0」 보고서(2020년 12월)는 납세가 일상 시스템 안에서 자연스럽게 이뤄지는 미래를 그린다.",
+          "where": "OECD",
+          "side": "global",
+          "sourceUrl": "https://www.oecd.org/en/publications/tax-administration-3-0-the-digital-transformation-of-tax-administration_ca274cc5-en.html"
+        },
+        {
+          "kind": "other",
+          "year": "2025",
+          "title": "National Tax Service AI plan",
+          "titleKo": "정책브리핑",
+          "summary": "In 2025 the National Tax Service said it would start AI-based tax services in 2028, covering taxpayer help, fair taxation and administration.",
+          "summaryKo": "국세청은 2025년 납세서비스·공정 과세·세정 역량 분야에서 과제를 개발해 2028년부터 AI 국세행정 서비스를 시작하겠다고 밝혔다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156724711"
+        }
+      ]
+    },
+    "oecd-harmful-tax-1": {
+      "purpose": "In December 2017 the EU put Korea on its list of non-cooperative tax jurisdictions, saying it had harmful preferential tax regimes.",
+      "purposeKo": "EU는 2017년 12월 한국에 유해한 조세 특례가 있다며 한국을 조세 비협조국 명단에 올렸다.",
+      "koreanPurpose": "Korea changed its tax law in 2018 and ended corporate tax breaks for foreign investment from 2019.",
+      "koreanPurposeKo": "정부는 2018년 세법을 고쳐 2019년부터 외국인투자에 대한 법인세 감면을 없앴다.",
+      "reasoningEcho": "The government’s statement names the EU listing as the reason.",
+      "reasoningEchoKo": "정부 설명이 EU의 지정을 이유로 직접 든다.",
+      "startedWhere": "EU",
+      "startedHow": "EU list 2017.12.05 → tax law amended 2018.12, in force 2019",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2017",
+          "title": "EU list of non-cooperative tax jurisdictions",
+          "titleKo": "EU 조세 비협조국 명단",
+          "summary": "In December 2017 the EU put Korea on its list of non-cooperative tax jurisdictions, saying it had harmful preferential tax regimes.",
+          "summaryKo": "EU는 2017년 12월 한국에 유해한 조세 특례가 있다며 한국을 조세 비협조국 명단에 올렸다.",
+          "where": "EU",
+          "side": "global",
+          "sourceUrl": "https://data.consilium.europa.eu/doc/document/ST-15429-2017-INIT/en/pdf"
+        },
+        {
+          "kind": "legislation",
+          "year": "2018",
+          "title": "End of tax breaks for foreign investment",
+          "titleKo": "정부 설명",
+          "summary": "Korea changed its tax law in 2018 and ended corporate tax breaks for foreign investment from 2019.",
+          "summaryKo": "정부는 2018년 세법을 고쳐 2019년부터 외국인투자에 대한 법인세 감면을 없앴다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.korea.kr/briefing/actuallyView.do?newsId=148868152"
+        }
+      ]
+    },
+    "iaea-nuclear-safety-1": {
+      "purpose": "The Convention on Nuclear Safety (1994), overseen through the International Atomic Energy Agency (IAEA), requires the nuclear safety regulator to be separate from bodies that promote nuclear power.",
+      "purposeKo": "국제원자력기구(IAEA)에서 채택된 「원자력안전에 관한 협약」(1994)은 원자력 안전 규제기관을 원자력을 진흥하는 기관과 분리하도록 한다.",
+      "koreanPurpose": "The Nuclear Safety Act of 2011 moved safety regulation away from promotion and gave it to the Nuclear Safety and Security Commission.",
+      "koreanPurposeKo": "2011년 제정된 「원자력안전법」은 안전 규제를 진흥과 떼어 원자력안전위원회에 맡겼다.",
+      "reasoningEcho": "Both the reason for the act and Article 2-2 name the convention.",
+      "reasoningEchoKo": "제정이유와 제2조의2가 모두 협약을 직접 언급한다.",
+      "startedWhere": "IAEA",
+      "startedHow": "Convention on Nuclear Safety 1994 → Nuclear Safety Act 2011.07.25",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "1994",
+          "title": "Convention on Nuclear Safety",
+          "titleKo": "원자력안전에 관한 협약",
+          "summary": "The Convention on Nuclear Safety (1994), overseen through the International Atomic Energy Agency (IAEA), requires the nuclear safety regulator to be separate from bodies that promote nuclear power.",
+          "summaryKo": "국제원자력기구(IAEA)에서 채택된 「원자력안전에 관한 협약」(1994)은 원자력 안전 규제기관을 원자력을 진흥하는 기관과 분리하도록 한다.",
+          "where": "IAEA",
+          "side": "global",
+          "sourceUrl": "https://www.iaea.org/sites/default/files/infcirc449.pdf"
+        },
+        {
+          "kind": "legislation",
+          "year": "2011",
+          "title": "Nuclear Safety Act",
+          "titleKo": "원자력안전법",
+          "summary": "The Nuclear Safety Act of 2011 moved safety regulation away from promotion and gave it to the Nuclear Safety and Security Commission.",
+          "summaryKo": "2011년 제정된 「원자력안전법」은 안전 규제를 진흥과 떼어 원자력안전위원회에 맡겼다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/원자력안전법"
+        }
+      ]
+    },
+    "iaea-fusion-1": {
+      "purpose": "ITER is an international project to build the world’s largest fusion device.",
+      "purposeKo": "국제핵융합실험로(ITER)는 세계 최대 핵융합 장치를 짓는 국제 사업이다.",
+      "koreanPurpose": "The Fusion Energy Development Promotion Act, passed on 26 December 2006, requires the government to promote international cooperation, including taking part in the ITER project (Article 14).",
+      "koreanPurposeKo": "2006년 12월 26일 제정된 「핵융합에너지 개발진흥법」 제14조는 정부가 국제핵융합에너지개발실험사업 참여 등 국제협력을 늘릴 방안을 마련하도록 한다.",
+      "reasoningEcho": "The act names the ITER project. Both date from the end of 2006.",
+      "reasoningEchoKo": "법률이 ITER 사업을 직접 언급한다. 둘 다 2006년 말에 나왔다.",
+      "startedWhere": "ITER",
+      "startedHow": "ITER Agreement 2006.11 → Fusion Energy Development Promotion Act 2006.12.26",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "2006",
+          "title": "ITER Agreement",
+          "titleKo": "ITER 협정",
+          "summary": "ITER is an international project to build the world’s largest fusion device.",
+          "summaryKo": "국제핵융합실험로(ITER)는 세계 최대 핵융합 장치를 짓는 국제 사업이다.",
+          "where": "ITER",
+          "side": "global",
+          "sourceUrl": "https://www.iter.org/few-lines"
+        },
+        {
+          "kind": "legislation",
+          "year": "2006",
+          "title": "Fusion Energy Development Promotion Act",
+          "titleKo": "핵융합에너지 개발진흥법 제14조",
+          "summary": "The Fusion Energy Development Promotion Act, passed on 26 December 2006, requires the government to promote international cooperation, including taking part in the ITER project (Article 14).",
+          "summaryKo": "2006년 12월 26일 제정된 「핵융합에너지 개발진흥법」 제14조는 정부가 국제핵융합에너지개발실험사업 참여 등 국제협력을 늘릴 방안을 마련하도록 한다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/핵융합에너지개발진흥법"
+        }
+      ]
+    },
+    "iaea-energy-1": {
+      "purpose": "The Statute of the International Atomic Energy Agency (IAEA) sets out to spread the peaceful use of nuclear energy around the world.",
+      "purposeKo": "국제원자력기구(IAEA) 헌장은 원자력의 평화적 이용을 세계에 넓히는 것을 목적으로 한다.",
+      "koreanPurpose": "The Electric Power Source Development Promotion Act, first passed in 1978, speeds up building power plants and grid facilities.",
+      "koreanPurposeKo": "「전원개발촉진법」은 발전소와 송전·변전 설비를 짓는 사업을 효율적으로 추진하기 위한 법이다.",
+      "reasoningEcho": "The link is weak. The act does not mention the IAEA, and no Korean source connecting the two was found.",
+      "reasoningEchoKo": "연결이 약하다. 이 법은 IAEA를 언급하지 않으며, 둘을 잇는 한국 자료도 찾지 못했다.",
+      "startedWhere": "IAEA",
+      "startedHow": "IAEA Statute 1957 → Electric Power Source Development Promotion Act 1978",
+      "stages": [
+        {
+          "kind": "legislation",
+          "year": "1957",
+          "title": "IAEA Statute",
+          "titleKo": "IAEA 헌장",
+          "summary": "The Statute of the International Atomic Energy Agency (IAEA) sets out to spread the peaceful use of nuclear energy around the world.",
+          "summaryKo": "국제원자력기구(IAEA) 헌장은 원자력의 평화적 이용을 세계에 넓히는 것을 목적으로 한다.",
+          "where": "IAEA",
+          "side": "global",
+          "sourceUrl": "https://www.iaea.org/about/statute"
+        },
+        {
+          "kind": "legislation",
+          "year": "1978",
+          "title": "Electric Power Source Development Promotion Act",
+          "titleKo": "전원개발촉진법",
+          "summary": "The Electric Power Source Development Promotion Act, first passed in 1978, speeds up building power plants and grid facilities.",
+          "summaryKo": "「전원개발촉진법」은 발전소와 송전·변전 설비를 짓는 사업을 효율적으로 추진하기 위한 법이다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/전원개발촉진법"
+        }
+      ]
+    },
+    "wada-code-1": {
+      "purpose": "The World Anti-Doping Code, first adopted in 2003, brings anti-doping rules into line across sports and countries.",
+      "purposeKo": "2003년 처음 채택된 세계도핑방지규약은 종목과 나라마다 다른 도핑방지 규칙을 맞춘다.",
+      "koreanPurpose": "An amendment to the National Sports Promotion Act on 11 November 2025 redefined doping to match the World Anti-Doping Agency’s rules.",
+      "koreanPurposeKo": "2025년 11월 11일 개정된 「국민체육진흥법」은 도핑의 정의를 세계도핑방지기구의 규정에 맞게 고쳤다.",
+      "reasoningEcho": "Both the reason for the amendment and the definition name the agency.",
+      "reasoningEchoKo": "개정이유와 정의 조문이 모두 세계도핑방지기구를 직접 언급한다.",
+      "startedWhere": "WADA (World Anti-Doping Agency)",
+      "startedHow": "World Anti-Doping Code 2003 → National Sports Promotion Act 2025.11.11, in force 2026.05.12",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2003",
+          "title": "World Anti-Doping Code",
+          "titleKo": "세계도핑방지규약",
+          "summary": "The World Anti-Doping Code, first adopted in 2003, brings anti-doping rules into line across sports and countries.",
+          "summaryKo": "2003년 처음 채택된 세계도핑방지규약은 종목과 나라마다 다른 도핑방지 규칙을 맞춘다.",
+          "where": "WADA (World Anti-Doping Agency)",
+          "side": "global",
+          "sourceUrl": "https://www.wada-ama.org/en/what-we-do/world-anti-doping-code"
+        },
+        {
+          "kind": "legislation",
+          "year": "2025",
+          "title": "National Sports Promotion Act amendment",
+          "titleKo": "국민체육진흥법 제2조",
+          "summary": "An amendment to the National Sports Promotion Act on 11 November 2025 redefined doping to match the World Anti-Doping Agency’s rules.",
+          "summaryKo": "2025년 11월 11일 개정된 「국민체육진흥법」은 도핑의 정의를 세계도핑방지기구의 규정에 맞게 고쳤다.",
+          "where": "Korea",
+          "side": "korean",
+          "sourceUrl": "https://www.law.go.kr/법령/국민체육진흥법"
+        }
+      ]
     }
   }
 }

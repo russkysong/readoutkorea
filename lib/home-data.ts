@@ -1,6 +1,6 @@
 /** Everything Home shows, computed at build time so the page needs no data request. */
 import { splitByDates, summariseGaps } from '@/lib/timeline';
-import { enrichedPatterns, getEnrichedPattern, ECHO_CATEGORIES } from '@/lib/pattern-enrichment';
+import { enrichedPatterns, getEnrichedPattern, ECHO_CATEGORIES, type QuotePassage } from '@/lib/pattern-enrichment';
 import { matrixKoreaRows, NETWORK_CATEGORY_MAP } from '@/lib/matrix-korea-proof';
 import { predictedPatterns, LIKELIHOOD_RANK } from '@/app/lib/predictedPatterns';
 import { passedForecasts } from '@/lib/forecast-review';
@@ -19,10 +19,10 @@ export interface FacingRecord {
 /** Names of the instruments as the record gives them; the data holds only "X → agency" titles. */
 const RECORDS = [
   ['fatf-001', 'FATF Travel Rule', 'Financial Action Task Force', '특정금융정보법', '금융위원회'],
-  ['ai-1', 'EU AI Act', 'European Union', '인공지능기본법', '법제처'],
-  ['wada-code-1', 'World Anti-Doping Code', 'World Anti-Doping Agency', '도핑방지규정', '한국도핑방지위원회'],
-  ['oecd-harmful-tax-1', 'BEPS Action 5', 'OECD', '조세특례제한법', '기획재정부'],
-  ['digitalid-1', 'Digital public infrastructure', 'World Economic Forum', '모바일 운전면허증', '행정안전부'],
+  ['ai-1', 'EU AI Act', 'European Union', '인공지능기본법', '과학기술정보통신부'],
+  ['wada-code-1', 'World Anti-Doping Code', 'World Anti-Doping Agency', '국민체육진흥법', '문화체육관광부'],
+  ['oecd-harmful-tax-1', 'EU list of non-cooperative tax jurisdictions', 'European Union', '조세특례제한법', '재정경제부'],
+  ['digitalid-1', 'Digital public infrastructure', 'World Bank', '전자정부법', '행정안전부'],
 ] as const;
 
 /** The opening pair is two provisions quoted word for word, so the first thing read is original text. */
@@ -50,8 +50,8 @@ function shape(p: ReturnType<typeof required>) {
 function openingPair() {
   const p = required(OPENING.id);
   const { id, tier, gap, years } = shape(p);
-  const provision = (quotes: { text: string }[] = [], head: string) => {
-    const quote = quotes.find((q) => q.text.startsWith(head) && passageStatus(q.text) === 'quotation');
+  const provision = (quotes: QuotePassage[] = [], head: string) => {
+    const quote = quotes.find((q) => q.text.startsWith(head) && passageStatus(q.text, q.exact) === 'quotation');
     if (!quote) throw new Error(`Home opens with a quotation that is no longer in the record: ${head}`);
     return { head, text: quote.text.slice(head.length).trim() };
   };
@@ -127,6 +127,7 @@ export function buildHomeData() {
     areas: ECHO_CATEGORIES.map((c) => ({
       id: c.id,
       label: c.labelEn,
+      labelKo: c.labelKo,
       count: enrichedPatterns.filter((p) => p.echoCategory === c.id).length,
     }))
       .filter((c) => c.count > 0)

@@ -43,45 +43,21 @@ its tests assert the URLs stay recorded here):
 
 2. **Lee & Strang (2006) — The International Diffusion of Public-Sector Downsizing**
    *International Organization* 60(4), 2006. DOI: https://doi.org/10.1017/S0020818306060292
-   → Diffusion across OECD states is **measurable** — the measurement basis this corpus
-   applies to global→Korean adoption (first-mover lags, tier-A evidence grading).
+   → A study of how public-sector downsizing spread between OECD countries.
 
 3. **Haas (1992) — Epistemic Communities and International Policy Coordination**
    *International Organization* 46(1), 1992. DOI: https://doi.org/10.1017/S0020818300001442
    → **Named epistemic intermediaries** carry norms between global and domestic policy —
    the "named initiator" layer (`lib/named-initiator.ts`) surfaced on pattern pages.
 
-4. **Golder & Mina (2021) — Policy Diffusion Research**
-   *Journal of Policy Analysis and Management*, open-access overview.
-   https://doi.org/10.1002/pam.22339
-   → The canonical survey of diffusion methods — the "learned mechanism" taxonomy this
-   site applies to every echo pattern.
-
-5. **Kelly (2023) — Governance Networks and Global Governance Theory**
+4. **Kelly (2023) — Governance Networks and Global Governance Theory**
    James P. Kelly III, Oxford-based; framework for how networks carry authority
    between arenas. Referenced in the corpus README ("the ten governance networks").
    → The "named intermediary / initiator" concept rendered per pattern.
 
-**Measured facts backing these** (computed, not asserted): median first-mover lag,
+**Measured facts backing these** (computed, not asserted):
 tier-A patterns carrying named initiators, named programs and intermediary actors,
 theme-cluster coverage — all derived by `lib/research-facts.ts` at build time.
-
-### The standing-standards framing (copy killer)
-
-The homepage "standing global standards" section (`lib/global-standards.ts`) groups the standing
-global orders by how Korea answered them — the "copy killer" view:
-
-- **Korea led the order** (negative lag): Korea wrote the law *before* the order was
-  issued — e.g. 부산광역시 지속가능발전 기본조례 preceded UN SDG 11 by 4 years;
-  경기도 기후변화대응 조례 preceded C40/ICLEI by 4 years; 선박안전법 제26조 preceded
-  the IMO MASS framework by 3 years.
-- **Answered at the signal** (same-year): orders Korea adopted the very year they
-  arrived — the sharpest echoes (e.g. CBAM, digital ID, FIDO passkeys).
-- **The long waits** (50y+ lag): the slowest to catch up — ILO labor standards waited
-  107y (근로기준법), UNHCR the Refugees Act waited 79y (난민법).
-
-These are computed from `echoTimeline.lagYears` via `firstMoverSummary()`, never
-hand-listed, so a corpus edit moves the section automatically.
 
 ---
 

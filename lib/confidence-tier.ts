@@ -8,10 +8,10 @@
  *   - mechanistic linkage (citation, committee overlap, agency reference)
  *
  * Tiers:
- *   A — Verified echo: explicit citation or documented linkage + global first
- *   B — Probable echo: agency/committee linkage + global first + semantic signal
- *   C — Suggestive similarity: semantic or keyword overlap + plausible timing
- *   D — Weak signal: may be coincidental
+ *   A — Documented link: explicit citation or documented linkage + global first
+ *   B — Likely link: agency/committee linkage + global first + semantic signal
+ *   C — Similar wording: semantic or keyword overlap + plausible timing
+ *   D — Weak match: may be coincidental
  */
 
 export type ConfidenceTier = 'A' | 'B' | 'C' | 'D';
@@ -37,42 +37,42 @@ export interface EvidenceLabels {
 export const EVIDENCE_LABELS: EvidenceLabels = {
   tier: {
     A: {
-      en: 'Verified echo — explicit citation or documented linkage + global-first timing',
-      ko: '검증된 패턴 — 명시적 인용 또는 기록된 연결고리 + 글로벌 선행',
+      en: 'Documented link — a document connects the two texts, and the global one came first',
+      ko: '문서로 확인된 연결 — 두 글을 잇는 문서가 있고, 글로벌 문서가 먼저 나옴',
     },
     B: {
-      en: 'Probable echo — agency/committee linkage + global-first timing + semantic signal',
-      ko: '유력한 패턴 — 기관/위원회 연결고리 + 글로벌 선행 + 의미적 신호',
+      en: 'Likely link — an official Korean source uses matching wording, and the global text came first',
+      ko: '가능성 높은 연결 — 한국 공식 출처에 비슷한 표현이 있고, 글로벌 문서가 먼저 나옴',
     },
     C: {
-      en: 'Suggestive similarity — semantic or keyword overlap + plausible timing',
-      ko: '시사적 유사성 — 의미/키워드 중복 + 타당한 시점',
+      en: 'Similar wording — some of the wording matches, but the link is not documented',
+      ko: '비슷한 표현 — 표현이 일부 겹치지만, 연결은 문서로 확인되지 않음',
     },
     D: {
-      en: 'Weak signal — may be coincidental; often a mechanism/political-cycle template rather than a single instrument→statute echo',
-      ko: '약한 신호 — 우연일 수 있음; 단일 문서→법령 대응이 아니라 메커니즘·정치 사이클 템플릿인 경우가 많음',
+      en: 'Weak match — no matching wording on record; it may be a coincidence',
+      ko: '약한 일치 — 기록된 일치 표현이 없으며, 우연일 수 있음',
     },
   },
   semantic: {
-    strong: { en: 'Strong semantic alignment', ko: '강한 의미적 정렬' },
-    moderate: { en: 'Moderate keyword/concept overlap', ko: '중간 키워드/개념 중복' },
-    weak: { en: 'Weak or generic overlap', ko: '약하거나 일반적인 중복' },
-    none: { en: 'No recorded alignment', ko: '기록된 정렬 없음' },
+    strong: { en: 'Strong match in wording', ko: '표현이 많이 겹침' },
+    moderate: { en: 'Some matching wording', ko: '표현이 일부 겹침' },
+    weak: { en: 'Only general wording matches', ko: '일반적인 표현만 겹침' },
+    none: { en: 'No matching wording recorded', ko: '기록된 일치 표현 없음' },
   },
   temporal: {
-    'global-first': { en: 'Global precedent precedes Korea', ko: '글로벌 선례가 한국에 선행' },
-    'same-period': { en: 'Same time period / concurrent', ko: '동일 기간 / 동시 발생' },
-    unclear: { en: 'Timing unclear', ko: '시점 불명확' },
-    'korea-first': { en: 'Korea precedes global precedent', ko: '한국이 글로벌 선례에 선행' },
+    'global-first': { en: 'The global text came first', ko: '글로벌 문서가 먼저 나옴' },
+    'same-period': { en: 'Both came at about the same time', ko: '비슷한 시기에 나옴' },
+    unclear: { en: 'Dates are unclear', ko: '시점이 분명하지 않음' },
+    'korea-first': { en: 'The Korean text came first', ko: '한국 문서가 먼저 나옴' },
   },
   linkage: {
-    citation: { en: 'Explicit citation in Korean source', ko: '한국 출처의 명시적 인용' },
-    committee: { en: 'Committee/expert overlap with origin', ko: '기원과의 위원회/전문가 중복' },
+    citation: { en: 'The Korean source cites the global text', ko: '한국 출처가 글로벌 문서를 인용함' },
+    committee: { en: 'The same committee or experts worked on both', ko: '같은 위원회나 전문가가 양쪽에 참여함' },
     'agency-reference': {
-      en: 'Official Korean agency source + concept alignment (no explicit citation recorded)',
-      ko: '한국 공식 기관 출처 + 개념 정렬 (명시적 인용 기록 없음)',
+      en: 'Official Korean source with matching ideas, but no recorded citation',
+      ko: '한국 공식 출처에 비슷한 개념이 있으나, 인용 기록은 없음',
     },
-    none: { en: 'No recorded adoption link', ko: '기록된 채택 경로 없음' },
+    none: { en: 'No recorded link', ko: '기록된 연결 없음' },
   },
 };
 
@@ -106,6 +106,10 @@ export function assignConfidenceTier(scorecard: EvidenceScorecard): ConfidenceTi
 
   return 'D';
 }
+
+/** What an official Korean source needs before it counts as an agency link; the How we grade page quotes both. */
+export const AGENCY_LINK_MIN_TERMS = 2;
+export const AGENCY_LINK_MIN_SCORE = 70;
 
 export function inferScorecardFromFields(params: {
   verified: boolean;
@@ -149,7 +153,7 @@ export function inferScorecardFromFields(params: {
   // Linkage: prefer strongest mechanistic signal, then fall back to source-domain heuristics.
   // The agency-reference heuristic is gated on a minimum evidence bar (≥2 matched
   // concepts AND ≥70 editorial confidence): a verified law.go.kr source alone is
-  // not enough to call a pattern a "probable echo" (B), or a 0-concept / low-
+  // not enough to call a pattern a "likely link" (B), or a 0-concept / low-
   // confidence record would out-tier a concept-rich sibling on the stricter echo
   // scorecard path. Below the bar, linkage stays 'none' and the record falls to C.
   let linkage: LinkageEvidence = 'none';
@@ -157,7 +161,7 @@ export function inferScorecardFromFields(params: {
     linkage = 'citation';
   } else if (mechanistic?.hasCommitteeOverlap) {
     linkage = 'committee';
-  } else if (verified && matchedConcepts.length >= 2 && confidence >= 70) {
+  } else if (verified && matchedConcepts.length >= AGENCY_LINK_MIN_TERMS && confidence >= AGENCY_LINK_MIN_SCORE) {
     const sourceText = sources.map(s => `${s.label} ${s.url}`).join(' ').toLowerCase();
     if (sourceText.includes('law.go.kr') || sourceText.includes('assembly.go.kr') || sourceText.includes('court.go.kr')) {
       linkage = 'agency-reference';

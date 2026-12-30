@@ -6,8 +6,6 @@ import LedgerContent from './LedgerContent';
 import { namedInitiatorSummary } from '@/lib/named-initiator';
 import { themeClusterStats } from '@/lib/theme-clusters';
 import { familyNetworkSummary } from '@/lib/family-network';
-import { firstMoverSummary } from '@/lib/first-mover';
-import { globalStandardsSummary } from '@/lib/global-standards';
 import { koreanResponseSummary } from '@/lib/korean-response';
 
 export const metadata: Metadata = {
@@ -35,8 +33,6 @@ export default function LedgerPage() {
       namedInitiators={namedInitiatorSummary()}
       themeClusters={themeClusterStats()}
       familyNetwork={familyNetworkSummary()}
-      firstMover={firstMoverSummary()}
-      standards={globalStandardsSummary()}
       koreanResponse={koreanResponseSummary()}
     />
   );

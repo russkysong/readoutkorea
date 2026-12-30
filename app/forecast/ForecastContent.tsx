@@ -16,16 +16,44 @@ import {
   forecastTimelineSummary,
   shippedTimeline,
   shippedWatchlist,
-  type ForecastTimelineEntry,
 } from '@/lib/forecast-timeline';
-import { promotedPatternIds } from '@/lib/forecast-review';
+import { FORECAST_REVIEW, promotedPatternIds, type ForecastReview } from '@/lib/forecast-review';
 import { patterns } from '@/lib/patterns';
 
-const REVIEW_LABEL: Record<string, { en: string; ko: string }> = {
-  passed: { en: 'came true', ko: '적중' },
-  adopted: { en: 'adopted', ko: '채택됨' },
-  contradicted: { en: 'contradicted', ko: '어긋남' },
-  unsupported: { en: 'still open', ko: '미정' },
+const REVIEW_GROUPS: { review: ForecastReview; en: string; ko: string; noteEn: string; noteKo: string }[] = [
+  {
+    review: 'passed',
+    en: 'Open',
+    ko: '진행 중',
+    noteEn: 'Korea has not adopted these yet, and the forecast still holds up.',
+    noteKo: '한국이 아직 받아들이지 않았고, 예측의 근거가 여전히 유효합니다.',
+  },
+  {
+    review: 'adopted',
+    en: 'Already adopted when checked',
+    ko: '확인했을 때 이미 채택됨',
+    noteEn: 'Korea had already passed these into law, so we do not count them as correct forecasts.',
+    noteKo: '한국이 이미 법으로 정한 것이라 맞힌 예측으로 세지 않습니다.',
+  },
+  {
+    review: 'contradicted',
+    en: 'Withdrawn or contradicted',
+    ko: '철회되었거나 어긋남',
+    noteEn: 'The global rule behind the forecast was withdrawn, or the evidence points the other way.',
+    noteKo: '바탕이 된 글로벌 규범이 철회되었거나, 근거가 반대를 가리킵니다.',
+  },
+  {
+    review: 'unsupported',
+    en: 'Not enough support yet',
+    ko: '아직 근거 부족',
+    noteEn: 'We did not find enough evidence either way.',
+    noteKo: '어느 쪽으로도 충분한 근거를 찾지 못했습니다.',
+  },
+];
+
+const RECORD_NOTE = {
+  corroborated: { en: 'already in our record', ko: '이미 기록에 있음' },
+  promoted: { en: 'added to our record after the check', ko: '확인 뒤 기록에 추가함' },
 };
 
 function hostLabel(url: string): string {
@@ -75,6 +103,11 @@ function ForecastEntry({ pattern }: { pattern: PredictedPattern }) {
   const p = pattern.prediction;
   const heads = forecastHeadings(pattern.topic);
   const [open, setOpen] = useState(false);
+  const review = REVIEW_GROUPS.find((g) => g.review === FORECAST_REVIEW[pattern.id]);
+  const lawLabel =
+    review?.review === 'adopted'
+      ? isEnglish ? 'What Korean law says now' : '현재 한국 법의 내용'
+      : isEnglish ? 'What Korean law does not yet say, as we read it' : '아직 한국 법에 없는 것(저희 해석)';
 
   return (
     <article id={pattern.id} className="scroll-mt-24 leaf-run pb-14 lg:pb-20" aria-labelledby={`${pattern.id}-title`}>
@@ -87,6 +120,12 @@ function ForecastEntry({ pattern }: { pattern: PredictedPattern }) {
             <p className="mt-1.5 text-sm text-ink-500">
               {[predictedCategoryLabel(pattern.echoCategory, isEnglish), pattern.echoOrigin.join(', ')].filter(Boolean).join(' · ')}
             </p>
+            {review && (
+              <p className="mt-1 text-sm text-ink-500">
+                {isEnglish ? 'Status: ' : '상태: '}
+                <span className="font-semibold text-ink-100">{isEnglish ? review.en : review.ko}</span>
+              </p>
+            )}
             <p className="mt-1 text-ink-400 lg:hidden">→ {heads.korean}</p>
           </>
         }
@@ -110,45 +149,49 @@ function ForecastEntry({ pattern }: { pattern: PredictedPattern }) {
             <Passage label={isEnglish ? 'Already reaching people in Korea' : '이미 한국에 도달한 부분'} urls={pattern.defactoEvidence}>
               {pattern.defactoAdoption}
             </Passage>
-            <Passage label={isEnglish ? 'What Korean law does not yet say, as we read it' : '아직 한국 법에 없는 것(저희 해석)'} urls={pattern.domesticGapEvidence} className="mt-6">
+            <Passage label={lawLabel} urls={pattern.domesticGapEvidence} className="mt-6">
               {pattern.domesticGapText}
             </Passage>
           </>
         }
       />
-      <div className="page lg:hidden">
-        <button
-          type="button"
-          aria-expanded={open}
-          aria-controls={`${pattern.id}-reasons`}
-          onClick={() => setOpen((v) => !v)}
-          className="mt-6 flex min-h-[2.75rem] w-full items-center justify-between border-y border-ink-800 text-left text-ink-300"
-        >
-          <span>{isEnglish ? 'Why we expect it, and signals to watch' : '예측 이유와 주시 신호'}</span>
-          <span aria-hidden className="text-ink-500">{open ? '−' : '+'}</span>
-        </button>
-      </div>
-      <Spread
-        className={`pt-8 ${open ? '' : 'max-lg:hidden'}`}
-        id={`${pattern.id}-reasons`}
-        left={
-          <Passage label={isEnglish ? 'Why we expect it' : '예측 이유'}>
-            {p.rationale}
-          </Passage>
-        }
-        right={
-          <>
-            <Passage label={isEnglish ? 'Likely route into Korean law' : '예상 경로'}>{p.expectedVector}</Passage>
-            {p.watchSignals.length > 0 && (
-              <Passage label={isEnglish ? 'Signals to watch' : '주시 신호'} className="mt-6">
-                <ul className="list-disc space-y-1 pl-5 marker:text-ink-600">
-                  {p.watchSignals.map((signal, i) => <li key={i}>{signal}</li>)}
-                </ul>
+      {review?.review !== 'adopted' && (
+        <>
+          <div className="page lg:hidden">
+            <button
+              type="button"
+              aria-expanded={open}
+              aria-controls={`${pattern.id}-reasons`}
+              onClick={() => setOpen((v) => !v)}
+              className="mt-6 flex min-h-[2.75rem] w-full items-center justify-between border-y border-ink-800 text-left text-ink-300"
+            >
+              <span>{isEnglish ? 'Why we expect it, and signals to watch' : '예측 이유와 주시 신호'}</span>
+              <span aria-hidden className="text-ink-500">{open ? '−' : '+'}</span>
+            </button>
+          </div>
+          <Spread
+            className={`pt-8 ${open ? '' : 'max-lg:hidden'}`}
+            id={`${pattern.id}-reasons`}
+            left={
+              <Passage label={isEnglish ? 'Why we expect it' : '예측 이유'}>
+                {p.rationale}
               </Passage>
-            )}
-          </>
-        }
-      />
+            }
+            right={
+              <>
+                <Passage label={isEnglish ? 'Likely route into Korean law' : '예상 경로'}>{p.expectedVector}</Passage>
+                {p.watchSignals.length > 0 && (
+                  <Passage label={isEnglish ? 'Signals to watch' : '주시 신호'} className="mt-6">
+                    <ul className="list-disc space-y-1 pl-5 marker:text-ink-600">
+                      {p.watchSignals.map((signal, i) => <li key={i}>{signal}</li>)}
+                    </ul>
+                  </Passage>
+                )}
+              </>
+            }
+          />
+        </>
+      )}
     </article>
   );
 }
@@ -206,19 +249,15 @@ function TimelineSection() {
   const summary = useMemo(() => forecastTimelineSummary(), []);
   const timeline = useMemo(() => shippedTimeline(), []);
   const watch = useMemo(() => shippedWatchlist(2027), []);
-  const cameReal = timeline.filter((t) => t.review === 'passed' || t.review === 'adopted');
-  const promotions = useMemo(() => {
-    const resolved = promotedPatternIds(patterns.map((p) => p.id));
+  const records = useMemo(() => {
     const topics = new Map(patterns.map((p) => [p.id, p.topic] as const));
-    return Object.entries(resolved)
-      .map(([forecastId, r]) => ({ forecastId, ...r, topic: topics.get(r.patternId) ?? r.patternId }))
-      .filter((r) => r.kind !== 'pre-existing')
-      .sort((a, b) => (a.kind === b.kind ? a.forecastId.localeCompare(b.forecastId) : a.kind === 'corroborated' ? -1 : 1));
+    return new Map(
+      Object.entries(promotedPatternIds(patterns.map((p) => p.id))).map(([forecastId, r]) => [
+        forecastId,
+        { patternId: r.patternId, topic: topics.get(r.patternId) ?? r.patternId, note: r.kind === 'promoted' ? RECORD_NOTE.promoted : RECORD_NOTE.corroborated },
+      ])
+    );
   }, []);
-  const PROMOTION_LABEL: Record<string, { en: string; ko: string }> = {
-    corroborated: { en: 'the record already held this', ko: '기록이 이미 담고 있던 것' },
-    promoted: { en: 'entered the record after the forecast', ko: '예측 이후 기록에 들어온 것' },
-  };
 
   return (
     <section aria-labelledby="forecast-timeline" className="pt-14 lg:pt-16">
@@ -228,56 +267,50 @@ function TimelineSection() {
         </h2>
         <p className="mt-3 max-w-[42rem] text-readable text-ink-300">
           {isEnglish
-            ? `Every forecast on this page was written down on ${summary.writtenOn} and checked against published Korean law on ${summary.reviewedOn}. ${summary.cameReal} of ${summary.total} came true — ${summary.passed} codified in law, ${summary.adopted} adopted faster than expected. The rest: ${summary.contradicted} contradicted, ${summary.unsupported} still open.`
-            : `이 페이지의 예측은 모두 ${summary.writtenOn}에 적고 ${summary.reviewedOn}에 공개된 한국 법으로 확인했습니다. ${summary.total}개 중 ${summary.cameReal}개가 적중했습니다 — ${summary.passed}개는 법으로 성문화했고, ${summary.adopted}개는 예상보다 빨리 채택됐습니다. 나머지는 어긋남 ${summary.contradicted}개, 미정 ${summary.unsupported}개입니다.`}
+            ? `We wrote these ${summary.total} forecasts down on ${summary.writtenOn} and checked them against published Korean law on ${summary.reviewedOn}. We checked ${summary.rechecked} of them again on ${summary.recheckedOn}. They fall into four groups. None counts as a correct forecast yet.`
+            : `예측 ${summary.total}개를 ${summary.writtenOn}에 적고 ${summary.reviewedOn}에 공개된 한국 법으로 확인했습니다. 그중 ${summary.rechecked}개는 ${summary.recheckedOn}에 다시 확인했습니다. 결과는 네 묶음입니다. 맞힌 예측으로 셀 수 있는 것은 아직 없습니다.`}
         </p>
 
-        {/* the came-real list, with its written date — the proof */}
-        <h3 className="mt-8 text-sm text-ink-500">{isEnglish ? 'Came true' : '적중'}</h3>
-        <ul className="mt-2 grid gap-x-8 md:grid-cols-2">
-          {cameReal.map((t: ForecastTimelineEntry) => (
-            <li key={t.id} className="flex items-baseline gap-2 border-b border-ink-800/60 py-1.5 text-sm">
-              <a href={`#${t.id}`} className="text-link">
-                {forecastHeadings(t.topic).global}
-              </a>
-              <span aria-hidden className="min-w-4 flex-1 border-b border-dotted border-ink-700" />
-              <span className="whitespace-nowrap font-mono-num text-ink-500">{t.writtenOn}</span>
-            </li>
-          ))}
-        </ul>
-
-        {/* adopted forecasts: which ones the record corroborates, which ones became patterns */}
-        <h3 className="mt-10 text-sm text-ink-500">
-          {isEnglish ? 'Where the adopted forecasts stand now' : '채택된 예측의 현재 위치'}
-        </h3>
-        <p className="mt-2 max-w-[42rem] text-sm text-ink-400">
-          {isEnglish
-            ? 'Each forecast marked adopted now points at a place in the record.'
-            : '채택됨으로 표시된 예측은 이제 기록 안에서 자기 위치를 가리킵니다.'}
-        </p>
-        <ul className="mt-2 grid gap-x-8 md:grid-cols-2">
-          {promotions.map((r) => (
-            <li key={r.forecastId} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 border-b border-ink-800/60 py-1.5 text-sm">
-              <a href={`#${r.forecastId}`} className="text-link">
-                {forecastHeadings(predictedPatterns.find((f) => f.id === r.forecastId)?.topic ?? r.forecastId).global}
-              </a>
-              <span aria-hidden className="min-w-4 flex-1 border-b border-dotted border-ink-700" />
-              <a href={`/pattern/${r.patternId}`} className="text-link">
-                {r.topic}
-              </a>
-              <span className="text-ink-500">{PROMOTION_LABEL[r.kind][isEnglish ? 'en' : 'ko']}</span>
-            </li>
-          ))}
-        </ul>
+        {REVIEW_GROUPS.map((g) => (
+          <div key={g.review}>
+            <h3 className="mt-10 font-semibold text-ink-100">
+              {isEnglish ? g.en : g.ko} <span className="font-normal text-ink-500 font-mono-num">{summary[g.review]}</span>
+            </h3>
+            <p className="mt-1 max-w-[42rem] text-sm text-ink-500">{isEnglish ? g.noteEn : g.noteKo}</p>
+            <ul className="mt-2 grid gap-x-8 md:grid-cols-2">
+              {timeline.filter((t) => t.review === g.review).map((t) => {
+                const record = records.get(t.id);
+                return (
+                  <li key={t.id} className="border-b border-ink-800/60 py-1.5 text-sm">
+                    <div className="flex items-baseline gap-2">
+                      <a href={`#${t.id}`} className="text-link">{forecastHeadings(t.topic).global}</a>
+                      {g.review !== 'adopted' && (
+                        <>
+                          <span aria-hidden className="min-w-4 flex-1 border-b border-dotted border-ink-700" />
+                          <span className="whitespace-nowrap font-mono-num text-ink-500">{t.estimatedWindow}</span>
+                        </>
+                      )}
+                    </div>
+                    {record && (
+                      <p className="mt-0.5 text-ink-500">
+                        <a href={`/pattern/${record.patternId}`} className="text-link">{record.topic}</a>, {isEnglish ? record.note.en : record.note.ko}
+                      </p>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))}
 
         {/* 2027 watchlist */}
-        <h3 className="mt-10 text-sm text-ink-500">
-          {isEnglish ? `Watch list — due by 2027 (${watch.length})` : `주시 목록 — 2027년까지 (${watch.length}건)`}
+        <h3 className="mt-14 font-semibold text-ink-100">
+          {isEnglish ? 'Watch list for 2027' : '2027년 주시 목록'} <span className="font-normal text-ink-500 font-mono-num">{watch.length}</span>
         </h3>
-        <p className="mt-2 max-w-[42rem] text-sm text-ink-400">
+        <p className="mt-1 max-w-[42rem] text-sm text-ink-500">
           {isEnglish
-            ? 'Unsettled forecasts whose expected window reaches 2027. We re-check these against law.go.kr as the year turns.'
-            : '아직 확정되지 않았고 예상 시기가 2027년에 닿는 예측들입니다. 해가 바뀔 때마다 law.go.kr로 다시 확인합니다.'}
+            ? 'Forecasts that are open or lack support so far, and whose expected window reaches 2027. We re-check these against law.go.kr as the year turns.'
+            : '진행 중이거나 아직 근거가 부족한 예측 가운데 예상 시기가 2027년에 닿는 것들입니다. 해가 바뀔 때마다 law.go.kr로 다시 확인합니다.'}
         </p>
         <ul className="mt-2 grid gap-x-8 md:grid-cols-2">
           {watch.map((f) => (
@@ -329,7 +362,7 @@ export default function ForecastContent() {
       </PageHeader>
 
       <div className="page">
-        <div className="flex gap-x-5 overflow-x-auto border-b border-ink-800 scrollbar-hide" role="group" aria-label={isEnglish ? 'Policy area' : '정책 분야'}>
+        <div className="flex gap-x-5 overflow-x-auto border-b border-ink-800 scrollbar-hide" role="group" aria-label={isEnglish ? 'Topic' : '주제'}>
           {['all', ...categories].map((cat) => (
             <button key={cat} type="button" aria-pressed={activeCategory === cat} onClick={() => setActiveCategory(cat)} className="tab whitespace-nowrap">
               {cat === 'all' ? (isEnglish ? 'All areas' : '전체') : predictedCategoryLabel(cat, isEnglish)}

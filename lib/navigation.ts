@@ -10,8 +10,8 @@ export interface NavEntry {
   covers?: string[];
 }
 
-export const PATTERN_COUNT = 574;
-export const TIER_A_COUNT = 39;
+export const PATTERN_COUNT = 569;
+export const TIER_A_COUNT = 44;
 
 export const NAV: NavEntry[] = [
   { href: '/', label: 'Home', phone: 'Home', covers: ['/matrix'] },

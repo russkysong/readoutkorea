@@ -1,5 +1,6 @@
 'use client';
 
+import { influenceRouteNames } from '@/lib/influence-routes';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Download } from 'lucide-react';
@@ -103,11 +104,11 @@ function ConceptRows({ concepts, lettered }: { concepts: Concept[]; lettered: bo
   ));
 }
 
-type Passage = { text: string; ref?: string; url?: string };
+type Passage = { text: string; ref?: string; url?: string; exact?: boolean };
 
 function PassageList({ passages, isEnglish }: { passages: Passage[]; isEnglish: boolean }) {
   return passages.map((q, i) => {
-    const status = passageStatus(q.text);
+    const status = passageStatus(q.text, q.exact);
     const reference = passageReference(q.ref, q.text, q.url);
     return (
       <div key={i} className={i > 0 ? 'mt-6' : ''}>
@@ -130,7 +131,7 @@ function PassageList({ passages, isEnglish }: { passages: Passage[]; isEnglish: 
 /** Quoted provisions first, two a side; the rest open on request. */
 function Passages({ passages, isEnglish }: { passages: Passage[]; isEnglish: boolean }) {
   const ordered = [...passages].sort(
-    (a, b) => Number(passageStatus(b.text) === 'quotation') - Number(passageStatus(a.text) === 'quotation'),
+    (a, b) => Number(passageStatus(b.text, b.exact) === 'quotation') - Number(passageStatus(a.text, a.exact) === 'quotation'),
   );
   const rest = ordered.slice(2);
   return (
@@ -576,7 +577,7 @@ export default function PatternDetailClient({
             )}
             {(pattern.influenceMechanism.length > 0 || pattern.similarityHint) && (
               <More title={isEnglish ? 'How the idea travelled' : '전파 방식'}>
-                <p>{pattern.influenceMechanism.join(', ')}</p>
+                <p>{influenceRouteNames(pattern.influenceMechanism, isEnglish).join(', ')}</p>
                 {pattern.similarityHint && (
                   <p className="mt-1 text-ink-500">{isEnglish ? 'Similarity type: ' : '유사성 유형: '}{pattern.similarityHint}</p>
                 )}

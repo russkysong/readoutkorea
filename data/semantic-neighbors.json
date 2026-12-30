@@ -7,27 +7,27 @@
       "neighbors": [
         {
           "id": "bis-agora-1",
-          "score": 0.9395
+          "score": 0.9424
         },
         {
           "id": "bis-blueprint-1",
-          "score": 0.9214
-        },
-        {
-          "id": "cbdc-stablecoin-1",
-          "score": 0.9017
+          "score": 0.9367
         },
         {
           "id": "bis-innovation-hub-1",
-          "score": 0.8936
+          "score": 0.9103
         },
         {
-          "id": "pred-tokenized-securities-1",
-          "score": 0.8836
+          "id": "cbdc-stablecoin-1",
+          "score": 0.9061
         },
         {
           "id": "komsco-pass-1",
-          "score": 0.881
+          "score": 0.8932
+        },
+        {
+          "id": "bis-basel3-endgame-1",
+          "score": 0.8908
         }
       ]
     },
@@ -35,28 +35,28 @@
       "id": "ai-1",
       "neighbors": [
         {
-          "id": "deepfake-1",
-          "score": 0.967
+          "id": "ai-basic-act-labeling-transparency-1",
+          "score": 0.9592
         },
         {
           "id": "ai-002",
-          "score": 0.9563
+          "score": 0.9532
         },
         {
-          "id": "brazil-kr-info-offence-1",
-          "score": 0.9351
+          "id": "deepfake-1",
+          "score": 0.9451
         },
         {
-          "id": "ai-framework-1",
-          "score": 0.9175
+          "id": "eu-ai-act-2",
+          "score": 0.9047
         },
         {
-          "id": "ai-basic-act-labeling-transparency-1",
-          "score": 0.9171
+          "id": "eu-ai-act-korea",
+          "score": 0.9035
         },
         {
-          "id": "unesco-ai-ethics-2",
-          "score": 0.9097
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.9015
         }
       ]
     },
@@ -94,27 +94,27 @@
       "neighbors": [
         {
           "id": "digital-id-2",
-          "score": 0.9123
+          "score": 0.9279
         },
         {
           "id": "komsco-pass-1",
-          "score": 0.899
+          "score": 0.9216
         },
         {
           "id": "eudi-mobile-rrn-1",
-          "score": 0.8744
+          "score": 0.9032
         },
         {
-          "id": "fido-passkey-auth-1",
-          "score": 0.8614
-        },
-        {
-          "id": "depa-digital-economy",
-          "score": 0.8596
+          "id": "oecd-digital-government-1",
+          "score": 0.8898
         },
         {
           "id": "eu-gdpr-pipa-enforcement-decree",
-          "score": 0.8571
+          "score": 0.881
+        },
+        {
+          "id": "bis-blueprint-1",
+          "score": 0.881
         }
       ]
     },
@@ -122,38 +122,34 @@
       "id": "esg-1",
       "neighbors": [
         {
-          "id": "esg-finance-1",
-          "score": 0.9364
-        },
-        {
-          "id": "esg-mandate-1",
-          "score": 0.9326
-        },
-        {
-          "id": "esg-003",
-          "score": 0.9197
-        },
-        {
           "id": "unfccc-ndc-1",
-          "score": 0.91
+          "score": 0.9676
         },
         {
-          "id": "iosco-esg-disclosure-2",
-          "score": 0.9082
+          "id": "unfccc-ndc-enforcement-decree",
+          "score": 0.92
         },
         {
-          "id": "ifrs-sustainability-1",
-          "score": 0.9074
+          "id": "unfccc-global-stocktake-1",
+          "score": 0.9184
+        },
+        {
+          "id": "paris-ndc-climate-1",
+          "score": 0.9182
+        },
+        {
+          "id": "unfccc-adaptation-3",
+          "score": 0.918
+        },
+        {
+          "id": "unfccc-adaptation-1",
+          "score": 0.9091
         }
       ]
     },
     {
       "id": "detention-1",
       "neighbors": [
-        {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.9107
-        },
         {
           "id": "unhcr-asylum-2",
           "score": 0.9078
@@ -173,6 +169,10 @@
         {
           "id": "ungp-bhr-1",
           "score": 0.8945
+        },
+        {
+          "id": "unhcr-resettlement-2",
+          "score": 0.8927
         }
       ]
     },
@@ -188,10 +188,6 @@
           "score": 0.8944
         },
         {
-          "id": "who-ihr-1",
-          "score": 0.8928
-        },
-        {
           "id": "who-pandemic-agreement-korea",
           "score": 0.8876
         },
@@ -202,16 +198,16 @@
         {
           "id": "who-pandemic-agreement-3",
           "score": 0.8842
+        },
+        {
+          "id": "who-immunization-1",
+          "score": 0.8834
         }
       ]
     },
     {
       "id": "esg-finance-1",
       "neighbors": [
-        {
-          "id": "esg-1",
-          "score": 0.9364
-        },
         {
           "id": "esg-mandate-1",
           "score": 0.9294
@@ -231,6 +227,10 @@
         {
           "id": "issb-kssb-roadmap-2026",
           "score": 0.9006
+        },
+        {
+          "id": "iosco-esg-disclosure-2",
+          "score": 0.8981
         }
       ]
     },
@@ -283,12 +283,12 @@
           "score": 0.887
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.8853
+          "id": "unfccc-just-transition-1",
+          "score": 0.8845
         },
         {
-          "id": "unfccc-just-transition-1",
-          "score": 0.8844
+          "id": "arms-trade-treaty-1",
+          "score": 0.884
         }
       ]
     },
@@ -301,7 +301,7 @@
         },
         {
           "id": "cbdc-1",
-          "score": 0.9017
+          "score": 0.9061
         },
         {
           "id": "bis-blueprint-1",
@@ -374,8 +374,8 @@
           "score": 0.8952
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8931
+          "id": "oecd-ncp-rbc-2023",
+          "score": 0.8856
         }
       ]
     },
@@ -391,10 +391,6 @@
           "score": 0.9329
         },
         {
-          "id": "eu-ai-office-1",
-          "score": 0.9301
-        },
-        {
           "id": "unesco-ai-ethics-2",
           "score": 0.926
         },
@@ -403,8 +399,12 @@
           "score": 0.9239
         },
         {
-          "id": "oecd-ai-1",
-          "score": 0.9197
+          "id": "eu-ai-office-1",
+          "score": 0.9179
+        },
+        {
+          "id": "un-digital-compact-3",
+          "score": 0.9173
         }
       ]
     },
@@ -417,7 +417,7 @@
         },
         {
           "id": "digitalid-1",
-          "score": 0.9123
+          "score": 0.9279
         },
         {
           "id": "eudi-mobile-rrn-1",
@@ -441,28 +441,28 @@
       "id": "who-ihr-1",
       "neighbors": [
         {
-          "id": "who-pandemic-agreement-3",
-          "score": 0.9176
+          "id": "who-ihr-enforcement-decree",
+          "score": 0.9199
         },
         {
-          "id": "who-ihr-nia-1",
-          "score": 0.9121
+          "id": "who-pandemic-agreement-3",
+          "score": 0.9163
         },
         {
           "id": "who-pandemic-agreement-korea",
-          "score": 0.9052
+          "score": 0.9021
+        },
+        {
+          "id": "who-ihr-nia-1",
+          "score": 0.9013
         },
         {
           "id": "who-pandemic-agreement-1",
-          "score": 0.9002
+          "score": 0.898
         },
         {
           "id": "who-pandemic-agreement-korea-1",
-          "score": 0.8978
-        },
-        {
-          "id": "who-ihr-enforcement-decree",
-          "score": 0.8933
+          "score": 0.894
         }
       ]
     },
@@ -483,7 +483,7 @@
         },
         {
           "id": "unfccc-ndc-1",
-          "score": 0.906
+          "score": 0.8861
         },
         {
           "id": "unfccc-article6-1",
@@ -503,10 +503,6 @@
           "score": 0.9338
         },
         {
-          "id": "esg-1",
-          "score": 0.9326
-        },
-        {
           "id": "esg-003",
           "score": 0.9317
         },
@@ -521,6 +517,10 @@
         {
           "id": "ifrs-sustainability-1",
           "score": 0.926
+        },
+        {
+          "id": "iosco-esg-disclosure-2",
+          "score": 0.9172
         }
       ]
     },
@@ -528,20 +528,16 @@
       "id": "deepfake-1",
       "neighbors": [
         {
-          "id": "ai-1",
-          "score": 0.967
-        },
-        {
           "id": "ai-002",
           "score": 0.9509
         },
         {
-          "id": "ai-basic-act-labeling-transparency-1",
-          "score": 0.914
+          "id": "ai-1",
+          "score": 0.9451
         },
         {
-          "id": "brazil-kr-info-offence-1",
-          "score": 0.9093
+          "id": "ai-basic-act-labeling-transparency-1",
+          "score": 0.914
         },
         {
           "id": "ai-framework-1",
@@ -550,6 +546,10 @@
         {
           "id": "unesco-ai-ethics-2",
           "score": 0.8996
+        },
+        {
+          "id": "un-digital-compact-3",
+          "score": 0.8981
         }
       ]
     },
@@ -562,7 +562,11 @@
         },
         {
           "id": "digitalid-1",
-          "score": 0.899
+          "score": 0.9216
+        },
+        {
+          "id": "cbdc-1",
+          "score": 0.8932
         },
         {
           "id": "bis-blueprint-1",
@@ -575,10 +579,6 @@
         {
           "id": "eudi-mobile-rrn-1",
           "score": 0.8829
-        },
-        {
-          "id": "oecd-crs-1",
-          "score": 0.8827
         }
       ]
     },
@@ -606,8 +606,8 @@
           "score": 0.8874
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.884
+          "id": "matrix-1",
+          "score": 0.8833
         }
       ]
     },
@@ -635,8 +635,8 @@
           "score": 0.8584
         },
         {
-          "id": "ai-1",
-          "score": 0.8557
+          "id": "nk-provocation-1",
+          "score": 0.8543
         }
       ]
     },
@@ -664,8 +664,8 @@
           "score": 0.8947
         },
         {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.8933
+          "id": "eu-csddd-supply-chain-3",
+          "score": 0.8929
         }
       ]
     },
@@ -693,8 +693,8 @@
           "score": 0.9047
         },
         {
-          "id": "iaea-nuclear-security-1",
-          "score": 0.9025
+          "id": "iaea-nuclear-safety-1",
+          "score": 0.9038
         }
       ]
     },
@@ -710,10 +710,6 @@
           "score": 0.8736
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8725
-        },
-        {
           "id": "platform-001",
           "score": 0.8723
         },
@@ -724,6 +720,10 @@
         {
           "id": "unesco-heritage-1",
           "score": 0.8694
+        },
+        {
+          "id": "who-palliative-1",
+          "score": 0.8685
         }
       ]
     },
@@ -732,7 +732,7 @@
       "neighbors": [
         {
           "id": "cedaw-gender-1",
-          "score": 0.9321
+          "score": 0.9295
         },
         {
           "id": "cedaw-political-participation-1",
@@ -793,10 +793,6 @@
           "score": 0.8929
         },
         {
-          "id": "esg-1",
-          "score": 0.8807
-        },
-        {
           "id": "ifrs-sustainability-1",
           "score": 0.8773
         },
@@ -811,6 +807,10 @@
         {
           "id": "fsb-climate-risk-1",
           "score": 0.871
+        },
+        {
+          "id": "esg-mandate-1",
+          "score": 0.8689
         }
       ]
     },
@@ -819,7 +819,7 @@
       "neighbors": [
         {
           "id": "ai-1",
-          "score": 0.9563
+          "score": 0.9532
         },
         {
           "id": "deepfake-1",
@@ -848,27 +848,27 @@
       "neighbors": [
         {
           "id": "climate-002",
-          "score": 0.9818
+          "score": 0.9723
         },
         {
           "id": "fsb-climate-stress-test-fsc",
-          "score": 0.9535
+          "score": 0.9622
         },
         {
-          "id": "ngfs-climate-risk-1",
-          "score": 0.9244
-        },
-        {
-          "id": "ngfs-net-zero-2",
-          "score": 0.9226
+          "id": "basel-climate-1",
+          "score": 0.9283
         },
         {
           "id": "ngfs-scenarios-2",
-          "score": 0.9187
+          "score": 0.9248
         },
         {
-          "id": "fsb-climate-risk-1",
-          "score": 0.9165
+          "id": "ngfs-net-zero-2",
+          "score": 0.9233
+        },
+        {
+          "id": "ngfs-climate-risk-1",
+          "score": 0.918
         }
       ]
     },
@@ -884,10 +884,6 @@
           "score": 0.9215
         },
         {
-          "id": "esg-1",
-          "score": 0.9197
-        },
-        {
           "id": "issb-sustainability-1",
           "score": 0.9169
         },
@@ -898,6 +894,10 @@
         {
           "id": "issb-kssb-roadmap-2026",
           "score": 0.9128
+        },
+        {
+          "id": "iosco-esg-disclosure-2",
+          "score": 0.9068
         }
       ]
     },
@@ -909,8 +909,8 @@
           "score": 0.9376
         },
         {
-          "id": "competition-pcpa-1",
-          "score": 0.8812
+          "id": "brazil-kr-info-offence-1",
+          "score": 0.8783
         },
         {
           "id": "untoc-palermo-1",
@@ -934,28 +934,28 @@
       "id": "fatf-001",
       "neighbors": [
         {
+          "id": "fatf-crypto-1",
+          "score": 0.9514
+        },
+        {
           "id": "fatf-travel-rule-1",
-          "score": 0.956
+          "score": 0.9444
         },
         {
           "id": "fatf-travel-rule-fiu-guidance",
-          "score": 0.9462
+          "score": 0.9441
         },
         {
           "id": "fatf-virtual-assets-3",
-          "score": 0.941
-        },
-        {
-          "id": "fatf-crypto-1",
-          "score": 0.9397
+          "score": 0.9306
         },
         {
           "id": "fatf-aml-cft-2",
-          "score": 0.8966
+          "score": 0.8942
         },
         {
-          "id": "fsb-crypto-1",
-          "score": 0.8905
+          "id": "crypto-tax-1",
+          "score": 0.8921
         }
       ]
     },
@@ -964,11 +964,15 @@
       "neighbors": [
         {
           "id": "climate-001",
-          "score": 0.9818
+          "score": 0.9723
         },
         {
           "id": "fsb-climate-stress-test-fsc",
           "score": 0.9655
+        },
+        {
+          "id": "basel-climate-1",
+          "score": 0.9307
         },
         {
           "id": "ngfs-scenarios-2",
@@ -981,10 +985,6 @@
         {
           "id": "fsb-climate-risk-1",
           "score": 0.9144
-        },
-        {
-          "id": "ngfs-net-zero-2",
-          "score": 0.9079
         }
       ]
     },
@@ -992,28 +992,28 @@
       "id": "csddd-001",
       "neighbors": [
         {
-          "id": "eu-csddd-korea-1",
-          "score": 0.9376
+          "id": "eu-csddd-supply-chain-3",
+          "score": 0.9345
         },
         {
-          "id": "eu-csddd-supply-chain-3",
-          "score": 0.9186
+          "id": "eu-csddd-korea-1",
+          "score": 0.9339
         },
         {
           "id": "oecd-mne-1",
-          "score": 0.9007
-        },
-        {
-          "id": "ungp-bhr-1",
-          "score": 0.8985
+          "score": 0.9102
         },
         {
           "id": "esg-003",
-          "score": 0.8858
+          "score": 0.8999
         },
         {
-          "id": "esg-mandate-1",
-          "score": 0.866
+          "id": "ungp-bhr-1",
+          "score": 0.8948
+        },
+        {
+          "id": "issb-sustainability-1",
+          "score": 0.8861
         }
       ]
     },
@@ -1026,7 +1026,7 @@
         },
         {
           "id": "competition-pcpa-1",
-          "score": 0.9304
+          "score": 0.9373
         },
         {
           "id": "eu-dma-korea-1",
@@ -1087,12 +1087,12 @@
           "score": 0.9384
         },
         {
-          "id": "ilo-seafarers-1",
-          "score": 0.9333
-        },
-        {
           "id": "ilo-mlc-maritime-labour-1",
           "score": 0.9306
+        },
+        {
+          "id": "ilo-seafarers-1",
+          "score": 0.9286
         },
         {
           "id": "ilo-minimum-wage-1",
@@ -1116,20 +1116,20 @@
           "score": 0.8921
         },
         {
-          "id": "childcare-ecec-1",
-          "score": 0.8864
-        },
-        {
-          "id": "oecd-early-childhood-1",
-          "score": 0.8823
-        },
-        {
           "id": "oecd-childcare-1",
-          "score": 0.8749
+          "score": 0.8837
+        },
+        {
+          "id": "childcare-ecec-1",
+          "score": 0.8803
         },
         {
           "id": "unesco-global-citizenship-1",
           "score": 0.872
+        },
+        {
+          "id": "oecd-adult-skills-1",
+          "score": 0.8713
         }
       ]
     },
@@ -1138,7 +1138,7 @@
       "neighbors": [
         {
           "id": "who-fctc-1",
-          "score": 0.9428
+          "score": 0.9212
         },
         {
           "id": "who-ncd-1",
@@ -1157,8 +1157,8 @@
           "score": 0.8761
         },
         {
-          "id": "codex-food-1",
-          "score": 0.8751
+          "id": "who-healthy-cities-korea",
+          "score": 0.8748
         }
       ]
     },
@@ -1196,27 +1196,27 @@
       "neighbors": [
         {
           "id": "oecd-beps-1",
-          "score": 0.908
-        },
-        {
-          "id": "crypto-tax-1",
-          "score": 0.9069
-        },
-        {
-          "id": "oecd-tax-admin-3-1",
-          "score": 0.9025
-        },
-        {
-          "id": "oecd-vat-guidelines-1",
-          "score": 0.9013
+          "score": 0.9138
         },
         {
           "id": "oecd-pillar2-globe-1",
           "score": 0.9009
         },
         {
+          "id": "oecd-mli-1",
+          "score": 0.9
+        },
+        {
+          "id": "crypto-tax-1",
+          "score": 0.8925
+        },
+        {
           "id": "oecd-beps-cbcr-1",
           "score": 0.887
+        },
+        {
+          "id": "oecd-tax-admin-3-1",
+          "score": 0.8833
         }
       ]
     },
@@ -1282,28 +1282,28 @@
       "id": "basel-climate-1",
       "neighbors": [
         {
-          "id": "basel-banking-1",
-          "score": 0.9211
-        },
-        {
-          "id": "bis-basel3-endgame-1",
-          "score": 0.913
+          "id": "climate-002",
+          "score": 0.9307
         },
         {
           "id": "climate-001",
-          "score": 0.9048
+          "score": 0.9283
+        },
+        {
+          "id": "fsb-climate-stress-test-fsc",
+          "score": 0.9266
         },
         {
           "id": "fsb-climate-risk-1",
-          "score": 0.8992
+          "score": 0.9205
         },
         {
-          "id": "basel3-lcr-fss-guidance",
-          "score": 0.8966
+          "id": "bis-basel3-endgame-1",
+          "score": 0.9013
         },
         {
-          "id": "climate-002",
-          "score": 0.8964
+          "id": "basel-banking-1",
+          "score": 0.8991
         }
       ]
     },
@@ -1340,28 +1340,28 @@
       "id": "quantum-nist-1",
       "neighbors": [
         {
-          "id": "crc-child-labor-2",
-          "score": 0.9091
-        },
-        {
           "id": "iaea-nuclear-security-1",
-          "score": 0.9016
-        },
-        {
-          "id": "cybersecurity-1",
-          "score": 0.895
-        },
-        {
-          "id": "untoc-palermo-1",
-          "score": 0.8943
-        },
-        {
-          "id": "budapest-cybercrime-1",
-          "score": 0.8936
+          "score": 0.9009
         },
         {
           "id": "eu-nzia-1",
-          "score": 0.8936
+          "score": 0.8817
+        },
+        {
+          "id": "iea-smr-demonstration-1",
+          "score": 0.8796
+        },
+        {
+          "id": "cybersecurity-1",
+          "score": 0.8786
+        },
+        {
+          "id": "iaea-nuclear-1",
+          "score": 0.8784
+        },
+        {
+          "id": "chips-subsidy-1",
+          "score": 0.8777
         }
       ]
     },
@@ -1369,28 +1369,28 @@
       "id": "crypto-tax-1",
       "neighbors": [
         {
-          "id": "oecd-crs-1",
-          "score": 0.9353
-        },
-        {
           "id": "oecd-crs-aeoi-1",
-          "score": 0.913
-        },
-        {
-          "id": "pillar-one-1",
-          "score": 0.9069
+          "score": 0.9259
         },
         {
           "id": "iosco-crypto-2",
-          "score": 0.903
+          "score": 0.9186
+        },
+        {
+          "id": "oecd-crs-1",
+          "score": 0.9175
         },
         {
           "id": "oecd-beps-cbcr-1",
-          "score": 0.9027
+          "score": 0.9149
         },
         {
-          "id": "g20-crypto-1",
-          "score": 0.9018
+          "id": "fatf-crypto-1",
+          "score": 0.9013
+        },
+        {
+          "id": "un-tax-convention-korea",
+          "score": 0.901
         }
       ]
     },
@@ -1489,10 +1489,6 @@
           "score": 0.9298
         },
         {
-          "id": "codex-food-1",
-          "score": 0.9244
-        },
-        {
           "id": "wto-sps-1",
           "score": 0.9236
         },
@@ -1507,6 +1503,10 @@
         {
           "id": "codex-pesticides-1",
           "score": 0.9151
+        },
+        {
+          "id": "codex-biotechnology-1",
+          "score": 0.9125
         }
       ]
     },
@@ -1543,28 +1543,28 @@
       "id": "maritime-recycling-1",
       "neighbors": [
         {
-          "id": "imo-ballast-water-1",
-          "score": 0.9216
-        },
-        {
-          "id": "imo-ballast-1",
-          "score": 0.9162
+          "id": "imo-marpol-annex-vi-1",
+          "score": 0.902
         },
         {
           "id": "imo-anti-fouling-1",
-          "score": 0.9156
+          "score": 0.9009
+        },
+        {
+          "id": "imo-ballast-1",
+          "score": 0.8997
+        },
+        {
+          "id": "imo-autonomous-ships-3",
+          "score": 0.8955
+        },
+        {
+          "id": "imo-ballast-water-1",
+          "score": 0.8953
         },
         {
           "id": "imo-ghg-shipping-1",
-          "score": 0.9129
-        },
-        {
-          "id": "imo-marpol-1",
-          "score": 0.9125
-        },
-        {
-          "id": "imo-sulphur-2020-1",
-          "score": 0.907
+          "score": 0.8936
         }
       ]
     },
@@ -1631,27 +1631,27 @@
       "neighbors": [
         {
           "id": "eu-digital-1",
-          "score": 0.9437
+          "score": 0.9593
         },
         {
           "id": "dma-platform-1",
-          "score": 0.9304
+          "score": 0.9373
         },
         {
           "id": "eu-dma-korea-1",
-          "score": 0.9058
+          "score": 0.9077
         },
         {
-          "id": "pharma-digital-1",
-          "score": 0.8953
+          "id": "eu-dsa-2",
+          "score": 0.8992
+        },
+        {
+          "id": "platform-worker-1",
+          "score": 0.8957
         },
         {
           "id": "cptpp-accession-1",
           "score": 0.894
-        },
-        {
-          "id": "platform-worker-1",
-          "score": 0.8929
         }
       ]
     },
@@ -1659,28 +1659,28 @@
       "id": "childcare-ecec-1",
       "neighbors": [
         {
-          "id": "oecd-early-childhood-1",
-          "score": 0.9432
-        },
-        {
           "id": "oecd-childcare-1",
-          "score": 0.942
+          "score": 0.9474
         },
         {
           "id": "oecd-education-2030-1",
-          "score": 0.9077
+          "score": 0.9071
         },
         {
-          "id": "unesco-sdg4-1",
-          "score": 0.9019
+          "id": "un-crc-1",
+          "score": 0.8986
         },
         {
-          "id": "unesco-sdg4-education-1",
-          "score": 0.8993
+          "id": "oecd-adult-skills-1",
+          "score": 0.8944
         },
         {
           "id": "oecd-pisa-1",
-          "score": 0.8969
+          "score": 0.8892
+        },
+        {
+          "id": "oecd-ltc-1",
+          "score": 0.8888
         }
       ]
     },
@@ -1689,7 +1689,7 @@
       "neighbors": [
         {
           "id": "who-fctc-1",
-          "score": 0.9208
+          "score": 0.9118
         },
         {
           "id": "who-ncd-1",
@@ -1755,7 +1755,11 @@
         },
         {
           "id": "eu-cra-1",
-          "score": 0.8903
+          "score": 0.8846
+        },
+        {
+          "id": "who-fctc-1",
+          "score": 0.8813
         },
         {
           "id": "eu-korea-fta-sps",
@@ -1764,10 +1768,6 @@
         {
           "id": "wto-sps-1",
           "score": 0.8808
-        },
-        {
-          "id": "eu-reach-1",
-          "score": 0.8805
         }
       ]
     },
@@ -1776,7 +1776,7 @@
       "neighbors": [
         {
           "id": "imdrf-medical-1",
-          "score": 0.9725
+          "score": 0.9599
         },
         {
           "id": "imdrf-medical-device-1",
@@ -1805,27 +1805,27 @@
       "neighbors": [
         {
           "id": "unece-wp29-2",
-          "score": 0.9058
+          "score": 0.9051
         },
         {
           "id": "unece-wp29-1",
-          "score": 0.8895
+          "score": 0.8849
         },
         {
-          "id": "wco-safe-framework-1",
-          "score": 0.881
+          "id": "iaea-nuclear-security-1",
+          "score": 0.8845
         },
         {
-          "id": "wco-safe-1",
+          "id": "imdrf-cybersecurity-2",
+          "score": 0.8842
+        },
+        {
+          "id": "eu-cra-1",
+          "score": 0.8805
+        },
+        {
+          "id": "cybersecurity-1",
           "score": 0.8799
-        },
-        {
-          "id": "imdrf-medical-1",
-          "score": 0.873
-        },
-        {
-          "id": "ilo-occupational-safety-1",
-          "score": 0.8729
         }
       ]
     },
@@ -1835,10 +1835,6 @@
         {
           "id": "who-water-quality-me-notice",
           "score": 0.9234
-        },
-        {
-          "id": "codex-food-1",
-          "score": 0.9008
         },
         {
           "id": "who-air-quality-1",
@@ -1855,6 +1851,10 @@
         {
           "id": "codex-contaminants-1",
           "score": 0.8874
+        },
+        {
+          "id": "agriculture-sps-1",
+          "score": 0.8867
         }
       ]
     },
@@ -1907,12 +1907,12 @@
           "score": 0.894
         },
         {
-          "id": "wipo-copyright-1",
-          "score": 0.892
-        },
-        {
           "id": "un-cybercrime-treaty-1",
           "score": 0.8906
+        },
+        {
+          "id": "soft-power-1",
+          "score": 0.8881
         }
       ]
     },
@@ -1921,27 +1921,27 @@
       "neighbors": [
         {
           "id": "bis-basel3-endgame-1",
-          "score": 0.94
+          "score": 0.9437
         },
         {
           "id": "basel3-lcr-fss-guidance",
-          "score": 0.9327
-        },
-        {
-          "id": "basel-climate-1",
-          "score": 0.9211
+          "score": 0.9291
         },
         {
           "id": "basel3-large-exposures-fsc",
-          "score": 0.9209
+          "score": 0.9099
         },
         {
           "id": "basel3-leverage-ratio-fsc",
-          "score": 0.9149
+          "score": 0.9067
+        },
+        {
+          "id": "basel-climate-1",
+          "score": 0.8991
         },
         {
           "id": "basel3-nsfr-fss-guidance",
-          "score": 0.9032
+          "score": 0.8976
         }
       ]
     },
@@ -2019,16 +2019,16 @@
           "score": 0.9145
         },
         {
-          "id": "childcare-ecec-1",
-          "score": 0.9019
-        },
-        {
           "id": "unesco-tvet-1",
           "score": 0.9011
         },
         {
           "id": "oecd-digital-government-1",
           "score": 0.8983
+        },
+        {
+          "id": "oecd-education-2030-1",
+          "score": 0.8976
         }
       ]
     },
@@ -2037,15 +2037,15 @@
       "neighbors": [
         {
           "id": "iaea-nuclear-safety-1",
-          "score": 0.9437
-        },
-        {
-          "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9414
+          "score": 0.9398
         },
         {
           "id": "iaea-safety-enforcement-decree",
           "score": 0.933
+        },
+        {
+          "id": "iaea-nuclear-safety-standards-1",
+          "score": 0.9317
         },
         {
           "id": "iaea-radiation-safety-nssc-notice",
@@ -2095,27 +2095,27 @@
       "neighbors": [
         {
           "id": "imo-sulphur-2020-1",
-          "score": 0.9625
-        },
-        {
-          "id": "imo-marpol-annex-vi-1",
-          "score": 0.9423
+          "score": 0.9491
         },
         {
           "id": "imo-marpol-enforcement-decree",
-          "score": 0.9388
+          "score": 0.9456
+        },
+        {
+          "id": "imo-marpol-annex-vi-1",
+          "score": 0.9278
         },
         {
           "id": "imo-marpol-1",
-          "score": 0.9299
-        },
-        {
-          "id": "imo-ghg-shipping-1",
-          "score": 0.9092
+          "score": 0.9047
         },
         {
           "id": "imo-anti-fouling-1",
-          "score": 0.9086
+          "score": 0.8966
+        },
+        {
+          "id": "unclos-continental-shelf-1",
+          "score": 0.8908
         }
       ]
     },
@@ -2123,28 +2123,28 @@
       "id": "codex-food-1",
       "neighbors": [
         {
-          "id": "codex-food-safety-enforcement-decree",
-          "score": 0.9341
+          "id": "codex-ks-adoption",
+          "score": 0.9299
         },
         {
-          "id": "agriculture-sps-1",
-          "score": 0.9244
+          "id": "codex-food-safety-enforcement-decree",
+          "score": 0.9271
+        },
+        {
+          "id": "codex-food-safety-1",
+          "score": 0.9223
         },
         {
           "id": "codex-haccp-1",
-          "score": 0.9236
+          "score": 0.9209
         },
         {
           "id": "codex-food-additives-1",
-          "score": 0.9224
+          "score": 0.9174
         },
         {
           "id": "codex-amr-1",
-          "score": 0.9204
-        },
-        {
-          "id": "codex-ks-adoption",
-          "score": 0.9189
+          "score": 0.9121
         }
       ]
     },
@@ -2153,27 +2153,27 @@
       "neighbors": [
         {
           "id": "oecd-pillar2-globe-1",
-          "score": 0.9601
-        },
-        {
-          "id": "oecd-beps-pillar2-korea",
-          "score": 0.9592
+          "score": 0.9525
         },
         {
           "id": "oecd-pillar-two-1",
-          "score": 0.9374
-        },
-        {
-          "id": "oecd-mli-1",
-          "score": 0.9121
-        },
-        {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.9116
+          "score": 0.9268
         },
         {
           "id": "pillar-one-1",
-          "score": 0.908
+          "score": 0.9138
+        },
+        {
+          "id": "oecd-mli-1",
+          "score": 0.9096
+        },
+        {
+          "id": "oecd-transfer-pricing-1",
+          "score": 0.9089
+        },
+        {
+          "id": "oecd-beps-cbcr-1",
+          "score": 0.9063
         }
       ]
     },
@@ -2182,27 +2182,27 @@
       "neighbors": [
         {
           "id": "wipo-digital-copyright-1",
-          "score": 0.9198
+          "score": 0.9443
         },
         {
           "id": "marrakesh-wipo-1",
-          "score": 0.9124
+          "score": 0.8921
         },
         {
           "id": "wipo-patent-law-treaty-2",
-          "score": 0.9009
+          "score": 0.8818
         },
         {
           "id": "wipo-design-law-2",
-          "score": 0.8953
+          "score": 0.8816
         },
         {
-          "id": "wipo-patent-1",
-          "score": 0.8927
+          "id": "wipo-trademark-law-2",
+          "score": 0.8759
         },
         {
-          "id": "unesco-heritage-1",
-          "score": 0.892
+          "id": "korus-ip-enforcement",
+          "score": 0.8739
         }
       ]
     },
@@ -2268,12 +2268,12 @@
       "id": "eu-digital-1",
       "neighbors": [
         {
-          "id": "dma-platform-1",
-          "score": 0.9523
+          "id": "competition-pcpa-1",
+          "score": 0.9593
         },
         {
-          "id": "competition-pcpa-1",
-          "score": 0.9437
+          "id": "dma-platform-1",
+          "score": 0.9523
         },
         {
           "id": "eu-dma-korea-1",
@@ -2297,28 +2297,28 @@
       "id": "unfccc-ndc-1",
       "neighbors": [
         {
-          "id": "unfccc-ndc-enforcement-decree",
-          "score": 0.9392
+          "id": "esg-1",
+          "score": 0.9676
         },
         {
-          "id": "unfccc-global-stocktake-1",
-          "score": 0.9347
+          "id": "unfccc-ndc-enforcement-decree",
+          "score": 0.9419
         },
         {
           "id": "paris-ndc-climate-1",
-          "score": 0.9296
+          "score": 0.9394
         },
         {
-          "id": "eu-nzia-1",
-          "score": 0.9224
+          "id": "unfccc-global-stocktake-1",
+          "score": 0.9365
         },
         {
-          "id": "iea-carbon-neutrality-commission-1",
-          "score": 0.9206
+          "id": "unfccc-adaptation-3",
+          "score": 0.9256
         },
         {
           "id": "g7-climate-2",
-          "score": 0.9175
+          "score": 0.9248
         }
       ]
     },
@@ -2327,27 +2327,27 @@
       "neighbors": [
         {
           "id": "pharma-digital-1",
-          "score": 0.9725
-        },
-        {
-          "id": "imdrf-cybersecurity-2",
-          "score": 0.9429
+          "score": 0.9599
         },
         {
           "id": "imdrf-medical-device-1",
-          "score": 0.9343
+          "score": 0.9297
+        },
+        {
+          "id": "imdrf-cybersecurity-2",
+          "score": 0.9211
         },
         {
           "id": "imdrf-mdsap-2",
-          "score": 0.9281
+          "score": 0.9209
         },
         {
           "id": "imdrf-udi-mfds-notice",
-          "score": 0.9216
+          "score": 0.9101
         },
         {
           "id": "imdrf-udi-2",
-          "score": 0.9179
+          "score": 0.9086
         }
       ]
     },
@@ -2355,28 +2355,28 @@
       "id": "fatf-crypto-1",
       "neighbors": [
         {
+          "id": "fatf-001",
+          "score": 0.9514
+        },
+        {
           "id": "fatf-travel-rule-1",
-          "score": 0.9492
+          "score": 0.9465
         },
         {
           "id": "fatf-virtual-assets-3",
-          "score": 0.9399
-        },
-        {
-          "id": "fatf-001",
-          "score": 0.9397
+          "score": 0.9432
         },
         {
           "id": "fatf-travel-rule-fiu-guidance",
-          "score": 0.9356
+          "score": 0.9429
+        },
+        {
+          "id": "g20-crypto-1",
+          "score": 0.9144
         },
         {
           "id": "fatf-dnfbp-aml-1",
-          "score": 0.9157
-        },
-        {
-          "id": "fatf-aml-cft-2",
-          "score": 0.9095
+          "score": 0.912
         }
       ]
     },
@@ -2385,27 +2385,27 @@
       "neighbors": [
         {
           "id": "oecd-ai-principles-2",
-          "score": 0.9506
+          "score": 0.9416
         },
         {
           "id": "unesco-ai-ethics-1",
-          "score": 0.9388
-        },
-        {
-          "id": "eu-ai-act-2",
           "score": 0.9261
         },
         {
-          "id": "ai-framework-1",
-          "score": 0.9197
+          "id": "eu-ai-act-2",
+          "score": 0.9167
         },
         {
-          "id": "unesco-ai-ethics-2",
-          "score": 0.9182
+          "id": "ai-framework-1",
+          "score": 0.9132
+        },
+        {
+          "id": "ai-high-impact-1",
+          "score": 0.9106
         },
         {
           "id": "pred-ai-safety-redteaming-1",
-          "score": 0.9139
+          "score": 0.9091
         }
       ]
     },
@@ -2414,27 +2414,27 @@
       "neighbors": [
         {
           "id": "fctc-tobacco-1",
-          "score": 0.9428
-        },
-        {
-          "id": "who-ncd-1",
-          "score": 0.9208
+          "score": 0.9212
         },
         {
           "id": "health-alcohol-1",
-          "score": 0.9208
+          "score": 0.9118
         },
         {
-          "id": "who-diabetes-1",
-          "score": 0.9058
+          "id": "who-pandemic-agreement-3",
+          "score": 0.8972
         },
         {
-          "id": "who-pandemic-agreement-1",
-          "score": 0.8956
+          "id": "who-ncd-1",
+          "score": 0.89
         },
         {
-          "id": "covid-1",
-          "score": 0.8942
+          "id": "minamata-mercury-products-1",
+          "score": 0.8892
+        },
+        {
+          "id": "who-air-quality-1",
+          "score": 0.8865
         }
       ]
     },
@@ -2472,27 +2472,27 @@
       "neighbors": [
         {
           "id": "wco-safe-framework-1",
-          "score": 0.9927
+          "score": 0.9525
         },
         {
           "id": "wco-ecommerce-2",
-          "score": 0.9323
-        },
-        {
-          "id": "wco-harmonized-system-2",
-          "score": 0.9217
+          "score": 0.9294
         },
         {
           "id": "wco-data-model-2",
-          "score": 0.9185
+          "score": 0.9212
         },
         {
           "id": "wco-kyoto-convention-1",
-          "score": 0.9015
+          "score": 0.9072
         },
         {
-          "id": "iaea-safeguards-1",
-          "score": 0.9012
+          "id": "wco-harmonized-system-2",
+          "score": 0.9019
+        },
+        {
+          "id": "eu-korea-fta-sps",
+          "score": 0.8912
         }
       ]
     },
@@ -2508,10 +2508,6 @@
           "score": 0.8905
         },
         {
-          "id": "oecd-crs-1",
-          "score": 0.8884
-        },
-        {
           "id": "bis-basel3-endgame-1",
           "score": 0.883
         },
@@ -2520,7 +2516,11 @@
           "score": 0.8813
         },
         {
-          "id": "iosco-crypto-2",
+          "id": "oecd-crs-1",
+          "score": 0.881
+        },
+        {
+          "id": "cbdc-1",
           "score": 0.8797
         }
       ]
@@ -2588,27 +2588,27 @@
       "neighbors": [
         {
           "id": "oecd-crs-aeoi-1",
-          "score": 0.9515
-        },
-        {
-          "id": "crypto-tax-1",
-          "score": 0.9353
+          "score": 0.9476
         },
         {
           "id": "oecd-beps-cbcr-1",
-          "score": 0.9246
+          "score": 0.9247
         },
         {
-          "id": "un-tax-convention-korea",
-          "score": 0.9166
-        },
-        {
-          "id": "iosco-crypto-2",
-          "score": 0.9112
+          "id": "crypto-tax-1",
+          "score": 0.9175
         },
         {
           "id": "eu-dac6-1",
-          "score": 0.9109
+          "score": 0.9001
+        },
+        {
+          "id": "oecd-tax-morale-1",
+          "score": 0.8981
+        },
+        {
+          "id": "oecd-beps-map-1",
+          "score": 0.8967
         }
       ]
     },
@@ -2617,27 +2617,27 @@
       "neighbors": [
         {
           "id": "eu-cra-product-cyber-1",
-          "score": 0.9133
+          "score": 0.9148
         },
         {
           "id": "itu-cybersecurity-1",
-          "score": 0.8925
+          "score": 0.9018
         },
         {
           "id": "cybersecurity-1",
-          "score": 0.8921
+          "score": 0.9001
+        },
+        {
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.8974
         },
         {
           "id": "iaea-nuclear-security-1",
-          "score": 0.8921
+          "score": 0.8896
         },
         {
-          "id": "consumer-safety-1",
-          "score": 0.8903
-        },
-        {
-          "id": "eu-ai-act-korea",
-          "score": 0.8864
+          "id": "imdrf-cybersecurity-2",
+          "score": 0.887
         }
       ]
     },
@@ -2647,10 +2647,6 @@
         {
           "id": "eu-battery-reg-1",
           "score": 0.9306
-        },
-        {
-          "id": "unfccc-ndc-1",
-          "score": 0.9224
         },
         {
           "id": "iea-smr-demonstration-1",
@@ -2667,6 +2663,10 @@
         {
           "id": "eu-crma-korea-resources",
           "score": 0.9094
+        },
+        {
+          "id": "icao-saf-1",
+          "score": 0.9092
         }
       ]
     },
@@ -2674,28 +2674,28 @@
       "id": "eu-ai-office-1",
       "neighbors": [
         {
-          "id": "ai-framework-1",
-          "score": 0.9301
+          "id": "eu-ai-act-2",
+          "score": 0.9219
         },
         {
-          "id": "eu-ai-act-2",
-          "score": 0.9242
+          "id": "ai-framework-1",
+          "score": 0.9179
         },
         {
           "id": "unesco-ai-ethics-1",
-          "score": 0.9209
+          "score": 0.9147
         },
         {
           "id": "oecd-ai-principles-2",
-          "score": 0.9124
-        },
-        {
-          "id": "oecd-ai-1",
-          "score": 0.9091
+          "score": 0.9141
         },
         {
           "id": "eu-ai-act-korea",
-          "score": 0.9004
+          "score": 0.9121
+        },
+        {
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.9102
         }
       ]
     },
@@ -2711,10 +2711,6 @@
           "score": 0.939
         },
         {
-          "id": "oecd-ai-1",
-          "score": 0.9388
-        },
-        {
           "id": "ai-framework-1",
           "score": 0.9329
         },
@@ -2723,8 +2719,12 @@
           "score": 0.9267
         },
         {
+          "id": "oecd-ai-1",
+          "score": 0.9261
+        },
+        {
           "id": "eu-ai-office-1",
-          "score": 0.9209
+          "score": 0.9147
         }
       ]
     },
@@ -2733,7 +2733,7 @@
       "neighbors": [
         {
           "id": "ilo-gender-equality-1",
-          "score": 0.9048
+          "score": 0.9047
         },
         {
           "id": "ilo-core-conventions-1",
@@ -2761,28 +2761,28 @@
       "id": "brazil-kr-info-offence-1",
       "neighbors": [
         {
-          "id": "ai-1",
-          "score": 0.9351
-        },
-        {
-          "id": "deepfake-1",
-          "score": 0.9093
-        },
-        {
-          "id": "ai-framework-1",
-          "score": 0.9021
+          "id": "eu-dsa-2",
+          "score": 0.8895
         },
         {
           "id": "who-infodemic-1",
-          "score": 0.8996
+          "score": 0.8878
         },
         {
-          "id": "ai-002",
-          "score": 0.8984
+          "id": "deepfake-1",
+          "score": 0.8874
         },
         {
-          "id": "unesco-ai-ethics-1",
-          "score": 0.8894
+          "id": "cptpp-accession-1",
+          "score": 0.8798
+        },
+        {
+          "id": "platform-001",
+          "score": 0.8783
+        },
+        {
+          "id": "untoc-palermo-1",
+          "score": 0.8728
         }
       ]
     },
@@ -2864,22 +2864,18 @@
           "score": 0.8993
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.8989
-        },
-        {
           "id": "unfccc-global-stocktake-1",
           "score": 0.8937
+        },
+        {
+          "id": "iclei-korea-sustainability",
+          "score": 0.8919
         }
       ]
     },
     {
       "id": "eu-korea-framework-1",
       "neighbors": [
-        {
-          "id": "unfccc-ndc-1",
-          "score": 0.8841
-        },
         {
           "id": "unfccc-adaptation-3",
           "score": 0.8836
@@ -2899,6 +2895,10 @@
         {
           "id": "unfccc-global-stocktake-1",
           "score": 0.8814
+        },
+        {
+          "id": "unfccc-gender-action-1",
+          "score": 0.8785
         }
       ]
     },
@@ -2926,18 +2926,14 @@
           "score": 0.8853
         },
         {
-          "id": "oecd-anti-bribery-1",
-          "score": 0.8848
+          "id": "oecd-pillar-two-1",
+          "score": 0.8844
         }
       ]
     },
     {
       "id": "who-infodemic-1",
       "neighbors": [
-        {
-          "id": "ai-1",
-          "score": 0.9091
-        },
         {
           "id": "who-pandemic-agreement-3",
           "score": 0.9076
@@ -2951,12 +2947,16 @@
           "score": 0.9029
         },
         {
-          "id": "brazil-kr-info-offence-1",
-          "score": 0.8996
-        },
-        {
           "id": "who-ihr-enforcement-decree",
           "score": 0.8969
+        },
+        {
+          "id": "who-pandemic-agreement-1",
+          "score": 0.8949
+        },
+        {
+          "id": "who-ihr-nia-1",
+          "score": 0.8929
         }
       ]
     },
@@ -2985,7 +2985,7 @@
         },
         {
           "id": "fatf-crypto-1",
-          "score": 0.9038
+          "score": 0.9031
         }
       ]
     },
@@ -3026,10 +3026,6 @@
           "score": 0.9348
         },
         {
-          "id": "oecd-anti-bribery-1",
-          "score": 0.9212
-        },
-        {
           "id": "uncac-whistleblower-1",
           "score": 0.9163
         },
@@ -3044,6 +3040,10 @@
         {
           "id": "refugee-convention-1",
           "score": 0.9015
+        },
+        {
+          "id": "crpd-legal-capacity-1",
+          "score": 0.897
         }
       ]
     },
@@ -3096,12 +3096,12 @@
           "score": 0.9083
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.8975
-        },
-        {
           "id": "upov-plant-variety-1",
           "score": 0.8915
+        },
+        {
+          "id": "ngfs-net-zero-2",
+          "score": 0.8896
         }
       ]
     },
@@ -3154,12 +3154,12 @@
           "score": 0.9094
         },
         {
-          "id": "cedaw-gender-1",
-          "score": 0.9047
+          "id": "cedaw-political-participation-1",
+          "score": 0.8994
         },
         {
           "id": "un-crc-1",
-          "score": 0.9044
+          "score": 0.8972
         }
       ]
     },
@@ -3183,12 +3183,12 @@
           "score": 0.8998
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.899
-        },
-        {
           "id": "iea-kets-reform-1",
           "score": 0.8984
+        },
+        {
+          "id": "unfccc-article6-1",
+          "score": 0.8971
         }
       ]
     },
@@ -3324,22 +3324,26 @@
           "score": 0.917
         },
         {
-          "id": "maritime-recycling-1",
-          "score": 0.9162
-        },
-        {
           "id": "imo-polar-code-1",
           "score": 0.9136
         },
         {
           "id": "imo-polar-code-2",
           "score": 0.9105
+        },
+        {
+          "id": "imo-sulphur-2020-1",
+          "score": 0.9103
         }
       ]
     },
     {
       "id": "imo-ghg-shipping-1",
       "neighbors": [
+        {
+          "id": "imo-marpol-annex-vi-1",
+          "score": 0.9362
+        },
         {
           "id": "imo-marpol-1",
           "score": 0.9303
@@ -3359,10 +3363,6 @@
         {
           "id": "imo-polar-code-2",
           "score": 0.9137
-        },
-        {
-          "id": "maritime-recycling-1",
-          "score": 0.9129
         }
       ]
     },
@@ -3390,8 +3390,8 @@
           "score": 0.9108
         },
         {
-          "id": "maritime-recycling-1",
-          "score": 0.9005
+          "id": "imo-marpol-annex-vi-1",
+          "score": 0.8986
         }
       ]
     },
@@ -3428,28 +3428,28 @@
       "id": "oecd-anti-bribery-1",
       "neighbors": [
         {
+          "id": "oecd-beps-cbcr-1",
+          "score": 0.8982
+        },
+        {
           "id": "uncac-anti-corruption-1",
-          "score": 0.9212
+          "score": 0.8961
         },
         {
-          "id": "uncac-preventive-1",
-          "score": 0.9021
+          "id": "un-crc-1",
+          "score": 0.8943
         },
         {
-          "id": "cat-universal-jurisdiction-2",
-          "score": 0.8988
-        },
-        {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.8955
-        },
-        {
-          "id": "uncitral-insolvency-1",
-          "score": 0.8938
+          "id": "oecd-mne-1",
+          "score": 0.8913
         },
         {
           "id": "crc-optional-protocol-1",
-          "score": 0.8937
+          "score": 0.8912
+        },
+        {
+          "id": "oecd-mli-1",
+          "score": 0.8904
         }
       ]
     },
@@ -3494,10 +3494,6 @@
           "score": 0.9193
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.9112
-        },
-        {
           "id": "ilo-working-hours-1",
           "score": 0.9006
         },
@@ -3508,6 +3504,10 @@
         {
           "id": "who-diabetes-1",
           "score": 0.8994
+        },
+        {
+          "id": "ilo-minimum-wage-1",
+          "score": 0.8982
         }
       ]
     },
@@ -3531,12 +3531,12 @@
           "score": 0.9123
         },
         {
-          "id": "export-control-1",
-          "score": 0.9097
+          "id": "csddd-001",
+          "score": 0.9102
         },
         {
-          "id": "matrix-1",
-          "score": 0.9035
+          "id": "export-control-1",
+          "score": 0.9097
         }
       ]
     },
@@ -3573,28 +3573,28 @@
       "id": "un-crc-1",
       "neighbors": [
         {
-          "id": "crc-op-sale-children-1",
-          "score": 0.9309
+          "id": "crc-optional-protocol-1",
+          "score": 0.9269
         },
         {
-          "id": "crc-optional-protocol-1",
-          "score": 0.9262
+          "id": "crc-op-sale-children-1",
+          "score": 0.9243
         },
         {
           "id": "crc-education-2",
-          "score": 0.9117
+          "score": 0.9068
         },
         {
-          "id": "crc-child-labor-2",
-          "score": 0.9065
+          "id": "cedaw-gender-1",
+          "score": 0.9064
         },
         {
-          "id": "crc-juvenile-justice-2",
-          "score": 0.9052
+          "id": "oecd-childcare-1",
+          "score": 0.901
         },
         {
-          "id": "crpd-disability-1",
-          "score": 0.9044
+          "id": "hague-child-abduction-1",
+          "score": 0.8991
         }
       ]
     },
@@ -3622,7 +3622,7 @@
           "score": 0.9144
         },
         {
-          "id": "chemical-weapons-cwc-1",
+          "id": "eu-battery-reg-1",
           "score": 0.9106
         }
       ]
@@ -3639,10 +3639,6 @@
           "score": 0.917
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.9123
-        },
-        {
           "id": "eu-csddd-korea-1",
           "score": 0.9078
         },
@@ -3653,6 +3649,10 @@
         {
           "id": "uncac-anti-corruption-1",
           "score": 0.903
+        },
+        {
+          "id": "unesco-ai-ethics-2",
+          "score": 0.9009
         }
       ]
     },
@@ -3748,7 +3748,7 @@
       "neighbors": [
         {
           "id": "basel-transboundary-waste-1",
-          "score": 0.9653
+          "score": 0.9556
         },
         {
           "id": "basel-plastic-waste-1",
@@ -3796,8 +3796,8 @@
           "score": 0.8954
         },
         {
-          "id": "quantum-nist-1",
-          "score": 0.8936
+          "id": "crpd-legal-capacity-1",
+          "score": 0.8914
         }
       ]
     },
@@ -3821,12 +3821,12 @@
           "score": 0.9218
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.9075
-        },
-        {
           "id": "cat-universal-jurisdiction-2",
           "score": 0.9051
+        },
+        {
+          "id": "hague-child-abduction-1",
+          "score": 0.9007
         }
       ]
     },
@@ -3835,27 +3835,27 @@
       "neighbors": [
         {
           "id": "cedaw-political-participation-1",
-          "score": 0.9438
+          "score": 0.9359
         },
         {
           "id": "cedaw-gender-violence-1",
-          "score": 0.9425
+          "score": 0.9323
         },
         {
           "id": "gender-policy-1",
-          "score": 0.9321
-        },
-        {
-          "id": "ilo-gender-equality-1",
-          "score": 0.9172
+          "score": 0.9295
         },
         {
           "id": "unfccc-gender-action-1",
-          "score": 0.9143
+          "score": 0.922
         },
         {
-          "id": "crpd-disability-1",
-          "score": 0.9047
+          "id": "un-crc-1",
+          "score": 0.9064
+        },
+        {
+          "id": "ilo-gender-equality-1",
+          "score": 0.906
         }
       ]
     },
@@ -3904,16 +3904,16 @@
           "score": 0.9029
         },
         {
-          "id": "imo-sulphur-1",
-          "score": 0.9023
-        },
-        {
           "id": "imo-anti-fouling-1",
           "score": 0.9016
         },
         {
           "id": "imo-ballast-water-1",
           "score": 0.8996
+        },
+        {
+          "id": "unclos-continental-shelf-1",
+          "score": 0.8995
         }
       ]
     },
@@ -3925,10 +3925,6 @@
           "score": 0.9121
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8958
-        },
-        {
           "id": "opcw-cwc-export-control-2",
           "score": 0.8913
         },
@@ -3937,12 +3933,16 @@
           "score": 0.891
         },
         {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.8884
-        },
-        {
           "id": "crpd-legal-capacity-1",
           "score": 0.8866
+        },
+        {
+          "id": "iaea-safeguards-1",
+          "score": 0.8859
+        },
+        {
+          "id": "cat-opcat-torture-1",
+          "score": 0.8854
         }
       ]
     },
@@ -3954,10 +3954,6 @@
           "score": 0.9121
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.9013
-        },
-        {
           "id": "cat-opcat-torture-1",
           "score": 0.9007
         },
@@ -3966,12 +3962,16 @@
           "score": 0.9004
         },
         {
+          "id": "un-crc-1",
+          "score": 0.8991
+        },
+        {
           "id": "refugee-convention-1",
           "score": 0.8983
         },
         {
-          "id": "un-crc-1",
-          "score": 0.8955
+          "id": "cedaw-political-participation-1",
+          "score": 0.8953
         }
       ]
     },
@@ -4041,10 +4041,6 @@
           "score": 0.9182
         },
         {
-          "id": "wipo-copyright-1",
-          "score": 0.9124
-        },
-        {
           "id": "wipo-patent-law-treaty-2",
           "score": 0.9017
         },
@@ -4053,12 +4049,16 @@
           "score": 0.894
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8917
+          "id": "wipo-copyright-1",
+          "score": 0.8921
         },
         {
           "id": "who-rehab-1",
           "score": 0.8911
+        },
+        {
+          "id": "wipo-digital-copyright-1",
+          "score": 0.8893
         }
       ]
     },
@@ -4096,7 +4096,11 @@
       "neighbors": [
         {
           "id": "oecd-crs-1",
-          "score": 0.9515
+          "score": 0.9476
+        },
+        {
+          "id": "crypto-tax-1",
+          "score": 0.9259
         },
         {
           "id": "oecd-beps-cbcr-1",
@@ -4105,10 +4109,6 @@
         {
           "id": "eu-dac6-1",
           "score": 0.9176
-        },
-        {
-          "id": "crypto-tax-1",
-          "score": 0.913
         },
         {
           "id": "oecd-pillar-two-1",
@@ -4128,12 +4128,8 @@
           "score": 0.9498
         },
         {
-          "id": "oecd-beps-pillar2-korea",
-          "score": 0.9422
-        },
-        {
           "id": "oecd-beps-1",
-          "score": 0.9374
+          "score": 0.9268
         },
         {
           "id": "oecd-beps-cbcr-1",
@@ -4144,8 +4140,12 @@
           "score": 0.9114
         },
         {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.9085
+          "id": "ilo-minimum-wage-1",
+          "score": 0.9041
+        },
+        {
+          "id": "eu-dac6-1",
+          "score": 0.9023
         }
       ]
     },
@@ -4182,10 +4182,6 @@
       "id": "ramsar-wetlands-1",
       "neighbors": [
         {
-          "id": "ramsar-wetlands-3",
-          "score": 0.9653
-        },
-        {
           "id": "ramsar-inventory-2",
           "score": 0.9304
         },
@@ -4196,6 +4192,10 @@
         {
           "id": "ramsar-regional-center-2",
           "score": 0.9185
+        },
+        {
+          "id": "ramsar-wetlands-3",
+          "score": 0.9172
         },
         {
           "id": "cites-wildlife-1",
@@ -4256,12 +4256,12 @@
           "score": 0.896
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8947
+          "id": "cape-town-aircraft-protocol-1",
+          "score": 0.8903
         },
         {
-          "id": "oecd-anti-bribery-1",
-          "score": 0.8938
+          "id": "cat-rehabilitation-2",
+          "score": 0.8892
         }
       ]
     },
@@ -4298,10 +4298,6 @@
       "id": "upov-plant-variety-1",
       "neighbors": [
         {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.903
-        },
-        {
           "id": "fao-plant-genetic-1",
           "score": 0.9004
         },
@@ -4310,16 +4306,20 @@
           "score": 0.8973
         },
         {
-          "id": "cedaw-gender-1",
-          "score": 0.8944
-        },
-        {
           "id": "cites-wildlife-1",
           "score": 0.8938
         },
         {
           "id": "refugee-convention-1",
           "score": 0.8922
+        },
+        {
+          "id": "cbd-biodiversity-1",
+          "score": 0.8915
+        },
+        {
+          "id": "stockholm-pops-1",
+          "score": 0.8886
         }
       ]
     },
@@ -4353,40 +4353,11 @@
       ]
     },
     {
-      "id": "chemical-weapons-cwc-1",
-      "neighbors": [
-        {
-          "id": "opcw-cwc-national-authority-2",
-          "score": 0.9351
-        },
-        {
-          "id": "opcw-national-authority-1",
-          "score": 0.9311
-        },
-        {
-          "id": "opcw-cwc-1",
-          "score": 0.925
-        },
-        {
-          "id": "opcw-cwc-export-control-2",
-          "score": 0.9186
-        },
-        {
-          "id": "rotterdam-pic-1",
-          "score": 0.9139
-        },
-        {
-          "id": "un-plastics-1",
-          "score": 0.9106
-        }
-      ]
-    },
-    {
       "id": "refugee-convention-1",
       "neighbors": [
         {
           "id": "unhcr-refugee-convention-1",
-          "score": 0.9506
+          "score": 0.939
         },
         {
           "id": "unhcr-asylum-2",
@@ -4480,10 +4451,6 @@
           "score": 0.9045
         },
         {
-          "id": "imdrf-medical-1",
-          "score": 0.9022
-        },
-        {
           "id": "who-diabetes-1",
           "score": 0.9019
         },
@@ -4494,6 +4461,10 @@
         {
           "id": "who-ncd-1",
           "score": 0.896
+        },
+        {
+          "id": "who-mental-health-1",
+          "score": 0.8936
         }
       ]
     },
@@ -4534,10 +4505,6 @@
           "score": 0.9222
         },
         {
-          "id": "who-fctc-1",
-          "score": 0.9058
-        },
-        {
           "id": "who-pandemic-agreement-3",
           "score": 0.9045
         },
@@ -4551,6 +4518,10 @@
         },
         {
           "id": "who-palliative-1",
+          "score": 0.8994
+        },
+        {
+          "id": "oecd-ltc-1",
           "score": 0.8994
         }
       ]
@@ -4695,8 +4666,8 @@
           "score": 0.8912
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.8908
+          "id": "who-air-quality-1",
+          "score": 0.8897
         }
       ]
     },
@@ -4706,10 +4677,6 @@
         {
           "id": "who-diabetes-1",
           "score": 0.9222
-        },
-        {
-          "id": "who-fctc-1",
-          "score": 0.9208
         },
         {
           "id": "who-patient-safety-1",
@@ -4726,6 +4693,10 @@
         {
           "id": "who-hepatitis-1",
           "score": 0.8996
+        },
+        {
+          "id": "who-mental-health-1",
+          "score": 0.8964
         }
       ]
     },
@@ -4763,7 +4734,7 @@
       "neighbors": [
         {
           "id": "cbdc-1",
-          "score": 0.9395
+          "score": 0.9424
         },
         {
           "id": "bis-blueprint-1",
@@ -4782,8 +4753,8 @@
           "score": 0.8915
         },
         {
-          "id": "oecd-crs-1",
-          "score": 0.8882
+          "id": "pred-tokenized-securities-1",
+          "score": 0.89
         }
       ]
     },
@@ -4803,16 +4774,16 @@
           "score": 0.9118
         },
         {
+          "id": "fatf-crypto-1",
+          "score": 0.9114
+        },
+        {
           "id": "iosco-defi-2",
           "score": 0.9065
         },
         {
           "id": "g20-crypto-1",
           "score": 0.9024
-        },
-        {
-          "id": "fatf-crypto-1",
-          "score": 0.9009
         }
       ]
     },
@@ -4821,7 +4792,7 @@
       "neighbors": [
         {
           "id": "basel-banking-1",
-          "score": 0.94
+          "score": 0.9437
         },
         {
           "id": "basel3-lcr-fss-guidance",
@@ -4832,12 +4803,12 @@
           "score": 0.9174
         },
         {
-          "id": "basel-climate-1",
-          "score": 0.913
-        },
-        {
           "id": "basel3-leverage-ratio-fsc",
           "score": 0.9117
+        },
+        {
+          "id": "basel-climate-1",
+          "score": 0.9013
         },
         {
           "id": "basel3-nsfr-fss-guidance",
@@ -4869,8 +4840,8 @@
           "score": 0.8913
         },
         {
-          "id": "basel-banking-1",
-          "score": 0.8895
+          "id": "fsb-macroprudential-1",
+          "score": 0.8879
         }
       ]
     },
@@ -4878,12 +4849,16 @@
       "id": "fsb-climate-risk-1",
       "neighbors": [
         {
+          "id": "basel-climate-1",
+          "score": 0.9205
+        },
+        {
           "id": "fsb-climate-stress-test-fsc",
           "score": 0.9192
         },
         {
           "id": "climate-001",
-          "score": 0.9165
+          "score": 0.9162
         },
         {
           "id": "climate-002",
@@ -4896,10 +4871,6 @@
         {
           "id": "fsb-macroprudential-1",
           "score": 0.9062
-        },
-        {
-          "id": "ifrs-sustainability-1",
-          "score": 0.9059
         }
       ]
     },
@@ -4915,6 +4886,10 @@
           "score": 0.9182
         },
         {
+          "id": "cbdc-1",
+          "score": 0.9103
+        },
+        {
           "id": "bis-agora-1",
           "score": 0.8997
         },
@@ -4923,12 +4898,8 @@
           "score": 0.8953
         },
         {
-          "id": "cbdc-1",
-          "score": 0.8936
-        },
-        {
-          "id": "basel-banking-1",
-          "score": 0.8927
+          "id": "iosco-defi-2",
+          "score": 0.8926
         }
       ]
     },
@@ -4936,20 +4907,20 @@
       "id": "bis-blueprint-1",
       "neighbors": [
         {
+          "id": "cbdc-1",
+          "score": 0.9367
+        },
+        {
           "id": "bis-agora-1",
           "score": 0.9309
         },
         {
-          "id": "pred-tokenized-securities-1",
-          "score": 0.922
-        },
-        {
-          "id": "cbdc-1",
-          "score": 0.9214
-        },
-        {
           "id": "bis-innovation-hub-1",
           "score": 0.9182
+        },
+        {
+          "id": "pred-tokenized-securities-1",
+          "score": 0.9167
         },
         {
           "id": "iosco-crypto-2",
@@ -4998,10 +4969,6 @@
           "score": 0.9176
         },
         {
-          "id": "oecd-crs-1",
-          "score": 0.9109
-        },
-        {
           "id": "un-tax-convention-korea",
           "score": 0.9104
         },
@@ -5016,6 +4983,10 @@
         {
           "id": "oecd-pillar-two-1",
           "score": 0.9023
+        },
+        {
+          "id": "oecd-crs-1",
+          "score": 0.9001
         }
       ]
     },
@@ -5023,12 +4994,12 @@
       "id": "unfccc-article6-1",
       "neighbors": [
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.909
-        },
-        {
           "id": "unfccc-ndc-enforcement-decree",
           "score": 0.9041
+        },
+        {
+          "id": "unfccc-ndc-1",
+          "score": 0.903
         },
         {
           "id": "eu-cbam-korea",
@@ -5043,8 +5014,8 @@
           "score": 0.8952
         },
         {
-          "id": "ipcc-ar6-energy-1",
-          "score": 0.8922
+          "id": "esg-1",
+          "score": 0.895
         }
       ]
     },
@@ -5053,7 +5024,7 @@
       "neighbors": [
         {
           "id": "unfccc-ndc-1",
-          "score": 0.9347
+          "score": 0.9365
         },
         {
           "id": "unfccc-renewable-1",
@@ -5068,22 +5039,18 @@
           "score": 0.9193
         },
         {
-          "id": "unfccc-adaptation-3",
-          "score": 0.9172
+          "id": "esg-1",
+          "score": 0.9184
         },
         {
-          "id": "unfccc-adaptation-1",
-          "score": 0.9122
+          "id": "unfccc-adaptation-3",
+          "score": 0.9172
         }
       ]
     },
     {
       "id": "unfccc-just-transition-1",
       "neighbors": [
-        {
-          "id": "unfccc-ndc-1",
-          "score": 0.9097
-        },
         {
           "id": "eu-nzia-1",
           "score": 0.9048
@@ -5103,6 +5070,10 @@
         {
           "id": "ilo-working-hours-1",
           "score": 0.8943
+        },
+        {
+          "id": "eu-battery-reg-1",
+          "score": 0.8933
         }
       ]
     },
@@ -5123,15 +5094,15 @@
         },
         {
           "id": "unfccc-ndc-1",
-          "score": 0.9115
+          "score": 0.9112
+        },
+        {
+          "id": "esg-1",
+          "score": 0.9091
         },
         {
           "id": "g7-climate-2",
           "score": 0.908
-        },
-        {
-          "id": "unfccc-climate-finance-1",
-          "score": 0.902
         }
       ]
     },
@@ -5147,10 +5118,6 @@
           "score": 0.9165
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9081
-        },
-        {
           "id": "unfccc-ndc-enforcement-decree",
           "score": 0.9063
         },
@@ -5161,6 +5128,10 @@
         {
           "id": "unfccc-adaptation-1",
           "score": 0.902
+        },
+        {
+          "id": "esg-1",
+          "score": 0.9011
         }
       ]
     },
@@ -5197,16 +5168,16 @@
       "id": "unfccc-gender-action-1",
       "neighbors": [
         {
+          "id": "cedaw-gender-1",
+          "score": 0.922
+        },
+        {
           "id": "unfccc-climate-finance-1",
           "score": 0.9165
         },
         {
           "id": "gender-policy-1",
           "score": 0.9144
-        },
-        {
-          "id": "cedaw-gender-1",
-          "score": 0.9143
         },
         {
           "id": "cedaw-political-participation-1",
@@ -5271,12 +5242,12 @@
           "score": 0.8758
         },
         {
-          "id": "basel-transboundary-waste-1",
-          "score": 0.874
-        },
-        {
           "id": "cbd-biodiversity-1",
           "score": 0.8737
+        },
+        {
+          "id": "fao-plant-genetic-1",
+          "score": 0.8725
         }
       ]
     },
@@ -5314,7 +5285,7 @@
       "neighbors": [
         {
           "id": "basel-transboundary-waste-1",
-          "score": 0.93
+          "score": 0.9342
         },
         {
           "id": "basel-ewaste-1",
@@ -5350,10 +5321,6 @@
           "score": 0.9268
         },
         {
-          "id": "basel-transboundary-waste-1",
-          "score": 0.9256
-        },
-        {
           "id": "un-plastics-1",
           "score": 0.9253
         },
@@ -5364,6 +5331,10 @@
         {
           "id": "basel-ewaste-1",
           "score": 0.9171
+        },
+        {
+          "id": "eu-battery-reg-1",
+          "score": 0.9161
         }
       ]
     },
@@ -5375,12 +5346,12 @@
           "score": 0.9569
         },
         {
-          "id": "basel-transboundary-waste-1",
-          "score": 0.9301
-        },
-        {
           "id": "basel-waste-management-1",
           "score": 0.9277
+        },
+        {
+          "id": "basel-transboundary-waste-1",
+          "score": 0.9186
         },
         {
           "id": "basel-plastic-waste-1",
@@ -5449,8 +5420,8 @@
           "score": 0.9024
         },
         {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.8983
+          "id": "eu-reach-enforcement-decree",
+          "score": 0.8935
         }
       ]
     },
@@ -5460,10 +5431,6 @@
         {
           "id": "stockholm-pops-1",
           "score": 0.9185
-        },
-        {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.9139
         },
         {
           "id": "saicm-chemicals-1",
@@ -5479,6 +5446,10 @@
         },
         {
           "id": "basel-hazardous-waste-1",
+          "score": 0.8951
+        },
+        {
+          "id": "iaea-safeguards-1",
           "score": 0.8951
         }
       ]
@@ -5582,10 +5553,6 @@
           "score": 0.9341
         },
         {
-          "id": "maritime-recycling-1",
-          "score": 0.9216
-        },
-        {
           "id": "imo-anti-fouling-1",
           "score": 0.9173
         },
@@ -5596,6 +5563,10 @@
         {
           "id": "imo-sulphur-2020-1",
           "score": 0.913
+        },
+        {
+          "id": "imo-polar-code-1",
+          "score": 0.912
         }
       ]
     },
@@ -5648,12 +5619,12 @@
           "score": 0.9303
         },
         {
-          "id": "imo-sulphur-1",
-          "score": 0.9299
-        },
-        {
           "id": "imo-marpol-enforcement-decree",
           "score": 0.9291
+        },
+        {
+          "id": "imo-marpol-annex-vi-1",
+          "score": 0.9189
         }
       ]
     },
@@ -5662,7 +5633,7 @@
       "neighbors": [
         {
           "id": "imo-sulphur-1",
-          "score": 0.9625
+          "score": 0.9491
         },
         {
           "id": "imo-marpol-enforcement-decree",
@@ -5674,7 +5645,7 @@
         },
         {
           "id": "imo-marpol-annex-vi-1",
-          "score": 0.9343
+          "score": 0.9284
         },
         {
           "id": "imo-ghg-shipping-1",
@@ -5702,16 +5673,16 @@
           "score": 0.9158
         },
         {
-          "id": "maritime-recycling-1",
-          "score": 0.9156
-        },
-        {
           "id": "imo-sulphur-2020-1",
           "score": 0.9097
         },
         {
-          "id": "imo-sulphur-1",
-          "score": 0.9086
+          "id": "fao-psma-iuu-1",
+          "score": 0.9016
+        },
+        {
+          "id": "maritime-recycling-1",
+          "score": 0.9009
         }
       ]
     },
@@ -5756,10 +5727,6 @@
           "score": 0.9058
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9015
-        },
-        {
           "id": "eu-nzia-1",
           "score": 0.9009
         },
@@ -5770,6 +5737,10 @@
         {
           "id": "icao-aviation-safety-1",
           "score": 0.8998
+        },
+        {
+          "id": "iea-nuclear-renewables-1",
+          "score": 0.8972
         }
       ]
     },
@@ -5797,8 +5768,8 @@
           "score": 0.9066
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.905
+          "id": "icao-aviation-safety-1",
+          "score": 0.9043
         }
       ]
     },
@@ -5847,16 +5818,16 @@
           "score": 0.8921
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.891
-        },
-        {
           "id": "iea-energy-efficiency-1",
           "score": 0.8881
         },
         {
           "id": "g7-climate-2",
           "score": 0.8874
+        },
+        {
+          "id": "ipcc-mitigation-1",
+          "score": 0.8826
         }
       ]
     },
@@ -5901,10 +5872,6 @@
           "score": 0.8956
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.8945
-        },
-        {
           "id": "global-methane-pledge-korea",
           "score": 0.8838
         },
@@ -5915,6 +5882,10 @@
         {
           "id": "imo-ghg-shipping-1",
           "score": 0.8833
+        },
+        {
+          "id": "un-sdg7-energy-1",
+          "score": 0.8826
         }
       ]
     },
@@ -5942,8 +5913,8 @@
           "score": 0.9019
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.8989
+          "id": "iea-smr-demonstration-1",
+          "score": 0.8985
         }
       ]
     },
@@ -6079,16 +6050,16 @@
           "score": 0.9223
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9088
-        },
-        {
           "id": "iaea-nuclear-security-1",
           "score": 0.9083
         },
         {
           "id": "eu-crma-korea-resources",
           "score": 0.9082
+        },
+        {
+          "id": "iea-spatial-planning-1",
+          "score": 0.9071
         }
       ]
     },
@@ -6159,7 +6130,7 @@
         },
         {
           "id": "eu-cra-1",
-          "score": 0.8925
+          "score": 0.9018
         },
         {
           "id": "imdrf-cybersecurity-2",
@@ -6184,7 +6155,7 @@
       "neighbors": [
         {
           "id": "wipo-copyright-1",
-          "score": 0.9198
+          "score": 0.9443
         },
         {
           "id": "marrakesh-wipo-1",
@@ -6199,12 +6170,12 @@
           "score": 0.8741
         },
         {
-          "id": "wipo-patent-law-treaty-2",
-          "score": 0.8699
+          "id": "korus-ip-enforcement",
+          "score": 0.8705
         },
         {
-          "id": "wipo-design-law-2",
-          "score": 0.8688
+          "id": "wipo-patent-law-treaty-2",
+          "score": 0.8699
         }
       ]
     },
@@ -6279,7 +6250,7 @@
         },
         {
           "id": "unesco-ai-ethics-2",
-          "score": 0.909
+          "score": 0.9089
         },
         {
           "id": "unesco-global-citizenship-1",
@@ -6328,28 +6299,28 @@
       "id": "wto-trade-facilitation-1",
       "neighbors": [
         {
-          "id": "wco-kyoto-convention-1",
-          "score": 0.9082
+          "id": "wto-agriculture-2",
+          "score": 0.8931
         },
         {
-          "id": "wto-tbt-agreement-1",
-          "score": 0.898
-        },
-        {
-          "id": "wco-ecommerce-2",
-          "score": 0.8909
-        },
-        {
-          "id": "wto-sps-agreement-1",
-          "score": 0.8899
-        },
-        {
-          "id": "wco-safe-framework-1",
-          "score": 0.8876
+          "id": "wco-harmonized-system-2",
+          "score": 0.8914
         },
         {
           "id": "wco-safe-1",
-          "score": 0.8873
+          "score": 0.8843
+        },
+        {
+          "id": "wto-scm-agreement-1",
+          "score": 0.884
+        },
+        {
+          "id": "wco-harmonized-system-1",
+          "score": 0.8836
+        },
+        {
+          "id": "wco-kyoto-convention-1",
+          "score": 0.879
         }
       ]
     },
@@ -6369,12 +6340,12 @@
           "score": 0.9164
         },
         {
-          "id": "codex-food-1",
-          "score": 0.9104
-        },
-        {
           "id": "codex-ks-adoption",
           "score": 0.9067
+        },
+        {
+          "id": "codex-food-1",
+          "score": 0.8975
         },
         {
           "id": "fda-fsma-2",
@@ -6394,10 +6365,6 @@
           "score": 0.9161
         },
         {
-          "id": "wto-trade-facilitation-1",
-          "score": 0.898
-        },
-        {
           "id": "wto-gpa-2",
           "score": 0.8897
         },
@@ -6408,6 +6375,10 @@
         {
           "id": "wto-gpa-1",
           "score": 0.8847
+        },
+        {
+          "id": "korus-ip-enforcement",
+          "score": 0.8789
         }
       ]
     },
@@ -6436,7 +6407,7 @@
         },
         {
           "id": "iaea-nuclear-liability-1",
-          "score": 0.8844
+          "score": 0.8843
         }
       ]
     },
@@ -6445,27 +6416,27 @@
       "neighbors": [
         {
           "id": "wco-harmonized-system-2",
-          "score": 0.9304
+          "score": 0.9285
         },
         {
           "id": "wco-kyoto-convention-1",
-          "score": 0.9048
-        },
-        {
-          "id": "wco-ecommerce-2",
-          "score": 0.8953
+          "score": 0.8902
         },
         {
           "id": "wco-data-model-2",
-          "score": 0.8876
+          "score": 0.8861
+        },
+        {
+          "id": "wco-ecommerce-2",
+          "score": 0.8843
         },
         {
           "id": "wto-trade-facilitation-1",
-          "score": 0.8855
+          "score": 0.8836
         },
         {
-          "id": "wco-safe-framework-1",
-          "score": 0.8829
+          "id": "basel-transboundary-waste-1",
+          "score": 0.8808
         }
       ]
     },
@@ -6502,16 +6473,12 @@
       "id": "wco-kyoto-convention-1",
       "neighbors": [
         {
-          "id": "wto-trade-facilitation-1",
-          "score": 0.9082
+          "id": "wco-safe-1",
+          "score": 0.9072
         },
         {
           "id": "wco-data-model-2",
           "score": 0.9064
-        },
-        {
-          "id": "wco-harmonized-system-1",
-          "score": 0.9048
         },
         {
           "id": "wco-ecommerce-2",
@@ -6522,8 +6489,12 @@
           "score": 0.9018
         },
         {
-          "id": "wco-safe-1",
-          "score": 0.9015
+          "id": "wco-ipr-border-2",
+          "score": 0.8932
+        },
+        {
+          "id": "wco-harmonized-system-1",
+          "score": 0.8902
         }
       ]
     },
@@ -6565,15 +6536,11 @@
         },
         {
           "id": "iaea-nuclear-safety-1",
-          "score": 0.9245
+          "score": 0.9277
         },
         {
           "id": "iaea-nuclear-1",
           "score": 0.9221
-        },
-        {
-          "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9209
         },
         {
           "id": "iaea-nuclear-liability-1",
@@ -6582,6 +6549,10 @@
         {
           "id": "iaea-safety-enforcement-decree",
           "score": 0.9115
+        },
+        {
+          "id": "iaea-nuclear-safety-standards-1",
+          "score": 0.9102
         }
       ]
     },
@@ -6593,16 +6564,12 @@
           "score": 0.9407
         },
         {
+          "id": "iaea-nuclear-safety-1",
+          "score": 0.9295
+        },
+        {
           "id": "iaea-nuclear-1",
           "score": 0.9224
-        },
-        {
-          "id": "iaea-nuclear-safety-1",
-          "score": 0.9208
-        },
-        {
-          "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9183
         },
         {
           "id": "iaea-safety-enforcement-decree",
@@ -6611,6 +6578,10 @@
         {
           "id": "iea-nuclear-renewables-1",
           "score": 0.9131
+        },
+        {
+          "id": "iaea-nuclear-safety-standards-1",
+          "score": 0.9105
         }
       ]
     },
@@ -6667,8 +6638,8 @@
           "score": 0.9008
         },
         {
-          "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9002
+          "id": "iaea-nuclear-safety-1",
+          "score": 0.8995
         }
       ]
     },
@@ -6793,37 +6764,33 @@
       "neighbors": [
         {
           "id": "ilo-mlc-maritime-labour-1",
-          "score": 0.961
+          "score": 0.9543
         },
         {
           "id": "ilo-labor-1",
-          "score": 0.9333
-        },
-        {
-          "id": "imo-ballast-1",
-          "score": 0.8911
+          "score": 0.9286
         },
         {
           "id": "ilo-core-conventions-1",
-          "score": 0.89
+          "score": 0.8912
+        },
+        {
+          "id": "ilo-working-hours-1",
+          "score": 0.8822
         },
         {
           "id": "korus-labor-chapter",
-          "score": 0.8895
+          "score": 0.8797
         },
         {
           "id": "maritime-recycling-1",
-          "score": 0.8841
+          "score": 0.8757
         }
       ]
     },
     {
       "id": "oecd-pension-1",
       "neighbors": [
-        {
-          "id": "oecd-childcare-1",
-          "score": 0.9236
-        },
         {
           "id": "oecd-long-term-care-1",
           "score": 0.9229
@@ -6843,6 +6810,10 @@
         {
           "id": "ilo-gender-equality-1",
           "score": 0.9051
+        },
+        {
+          "id": "iais-insurance-1",
+          "score": 0.9023
         }
       ]
     },
@@ -6851,27 +6822,27 @@
       "neighbors": [
         {
           "id": "childcare-ecec-1",
-          "score": 0.942
+          "score": 0.9474
         },
         {
-          "id": "oecd-pension-1",
-          "score": 0.9236
-        },
-        {
-          "id": "oecd-early-childhood-1",
-          "score": 0.9165
-        },
-        {
-          "id": "ilo-gender-equality-1",
-          "score": 0.9146
+          "id": "un-crc-1",
+          "score": 0.901
         },
         {
           "id": "crc-education-2",
-          "score": 0.9135
+          "score": 0.8991
+        },
+        {
+          "id": "oecd-pension-1",
+          "score": 0.8978
+        },
+        {
+          "id": "crc-optional-protocol-1",
+          "score": 0.8953
         },
         {
           "id": "oecd-long-term-care-1",
-          "score": 0.9124
+          "score": 0.8943
         }
       ]
     },
@@ -6880,27 +6851,27 @@
       "neighbors": [
         {
           "id": "refugee-convention-1",
-          "score": 0.9506
+          "score": 0.939
         },
         {
           "id": "unhcr-asylum-2",
-          "score": 0.9204
+          "score": 0.9158
         },
         {
-          "id": "ungp-bhr-1",
-          "score": 0.9123
+          "id": "unhcr-resettlement-2",
+          "score": 0.8962
+        },
+        {
+          "id": "un-crc-1",
+          "score": 0.8946
+        },
+        {
+          "id": "unhcr-statelessness-2",
+          "score": 0.8912
         },
         {
           "id": "detention-1",
-          "score": 0.9107
-        },
-        {
-          "id": "cat-opcat-torture-1",
-          "score": 0.9075
-        },
-        {
-          "id": "cedaw-gender-violence-1",
-          "score": 0.9042
+          "score": 0.8868
         }
       ]
     },
@@ -6920,16 +6891,16 @@
           "score": 0.9246
         },
         {
-          "id": "cedaw-gender-1",
-          "score": 0.9172
-        },
-        {
-          "id": "oecd-childcare-1",
-          "score": 0.9146
-        },
-        {
           "id": "cedaw-political-participation-1",
           "score": 0.9117
+        },
+        {
+          "id": "ilo-labor-1",
+          "score": 0.9111
+        },
+        {
+          "id": "ilo-occupational-safety-1",
+          "score": 0.9104
         }
       ]
     },
@@ -6945,10 +6916,6 @@
           "score": 0.9229
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.9124
-        },
-        {
           "id": "who-palliative-1",
           "score": 0.9011
         },
@@ -6959,6 +6926,10 @@
         {
           "id": "who-rehab-1",
           "score": 0.9
+        },
+        {
+          "id": "iais-insurance-ics-1",
+          "score": 0.8991
         }
       ]
     },
@@ -7007,16 +6978,16 @@
           "score": 0.9077
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.9024
-        },
-        {
           "id": "unesco-sdg4-1",
           "score": 0.8974
         },
         {
-          "id": "childcare-ecec-1",
-          "score": 0.8969
+          "id": "unesco-global-citizenship-1",
+          "score": 0.8948
+        },
+        {
+          "id": "unesco-sdg4-education-1",
+          "score": 0.8926
         }
       ]
     },
@@ -7116,11 +7087,7 @@
         },
         {
           "id": "childcare-ecec-1",
-          "score": 0.9077
-        },
-        {
-          "id": "oecd-childcare-1",
-          "score": 0.9007
+          "score": 0.9071
         },
         {
           "id": "oecd-adult-skills-1",
@@ -7133,6 +7100,10 @@
         {
           "id": "unesco-sdg4-education-1",
           "score": 0.896
+        },
+        {
+          "id": "oecd-childcare-1",
+          "score": 0.8939
         }
       ]
     },
@@ -7156,12 +7127,12 @@
           "score": 0.89
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.8886
-        },
-        {
           "id": "unesco-higher-education-1",
           "score": 0.8872
+        },
+        {
+          "id": "unesco-tvet-1",
+          "score": 0.8868
         }
       ]
     },
@@ -7171,10 +7142,6 @@
         {
           "id": "oecd-pisa-1",
           "score": 0.9077
-        },
-        {
-          "id": "oecd-childcare-1",
-          "score": 0.9029
         },
         {
           "id": "unesco-sdg4-education-1",
@@ -7190,7 +7157,11 @@
         },
         {
           "id": "childcare-ecec-1",
-          "score": 0.8936
+          "score": 0.8944
+        },
+        {
+          "id": "oecd-pension-1",
+          "score": 0.8929
         }
       ]
     },
@@ -7224,35 +7195,6 @@
       ]
     },
     {
-      "id": "oecd-early-childhood-1",
-      "neighbors": [
-        {
-          "id": "childcare-ecec-1",
-          "score": 0.9432
-        },
-        {
-          "id": "oecd-childcare-1",
-          "score": 0.9165
-        },
-        {
-          "id": "oecd-education-2030-1",
-          "score": 0.8835
-        },
-        {
-          "id": "pisa-education-1",
-          "score": 0.8823
-        },
-        {
-          "id": "oecd-adult-skills-1",
-          "score": 0.882
-        },
-        {
-          "id": "oecd-pisa-1",
-          "score": 0.8736
-        }
-      ]
-    },
-    {
       "id": "crc-op-sale-children-1",
       "neighbors": [
         {
@@ -7261,7 +7203,7 @@
         },
         {
           "id": "un-crc-1",
-          "score": 0.9309
+          "score": 0.9243
         },
         {
           "id": "crc-child-labor-2",
@@ -7305,8 +7247,8 @@
           "score": 0.8932
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8915
+          "id": "un-digital-compact-3",
+          "score": 0.8888
         }
       ]
     },
@@ -7315,7 +7257,7 @@
       "neighbors": [
         {
           "id": "cedaw-gender-1",
-          "score": 0.9425
+          "score": 0.9323
         },
         {
           "id": "cedaw-political-participation-1",
@@ -7330,12 +7272,12 @@
           "score": 0.9197
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.9042
-        },
-        {
           "id": "crc-op-sale-children-1",
           "score": 0.9025
+        },
+        {
+          "id": "ilo-core-conventions-1",
+          "score": 0.9023
         }
       ]
     },
@@ -7363,8 +7305,8 @@
           "score": 0.9178
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8953
+          "id": "crc-juvenile-justice-2",
+          "score": 0.8895
         }
       ]
     },
@@ -7388,12 +7330,12 @@
           "score": 0.8904
         },
         {
-          "id": "oecd-anti-bribery-1",
-          "score": 0.8852
-        },
-        {
           "id": "oecd-civic-space-1",
           "score": 0.8846
+        },
+        {
+          "id": "cat-national-mechanism-2",
+          "score": 0.8841
         }
       ]
     },
@@ -7409,10 +7351,6 @@
           "score": 0.9341
         },
         {
-          "id": "oecd-anti-bribery-1",
-          "score": 0.9021
-        },
-        {
           "id": "untoc-palermo-1",
           "score": 0.8937
         },
@@ -7423,6 +7361,10 @@
         {
           "id": "unodc-human-trafficking-1",
           "score": 0.8915
+        },
+        {
+          "id": "ungp-bhr-1",
+          "score": 0.8915
         }
       ]
     },
@@ -7431,7 +7373,7 @@
       "neighbors": [
         {
           "id": "cedaw-gender-1",
-          "score": 0.9438
+          "score": 0.9359
         },
         {
           "id": "cedaw-gender-violence-1",
@@ -7459,10 +7401,6 @@
       "id": "codex-amr-1",
       "neighbors": [
         {
-          "id": "codex-food-1",
-          "score": 0.9204
-        },
-        {
           "id": "codex-food-safety-enforcement-decree",
           "score": 0.9203
         },
@@ -7481,6 +7419,10 @@
         {
           "id": "codex-food-safety-1",
           "score": 0.9176
+        },
+        {
+          "id": "agriculture-sps-1",
+          "score": 0.9174
         }
       ]
     },
@@ -7497,7 +7439,7 @@
         },
         {
           "id": "codex-food-1",
-          "score": 0.9038
+          "score": 0.8994
         },
         {
           "id": "agriculture-sps-1",
@@ -7538,7 +7480,7 @@
         },
         {
           "id": "codex-food-1",
-          "score": 0.9132
+          "score": 0.9074
         }
       ]
     },
@@ -7555,7 +7497,7 @@
         },
         {
           "id": "codex-food-1",
-          "score": 0.9031
+          "score": 0.9093
         },
         {
           "id": "codex-amr-1",
@@ -7583,10 +7525,6 @@
           "score": 0.9186
         },
         {
-          "id": "codex-food-1",
-          "score": 0.9132
-        },
-        {
           "id": "agriculture-sps-1",
           "score": 0.9125
         },
@@ -7597,6 +7535,10 @@
         {
           "id": "codex-amr-1",
           "score": 0.9022
+        },
+        {
+          "id": "codex-food-1",
+          "score": 0.9006
         }
       ]
     },
@@ -7609,7 +7551,7 @@
         },
         {
           "id": "codex-food-1",
-          "score": 0.9236
+          "score": 0.9209
         },
         {
           "id": "codex-ks-adoption",
@@ -7634,7 +7576,7 @@
       "neighbors": [
         {
           "id": "oecd-ai-1",
-          "score": 0.9506
+          "score": 0.9416
         },
         {
           "id": "unesco-ai-ethics-1",
@@ -7653,8 +7595,8 @@
           "score": 0.9239
         },
         {
-          "id": "pred-ai-safety-redteaming-1",
-          "score": 0.9188
+          "id": "un-digital-compact-3",
+          "score": 0.918
         }
       ]
     },
@@ -7691,28 +7633,28 @@
       "id": "fatf-aml-cft-2",
       "neighbors": [
         {
+          "id": "fatf-beneficial-ownership-1",
+          "score": 0.9307
+        },
+        {
           "id": "fatf-proliferation-financing-1",
-          "score": 0.9235
+          "score": 0.9183
         },
         {
           "id": "fatf-risk-based-approach-1",
-          "score": 0.9233
+          "score": 0.9128
         },
         {
-          "id": "fatf-beneficial-ownership-1",
-          "score": 0.9174
+          "id": "fatf-ubo-registry-1",
+          "score": 0.9001
         },
         {
-          "id": "fatf-crypto-1",
-          "score": 0.9095
-        },
-        {
-          "id": "fatf-dnfbp-aml-1",
-          "score": 0.9089
+          "id": "fatf-001",
+          "score": 0.8942
         },
         {
           "id": "fatf-travel-rule-fiu-guidance",
-          "score": 0.9081
+          "score": 0.8927
         }
       ]
     },
@@ -7819,16 +7761,16 @@
           "score": 0.9277
         },
         {
-          "id": "climate-001",
-          "score": 0.9244
-        },
-        {
           "id": "climate-002",
           "score": 0.9233
         },
         {
           "id": "ngfs-net-zero-2",
           "score": 0.9211
+        },
+        {
+          "id": "climate-001",
+          "score": 0.918
         }
       ]
     },
@@ -7865,28 +7807,28 @@
       "id": "ramsar-wetlands-3",
       "neighbors": [
         {
-          "id": "ramsar-wetlands-1",
-          "score": 0.9653
-        },
-        {
           "id": "ramsar-inventory-2",
-          "score": 0.9425
-        },
-        {
-          "id": "ramsar-restoration-2",
-          "score": 0.9202
+          "score": 0.9343
         },
         {
           "id": "ramsar-regional-center-2",
-          "score": 0.9153
+          "score": 0.9222
+        },
+        {
+          "id": "ramsar-wetlands-1",
+          "score": 0.9172
+        },
+        {
+          "id": "ramsar-restoration-2",
+          "score": 0.9135
+        },
+        {
+          "id": "ramsar-urban-wetlands-2",
+          "score": 0.8849
         },
         {
           "id": "unece-water-convention-2",
-          "score": 0.8899
-        },
-        {
-          "id": "korus-environment-chapter",
-          "score": 0.8878
+          "score": 0.8611
         }
       ]
     },
@@ -7932,7 +7874,7 @@
         },
         {
           "id": "imdrf-medical-1",
-          "score": 0.9343
+          "score": 0.9297
         },
         {
           "id": "imdrf-cybersecurity-2",
@@ -7964,12 +7906,12 @@
           "score": 0.9192
         },
         {
-          "id": "iaea-nuclear-security-1",
-          "score": 0.9087
+          "id": "iaea-nuclear-safety-1",
+          "score": 0.9157
         },
         {
-          "id": "iaea-nuclear-safety-1",
-          "score": 0.9072
+          "id": "iaea-nuclear-security-1",
+          "score": 0.9087
         },
         {
           "id": "iea-smr-demonstration-1",
@@ -7981,12 +7923,16 @@
       "id": "g20-crypto-1",
       "neighbors": [
         {
+          "id": "fatf-crypto-1",
+          "score": 0.9144
+        },
+        {
           "id": "fsb-crypto-1",
           "score": 0.9024
         },
         {
           "id": "crypto-tax-1",
-          "score": 0.9018
+          "score": 0.9003
         },
         {
           "id": "ifrs-sustainability-1",
@@ -7999,10 +7945,6 @@
         {
           "id": "fatf-virtual-assets-3",
           "score": 0.8871
-        },
-        {
-          "id": "oecd-crs-1",
-          "score": 0.8855
         }
       ]
     },
@@ -8022,16 +7964,16 @@
           "score": 0.8867
         },
         {
-          "id": "ai-1",
-          "score": 0.88
-        },
-        {
           "id": "unesco-sdg4-education-1",
           "score": 0.8799
         },
         {
           "id": "itu-iot-2",
           "score": 0.8793
+        },
+        {
+          "id": "ai-1",
+          "score": 0.8789
         }
       ]
     },
@@ -8044,7 +7986,7 @@
         },
         {
           "id": "automotive-cyber-1",
-          "score": 0.8895
+          "score": 0.8849
         },
         {
           "id": "unece-water-convention-2",
@@ -8059,8 +8001,8 @@
           "score": 0.863
         },
         {
-          "id": "wco-safe-1",
-          "score": 0.8611
+          "id": "icao-sarps-enforcement-decree",
+          "score": 0.8599
         }
       ]
     },
@@ -8069,27 +8011,27 @@
       "neighbors": [
         {
           "id": "wipo-patent-law-treaty-2",
-          "score": 0.9456
+          "score": 0.9022
+        },
+        {
+          "id": "korus-ip-enforcement",
+          "score": 0.8772
+        },
+        {
+          "id": "fao-plant-genetic-1",
+          "score": 0.8709
         },
         {
           "id": "wipo-design-law-2",
-          "score": 0.9209
+          "score": 0.8689
         },
         {
-          "id": "wipo-budapest-treaty-2",
-          "score": 0.8997
+          "id": "nato-partnership-1",
+          "score": 0.8685
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8955
-        },
-        {
-          "id": "artemis-accords-space-1",
-          "score": 0.8953
-        },
-        {
-          "id": "crpd-legal-capacity-1",
-          "score": 0.8953
+          "id": "cptpp-accession-1",
+          "score": 0.8661
         }
       ]
     },
@@ -8142,12 +8084,12 @@
           "score": 0.9164
         },
         {
-          "id": "codex-food-1",
-          "score": 0.9017
-        },
-        {
           "id": "wto-agriculture-2",
           "score": 0.8984
+        },
+        {
+          "id": "codex-amr-1",
+          "score": 0.8971
         }
       ]
     },
@@ -8156,7 +8098,7 @@
       "neighbors": [
         {
           "id": "wco-harmonized-system-1",
-          "score": 0.9304
+          "score": 0.9285
         },
         {
           "id": "wco-safe-framework-1",
@@ -8168,7 +8110,7 @@
         },
         {
           "id": "wco-safe-1",
-          "score": 0.9217
+          "score": 0.9019
         },
         {
           "id": "wco-data-model-2",
@@ -8230,7 +8172,7 @@
         },
         {
           "id": "pred-ai-safety-redteaming-1",
-          "score": 0.9087
+          "score": 0.9048
         },
         {
           "id": "wto-tbt-1",
@@ -8312,45 +8254,16 @@
           "score": 0.8806
         },
         {
-          "id": "pred-tokenized-securities-1",
-          "score": 0.8783
-        },
-        {
           "id": "uncitral-insolvency-2",
           "score": 0.8777
         },
         {
           "id": "uncitral-transport-2",
           "score": 0.8764
-        }
-      ]
-    },
-    {
-      "id": "opcw-national-authority-1",
-      "neighbors": [
-        {
-          "id": "opcw-cwc-national-authority-2",
-          "score": 0.9684
         },
         {
-          "id": "opcw-cwc-1",
-          "score": 0.937
-        },
-        {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.9311
-        },
-        {
-          "id": "opcw-cwc-industry-1",
-          "score": 0.9287
-        },
-        {
-          "id": "opcw-cwc-assistance-2",
-          "score": 0.9173
-        },
-        {
-          "id": "opcw-cwc-export-control-2",
-          "score": 0.9171
+          "id": "wco-data-model-2",
+          "score": 0.8748
         }
       ]
     },
@@ -8363,15 +8276,11 @@
         },
         {
           "id": "un-crc-1",
-          "score": 0.9262
+          "score": 0.9269
         },
         {
           "id": "crc-education-2",
           "score": 0.9122
-        },
-        {
-          "id": "oecd-childcare-1",
-          "score": 0.908
         },
         {
           "id": "crc-juvenile-justice-2",
@@ -8380,6 +8289,10 @@
         {
           "id": "crc-child-labor-2",
           "score": 0.8966
+        },
+        {
+          "id": "oecd-childcare-1",
+          "score": 0.8953
         }
       ]
     },
@@ -8483,7 +8396,7 @@
         },
         {
           "id": "competition-pcpa-1",
-          "score": 0.9058
+          "score": 0.9077
         },
         {
           "id": "psd2-open-banking-1",
@@ -8548,12 +8461,12 @@
           "score": 0.9244
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.8987
-        },
-        {
           "id": "basel-hazardous-waste-1",
           "score": 0.8962
+        },
+        {
+          "id": "weee-rohs-1",
+          "score": 0.8931
         }
       ]
     },
@@ -8619,12 +8532,12 @@
       "id": "eu-csddd-korea-1",
       "neighbors": [
         {
-          "id": "csddd-001",
-          "score": 0.9376
-        },
-        {
           "id": "eu-csddd-supply-chain-3",
           "score": 0.9348
+        },
+        {
+          "id": "csddd-001",
+          "score": 0.9339
         },
         {
           "id": "oecd-mne-1",
@@ -8714,12 +8627,12 @@
           "score": 0.9429
         },
         {
-          "id": "fatf-aml-cft-2",
-          "score": 0.9235
-        },
-        {
           "id": "oecd-civic-space-1",
           "score": 0.9217
+        },
+        {
+          "id": "fatf-aml-cft-2",
+          "score": 0.9183
         },
         {
           "id": "fatf-ubo-registry-1",
@@ -8744,7 +8657,7 @@
         },
         {
           "id": "fatf-aml-cft-2",
-          "score": 0.9174
+          "score": 0.9307
         },
         {
           "id": "fatf-ubo-registry-1",
@@ -8772,16 +8685,16 @@
           "score": 0.9381
         },
         {
-          "id": "fatf-aml-cft-2",
-          "score": 0.9233
-        },
-        {
           "id": "fatf-dnfbp-aml-1",
           "score": 0.9172
         },
         {
           "id": "oecd-civic-space-1",
           "score": 0.916
+        },
+        {
+          "id": "fatf-aml-cft-2",
+          "score": 0.9128
         },
         {
           "id": "fatf-ubo-registry-1",
@@ -8871,8 +8784,8 @@
           "score": 0.8707
         },
         {
-          "id": "imf-fsap-1",
-          "score": 0.8635
+          "id": "oecd-crs-1",
+          "score": 0.8648
         }
       ]
     },
@@ -8917,6 +8830,10 @@
           "score": 0.9257
         },
         {
+          "id": "crypto-tax-1",
+          "score": 0.9186
+        },
+        {
           "id": "iosco-mmou-2",
           "score": 0.9139
         },
@@ -8925,12 +8842,8 @@
           "score": 0.9117
         },
         {
-          "id": "oecd-crs-1",
-          "score": 0.9112
-        },
-        {
           "id": "fatf-crypto-1",
-          "score": 0.9069
+          "score": 0.9092
         }
       ]
     },
@@ -9016,8 +8929,8 @@
           "score": 0.9171
         },
         {
-          "id": "esg-1",
-          "score": 0.9082
+          "id": "esg-003",
+          "score": 0.9068
         }
       ]
     },
@@ -9162,7 +9075,7 @@
         },
         {
           "id": "climate-001",
-          "score": 0.8995
+          "score": 0.9011
         }
       ]
     },
@@ -9175,7 +9088,7 @@
         },
         {
           "id": "climate-001",
-          "score": 0.9226
+          "score": 0.9233
         },
         {
           "id": "ngfs-climate-risk-1",
@@ -9190,8 +9103,8 @@
           "score": 0.9185
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9106
+          "id": "ngfs-scenarios-2",
+          "score": 0.9086
         }
       ]
     },
@@ -9215,12 +9128,12 @@
           "score": 0.9007
         },
         {
-          "id": "fsb-climate-stress-test-fsc",
-          "score": 0.898
+          "id": "climate-001",
+          "score": 0.9003
         },
         {
-          "id": "ngfs-scenarios-2",
-          "score": 0.8975
+          "id": "fsb-climate-stress-test-fsc",
+          "score": 0.898
         }
       ]
     },
@@ -9245,11 +9158,11 @@
         },
         {
           "id": "climate-001",
-          "score": 0.9121
+          "score": 0.9139
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9113
+          "id": "unfccc-global-stocktake-1",
+          "score": 0.907
         }
       ]
     },
@@ -9402,12 +9315,12 @@
       "id": "ramsar-inventory-2",
       "neighbors": [
         {
-          "id": "ramsar-wetlands-3",
-          "score": 0.9425
-        },
-        {
           "id": "ramsar-regional-center-2",
           "score": 0.9362
+        },
+        {
+          "id": "ramsar-wetlands-3",
+          "score": 0.9343
         },
         {
           "id": "ramsar-restoration-2",
@@ -9444,7 +9357,7 @@
         },
         {
           "id": "ramsar-wetlands-3",
-          "score": 0.9202
+          "score": 0.9135
         },
         {
           "id": "ramsar-urban-wetlands-2",
@@ -9464,16 +9377,16 @@
           "score": 0.9362
         },
         {
+          "id": "ramsar-wetlands-3",
+          "score": 0.9222
+        },
+        {
           "id": "ramsar-restoration-2",
           "score": 0.9221
         },
         {
           "id": "ramsar-wetlands-1",
           "score": 0.9185
-        },
-        {
-          "id": "ramsar-wetlands-3",
-          "score": 0.9153
         },
         {
           "id": "ramsar-urban-wetlands-2",
@@ -9506,7 +9419,7 @@
         },
         {
           "id": "ramsar-wetlands-3",
-          "score": 0.8822
+          "score": 0.8849
         },
         {
           "id": "c40-seoul-climate-action",
@@ -9530,16 +9443,16 @@
           "score": 0.8775
         },
         {
-          "id": "imdrf-medical-1",
-          "score": 0.8773
-        },
-        {
           "id": "imdrf-udi-mfds-notice",
           "score": 0.8747
         },
         {
           "id": "pharma-digital-1",
           "score": 0.8744
+        },
+        {
+          "id": "codex-gsfa-mfds-notice",
+          "score": 0.8739
         }
       ]
     },
@@ -9549,10 +9462,6 @@
         {
           "id": "codex-food-safety-enforcement-decree",
           "score": 0.9192
-        },
-        {
-          "id": "codex-food-1",
-          "score": 0.9026
         },
         {
           "id": "fao-food-security-1",
@@ -9569,6 +9478,10 @@
         {
           "id": "wto-sps-agreement-1",
           "score": 0.8943
+        },
+        {
+          "id": "eu-korea-fta-sps",
+          "score": 0.8923
         }
       ]
     },
@@ -9588,16 +9501,16 @@
           "score": 0.8741
         },
         {
-          "id": "imdrf-medical-1",
-          "score": 0.87
-        },
-        {
           "id": "fda-fsma-2",
           "score": 0.8689
         },
         {
           "id": "imdrf-cybersecurity-2",
           "score": 0.8687
+        },
+        {
+          "id": "pharma-digital-1",
+          "score": 0.8671
         }
       ]
     },
@@ -9613,12 +9526,12 @@
           "score": 0.9349
         },
         {
-          "id": "imdrf-medical-1",
-          "score": 0.9281
-        },
-        {
           "id": "imdrf-udi-2",
           "score": 0.9224
+        },
+        {
+          "id": "imdrf-medical-1",
+          "score": 0.9209
         },
         {
           "id": "pharma-digital-1",
@@ -9651,7 +9564,7 @@
         },
         {
           "id": "imdrf-medical-1",
-          "score": 0.9179
+          "score": 0.9086
         },
         {
           "id": "pharma-digital-1",
@@ -9663,10 +9576,6 @@
       "id": "imdrf-cybersecurity-2",
       "neighbors": [
         {
-          "id": "imdrf-medical-1",
-          "score": 0.9429
-        },
-        {
           "id": "imdrf-mdsap-2",
           "score": 0.9349
         },
@@ -9677,6 +9586,10 @@
         {
           "id": "imdrf-medical-device-1",
           "score": 0.9274
+        },
+        {
+          "id": "imdrf-medical-1",
+          "score": 0.9211
         },
         {
           "id": "pharma-digital-1",
@@ -9704,12 +9617,12 @@
           "score": 0.9133
         },
         {
-          "id": "iaea-nuclear-security-1",
-          "score": 0.9078
+          "id": "iaea-nuclear-safety-1",
+          "score": 0.9081
         },
         {
-          "id": "iaea-nuclear-safety-1",
-          "score": 0.9054
+          "id": "iaea-nuclear-security-1",
+          "score": 0.9078
         },
         {
           "id": "icrp-medical-2",
@@ -9750,12 +9663,12 @@
       "id": "g7-climate-2",
       "neighbors": [
         {
-          "id": "unfccc-global-stocktake-1",
-          "score": 0.9193
+          "id": "unfccc-ndc-1",
+          "score": 0.9248
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9175
+          "id": "unfccc-global-stocktake-1",
+          "score": 0.9193
         },
         {
           "id": "ngfs-scenarios-2",
@@ -9770,8 +9683,8 @@
           "score": 0.9048
         },
         {
-          "id": "eu-cbam-2",
-          "score": 0.9043
+          "id": "esg-1",
+          "score": 0.9047
         }
       ]
     },
@@ -9795,8 +9708,8 @@
           "score": 0.9012
         },
         {
-          "id": "oecd-ai-1",
-          "score": 0.8981
+          "id": "eu-ai-office-1",
+          "score": 0.9011
         },
         {
           "id": "ai-high-impact-1",
@@ -9853,12 +9766,12 @@
           "score": 0.8681
         },
         {
-          "id": "iea-kets-reform-1",
-          "score": 0.8606
+          "id": "esg-1",
+          "score": 0.8628
         },
         {
-          "id": "unesco-sdg4-education-1",
-          "score": 0.8595
+          "id": "iea-kets-reform-1",
+          "score": 0.8606
         }
       ]
     },
@@ -9886,8 +9799,8 @@
           "score": 0.8696
         },
         {
-          "id": "basel-climate-1",
-          "score": 0.8679
+          "id": "climate-001",
+          "score": 0.8674
         }
       ]
     },
@@ -9897,10 +9810,6 @@
         {
           "id": "esg-mandate-1",
           "score": 0.896
-        },
-        {
-          "id": "esg-1",
-          "score": 0.8957
         },
         {
           "id": "esg-finance-1",
@@ -9917,6 +9826,10 @@
         {
           "id": "esg-003",
           "score": 0.884
+        },
+        {
+          "id": "issb-kssb-roadmap-2026",
+          "score": 0.8788
         }
       ]
     },
@@ -9929,7 +9842,7 @@
         },
         {
           "id": "automotive-cyber-1",
-          "score": 0.9058
+          "score": 0.9051
         },
         {
           "id": "unece-water-convention-2",
@@ -9957,10 +9870,6 @@
           "score": 0.9491
         },
         {
-          "id": "ramsar-wetlands-3",
-          "score": 0.8899
-        },
-        {
           "id": "imo-ballast-1",
           "score": 0.8877
         },
@@ -9975,6 +9884,10 @@
         {
           "id": "ramsar-wetlands-1",
           "score": 0.8834
+        },
+        {
+          "id": "basel-hazardous-waste-1",
+          "score": 0.8811
         }
       ]
     },
@@ -10011,20 +9924,16 @@
       "id": "wipo-patent-law-treaty-2",
       "neighbors": [
         {
-          "id": "wipo-patent-1",
-          "score": 0.9456
-        },
-        {
           "id": "wipo-design-law-2",
           "score": 0.9331
         },
         {
-          "id": "marrakesh-wipo-1",
-          "score": 0.9017
+          "id": "wipo-patent-1",
+          "score": 0.9022
         },
         {
-          "id": "wipo-copyright-1",
-          "score": 0.9009
+          "id": "marrakesh-wipo-1",
+          "score": 0.9017
         },
         {
           "id": "wipo-trademark-law-2",
@@ -10033,16 +9942,16 @@
         {
           "id": "wipo-budapest-treaty-2",
           "score": 0.8932
+        },
+        {
+          "id": "wto-dispute-settlement-1",
+          "score": 0.8929
         }
       ]
     },
     {
       "id": "wipo-budapest-treaty-2",
       "neighbors": [
-        {
-          "id": "wipo-patent-1",
-          "score": 0.8997
-        },
         {
           "id": "wipo-design-law-2",
           "score": 0.8986
@@ -10052,16 +9961,20 @@
           "score": 0.8932
         },
         {
-          "id": "opcw-national-authority-1",
-          "score": 0.8868
-        },
-        {
-          "id": "wipo-copyright-1",
-          "score": 0.8856
-        },
-        {
           "id": "marrakesh-wipo-1",
           "score": 0.8824
+        },
+        {
+          "id": "budapest-cybercrime-1",
+          "score": 0.8794
+        },
+        {
+          "id": "cites-wildlife-1",
+          "score": 0.8782
+        },
+        {
+          "id": "imo-ballast-water-1",
+          "score": 0.8769
         }
       ]
     },
@@ -10073,10 +9986,6 @@
           "score": 0.9331
         },
         {
-          "id": "wipo-patent-1",
-          "score": 0.9209
-        },
-        {
           "id": "marrakesh-wipo-1",
           "score": 0.9182
         },
@@ -10085,12 +9994,16 @@
           "score": 0.8986
         },
         {
-          "id": "wipo-copyright-1",
-          "score": 0.8953
+          "id": "outer-space-treaty-2",
+          "score": 0.8917
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.8944
+          "id": "who-abortion-care-medical-1",
+          "score": 0.8915
+        },
+        {
+          "id": "outer-space-treaty-1",
+          "score": 0.8909
         }
       ]
     },
@@ -10111,15 +10024,15 @@
         },
         {
           "id": "wipo-copyright-1",
-          "score": 0.8749
-        },
-        {
-          "id": "wipo-patent-1",
-          "score": 0.8658
+          "score": 0.8759
         },
         {
           "id": "wipo-budapest-treaty-2",
           "score": 0.8636
+        },
+        {
+          "id": "wto-trips-ip-1",
+          "score": 0.863
         }
       ]
     },
@@ -10147,8 +10060,8 @@
           "score": 0.8953
         },
         {
-          "id": "eudr-deforestation-1",
-          "score": 0.89
+          "id": "wto-trade-facilitation-1",
+          "score": 0.8931
         }
       ]
     },
@@ -10169,15 +10082,15 @@
         },
         {
           "id": "wto-trade-facilitation-1",
-          "score": 0.8784
+          "score": 0.8737
         },
         {
-          "id": "wada-code-1",
-          "score": 0.872
+          "id": "un-arms-trade-treaty-1",
+          "score": 0.869
         },
         {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.8693
+          "id": "mtcr-export-control-1",
+          "score": 0.866
         }
       ]
     },
@@ -10197,16 +10110,16 @@
           "score": 0.8897
         },
         {
-          "id": "wto-trade-facilitation-1",
-          "score": 0.8811
-        },
-        {
           "id": "wto-tbt-1",
           "score": 0.8738
         },
         {
           "id": "wto-sps-agreement-1",
           "score": 0.8729
+        },
+        {
+          "id": "depa-digital-economy",
+          "score": 0.8713
         }
       ]
     },
@@ -10219,7 +10132,7 @@
         },
         {
           "id": "wco-safe-1",
-          "score": 0.9323
+          "score": 0.9294
         },
         {
           "id": "wco-safe-framework-1",
@@ -10234,8 +10147,8 @@
           "score": 0.9029
         },
         {
-          "id": "wco-harmonized-system-1",
-          "score": 0.8953
+          "id": "wco-ipr-border-2",
+          "score": 0.8939
         }
       ]
     },
@@ -10251,6 +10164,10 @@
           "score": 0.8932
         },
         {
+          "id": "wco-safe-1",
+          "score": 0.8863
+        },
+        {
           "id": "wco-data-model-2",
           "score": 0.8859
         },
@@ -10259,12 +10176,8 @@
           "score": 0.8841
         },
         {
-          "id": "wco-safe-1",
-          "score": 0.8815
-        },
-        {
-          "id": "wco-harmonized-system-1",
-          "score": 0.8752
+          "id": "wco-harmonized-system-2",
+          "score": 0.867
         }
       ]
     },
@@ -10277,7 +10190,7 @@
         },
         {
           "id": "wco-safe-1",
-          "score": 0.9185
+          "score": 0.9212
         },
         {
           "id": "wco-safe-framework-1",
@@ -10293,7 +10206,7 @@
         },
         {
           "id": "wco-harmonized-system-1",
-          "score": 0.8876
+          "score": 0.8861
         }
       ]
     },
@@ -10342,16 +10255,16 @@
           "score": 0.9051
         },
         {
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.8982
+        },
+        {
           "id": "un-digital-compact-3",
           "score": 0.8981
         },
         {
           "id": "itu-5g-standards-1",
           "score": 0.8957
-        },
-        {
-          "id": "unesco-sdg4-education-1",
-          "score": 0.895
         }
       ]
     },
@@ -10426,7 +10339,7 @@
         },
         {
           "id": "unfccc-ndc-1",
-          "score": 0.9152
+          "score": 0.9244
         },
         {
           "id": "global-methane-pledge-korea",
@@ -10437,8 +10350,8 @@
           "score": 0.9058
         },
         {
-          "id": "g7-climate-2",
-          "score": 0.9043
+          "id": "esg-1",
+          "score": 0.9057
         }
       ]
     },
@@ -10458,16 +10371,16 @@
           "score": 0.9267
         },
         {
-          "id": "oecd-ai-1",
-          "score": 0.9261
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.9226
         },
         {
           "id": "eu-ai-office-1",
-          "score": 0.9242
+          "score": 0.9219
         },
         {
-          "id": "pred-ai-safety-redteaming-1",
-          "score": 0.924
+          "id": "ai-002",
+          "score": 0.918
         }
       ]
     },
@@ -10491,12 +10404,12 @@
           "score": 0.9013
         },
         {
-          "id": "platform-worker-1",
-          "score": 0.8965
+          "id": "competition-pcpa-1",
+          "score": 0.8992
         },
         {
-          "id": "oecd-digital-government-1",
-          "score": 0.8934
+          "id": "platform-worker-1",
+          "score": 0.8965
         }
       ]
     },
@@ -10695,7 +10608,7 @@
         },
         {
           "id": "unhcr-refugee-convention-1",
-          "score": 0.8855
+          "score": 0.8912
         },
         {
           "id": "undrip-indigenous-1",
@@ -10708,7 +10621,7 @@
       "neighbors": [
         {
           "id": "unhcr-refugee-convention-1",
-          "score": 0.9204
+          "score": 0.9158
         },
         {
           "id": "refugee-convention-1",
@@ -10740,12 +10653,12 @@
           "score": 0.8989
         },
         {
-          "id": "detention-1",
-          "score": 0.8927
+          "id": "unhcr-refugee-convention-1",
+          "score": 0.8962
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8922
+          "id": "detention-1",
+          "score": 0.8927
         },
         {
           "id": "unhcr-statelessness-2",
@@ -10820,35 +10733,6 @@
       ]
     },
     {
-      "id": "opcw-cwc-national-authority-2",
-      "neighbors": [
-        {
-          "id": "opcw-national-authority-1",
-          "score": 0.9684
-        },
-        {
-          "id": "opcw-cwc-1",
-          "score": 0.9455
-        },
-        {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.9351
-        },
-        {
-          "id": "opcw-cwc-industry-1",
-          "score": 0.9238
-        },
-        {
-          "id": "opcw-cwc-assistance-2",
-          "score": 0.9167
-        },
-        {
-          "id": "opcw-cwc-export-control-2",
-          "score": 0.9133
-        }
-      ]
-    },
-    {
       "id": "opcw-cwc-export-control-2",
       "neighbors": [
         {
@@ -10860,20 +10744,20 @@
           "score": 0.9199
         },
         {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.9186
-        },
-        {
-          "id": "opcw-national-authority-1",
-          "score": 0.9171
-        },
-        {
-          "id": "opcw-cwc-national-authority-2",
-          "score": 0.9133
-        },
-        {
           "id": "export-control-1",
           "score": 0.9131
+        },
+        {
+          "id": "mtcr-transshipment-2",
+          "score": 0.9067
+        },
+        {
+          "id": "opcw-cwc-assistance-2",
+          "score": 0.9033
+        },
+        {
+          "id": "cites-wildlife-1",
+          "score": 0.9025
         }
       ]
     },
@@ -10881,28 +10765,28 @@
       "id": "opcw-cwc-assistance-2",
       "neighbors": [
         {
-          "id": "opcw-national-authority-1",
-          "score": 0.9173
-        },
-        {
-          "id": "opcw-cwc-national-authority-2",
-          "score": 0.9167
-        },
-        {
-          "id": "opcw-cwc-1",
-          "score": 0.9063
-        },
-        {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.9046
-        },
-        {
           "id": "opcw-cwc-export-control-2",
           "score": 0.9033
         },
         {
           "id": "covid-1",
           "score": 0.9025
+        },
+        {
+          "id": "cybersecurity-1",
+          "score": 0.8989
+        },
+        {
+          "id": "iaea-nuclear-security-1",
+          "score": 0.8988
+        },
+        {
+          "id": "opcw-cwc-industry-1",
+          "score": 0.8968
+        },
+        {
+          "id": "saicm-chemicals-1",
+          "score": 0.8934
         }
       ]
     },
@@ -10922,16 +10806,16 @@
           "score": 0.9052
         },
         {
-          "id": "un-crc-1",
-          "score": 0.9052
-        },
-        {
           "id": "crc-optional-protocol-1",
           "score": 0.8998
         },
         {
           "id": "cat-universal-jurisdiction-2",
           "score": 0.8996
+        },
+        {
+          "id": "crpd-legal-capacity-1",
+          "score": 0.895
         }
       ]
     },
@@ -10951,16 +10835,16 @@
           "score": 0.9105
         },
         {
-          "id": "quantum-nist-1",
-          "score": 0.9091
-        },
-        {
           "id": "ilo-minimum-wage-1",
           "score": 0.9078
         },
         {
-          "id": "un-crc-1",
-          "score": 0.9065
+          "id": "korus-labor-chapter",
+          "score": 0.9058
+        },
+        {
+          "id": "crc-education-2",
+          "score": 0.9046
         }
       ]
     },
@@ -10968,16 +10852,8 @@
       "id": "crc-education-2",
       "neighbors": [
         {
-          "id": "oecd-childcare-1",
-          "score": 0.9135
-        },
-        {
           "id": "crc-optional-protocol-1",
           "score": 0.9122
-        },
-        {
-          "id": "un-crc-1",
-          "score": 0.9117
         },
         {
           "id": "crc-juvenile-justice-2",
@@ -10988,8 +10864,16 @@
           "score": 0.9098
         },
         {
+          "id": "un-crc-1",
+          "score": 0.9068
+        },
+        {
           "id": "crc-child-labor-2",
           "score": 0.9046
+        },
+        {
+          "id": "oecd-childcare-1",
+          "score": 0.8991
         }
       ]
     },
@@ -11046,8 +10930,8 @@
           "score": 0.9041
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.9005
+          "id": "crc-juvenile-justice-2",
+          "score": 0.8996
         }
       ]
     },
@@ -11075,8 +10959,8 @@
           "score": 0.9059
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8959
+          "id": "crc-juvenile-justice-2",
+          "score": 0.8926
         }
       ]
     },
@@ -11172,7 +11056,7 @@
       "neighbors": [
         {
           "id": "unclos-eez-2",
-          "score": 0.903
+          "score": 0.8949
         },
         {
           "id": "unclos-continental-shelf-2",
@@ -11200,38 +11084,34 @@
       "id": "unclos-eez-2",
       "neighbors": [
         {
-          "id": "unclos-continental-shelf-2",
-          "score": 0.9217
-        },
-        {
           "id": "unclos-territorial-sea-2",
-          "score": 0.903
+          "score": 0.8949
         },
         {
-          "id": "eu-csddd-supply-chain-3",
-          "score": 0.8991
+          "id": "bbnj-high-seas-1",
+          "score": 0.8932
+        },
+        {
+          "id": "unclos-continental-shelf-2",
+          "score": 0.8865
         },
         {
           "id": "unclos-continental-shelf-1",
-          "score": 0.8988
+          "score": 0.8832
         },
         {
-          "id": "imo-ballast-water-1",
-          "score": 0.8975
+          "id": "ilo-labor-1",
+          "score": 0.8771
         },
         {
-          "id": "imo-marpol-1",
-          "score": 0.8966
+          "id": "imo-ballast-1",
+          "score": 0.8767
         }
       ]
     },
     {
       "id": "unclos-continental-shelf-2",
       "neighbors": [
-        {
-          "id": "unclos-eez-2",
-          "score": 0.9217
-        },
         {
           "id": "unclos-continental-shelf-1",
           "score": 0.9171
@@ -11251,6 +11131,10 @@
         {
           "id": "fao-psma-iuu-1",
           "score": 0.8952
+        },
+        {
+          "id": "unclos-territorial-sea-2",
+          "score": 0.8905
         }
       ]
     },
@@ -11295,10 +11179,6 @@
           "score": 0.9006
         },
         {
-          "id": "oecd-ai-1",
-          "score": 0.8918
-        },
-        {
           "id": "un-digital-compact-3",
           "score": 0.8897
         },
@@ -11309,6 +11189,10 @@
         {
           "id": "unesco-sdg4-education-1",
           "score": 0.8853
+        },
+        {
+          "id": "cptpp-accession-1",
+          "score": 0.8835
         }
       ]
     },
@@ -11316,12 +11200,12 @@
       "id": "unfccc-ccus-3",
       "neighbors": [
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9157
-        },
-        {
           "id": "unfccc-global-stocktake-1",
           "score": 0.907
+        },
+        {
+          "id": "unfccc-ndc-1",
+          "score": 0.9012
         },
         {
           "id": "paris-ndc-climate-1",
@@ -11353,20 +11237,20 @@
           "score": 0.9195
         },
         {
-          "id": "oecd-ai-1",
-          "score": 0.8841
-        },
-        {
-          "id": "pred-ai-safety-redteaming-1",
-          "score": 0.8833
-        },
-        {
           "id": "codex-biotechnology-1",
           "score": 0.8833
         },
         {
           "id": "oecd-ai-principles-2",
           "score": 0.8829
+        },
+        {
+          "id": "eu-ai-office-1",
+          "score": 0.8828
+        },
+        {
+          "id": "eu-ai-act-korea",
+          "score": 0.8818
         }
       ]
     },
@@ -11407,12 +11291,12 @@
           "score": 0.9445
         },
         {
-          "id": "fatf-001",
-          "score": 0.941
+          "id": "fatf-crypto-1",
+          "score": 0.9432
         },
         {
-          "id": "fatf-crypto-1",
-          "score": 0.9399
+          "id": "fatf-001",
+          "score": 0.9306
         },
         {
           "id": "fatf-travel-rule-fiu-guidance",
@@ -11482,7 +11366,7 @@
         },
         {
           "id": "who-ihr-1",
-          "score": 0.9176
+          "score": 0.9163
         }
       ]
     },
@@ -11523,12 +11407,12 @@
           "score": 0.9348
         },
         {
-          "id": "oecd-mne-1",
-          "score": 0.9239
+          "id": "csddd-001",
+          "score": 0.9345
         },
         {
-          "id": "csddd-001",
-          "score": 0.9186
+          "id": "oecd-mne-1",
+          "score": 0.9239
         },
         {
           "id": "ungp-bhr-1",
@@ -11611,7 +11495,7 @@
         },
         {
           "id": "maritime-recycling-1",
-          "score": 0.8951
+          "score": 0.8955
         },
         {
           "id": "imo-ballast-1",
@@ -11635,28 +11519,28 @@
       "id": "oecd-transfer-pricing-1",
       "neighbors": [
         {
-          "id": "oecd-beps-cbcr-1",
-          "score": 0.9128
+          "id": "oecd-beps-1",
+          "score": 0.9089
         },
         {
-          "id": "oecd-beps-1",
-          "score": 0.9116
+          "id": "oecd-beps-cbcr-1",
+          "score": 0.9086
         },
         {
           "id": "oecd-pillar-two-1",
-          "score": 0.9085
+          "score": 0.8989
         },
         {
           "id": "oecd-pillar2-globe-1",
-          "score": 0.9071
-        },
-        {
-          "id": "oecd-crs-1",
-          "score": 0.9054
+          "score": 0.8988
         },
         {
           "id": "oecd-beps-map-1",
-          "score": 0.9048
+          "score": 0.8974
+        },
+        {
+          "id": "oecd-crs-aeoi-1",
+          "score": 0.8941
         }
       ]
     },
@@ -11664,28 +11548,28 @@
       "id": "oecd-vat-guidelines-1",
       "neighbors": [
         {
+          "id": "oecd-transfer-pricing-1",
+          "score": 0.8888
+        },
+        {
           "id": "oecd-tax-admin-3-1",
-          "score": 0.9106
+          "score": 0.8888
         },
         {
           "id": "pillar-one-1",
-          "score": 0.9013
-        },
-        {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.8979
-        },
-        {
-          "id": "oecd-crs-1",
-          "score": 0.8907
-        },
-        {
-          "id": "oecd-tax-morale-1",
-          "score": 0.8874
+          "score": 0.882
         },
         {
           "id": "oecd-beps-1",
-          "score": 0.8865
+          "score": 0.8803
+        },
+        {
+          "id": "crypto-tax-1",
+          "score": 0.8729
+        },
+        {
+          "id": "oecd-beps-cbcr-1",
+          "score": 0.8727
         }
       ]
     },
@@ -11694,27 +11578,27 @@
       "neighbors": [
         {
           "id": "oecd-vat-guidelines-1",
-          "score": 0.9106
-        },
-        {
-          "id": "pillar-one-1",
-          "score": 0.9025
-        },
-        {
-          "id": "oecd-crs-1",
-          "score": 0.9014
+          "score": 0.8888
         },
         {
           "id": "oecd-tax-morale-1",
-          "score": 0.8961
+          "score": 0.8848
         },
         {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.8938
+          "id": "pillar-one-1",
+          "score": 0.8833
+        },
+        {
+          "id": "oecd-crs-aeoi-1",
+          "score": 0.8777
         },
         {
           "id": "oecd-digital-government-1",
-          "score": 0.8896
+          "score": 0.8764
+        },
+        {
+          "id": "oecd-mli-1",
+          "score": 0.8746
         }
       ]
     },
@@ -11722,28 +11606,28 @@
       "id": "oecd-harmful-tax-1",
       "neighbors": [
         {
+          "id": "un-tax-convention-korea",
+          "score": 0.8974
+        },
+        {
           "id": "oecd-beps-cbcr-1",
-          "score": 0.9178
+          "score": 0.8924
         },
         {
-          "id": "oecd-beps-treaty-abuse-1",
-          "score": 0.9098
+          "id": "crypto-tax-1",
+          "score": 0.8873
         },
         {
-          "id": "oecd-crs-1",
-          "score": 0.9096
+          "id": "eu-dac6-1",
+          "score": 0.8842
         },
         {
-          "id": "oecd-beps-map-1",
-          "score": 0.9039
+          "id": "oecd-anti-bribery-1",
+          "score": 0.8834
         },
         {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.9017
-        },
-        {
-          "id": "oecd-crs-aeoi-1",
-          "score": 0.9002
+          "id": "oecd-mli-1",
+          "score": 0.8803
         }
       ]
     },
@@ -11752,27 +11636,27 @@
       "neighbors": [
         {
           "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9574
+          "score": 0.9575
         },
         {
           "id": "iaea-nuclear-1",
-          "score": 0.9437
+          "score": 0.9398
         },
         {
           "id": "iaea-safety-enforcement-decree",
-          "score": 0.9264
-        },
-        {
-          "id": "iaea-joint-convention-1",
-          "score": 0.9254
-        },
-        {
-          "id": "iaea-safeguards-1",
-          "score": 0.9245
+          "score": 0.9298
         },
         {
           "id": "iaea-nuclear-security-1",
-          "score": 0.9208
+          "score": 0.9295
+        },
+        {
+          "id": "iaea-safeguards-1",
+          "score": 0.9277
+        },
+        {
+          "id": "iaea-joint-convention-1",
+          "score": 0.9226
         }
       ]
     },
@@ -11780,28 +11664,28 @@
       "id": "iaea-fusion-1",
       "neighbors": [
         {
-          "id": "iaea-energy-1",
-          "score": 0.923
+          "id": "iea-smr-demonstration-1",
+          "score": 0.8702
         },
         {
-          "id": "iaea-nuclear-safety-1",
-          "score": 0.9152
+          "id": "eu-nzia-1",
+          "score": 0.8684
         },
         {
-          "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9098
+          "id": "outer-space-treaty-2",
+          "score": 0.8673
         },
         {
-          "id": "iaea-nuclear-1",
-          "score": 0.9087
+          "id": "itu-iot-2",
+          "score": 0.8671
         },
         {
           "id": "iea-nuclear-renewables-1",
-          "score": 0.9084
+          "score": 0.8643
         },
         {
-          "id": "iaea-nuclear-security-1",
-          "score": 0.8968
+          "id": "nato-partnership-1",
+          "score": 0.8627
         }
       ]
     },
@@ -11809,28 +11693,28 @@
       "id": "iaea-energy-1",
       "neighbors": [
         {
-          "id": "iaea-fusion-1",
-          "score": 0.923
-        },
-        {
           "id": "iaea-nuclear-safety-1",
-          "score": 0.9145
-        },
-        {
-          "id": "iea-nuclear-renewables-1",
-          "score": 0.9059
-        },
-        {
-          "id": "iaea-joint-convention-1",
-          "score": 0.9052
-        },
-        {
-          "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9046
+          "score": 0.9141
         },
         {
           "id": "iaea-nuclear-security-1",
-          "score": 0.9032
+          "score": 0.8992
+        },
+        {
+          "id": "iaea-nuclear-safety-standards-1",
+          "score": 0.8974
+        },
+        {
+          "id": "iaea-nuclear-1",
+          "score": 0.8945
+        },
+        {
+          "id": "iea-public-engagement-1",
+          "score": 0.8918
+        },
+        {
+          "id": "iaea-safety-enforcement-decree",
+          "score": 0.8918
         }
       ]
     },
@@ -11999,12 +11883,12 @@
           "score": 0.8994
         },
         {
-          "id": "iaea-energy-1",
-          "score": 0.897
-        },
-        {
           "id": "iea-spatial-planning-1",
           "score": 0.8967
+        },
+        {
+          "id": "iea-nuclear-renewables-1",
+          "score": 0.8961
         }
       ]
     },
@@ -12042,27 +11926,27 @@
       "neighbors": [
         {
           "id": "opcw-cwc-industry-1",
-          "score": 0.9577
+          "score": 0.9363
         },
         {
-          "id": "opcw-cwc-national-authority-2",
-          "score": 0.9455
-        },
-        {
-          "id": "opcw-national-authority-1",
-          "score": 0.937
-        },
-        {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.925
+          "id": "rotterdam-pic-1",
+          "score": 0.8855
         },
         {
           "id": "opcw-cwc-assistance-2",
-          "score": 0.9063
+          "score": 0.8811
         },
         {
           "id": "opcw-cwc-export-control-2",
-          "score": 0.9051
+          "score": 0.8796
+        },
+        {
+          "id": "ottawa-mine-ban-1",
+          "score": 0.8718
+        },
+        {
+          "id": "basel-transboundary-waste-1",
+          "score": 0.8682
         }
       ]
     },
@@ -12100,27 +11984,27 @@
       "neighbors": [
         {
           "id": "opcw-cwc-1",
-          "score": 0.9577
-        },
-        {
-          "id": "opcw-national-authority-1",
-          "score": 0.9287
-        },
-        {
-          "id": "opcw-cwc-national-authority-2",
-          "score": 0.9238
+          "score": 0.9363
         },
         {
           "id": "opcw-cwc-assistance-2",
-          "score": 0.8976
+          "score": 0.8968
         },
         {
           "id": "opcw-cwc-export-control-2",
-          "score": 0.8943
+          "score": 0.896
         },
         {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.8904
+          "id": "eu-reach-enforcement-decree",
+          "score": 0.8905
+        },
+        {
+          "id": "rotterdam-pic-1",
+          "score": 0.8849
+        },
+        {
+          "id": "saicm-chemicals-1",
+          "score": 0.8847
         }
       ]
     },
@@ -12216,27 +12100,27 @@
       "neighbors": [
         {
           "id": "wada-code-2027-1",
-          "score": 0.9401
+          "score": 0.9291
         },
         {
           "id": "wada-prohibited-list-1",
-          "score": 0.9271
+          "score": 0.9163
         },
         {
           "id": "wada-education-1",
-          "score": 0.9251
-        },
-        {
-          "id": "wada-tue-1",
-          "score": 0.9184
-        },
-        {
-          "id": "wada-results-management-1",
-          "score": 0.9102
+          "score": 0.9091
         },
         {
           "id": "wada-testing-1",
-          "score": 0.9098
+          "score": 0.8982
+        },
+        {
+          "id": "wada-results-management-1",
+          "score": 0.8952
+        },
+        {
+          "id": "wada-abp-1",
+          "score": 0.8947
         }
       ]
     },
@@ -12249,7 +12133,7 @@
         },
         {
           "id": "wada-code-1",
-          "score": 0.9271
+          "score": 0.9163
         },
         {
           "id": "wada-compliance-1",
@@ -12285,16 +12169,16 @@
           "score": 0.92
         },
         {
-          "id": "wada-code-1",
-          "score": 0.9098
-        },
-        {
           "id": "wada-tue-1",
           "score": 0.908
         },
         {
           "id": "wada-abp-1",
           "score": 0.9064
+        },
+        {
+          "id": "wada-compliance-1",
+          "score": 0.906
         }
       ]
     },
@@ -12304,10 +12188,6 @@
         {
           "id": "wada-education-1",
           "score": 0.9243
-        },
-        {
-          "id": "wada-code-1",
-          "score": 0.9184
         },
         {
           "id": "wada-laboratories-1",
@@ -12324,6 +12204,10 @@
         {
           "id": "wada-code-2027-1",
           "score": 0.9005
+        },
+        {
+          "id": "wada-prohibited-list-1",
+          "score": 0.8902
         }
       ]
     },
@@ -12351,8 +12235,8 @@
           "score": 0.9075
         },
         {
-          "id": "wada-code-1",
-          "score": 0.9028
+          "id": "wada-compliance-1",
+          "score": 0.8951
         }
       ]
     },
@@ -12362,10 +12246,6 @@
         {
           "id": "wada-results-management-1",
           "score": 0.9277
-        },
-        {
-          "id": "wada-code-1",
-          "score": 0.9251
         },
         {
           "id": "wada-tue-1",
@@ -12382,6 +12262,10 @@
         {
           "id": "wada-code-2027-1",
           "score": 0.9112
+        },
+        {
+          "id": "wada-code-1",
+          "score": 0.9091
         }
       ]
     },
@@ -12401,16 +12285,16 @@
           "score": 0.9252
         },
         {
-          "id": "wada-code-1",
-          "score": 0.9102
-        },
-        {
           "id": "wada-tue-1",
           "score": 0.9092
         },
         {
           "id": "wada-code-2027-1",
           "score": 0.9033
+        },
+        {
+          "id": "wada-code-1",
+          "score": 0.8952
         }
       ]
     },
@@ -12422,16 +12306,16 @@
           "score": 0.9075
         },
         {
-          "id": "wada-code-1",
-          "score": 0.9069
-        },
-        {
           "id": "wada-testing-1",
           "score": 0.9064
         },
         {
           "id": "wada-prohibited-list-1",
           "score": 0.8967
+        },
+        {
+          "id": "wada-code-1",
+          "score": 0.8947
         },
         {
           "id": "wada-code-2027-1",
@@ -12459,16 +12343,16 @@
           "score": 0.9058
         },
         {
-          "id": "wada-code-1",
-          "score": 0.9024
-        },
-        {
           "id": "wada-results-management-1",
           "score": 0.8951
         },
         {
           "id": "wada-laboratories-1",
           "score": 0.8951
+        },
+        {
+          "id": "wada-education-1",
+          "score": 0.8909
         }
       ]
     },
@@ -12476,12 +12360,12 @@
       "id": "wada-code-2027-1",
       "neighbors": [
         {
-          "id": "wada-code-1",
-          "score": 0.9401
-        },
-        {
           "id": "wada-prohibited-list-1",
           "score": 0.9308
+        },
+        {
+          "id": "wada-code-1",
+          "score": 0.9291
         },
         {
           "id": "wada-education-1",
@@ -12521,12 +12405,12 @@
           "score": 0.8935
         },
         {
-          "id": "un-plastics-1",
-          "score": 0.8853
+          "id": "opcw-cwc-industry-1",
+          "score": 0.8905
         },
         {
-          "id": "unep-apell-me-notice",
-          "score": 0.8845
+          "id": "un-plastics-1",
+          "score": 0.8853
         }
       ]
     },
@@ -12542,6 +12426,10 @@
           "score": 0.9235
         },
         {
+          "id": "who-ihr-1",
+          "score": 0.9199
+        },
+        {
           "id": "who-pandemic-agreement-3",
           "score": 0.9146
         },
@@ -12552,10 +12440,6 @@
         {
           "id": "who-pandemic-agreement-korea",
           "score": 0.8983
-        },
-        {
-          "id": "who-infodemic-1",
-          "score": 0.8969
         }
       ]
     },
@@ -12622,7 +12506,7 @@
       "neighbors": [
         {
           "id": "unfccc-ndc-1",
-          "score": 0.9392
+          "score": 0.9419
         },
         {
           "id": "paris-ndc-climate-1",
@@ -12633,16 +12517,16 @@
           "score": 0.9215
         },
         {
+          "id": "esg-1",
+          "score": 0.92
+        },
+        {
           "id": "unfccc-climate-finance-korea",
           "score": 0.9145
         },
         {
           "id": "global-methane-pledge-korea",
           "score": 0.9089
-        },
-        {
-          "id": "iea-carbon-neutrality-commission-1",
-          "score": 0.9082
         }
       ]
     },
@@ -12679,12 +12563,12 @@
       "id": "codex-food-safety-enforcement-decree",
       "neighbors": [
         {
-          "id": "codex-food-1",
-          "score": 0.9341
-        },
-        {
           "id": "codex-haccp-1",
           "score": 0.9333
+        },
+        {
+          "id": "codex-food-1",
+          "score": 0.9271
         },
         {
           "id": "codex-amr-1",
@@ -12708,28 +12592,28 @@
       "id": "korus-ip-enforcement",
       "neighbors": [
         {
-          "id": "korus-financial-services-chapter",
-          "score": 0.9097
-        },
-        {
           "id": "korus-labor-chapter",
-          "score": 0.8997
-        },
-        {
-          "id": "korus-environment-chapter",
-          "score": 0.8903
-        },
-        {
-          "id": "marrakesh-wipo-1",
-          "score": 0.8849
+          "score": 0.8955
         },
         {
           "id": "cptpp-accession-1",
-          "score": 0.8822
+          "score": 0.892
         },
         {
-          "id": "wipo-copyright-1",
-          "score": 0.8812
+          "id": "marrakesh-wipo-1",
+          "score": 0.8802
+        },
+        {
+          "id": "wto-tbt-agreement-1",
+          "score": 0.8789
+        },
+        {
+          "id": "wipo-patent-1",
+          "score": 0.8772
+        },
+        {
+          "id": "ilo-labor-1",
+          "score": 0.8748
         }
       ]
     },
@@ -12749,16 +12633,16 @@
           "score": 0.9213
         },
         {
-          "id": "codex-food-1",
-          "score": 0.9066
-        },
-        {
           "id": "fao-food-security-1",
           "score": 0.8999
         },
         {
           "id": "wto-agriculture-2",
           "score": 0.8996
+        },
+        {
+          "id": "codex-amr-1",
+          "score": 0.8977
         }
       ]
     },
@@ -12779,7 +12663,7 @@
         },
         {
           "id": "who-fctc-1",
-          "score": 0.8873
+          "score": 0.8859
         },
         {
           "id": "korus-labor-chapter",
@@ -12796,11 +12680,11 @@
       "neighbors": [
         {
           "id": "fatf-001",
-          "score": 0.9462
+          "score": 0.9441
         },
         {
           "id": "fatf-crypto-1",
-          "score": 0.9356
+          "score": 0.9429
         },
         {
           "id": "fatf-travel-rule-1",
@@ -12811,12 +12695,12 @@
           "score": 0.9273
         },
         {
-          "id": "fatf-aml-cft-2",
-          "score": 0.9081
-        },
-        {
           "id": "fatf-proliferation-financing-1",
           "score": 0.9068
+        },
+        {
+          "id": "fatf-risk-based-approach-1",
+          "score": 0.9039
         }
       ]
     },
@@ -12891,7 +12775,7 @@
         },
         {
           "id": "imdrf-medical-1",
-          "score": 0.9216
+          "score": 0.9101
         },
         {
           "id": "pharma-digital-1",
@@ -13027,12 +12911,12 @@
       "id": "oecd-green-budgeting-korea",
       "neighbors": [
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.8982
-        },
-        {
           "id": "unfccc-ndc-enforcement-decree",
           "score": 0.8981
+        },
+        {
+          "id": "esg-1",
+          "score": 0.8945
         },
         {
           "id": "unfccc-climate-finance-korea",
@@ -13047,8 +12931,8 @@
           "score": 0.8923
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.8873
+          "id": "unfccc-ndc-1",
+          "score": 0.8875
         }
       ]
     },
@@ -13114,10 +12998,6 @@
       "id": "un-tax-convention-korea",
       "neighbors": [
         {
-          "id": "oecd-crs-1",
-          "score": 0.9166
-        },
-        {
           "id": "oecd-beps-cbcr-1",
           "score": 0.9125
         },
@@ -13135,7 +13015,11 @@
         },
         {
           "id": "crypto-tax-1",
-          "score": 0.8965
+          "score": 0.901
+        },
+        {
+          "id": "oecd-harmful-tax-1",
+          "score": 0.8974
         }
       ]
     },
@@ -13159,12 +13043,12 @@
           "score": 0.8838
         },
         {
-          "id": "cedaw-gender-1",
-          "score": 0.8825
-        },
-        {
           "id": "ungp-bhr-1",
           "score": 0.8816
+        },
+        {
+          "id": "unclos-continental-shelf-2",
+          "score": 0.8793
         }
       ]
     },
@@ -13174,10 +13058,6 @@
         {
           "id": "fao-plant-genetic-1",
           "score": 0.9171
-        },
-        {
-          "id": "codex-food-1",
-          "score": 0.9088
         },
         {
           "id": "codex-amr-1",
@@ -13194,6 +13074,10 @@
         {
           "id": "eu-korea-fta-sps",
           "score": 0.8999
+        },
+        {
+          "id": "codex-food-1",
+          "score": 0.8975
         }
       ]
     },
@@ -13242,16 +13126,16 @@
           "score": 0.8937
         },
         {
+          "id": "unfccc-ndc-1",
+          "score": 0.8919
+        },
+        {
           "id": "iea-carbon-neutrality-commission-1",
           "score": 0.8904
         },
         {
           "id": "unfccc-adaptation-3",
           "score": 0.8901
-        },
-        {
-          "id": "iea-spatial-planning-1",
-          "score": 0.8897
         }
       ]
     },
@@ -13288,16 +13172,16 @@
       "id": "iaea-safety-enforcement-decree",
       "neighbors": [
         {
-          "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9341
-        },
-        {
           "id": "iaea-nuclear-1",
           "score": 0.933
         },
         {
           "id": "iaea-nuclear-safety-1",
-          "score": 0.9264
+          "score": 0.9298
+        },
+        {
+          "id": "iaea-nuclear-safety-standards-1",
+          "score": 0.9294
         },
         {
           "id": "iaea-radiation-safety-nssc-notice",
@@ -13333,12 +13217,12 @@
           "score": 0.8811
         },
         {
-          "id": "dma-platform-1",
-          "score": 0.8786
+          "id": "digitalid-1",
+          "score": 0.8792
         },
         {
-          "id": "unesco-ai-ethics-1",
-          "score": 0.8782
+          "id": "dma-platform-1",
+          "score": 0.8786
         }
       ]
     },
@@ -13417,7 +13301,7 @@
         },
         {
           "id": "iaea-nuclear-safety-1",
-          "score": 0.9092
+          "score": 0.9065
         },
         {
           "id": "iaea-nuclear-safety-standards-1",
@@ -13441,20 +13325,20 @@
           "score": 0.9163
         },
         {
+          "id": "esg-1",
+          "score": 0.9044
+        },
+        {
+          "id": "unfccc-ndc-1",
+          "score": 0.9006
+        },
+        {
           "id": "unfccc-climate-finance-1",
           "score": 0.8986
         },
         {
           "id": "unfccc-ndc-enforcement-decree",
           "score": 0.8979
-        },
-        {
-          "id": "unfccc-adaptation-1",
-          "score": 0.896
-        },
-        {
-          "id": "unfccc-ndc-1",
-          "score": 0.8947
         }
       ]
     },
@@ -13507,12 +13391,12 @@
           "score": 0.9048
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9037
-        },
-        {
           "id": "ngfs-climate-risk-1",
           "score": 0.9006
+        },
+        {
+          "id": "unfccc-adaptation-1",
+          "score": 0.9002
         }
       ]
     },
@@ -13565,12 +13449,12 @@
           "score": 0.8912
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.8848
-        },
-        {
           "id": "who-healthy-cities-korea",
           "score": 0.8839
+        },
+        {
+          "id": "ungp-bhr-1",
+          "score": 0.8815
         }
       ]
     },
@@ -13607,28 +13491,28 @@
       "id": "oecd-tax-morale-1",
       "neighbors": [
         {
-          "id": "oecd-crs-1",
-          "score": 0.9045
-        },
-        {
           "id": "oecd-beps-cbcr-1",
           "score": 0.9011
         },
         {
-          "id": "oecd-tax-admin-3-1",
-          "score": 0.8961
-        },
-        {
           "id": "crypto-tax-1",
-          "score": 0.8938
+          "score": 0.8987
         },
         {
-          "id": "oecd-harmful-tax-1",
-          "score": 0.8924
+          "id": "oecd-crs-1",
+          "score": 0.8981
         },
         {
           "id": "oecd-beps-map-1",
           "score": 0.8922
+        },
+        {
+          "id": "oecd-beps-1",
+          "score": 0.8919
+        },
+        {
+          "id": "oecd-crs-aeoi-1",
+          "score": 0.8916
         }
       ]
     },
@@ -13638,14 +13522,6 @@
         {
           "id": "oecd-beps-cbcr-1",
           "score": 0.9206
-        },
-        {
-          "id": "oecd-mli-1",
-          "score": 0.9198
-        },
-        {
-          "id": "oecd-harmful-tax-1",
-          "score": 0.9098
         },
         {
           "id": "oecd-beps-map-1",
@@ -13658,6 +13534,14 @@
         {
           "id": "oecd-pillar-two-1",
           "score": 0.8957
+        },
+        {
+          "id": "oecd-mli-1",
+          "score": 0.8948
+        },
+        {
+          "id": "oecd-crs-1",
+          "score": 0.8929
         }
       ]
     },
@@ -13681,12 +13565,12 @@
           "score": 0.9043
         },
         {
-          "id": "cedaw-gender-1",
-          "score": 0.9026
-        },
-        {
           "id": "ungp-bhr-1",
           "score": 0.8996
+        },
+        {
+          "id": "cedaw-gender-violence-1",
+          "score": 0.8973
         }
       ]
     },
@@ -13756,10 +13640,6 @@
           "score": 0.9099
         },
         {
-          "id": "korus-ip-enforcement",
-          "score": 0.9097
-        },
-        {
           "id": "korus-environment-chapter",
           "score": 0.902
         },
@@ -13772,8 +13652,12 @@
           "score": 0.8906
         },
         {
-          "id": "oecd-crs-1",
-          "score": 0.89
+          "id": "iais-mmou-2",
+          "score": 0.8879
+        },
+        {
+          "id": "ifrs-sustainability-1",
+          "score": 0.887
         }
       ]
     },
@@ -13855,12 +13739,12 @@
           "score": 0.8903
         },
         {
-          "id": "incheon-healthy-city",
-          "score": 0.8828
+          "id": "esg-1",
+          "score": 0.8858
         },
         {
-          "id": "jeju-carbon-neutral-island",
-          "score": 0.8825
+          "id": "incheon-healthy-city",
+          "score": 0.8828
         }
       ]
     },
@@ -13905,10 +13789,6 @@
           "score": 0.8811
         },
         {
-          "id": "oecd-childcare-1",
-          "score": 0.8739
-        },
-        {
           "id": "oecd-regulatory-policy-korea",
           "score": 0.8722
         },
@@ -13917,8 +13797,12 @@
           "score": 0.8722
         },
         {
-          "id": "oecd-ai-1",
-          "score": 0.8709
+          "id": "childcare-ecec-1",
+          "score": 0.8714
+        },
+        {
+          "id": "oecd-beps-cbcr-1",
+          "score": 0.8702
         }
       ]
     },
@@ -13988,12 +13872,12 @@
           "score": 0.9452
         },
         {
-          "id": "codex-amr-1",
-          "score": 0.9202
+          "id": "codex-food-1",
+          "score": 0.9299
         },
         {
-          "id": "codex-food-1",
-          "score": 0.9189
+          "id": "codex-amr-1",
+          "score": 0.9202
         },
         {
           "id": "codex-food-safety-enforcement-decree",
@@ -14029,12 +13913,12 @@
           "score": 0.8931
         },
         {
-          "id": "codex-food-1",
-          "score": 0.8931
-        },
-        {
           "id": "codex-haccp-1",
           "score": 0.8926
+        },
+        {
+          "id": "iso-14001-ks-adoption",
+          "score": 0.8924
         }
       ]
     },
@@ -14043,27 +13927,27 @@
       "neighbors": [
         {
           "id": "oecd-beps-map-1",
-          "score": 0.9256
-        },
-        {
-          "id": "oecd-beps-treaty-abuse-1",
-          "score": 0.9198
+          "score": 0.918
         },
         {
           "id": "oecd-beps-1",
-          "score": 0.9121
-        },
-        {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.9017
+          "score": 0.9096
         },
         {
           "id": "oecd-beps-cbcr-1",
-          "score": 0.9007
+          "score": 0.9026
         },
         {
-          "id": "oecd-harmful-tax-1",
-          "score": 0.8999
+          "id": "pillar-one-1",
+          "score": 0.9
+        },
+        {
+          "id": "oecd-beps-treaty-abuse-1",
+          "score": 0.8948
+        },
+        {
+          "id": "oecd-transfer-pricing-1",
+          "score": 0.8929
         }
       ]
     },
@@ -14100,16 +13984,16 @@
       "id": "imo-marpol-enforcement-decree",
       "neighbors": [
         {
+          "id": "imo-sulphur-1",
+          "score": 0.9456
+        },
+        {
           "id": "imo-sulphur-2020-1",
           "score": 0.941
         },
         {
-          "id": "imo-sulphur-1",
-          "score": 0.9388
-        },
-        {
           "id": "imo-marpol-annex-vi-1",
-          "score": 0.9341
+          "score": 0.9361
         },
         {
           "id": "imo-marpol-1",
@@ -14159,7 +14043,7 @@
       "neighbors": [
         {
           "id": "basel-banking-1",
-          "score": 0.9327
+          "score": 0.9291
         },
         {
           "id": "bis-basel3-endgame-1",
@@ -14179,7 +14063,7 @@
         },
         {
           "id": "basel-climate-1",
-          "score": 0.8966
+          "score": 0.8939
         }
       ]
     },
@@ -14191,12 +14075,12 @@
           "score": 0.9254
         },
         {
-          "id": "basel-banking-1",
-          "score": 0.9032
-        },
-        {
           "id": "basel3-leverage-ratio-fsc",
           "score": 0.9023
+        },
+        {
+          "id": "basel-banking-1",
+          "score": 0.8976
         },
         {
           "id": "bis-basel3-endgame-1",
@@ -14249,12 +14133,12 @@
           "score": 0.9269
         },
         {
-          "id": "basel-banking-1",
-          "score": 0.9149
-        },
-        {
           "id": "bis-basel3-endgame-1",
           "score": 0.9117
+        },
+        {
+          "id": "basel-banking-1",
+          "score": 0.9067
         },
         {
           "id": "basel3-large-exposures-fsc",
@@ -14274,12 +14158,12 @@
       "id": "basel3-large-exposures-fsc",
       "neighbors": [
         {
-          "id": "basel-banking-1",
-          "score": 0.9209
-        },
-        {
           "id": "bis-basel3-endgame-1",
           "score": 0.9174
+        },
+        {
+          "id": "basel-banking-1",
+          "score": 0.9099
         },
         {
           "id": "basel3-lcr-fss-guidance",
@@ -14294,8 +14178,8 @@
           "score": 0.8867
         },
         {
-          "id": "basel-climate-1",
-          "score": 0.886
+          "id": "iais-insurance-1",
+          "score": 0.8843
         }
       ]
     },
@@ -14308,7 +14192,11 @@
         },
         {
           "id": "climate-001",
-          "score": 0.9535
+          "score": 0.9622
+        },
+        {
+          "id": "basel-climate-1",
+          "score": 0.9266
         },
         {
           "id": "ngfs-scenarios-2",
@@ -14321,10 +14209,6 @@
         {
           "id": "ngfs-climate-risk-1",
           "score": 0.9176
-        },
-        {
-          "id": "ngfs-net-zero-2",
-          "score": 0.9033
         }
       ]
     },
@@ -14340,20 +14224,20 @@
           "score": 0.8821
         },
         {
-          "id": "imdrf-medical-1",
-          "score": 0.8794
-        },
-        {
-          "id": "codex-food-1",
-          "score": 0.8784
-        },
-        {
           "id": "pharma-digital-1",
           "score": 0.878
         },
         {
           "id": "codex-food-safety-enforcement-decree",
           "score": 0.8772
+        },
+        {
+          "id": "codex-gsfa-mfds-notice",
+          "score": 0.8758
+        },
+        {
+          "id": "imdrf-cybersecurity-2",
+          "score": 0.8735
         }
       ]
     },
@@ -14394,12 +14278,12 @@
           "score": 0.9502
         },
         {
-          "id": "codex-food-1",
-          "score": 0.9134
-        },
-        {
           "id": "codex-food-safety-enforcement-decree",
           "score": 0.9046
+        },
+        {
+          "id": "codex-food-1",
+          "score": 0.9025
         },
         {
           "id": "codex-contaminants-1",
@@ -14427,12 +14311,12 @@
           "score": 0.8993
         },
         {
-          "id": "imdrf-medical-1",
-          "score": 0.8926
-        },
-        {
           "id": "pharma-digital-1",
           "score": 0.8914
+        },
+        {
+          "id": "imdrf-medical-1",
+          "score": 0.8798
         },
         {
           "id": "iso-22000-ks-adoption",
@@ -14514,12 +14398,12 @@
           "score": 0.9083
         },
         {
-          "id": "imdrf-medical-1",
-          "score": 0.9053
-        },
-        {
           "id": "imdrf-mdsap-2",
           "score": 0.9042
+        },
+        {
+          "id": "imdrf-medical-1",
+          "score": 0.9034
         },
         {
           "id": "iec-60601-ks-adoption",
@@ -14598,7 +14482,7 @@
         },
         {
           "id": "oecd-crs-1",
-          "score": 0.9246
+          "score": 0.9247
         },
         {
           "id": "oecd-crs-aeoi-1",
@@ -14609,8 +14493,8 @@
           "score": 0.9206
         },
         {
-          "id": "oecd-harmful-tax-1",
-          "score": 0.9178
+          "id": "crypto-tax-1",
+          "score": 0.9149
         },
         {
           "id": "oecd-pillar-two-1",
@@ -14638,12 +14522,12 @@
           "score": 0.9219
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9206
-        },
-        {
           "id": "energy-hydrogen-1",
           "score": 0.9199
+        },
+        {
+          "id": "iea-public-engagement-1",
+          "score": 0.9171
         }
       ]
     },
@@ -14696,12 +14580,12 @@
           "score": 0.8896
         },
         {
-          "id": "iclei-korea-sustainability",
-          "score": 0.8825
+          "id": "unfccc-ndc-1",
+          "score": 0.8833
         },
         {
-          "id": "icao-saf-1",
-          "score": 0.8808
+          "id": "iclei-korea-sustainability",
+          "score": 0.8825
         }
       ]
     },
@@ -14714,7 +14598,7 @@
         },
         {
           "id": "oecd-mli-1",
-          "score": 0.9256
+          "score": 0.918
         },
         {
           "id": "oecd-crs-aeoi-1",
@@ -14729,8 +14613,8 @@
           "score": 0.9058
         },
         {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.9048
+          "id": "oecd-pillar-two-1",
+          "score": 0.9008
         }
       ]
     },
@@ -14775,10 +14659,6 @@
           "score": 0.8845
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8844
-        },
-        {
           "id": "oecd-ltc-1",
           "score": 0.8842
         },
@@ -14789,6 +14669,10 @@
         {
           "id": "oecd-long-term-care-1",
           "score": 0.8829
+        },
+        {
+          "id": "cedaw-gender-violence-1",
+          "score": 0.8805
         }
       ]
     },
@@ -14826,27 +14710,27 @@
       "neighbors": [
         {
           "id": "basel-hazardous-waste-1",
-          "score": 0.9653
-        },
-        {
-          "id": "basel-ewaste-1",
-          "score": 0.9301
+          "score": 0.9556
         },
         {
           "id": "basel-waste-management-1",
-          "score": 0.93
+          "score": 0.9342
+        },
+        {
+          "id": "basel-ewaste-1",
+          "score": 0.9186
         },
         {
           "id": "basel-plastic-waste-1",
-          "score": 0.9256
+          "score": 0.9102
         },
         {
           "id": "basel-waste-me-notice",
-          "score": 0.9255
+          "score": 0.9065
         },
         {
-          "id": "un-plastics-1",
-          "score": 0.8952
+          "id": "rotterdam-pic-1",
+          "score": 0.8869
         }
       ]
     },
@@ -14884,7 +14768,7 @@
       "neighbors": [
         {
           "id": "wco-safe-1",
-          "score": 0.9927
+          "score": 0.9525
         },
         {
           "id": "wco-ecommerce-2",
@@ -14913,27 +14797,27 @@
       "neighbors": [
         {
           "id": "iaea-nuclear-safety-1",
-          "score": 0.9574
+          "score": 0.9575
         },
         {
           "id": "iaea-nuclear-1",
-          "score": 0.9414
+          "score": 0.9317
         },
         {
           "id": "iaea-safety-enforcement-decree",
-          "score": 0.9341
-        },
-        {
-          "id": "iaea-safeguards-1",
-          "score": 0.9209
+          "score": 0.9294
         },
         {
           "id": "iaea-nuclear-security-1",
-          "score": 0.9183
+          "score": 0.9105
         },
         {
-          "id": "iaea-joint-convention-1",
-          "score": 0.9132
+          "id": "iaea-safeguards-1",
+          "score": 0.9102
+        },
+        {
+          "id": "iaea-radiation-safety-nssc-notice",
+          "score": 0.9012
         }
       ]
     },
@@ -14945,12 +14829,12 @@
           "score": 0.9452
         },
         {
-          "id": "codex-amr-1",
-          "score": 0.9176
+          "id": "codex-food-1",
+          "score": 0.9223
         },
         {
-          "id": "codex-food-1",
-          "score": 0.9145
+          "id": "codex-amr-1",
+          "score": 0.9176
         },
         {
           "id": "codex-food-safety-enforcement-decree",
@@ -14991,7 +14875,7 @@
         },
         {
           "id": "pred-ai-safety-redteaming-1",
-          "score": 0.921
+          "score": 0.9173
         }
       ]
     },
@@ -15032,10 +14916,6 @@
           "score": 0.8957
         },
         {
-          "id": "fatf-aml-cft-2",
-          "score": 0.8746
-        },
-        {
           "id": "imf-article-iv-2",
           "score": 0.8737
         },
@@ -15050,6 +14930,10 @@
         {
           "id": "wef-global-risks-2",
           "score": 0.8706
+        },
+        {
+          "id": "fsb-macroprudential-1",
+          "score": 0.8699
         }
       ]
     },
@@ -15127,12 +15011,12 @@
           "score": 0.9251
         },
         {
-          "id": "climate-002",
-          "score": 0.9237
+          "id": "climate-001",
+          "score": 0.9248
         },
         {
-          "id": "climate-001",
-          "score": 0.9187
+          "id": "climate-002",
+          "score": 0.9237
         },
         {
           "id": "ngfs-nature-risks-2",
@@ -15164,8 +15048,8 @@
           "score": 0.8777
         },
         {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.8742
+          "id": "oecd-anti-bribery-1",
+          "score": 0.8711
         }
       ]
     },
@@ -15206,6 +15090,14 @@
           "score": 0.958
         },
         {
+          "id": "unfccc-ndc-1",
+          "score": 0.9256
+        },
+        {
+          "id": "esg-1",
+          "score": 0.918
+        },
+        {
           "id": "unfccc-global-stocktake-1",
           "score": 0.9172
         },
@@ -15214,16 +15106,8 @@
           "score": 0.9163
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9152
-        },
-        {
           "id": "paris-ndc-climate-1",
           "score": 0.9057
-        },
-        {
-          "id": "unfccc-ndc-enforcement-decree",
-          "score": 0.905
         }
       ]
     },
@@ -15233,10 +15117,6 @@
         {
           "id": "basel-ewaste-1",
           "score": 0.9569
-        },
-        {
-          "id": "basel-transboundary-waste-1",
-          "score": 0.9255
         },
         {
           "id": "basel-hazardous-waste-1",
@@ -15253,6 +15133,10 @@
         {
           "id": "un-plastics-1",
           "score": 0.9085
+        },
+        {
+          "id": "basel-transboundary-waste-1",
+          "score": 0.9065
         }
       ]
     },
@@ -15281,7 +15165,7 @@
         },
         {
           "id": "who-ihr-1",
-          "score": 0.9052
+          "score": 0.9021
         }
       ]
     },
@@ -15330,16 +15214,16 @@
           "score": 0.9138
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9037
-        },
-        {
           "id": "unfccc-article6-1",
           "score": 0.8999
         },
         {
           "id": "g7-climate-2",
           "score": 0.8942
+        },
+        {
+          "id": "unfccc-ndc-1",
+          "score": 0.8907
         }
       ]
     },
@@ -15385,7 +15269,7 @@
         },
         {
           "id": "oecd-crs-1",
-          "score": 0.8807
+          "score": 0.8762
         },
         {
           "id": "imf-article-iv-2",
@@ -15431,35 +15315,6 @@
       ]
     },
     {
-      "id": "oecd-beps-pillar2-korea",
-      "neighbors": [
-        {
-          "id": "oecd-pillar2-globe-1",
-          "score": 0.9653
-        },
-        {
-          "id": "oecd-beps-1",
-          "score": 0.9592
-        },
-        {
-          "id": "oecd-pillar-two-1",
-          "score": 0.9422
-        },
-        {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.8993
-        },
-        {
-          "id": "oecd-beps-cbcr-1",
-          "score": 0.8979
-        },
-        {
-          "id": "oecd-mli-1",
-          "score": 0.8902
-        }
-      ]
-    },
-    {
       "id": "issb-esg-korea",
       "neighbors": [
         {
@@ -15497,7 +15352,7 @@
         },
         {
           "id": "codex-food-1",
-          "score": 0.9224
+          "score": 0.9174
         },
         {
           "id": "codex-contaminants-1",
@@ -15550,16 +15405,16 @@
       "id": "eu-ai-act-korea",
       "neighbors": [
         {
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.9377
+        },
+        {
           "id": "eu-ai-act-2",
           "score": 0.9368
         },
         {
           "id": "ai-high-impact-1",
           "score": 0.9291
-        },
-        {
-          "id": "pred-ai-safety-redteaming-1",
-          "score": 0.9266
         },
         {
           "id": "oecd-ai-principles-2",
@@ -15616,20 +15471,20 @@
           "score": 0.9291
         },
         {
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.9146
+        },
+        {
+          "id": "oecd-ai-1",
+          "score": 0.9106
+        },
+        {
           "id": "eu-ai-act-2",
           "score": 0.909
         },
         {
           "id": "oecd-ai-principles-2",
           "score": 0.9058
-        },
-        {
-          "id": "ai-basic-act-labeling-transparency-1",
-          "score": 0.9051
-        },
-        {
-          "id": "pred-ai-safety-redteaming-1",
-          "score": 0.9043
         }
       ]
     },
@@ -15646,7 +15501,7 @@
         },
         {
           "id": "pred-ai-safety-redteaming-1",
-          "score": 0.9218
+          "score": 0.9163
         },
         {
           "id": "ai-basic-act-labeling-transparency-1",
@@ -15674,6 +15529,10 @@
           "score": 0.9002
         },
         {
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.899
+        },
+        {
           "id": "oecd-ai-principles-2",
           "score": 0.8986
         },
@@ -15684,10 +15543,6 @@
         {
           "id": "ai-basic-act-labeling-transparency-1",
           "score": 0.8909
-        },
-        {
-          "id": "ai-high-impact-1",
-          "score": 0.8907
         }
       ]
     },
@@ -15741,7 +15596,7 @@
         },
         {
           "id": "fatf-aml-cft-2",
-          "score": 0.8982
+          "score": 0.9001
         },
         {
           "id": "oecd-civic-space-1",
@@ -15758,15 +15613,11 @@
         },
         {
           "id": "fatf-crypto-1",
-          "score": 0.9157
+          "score": 0.912
         },
         {
           "id": "fatf-ubo-registry-1",
           "score": 0.9091
-        },
-        {
-          "id": "fatf-aml-cft-2",
-          "score": 0.9089
         },
         {
           "id": "oecd-civic-space-1",
@@ -15775,6 +15626,10 @@
         {
           "id": "fatf-proliferation-financing-1",
           "score": 0.9065
+        },
+        {
+          "id": "fatf-beneficial-ownership-1",
+          "score": 0.9047
         }
       ]
     },
@@ -15790,10 +15645,6 @@
           "score": 0.9259
         },
         {
-          "id": "who-ihr-1",
-          "score": 0.9121
-        },
-        {
           "id": "covid-1",
           "score": 0.9109
         },
@@ -15804,6 +15655,10 @@
         {
           "id": "who-pandemic-agreement-korea",
           "score": 0.9095
+        },
+        {
+          "id": "who-pandemic-agreement-korea-1",
+          "score": 0.9058
         }
       ]
     },
@@ -15811,16 +15666,16 @@
       "id": "eudi-mobile-rrn-1",
       "neighbors": [
         {
+          "id": "digitalid-1",
+          "score": 0.9032
+        },
+        {
           "id": "digital-id-2",
           "score": 0.8873
         },
         {
           "id": "komsco-pass-1",
           "score": 0.8829
-        },
-        {
-          "id": "digitalid-1",
-          "score": 0.8744
         },
         {
           "id": "eu-gdpr-pipa-enforcement-decree",
@@ -15848,10 +15703,6 @@
           "score": 0.8856
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.8823
-        },
-        {
           "id": "oecd-dac-oda-korea",
           "score": 0.8812
         },
@@ -15861,6 +15712,10 @@
         },
         {
           "id": "ngfs-data-2",
+          "score": 0.8799
+        },
+        {
+          "id": "iea-carbon-neutrality-commission-1",
           "score": 0.8799
         }
       ]
@@ -15889,14 +15744,18 @@
           "score": 0.8769
         },
         {
-          "id": "eu-cra-product-cyber-1",
-          "score": 0.8743
+          "id": "eu-cra-1",
+          "score": 0.876
         }
       ]
     },
     {
       "id": "eu-nis2-cyber-1",
       "neighbors": [
+        {
+          "id": "pred-ai-safety-redteaming-1",
+          "score": 0.8919
+        },
         {
           "id": "budapest-cybercrime-1",
           "score": 0.8908
@@ -15908,10 +15767,6 @@
         {
           "id": "eu-cra-product-cyber-1",
           "score": 0.8881
-        },
-        {
-          "id": "quantum-nist-1",
-          "score": 0.8839
         },
         {
           "id": "iaea-nuclear-security-1",
@@ -15928,7 +15783,7 @@
       "neighbors": [
         {
           "id": "eu-cra-1",
-          "score": 0.9133
+          "score": 0.9148
         },
         {
           "id": "cybersecurity-1",
@@ -15956,20 +15811,12 @@
       "id": "oecd-pillar2-globe-1",
       "neighbors": [
         {
-          "id": "oecd-beps-pillar2-korea",
-          "score": 0.9653
-        },
-        {
           "id": "oecd-beps-1",
-          "score": 0.9601
+          "score": 0.9525
         },
         {
           "id": "oecd-pillar-two-1",
           "score": 0.9498
-        },
-        {
-          "id": "oecd-transfer-pricing-1",
-          "score": 0.9071
         },
         {
           "id": "oecd-beps-cbcr-1",
@@ -15978,6 +15825,14 @@
         {
           "id": "pillar-one-1",
           "score": 0.9009
+        },
+        {
+          "id": "oecd-transfer-pricing-1",
+          "score": 0.8988
+        },
+        {
+          "id": "oecd-crs-aeoi-1",
+          "score": 0.8953
         }
       ]
     },
@@ -15985,16 +15840,16 @@
       "id": "fatf-travel-rule-1",
       "neighbors": [
         {
-          "id": "fatf-001",
-          "score": 0.956
-        },
-        {
           "id": "fatf-crypto-1",
-          "score": 0.9492
+          "score": 0.9465
         },
         {
           "id": "fatf-virtual-assets-3",
           "score": 0.9445
+        },
+        {
+          "id": "fatf-001",
+          "score": 0.9444
         },
         {
           "id": "fatf-travel-rule-fiu-guidance",
@@ -16030,12 +15885,12 @@
           "score": 0.8844
         },
         {
-          "id": "oecd-anti-bribery-1",
-          "score": 0.8842
+          "id": "ilo-core-conventions-1",
+          "score": 0.8819
         },
         {
-          "id": "maritime-recycling-1",
-          "score": 0.8838
+          "id": "uncac-anti-corruption-1",
+          "score": 0.8819
         }
       ]
     },
@@ -16044,7 +15899,7 @@
       "neighbors": [
         {
           "id": "ilo-seafarers-1",
-          "score": 0.961
+          "score": 0.9543
         },
         {
           "id": "ilo-labor-1",
@@ -16072,28 +15927,28 @@
       "id": "imo-marpol-annex-vi-1",
       "neighbors": [
         {
-          "id": "imo-sulphur-1",
-          "score": 0.9423
-        },
-        {
-          "id": "imo-sulphur-2020-1",
-          "score": 0.9343
+          "id": "imo-ghg-shipping-1",
+          "score": 0.9362
         },
         {
           "id": "imo-marpol-enforcement-decree",
-          "score": 0.9341
+          "score": 0.9361
+        },
+        {
+          "id": "imo-sulphur-2020-1",
+          "score": 0.9284
+        },
+        {
+          "id": "imo-sulphur-1",
+          "score": 0.9278
         },
         {
           "id": "imo-marpol-1",
-          "score": 0.9244
+          "score": 0.9189
         },
         {
-          "id": "imo-anti-fouling-1",
-          "score": 0.9024
-        },
-        {
-          "id": "imo-ghg-shipping-1",
-          "score": 0.893
+          "id": "maritime-recycling-1",
+          "score": 0.902
         }
       ]
     },
@@ -16102,11 +15957,7 @@
       "neighbors": [
         {
           "id": "iaea-nuclear-safety-1",
-          "score": 0.9254
-        },
-        {
-          "id": "iaea-nuclear-safety-standards-1",
-          "score": 0.9132
+          "score": 0.9226
         },
         {
           "id": "iaea-nuclear-security-1",
@@ -16121,8 +15972,12 @@
           "score": 0.9058
         },
         {
-          "id": "iaea-energy-1",
-          "score": 0.9052
+          "id": "iaea-safeguards-1",
+          "score": 0.9029
+        },
+        {
+          "id": "iaea-nuclear-safety-standards-1",
+          "score": 0.8962
         }
       ]
     },
@@ -16143,7 +15998,7 @@
         },
         {
           "id": "mtcr-export-control-1",
-          "score": 0.89
+          "score": 0.8901
         },
         {
           "id": "mtcr-dual-use-2",
@@ -16158,10 +16013,6 @@
     {
       "id": "ottawa-mine-ban-1",
       "neighbors": [
-        {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.8917
-        },
         {
           "id": "oecd-mne-1",
           "score": 0.8864
@@ -16179,8 +16030,12 @@
           "score": 0.8771
         },
         {
-          "id": "opcw-cwc-national-authority-2",
-          "score": 0.8752
+          "id": "opcw-cwc-assistance-2",
+          "score": 0.875
+        },
+        {
+          "id": "ilo-occupational-safety-1",
+          "score": 0.8728
         }
       ]
     },
@@ -16204,12 +16059,12 @@
           "score": 0.8936
         },
         {
-          "id": "unhcr-refugee-convention-1",
-          "score": 0.8902
-        },
-        {
           "id": "crc-optional-protocol-1",
           "score": 0.8889
+        },
+        {
+          "id": "ungp-bhr-1",
+          "score": 0.8888
         }
       ]
     },
@@ -16226,15 +16081,15 @@
         },
         {
           "id": "un-crc-1",
-          "score": 0.8629
+          "score": 0.8669
+        },
+        {
+          "id": "oecd-anti-bribery-1",
+          "score": 0.8605
         },
         {
           "id": "crc-juvenile-justice-2",
           "score": 0.859
-        },
-        {
-          "id": "oecd-anti-bribery-1",
-          "score": 0.8589
         },
         {
           "id": "ilo-forced-labor-1",
@@ -16263,7 +16118,7 @@
         },
         {
           "id": "unhcr-refugee-convention-1",
-          "score": 0.8638
+          "score": 0.8636
         },
         {
           "id": "who-diabetes-1",
@@ -16304,10 +16159,6 @@
       "id": "eiti-extractive-transparency-1",
       "neighbors": [
         {
-          "id": "oecd-crs-1",
-          "score": 0.9031
-        },
-        {
           "id": "issb-sustainability-1",
           "score": 0.8966
         },
@@ -16326,6 +16177,10 @@
         {
           "id": "oecd-mne-1",
           "score": 0.8917
+        },
+        {
+          "id": "issb-esg-disclosure-3",
+          "score": 0.8912
         }
       ]
     },
@@ -16391,6 +16246,10 @@
       "id": "fido-passkey-auth-1",
       "neighbors": [
         {
+          "id": "digitalid-1",
+          "score": 0.8723
+        },
+        {
           "id": "digital-id-2",
           "score": 0.8707
         },
@@ -16401,10 +16260,6 @@
         {
           "id": "eu-gdpr-pipa-enforcement-decree",
           "score": 0.8632
-        },
-        {
-          "id": "digitalid-1",
-          "score": 0.8614
         },
         {
           "id": "psd2-open-banking-1",
@@ -16449,10 +16304,6 @@
       "id": "cape-town-aircraft-protocol-1",
       "neighbors": [
         {
-          "id": "wipo-patent-1",
-          "score": 0.8935
-        },
-        {
           "id": "uncitral-insolvency-1",
           "score": 0.8903
         },
@@ -16461,16 +16312,20 @@
           "score": 0.8879
         },
         {
-          "id": "pred-tokenized-securities-1",
-          "score": 0.8866
-        },
-        {
           "id": "iaea-nuclear-liability-1",
           "score": 0.8857
         },
         {
-          "id": "chemical-weapons-cwc-1",
-          "score": 0.8856
+          "id": "fao-psma-iuu-1",
+          "score": 0.8846
+        },
+        {
+          "id": "artemis-accords-space-1",
+          "score": 0.8845
+        },
+        {
+          "id": "uncitral-transport-2",
+          "score": 0.8837
         }
       ]
     },
@@ -16487,7 +16342,11 @@
         },
         {
           "id": "wipo-copyright-1",
-          "score": 0.8662
+          "score": 0.8706
+        },
+        {
+          "id": "korus-ip-enforcement",
+          "score": 0.8651
         },
         {
           "id": "wco-ipr-border-2",
@@ -16496,10 +16355,6 @@
         {
           "id": "wipo-trademark-law-2",
           "score": 0.863
-        },
-        {
-          "id": "wada-tue-1",
-          "score": 0.8628
         }
       ]
     },
@@ -16507,12 +16362,16 @@
       "id": "paris-ndc-climate-1",
       "neighbors": [
         {
+          "id": "unfccc-ndc-1",
+          "score": 0.9394
+        },
+        {
           "id": "unfccc-ndc-enforcement-decree",
           "score": 0.9352
         },
         {
-          "id": "unfccc-ndc-1",
-          "score": 0.9296
+          "id": "esg-1",
+          "score": 0.9182
         },
         {
           "id": "unfccc-global-stocktake-1",
@@ -16525,10 +16384,6 @@
         {
           "id": "unfccc-ccus-3",
           "score": 0.896
-        },
-        {
-          "id": "esg-1",
-          "score": 0.8957
         }
       ]
     },
@@ -16565,12 +16420,12 @@
       "id": "ai-basic-act-labeling-transparency-1",
       "neighbors": [
         {
-          "id": "ai-002",
-          "score": 0.9339
+          "id": "ai-1",
+          "score": 0.9592
         },
         {
-          "id": "ai-1",
-          "score": 0.9171
+          "id": "ai-002",
+          "score": 0.9339
         },
         {
           "id": "eu-ai-act-2",
@@ -16585,8 +16440,8 @@
           "score": 0.9131
         },
         {
-          "id": "pred-ai-safety-redteaming-1",
-          "score": 0.912
+          "id": "eu-ai-act-korea",
+          "score": 0.9112
         }
       ]
     },
@@ -16595,27 +16450,27 @@
       "neighbors": [
         {
           "id": "eu-ai-act-korea",
-          "score": 0.9266
+          "score": 0.9377
         },
         {
           "id": "eu-ai-act-2",
-          "score": 0.924
-        },
-        {
-          "id": "ai-fria-1",
-          "score": 0.9218
+          "score": 0.9226
         },
         {
           "id": "unesco-ai-ethics-2",
-          "score": 0.921
+          "score": 0.9173
+        },
+        {
+          "id": "ai-fria-1",
+          "score": 0.9163
         },
         {
           "id": "oecd-ai-principles-2",
-          "score": 0.9188
+          "score": 0.9157
         },
         {
-          "id": "oecd-ai-1",
-          "score": 0.9139
+          "id": "ai-high-impact-1",
+          "score": 0.9146
         }
       ]
     },
@@ -16624,27 +16479,27 @@
       "neighbors": [
         {
           "id": "bis-blueprint-1",
-          "score": 0.922
+          "score": 0.9167
         },
         {
-          "id": "ifrs-sustainability-1",
-          "score": 0.8964
+          "id": "bis-agora-1",
+          "score": 0.89
         },
         {
-          "id": "oecd-crs-1",
-          "score": 0.8914
+          "id": "iosco-crypto-2",
+          "score": 0.8887
         },
         {
-          "id": "issb-kssb-roadmap-2026",
-          "score": 0.8909
+          "id": "cbdc-1",
+          "score": 0.8849
         },
         {
-          "id": "state-planning-1",
-          "score": 0.8908
+          "id": "fatf-crypto-1",
+          "score": 0.8844
         },
         {
-          "id": "cape-town-aircraft-protocol-1",
-          "score": 0.8866
+          "id": "wipo-patent-law-treaty-2",
+          "score": 0.8791
         }
       ]
     }

@@ -6,133 +6,17 @@
 import type { MechanisticEvidence } from "./echoPatterns";
 
 export const mechanisticEvidenceMap: Record<string, MechanisticEvidence> = {
-  // ── CBDC ─────────────────────────────────────────────────────────────
-  "cbdc-001": {
+  "crypto-tax-1": {
     citations: [
       {
-        source: "BIS Papers No 114 · CBDC survey",
-        url: "https://www.bis.org/publications/paper-114-ready-steady-go-results-third-bis-survey-central-bank-digital-currency.pdf",
+        side: 'korean',
+        source: 'National Law Information Center · Crypto-asset information exchange notice, Article 2(1)',
+        url: 'https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000273080',
         quote:
-          "BIS Paper 114, published in January 2021, reports a late-2020 survey: 86% of responding central banks were engaged in CBDC work, about 60% were conducting experiments or proofs of concept, and 14% were moving toward development and pilot arrangements. This does not establish a decision to issue a CBDC.",
-      },
-      {
-        source: "Atlantic Council CBDC Tracker",
-        url: "https://www.atlanticcouncil.org/cbdctracker/",
-        quote:
-          "The Atlantic Council GeoEconomics Center's Central Bank Digital Currency (CBDC) Tracker catalogues retail and wholesale CBDC projects worldwide.",
-      },
-      {
-        source: "BOK CBDC Portal · Project Hangang",
-        url: "https://www.bok.or.kr/portal/submain/submain/cbdc.do?menuNo=201136",
-        quote:
-          "디지털화폐 활용성 테스트(프로젝트 한강) 기관용 디지털화폐를 기반으로 미래 디지털화폐 인프라를 시범 구축하고, 국민들이 실제 환경에서 디지털통화를 직접 사용하고 체험해보는 프로젝트입니다.",
+          'The notice must be interpreted in line with the information exchange agreements and the OECD Crypto-Asset Reporting Framework (CARF). Reporting companies must follow both unless the notice says otherwise.',
         quoteKo:
-          "이번 활용성 테스트에서는 일반 국민들 누구나 직접 현금처럼 이용할 수 있는 범용 디지털화폐 대신, 은행 등 금융기관만 이용할 수 있는 기관용 디지털화폐를 중심에 두고, 이를 기반으로 은행들이 고객들에게 발행하는 예금 토큰과 같은 다양한 민간 디지털 통화들을 아우를 수 있는 디지털화폐 네트워크를 시범 구축하였습니다.",
-      },
-    ],
-    intermediaries: [
-      {
-        name: "Bank for International Settlements (BIS) Innovation Hub",
-        type: "standard-setting body",
-        references: ["CBDC pilots", "Project Hangang"],
-        url: "https://www.bis.org/publications/paper-114-ready-steady-go-results-third-bis-survey-central-bank-digital-currency.pdf",
-      },
-    ],
-  },
-
-  // ── AI Basic Act ───────────────────────────────────────────────────
-  "ai-001": {
-    citations: [
-      {
-        source: "National Law Information Center · AI Framework Act",
-        url: "https://www.law.go.kr/lsInfoP.do?lsId=014820",
-        quote:
-          "「인공지능 기본법」(2025.1 공포, 2026.1 시행) imposes advance-notice duties for high-risk and generative AI use and a labeling duty on generative-AI outputs — content that is hard to distinguish from reality must be clearly marked — transposing the EU transparency vocabulary into Korean statute articles and enforcement decrees.",
-        quoteKo:
-          '「인공지능 기본법」(2025.1 공포, 2026.1 시행): 고위험 AI 및 생성형 AI 이용 시 사전 고지 의무 + 생성형 AI 산출물 라벨링 의무 (현실과 구분 어려운 가상콘텐츠 등 명확히 표시). 시행령(대통령령 제36053호, 2026.1.22): 생성AI 공개 서비스 시 입력정보 고지·출력물 표시 의무.',
-      },
-      {
-        source: 'EU AI Act (Regulation 2024/1689) · Article 50(2)',
-        url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689',
-        quote:
-          'Article 50(2): Providers of AI systems, including general-purpose AI models, generating synthetic audio, image, video or text content, shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated. Providers shall ensure that technical solutions are effective, interoperable, robust and reliable as far as this is technically feasible.',
-      },
-      {
-        source: 'EU Digital Services Act (Regulation 2022/2065)',
-        url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065',
-        quote:
-          'The DSA complements the AI Act by requiring platforms to mitigate systemic risks from illegal content and manipulated media, including deepfakes on VLOPs.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OECD Working Party on AI Governance / GPAI community of practice',
-        member: 'MSIT / NIA liaison track',
-        role: 'domestic AI principles alignment with OECD AI Principles',
-        url: 'https://oecd.ai/en/',
-      },
-      {
-        body: 'National AI Committee (국가인공지능전략위원회)',
-        member: 'Presidential-level AI strategy body under AI Framework Act',
-        role: 'mirrors institutional coordination role of EU AI Office',
-        url: 'https://www.law.go.kr/lsInfoP.do?lsId=014820',
-      },
-    ],
-    publicComments: [
-      {
-        body: 'AI Framework Act enforcement decree — 제정안 입법예고 (MSIT 2025)',
-        url: 'https://opinion.lawmaking.go.kr/gcom/ogLmPp/84360',
-        citesGlobal: true,
-        summary: 'Implementing rules for generative-AI labeling and high-risk notice duties; EU-style transparency vocabulary during public comment.',
-      },
-      {
-        body: 'AI Framework Act enforcement decree partial amendment 입법예고 (MSIT 2026-0603)',
-        url: 'https://opinion.lawmaking.go.kr/gcom/ogLmPp/86822',
-        citesGlobal: true,
-        summary: '2026 follow-on enforcement-decree amendment notice for AI Basic Act operational rules.',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'Korea Internet & Security Agency (KISA)',
-        type: 'technical agency',
-        references: ['AI safety', 'deepfake detection', 'EU AI Act alignment'],
-        url: 'https://www.kisa.or.kr/',
-      },
-      {
-        name: 'Korea AI Safety Institute (AISI)',
-        type: 'technical agency',
-        references: ['AI safety evaluation', 'GPAI risk'],
-        url: 'https://www.msit.go.kr/',
-      },
-    ],
-  },
-  // Pattern-id alias used by patterns.ts
-  "ai-1": {
-    citations: [
-      {
-        source: 'EU AI Act Art. 50(2) + Korea AI Framework Act',
-        url: 'https://www.law.go.kr/lsInfoP.do?lsId=014820',
-        quote:
-          'Synthetic-media transparency and high-risk notice duties echo EU AI Act vocabulary in the Korean AI Framework Act and enforcement decrees.',
-        quoteKo:
-          'EU AI법 합성미디어 투명성·고위험 고지 어휘가 인공지능 기본법·시행령에 반영.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OECD AI Principles community / GPAI',
-        member: 'MSIT',
-        role: 'soft-law to statute bridge',
-        url: 'https://oecd.ai/en/ai-principles',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'KISA',
-        type: 'technical agency',
-        references: ['AI labeling', 'deepfake'],
-        url: 'https://www.kisa.or.kr/',
+          '① 이 고시는 정보교환협정과 「OECD 암호화자산 자동정보교환체계(Crypto Asset Reporting Framework)」(이하 "CARF"라 한다)에 부합하도록 해석하여야 하며 보고의무 암호화자산사업자는 이 고시에서 특별히 정하는 경우를 제외하고는 정보교환협정과 CARF에 따라야 한다.',
+        namesGlobal: 'Crypto Asset Reporting Framework',
       },
     ],
   },
@@ -177,103 +61,6 @@ export const mechanisticEvidenceMap: Record<string, MechanisticEvidence> = {
     ],
   },
 
-  // ── FATF Travel Rule (Virtual Assets) ───────────────────────────────
-  "fatf-crypto-001": {
-    citations: [
-      {
-        source: "FATF Recommendations · R.15 VASPs & R.16 Travel Rule",
-        url: "https://www.fatf-gafi.org/en/topics/fatf-recommendations.html",
-        quote:
-          "The FATF Recommendations (especially R.15 on VASPs and the Travel Rule) oblige jurisdictions to regulate virtual asset service providers, mandate originator/beneficiary information sharing, and screen cross-border transactions; member states amend financial intelligence and asset protection laws to implement these standards. Recommendation 16 requires originating VASPs to obtain, hold, and transmit required originator and beneficiary information to the beneficiary VASP when transferring virtual assets.",
-      },
-      {
-        source: "National Law Information Center · Specific Financial Information Act",
-        url: "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%8A%B9%EC%A0%95%EA%B8%88%EC%9C%B5%EA%B1%B0%EB%9E%98%EC%A0%95%EB%B3%B4%EC%9D%98%EB%B3%B4%EA%B3%A0%EB%B0%8F%EC%9D%B4%EC%9A%A9%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0",
-        quote:
-          '「특정금융거래정보의보고및이용등에관한법률」 개정(2024~): VASP 진입규제 강화(주주·최소4명 AML전담인력·독립감사 기능)·재신고(3개월). Travel Rule 확대(2027.1.1): 국내 VASP간 전액 의무(현행 100만원 한도 폐지). 해외VASP·개인지갑 리스크등급(저위해허용·고위해금지)·1,000만원 이상 의심거래 KoFIU 의무신고. 「가상자산이용자보호법」(2024.7.19 시행): 고객자산 분리·오프라인 보관·보험·내부자거래·시세조작 금지. 금융위원회(FSC)·금융정보분석원(KoFIU).',
-        quoteKo:
-          '「특정금융거래정보의보고및이용등에관한법률」 개정(2024~): VASP 진입규제 강화(주주·최소4명 AML전담인력·독립감사 기능)·재신고(3개월). Travel Rule 확대(2027.1.1): 국내 VASP간 전액 의무(현행 100만원 한도 폐지). 해외VASP·개인지갑 리스크등급(저위해허용·고위해금지)·1,000만원 이상 의심거래 KoFIU 의무신고. 「가상자산이용자보호법」(2024.7.19 시행): 고객자산 분리·오프라인 보관·보험·내부자거래·시세조작 금지. 금융위원회(FSC)·금융정보분석원(KoFIU).',
-      },
-    ],
-    intermediaries: [
-      {
-        name: "Korea Financial Intelligence Unit (KoFIU)",
-        type: "regulatory agency",
-        references: ["FATF mutual evaluation", "virtual asset AML", "travel rule"],
-        url: "https://www.kofiu.go.kr/",
-      },
-    ],
-  },
-
-  "fatf-001": {
-    citations: [
-      {
-        source: "National Law Information Center · Specific Financial Information Act",
-        url: "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%8A%B9%EC%A0%95%EA%B8%88%EC%9C%B5%EA%B1%B0%EB%9E%98%EC%A0%95%EB%B3%B4%EC%9D%98%EB%B3%B4%EA%B3%A0%EB%B0%8F%EC%9D%B4%EC%9A%A9%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0",
-        quote:
-          "Amendments to Korea's Specific Financial Information Act introduced travel-rule compliance for virtual-asset service providers, requiring collection and transmission of originator/beneficiary information — matching FATF Recommendation 16.",
-        quoteKo:
-          '「특정금융거래정보의 보고 및 이용 등에 관한 법률」 개정은 가상자산사업자에 대한 트래블 룰 준수를 도입하여 송·수신자 정보 수집·전송을 의무화 — FATF 권고 16호와 일치합니다.',
-      },
-      {
-        source: "FATF Travel Rule Guidance",
-        url: "https://www.fatf-gafi.org/en/publications/fatfrecommendations/documents/guidance-rba-virtual-assets-2021.html",
-        quote:
-          "FATF Recommendation 16 requires countries to ensure that originating VASPs obtain and hold required originator information and beneficiary information, and submit it to the beneficiary VASP.",
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'FATF / Asia-Pacific Group on Money Laundering',
-        member: 'KoFIU / FSC',
-        role: 'mutual evaluation and VASP Travel Rule implementation',
-        url: 'https://www.fatf-gafi.org/',
-      },
-    ],
-    publicComments: [
-      {
-        body: 'Specific Financial Information Act enforcement decree 일부개정 입법예고 (FSC 2026)',
-        url: 'https://opinion.lawmaking.go.kr/gcom/ogLmPp/86196',
-        citesGlobal: true,
-        summary: 'VASP / Travel Rule related implementing-rule notice under 특정금융정보법; cites FATF R.15/R.16 framing.',
-      },
-      {
-        body: 'FSC 감독규정 개정안 입법예고 — 특정금융정보법 연계 (2026.3.30–5.11)',
-        url: 'https://www.fsc.go.kr/no010101/86589',
-        citesGlobal: true,
-        summary: 'FSC supervisory-regulation amendment notice for VASP registration review and related AML duties.',
-      },
-    ],
-    intermediaries: [
-      {
-        name: "Korea Financial Intelligence Unit (KoFIU)",
-        type: "regulatory agency",
-        references: ["FATF mutual evaluation", "virtual asset AML"],
-        url: "https://www.kofiu.go.kr/",
-      },
-    ],
-  },
-
-  // ── IMO Sulphur Cap ────────────────────────────────────────────────
-  "imo-sulphur-001": {
-    citations: [
-      {
-        source: "IMO · Sulphur 2020",
-        url: "https://www.imo.org/en/mediacentre/hottopics/pages/sulphur-2020.aspx",
-        quote:
-          "From 1 January 2020, the limit for sulphur in fuel oil used on board ships operating outside designated Emission Control Areas is reduced to 0.50% m/m (mass by mass); within ECAs the limit remains 0.10%.",
-      },
-      {
-        source: "National Law Information Center · Marine Environment Management Act · 제44조 (fuel-oil sulphur standards)",
-        url: "https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000395144",
-        quote:
-          "Korean port-state-control and ship-fuel regulations reference MARPOL Annex VI sulphur limits (0.50% global cap / 0.10% ECA cap), transposing the IMO standard into domestic enforcement.",
-        quoteKo:
-          "「해양환경관리법」(2019.7.2 시행령 개정): 외항선 0.5%(2020.1.1), 내항선·어선 0.5%(2021.1.1). 연료유 황함량 초과 사용 시 1년 이하 징역 또는 1천만원 이하 벌금(제129조). 「항만지역 대기질 개선 특별법」: 주요항만 ECA 0.1%(2020.9.1) — MARPOL 부속서 VI IMO 기준의 국내 이행.",
-      },
-    ],
-  },
-
   // ── IMO GHG Strategy → Korea Maritime Decarbonization ───────────────
   // Verified primary-source citations (2026-07-07): the IMO 2023 GHG Strategy
   // page (MEPC.377(80)) and the law.go.kr revision-reason page for the Marine
@@ -300,1027 +87,649 @@ export const mechanisticEvidenceMap: Record<string, MechanisticEvidence> = {
       },
     ],
   },
-
-  // ── UN CRC → Child Welfare Act (round-9 D→A: explicit statutory citation) ──
-  // 아동복지법 제4조 제6항 names the Convention on the Rights of the Child by its
-  // formal Korean title 「아동의 권리에 관한 협약」 — an explicit statutory reference,
-  // not merely parallel content. CRC adopted 1989 → ROK ratified 1991 → statute
-  // (global-first + citation linkage = tier A).
-  "un-crc-1": {
+  'cbdc-1': {
     citations: [
       {
-        source: "UN Convention on the Rights of the Child (adopted 20 Nov 1989; in force 2 Sep 1990; ROK ratified 20 Nov 1991)",
-        url: "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child",
-        quote:
-          "The CRC establishes binding obligations on states parties to protect children from all forms of physical or mental violence, injury, abuse and neglect (Art. 19) and to undertake all appropriate legislative and administrative measures to implement the rights recognised in the Convention (Art. 4).",
-      },
-      {
-        source: "National Law Information Center · Child Welfare Act (아동복지법) Art. 4(6)",
-        url: "https://www.law.go.kr/법령/아동복지법/제4조",
-        quote:
-          "Article 4(6) of Korea's Child Welfare Act requires the State and local governments to establish and implement policies to promote the rights and welfare of children 'as provided in the Convention on the Rights of the Child' — an explicit statutory citation of the treaty by its formal title.",
-        quoteKo:
-          "「아동복지법」 제4조 제6항: 국가와 지방자치단체는 「아동의 권리에 관한 협약」에서 규정한 아동의 권리 및 복지 증진 등을 위하여 필요한 시책을 수립·시행하고 …",
+        side: 'korean',
+        source: 'Bank of Korea and BIS joint report, October 2023',
+        url: 'https://www.bis.org/publ/othp77.htm',
+        quote: 'This joint report represents the Bank of Korea\'s own approach to CBDC after considering the BIS\'s input.',
+        namesGlobal: 'BIS\'s input',
       },
     ],
   },
-
-  // ── CEDAW → Framework Act on Gender Equality (round-9 D→A: explicit citation) ──
-  // 양성평등기본법 제11조 lists monitoring the implementation of "유엔여성차별철폐협약"
-  // (CEDAW) among the Gender Equality Committee's deliberation matters, and 제40조
-  // requires submission of the CEDAW implementation report — a live statutory
-  // reference. CEDAW 1979/1981 → ROK ratified 1984 → statute (global-first).
-  "cedaw-gender-1": {
+  'ai-1': {
     citations: [
       {
-        source: "UN Convention on the Elimination of All Forms of Discrimination against Women (CEDAW; adopted 18 Dec 1979; in force 3 Sep 1981; ROK ratified 1984)",
-        url: "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-elimination-all-forms-discrimination-against-women",
-        quote:
-          "CEDAW Articles 2 and 3 oblige states parties to embody the principle of equality of men and women in national legislation and to take all appropriate measures, including legislation, to ensure the full development and advancement of women.",
-      },
-      {
-        source: "National Law Information Center · Framework Act on Gender Equality (양성평등기본법) Arts. 11, 40",
-        url: "https://www.law.go.kr/법령/양성평등기본법/제11조",
-        quote:
-          "Article 11 of Korea's Framework Act on Gender Equality lists, among the Gender Equality Committee's deliberation matters, 'monitoring the implementation of the UN Convention on the Elimination of All Forms of Discrimination against Women and other women-related international treaties concluded by the Republic of Korea'; Article 40 requires the government to submit the CEDAW implementation report — an explicit statutory reference to the treaty.",
-        quoteKo:
-          "「양성평등기본법」 제11조: 양성평등위원회는 「유엔여성차별철폐협약 등 대한민국이 체결한 여성 관련 국제조약 이행 점검에 관한 사항」을 심의한다. 제40조: 유엔여성차별철폐협약 이행보고서 제출.",
+        side: 'korean',
+        source: 'Science ministry · AI transparency guideline, foreign examples',
+        url: 'https://www.msit.go.kr/bbs/view.do?sCode=user&mId=102&mPid=100&bbsSeqNo=81&nttSeqNo=3148988',
+        quote: 'The guideline lists the EU AI Act: a transparency duty to state that content was generated by AI, and a duty on those who deploy deepfake systems to disclose that the content is artificial.',
+        quoteKo: '인공지능법(EU AI Act, (’24.5)) - 범용 AI 모델 관련 콘텐츠가 AI에 의해 생성되었음을 명시하는 투명성 의무 규정 - 딥페이크를 구성하는 이미지, 음성 또는 비디오 콘텐츠를 생성하거나 조작하는 인공지능시스템의 배포자는 해당 콘텐츠가 인위적으로 생성 또는 조작되었다는 것을 공개',
+        namesGlobal: 'EU AI Act',
       },
     ],
   },
-
-  // ── OECD BEPS / Global Minimum Tax ─────────────────────────────────
-  "oecd-beps-001": {
-    citations: [
-      {
-        source: "National Law Information Center · International Tax Coordination Act",
-        url: "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EC%A0%9C%EC%A1%B0%EC%84%B8%EC%A1%B0%EC%A0%95%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0",
-        quote:
-          '「국제조세조정에 관한 법률」 개정(2022.12.23): IIR·UTPR 도입, 2024년 회계연도부터 적용(연결매출 €750M 이상 MNE). 2023.12.31 추가개정: UTPR 2025년 시행 연기. 2024.12.10 세법개정: UTPR 안전항구·영구안전항구·GloBE 손실선택권·소득법인세법 일부 정비. 2025.2.28·3.21 시행령·시행규칙 개정: OECD 2024.6 행정지침 반영. 기획재정부·국세청.',
-        quoteKo:
-          '「국제조세조정에 관한 법률」 개정(2022.12.23): IIR·UTPR 도입, 2024년 회계연도부터 적용(연결매출 €750M 이상 MNE). 2023.12.31 추가개정: UTPR 2025년 시행 연기. 2024.12.10 세법개정: UTPR 안전항구·영구안전항구·GloBE 손실선택권·소득법인세법 일부 정비. 2025.2.28·3.21 시행령·시행규칙 개정: OECD 2024.6 행정지침 반영. 기획재정부·국세청.',
-      },
-      {
-        source: "OECD Inclusive Framework · BEPS 2.0 Pillar Two / GloBE Model Rules",
-        url: "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0506",
-        quote:
-          "The OECD Inclusive Framework on BEPS 2.0 Pillar Two introduces a global minimum effective tax rate of 15% for large multinational enterprises through the Income Inclusion Rule (IIR) and Undertaxed Profits Rule (UTPR); member jurisdictions transpose the GloBE Model Rules into domestic international tax adjustment acts.",
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OECD/G20 Inclusive Framework on BEPS',
-        member: 'Ministry of Economy and Finance (Korea)',
-        role: 'Pillar Two model-rule transposition into 국제조세조정법',
-        url: 'https://www.oecd.org/en/topics/policy-issues/base-erosion-and-profit-shifting-beps.html',
-      },
-    ],
-    publicComments: [
-      {
-        body: 'MOEF / NTS Pillar Two implementing track (국제조세조정법 · GloBE 행정지침 반영)',
-        url: 'https://www.law.go.kr/법령/국제조세조정에관한법률',
-        citesGlobal: true,
-        summary: '2024–2025 statute and sub-decree revisions reference OECD Pillar Two administrative guidance (LEGAL-0506).',
-      },
-    ],
-    intermediaries: [
-      {
-        name: "Ministry of Economy and Finance (MOEF) Tax Policy Division",
-        type: "ministry",
-        references: ["OECD BEPS", "Pillar Two", "global minimum tax"],
-        url: "https://www.mof.go.kr/",
-      },
-      {
-        name: 'Korea Institute of Public Finance (KIPF)',
-        type: 'think-tank',
-        references: ['GloBE', 'international tax'],
-        url: 'https://www.kipf.re.kr/',
-      },
-    ],
-  },
-  "oecd-beps-1": {
-    citations: [
-      {
-        source: 'OECD Pillar Two GloBE + 국제조세조정법',
-        url: 'https://www.law.go.kr/법령/국제조세조정에관한법률',
-        quote: 'Domestic IIR/UTPR rules transpose OECD GloBE Model Rules for large MNEs.',
-        quoteKo: '연결매출 기준 MNE에 대한 IIR·UTPR 등 글로벌 최저한세 국내 도입.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OECD Inclusive Framework on BEPS',
-        member: 'MOEF',
-        role: 'member jurisdiction implementing Pillar Two',
-        url: 'https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0506',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'National Tax Service (NTS)',
-        type: 'regulator',
-        references: ['GloBE compliance', 'AEOI'],
-        url: 'https://www.nts.go.kr/',
-      },
-    ],
-  },
-
-  // ── Basel III Banking Regulation ───────────────────────────────────
-  "basel-banking-001": {
-    citations: [
-      {
-        source: "Basel Committee on Banking Supervision · Basel III framework",
-        url: "https://www.bis.org/bcbs/basel3.htm",
-        quote:
-          "Basel Committee on Banking Supervision (BCBS) Basel III framework establishes international capital adequacy, leverage ratio, liquidity coverage, and net stable funding standards; member jurisdictions transpose them into domestic prudential regulations, subject to Regulatory Consistency Assessment Programme (RCAP) peer review.",
-      },
-      {
-        source: "National Law Information Center · Banking Supervision Regulations",
-        url: "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000220174",
-        quote:
-          '「은행업감독규정」·「세부규정」: 바젤3 국내 이행(2013.12~2020). CET1 4.5%·Tier1 6%·총자본 8%. 자본보존완충 2.5%·경기대응완충 1.0%(2024.5)·D-SIB 1.0%(2024.7). NSFR RCAP "Compliant"(2024.12). 대형익스포져 프레임워크 "Largely Compliant". 스트레스자본완충 제도화 연기. 금융위원회·금융감독원.',
-        quoteKo:
-          '「은행업감독규정」·「세부규정」: 바젤3 국내 이행(2013.12~2020). CET1 4.5%·Tier1 6%·총자본 8%. 자본보존완충 2.5%·경기대응완충 1.0%(2024.5)·D-SIB 1.0%(2024.7). NSFR RCAP "Compliant"(2024.12). 대형익스포져 프레임워크 "Largely Compliant". 스트레스자본완충 제도화 연기. 금융위원회·금융감독원.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'Basel Committee on Banking Supervision (BCBS)',
-        member: 'Financial Supervisory Service / Bank of Korea observers-liaison',
-        role: 'RCAP peer review and domestic Basel III phase-in',
-        url: 'https://www.bis.org/bcbs/',
-      },
-    ],
-    publicComments: [
-      {
-        body: '「은행업감독규정」 일부개정규정안 규정변경 예고 (FSC)',
-        url: 'https://www.fsc.go.kr/po040301/view?noticeId=4124',
-        citesGlobal: true,
-        summary: 'Banking supervision regulation change notice — capital/liquidity rule track aligned with Basel III finalisation.',
-      },
-    ],
-    intermediaries: [
-      {
-        name: "Bank of Korea / Financial Supervisory Service",
-        type: "regulator",
-        references: ["Basel III", "prudential regulation"],
-        url: "https://www.fss.or.kr/",
-      },
-      {
-        name: 'Korea Institute of Finance (KIF)',
-        type: 'think-tank',
-        references: ['Basel III', 'macroprudential policy'],
-        url: 'https://www.kif.re.kr/',
-      },
-    ],
-  },
-  "basel-banking-1": {
-    citations: [
-      {
-        source: 'BCBS Basel III + 은행법/은행업감독규정',
-        url: 'https://www.law.go.kr/법령/은행법',
-        quote: 'Korea implements Basel III capital and liquidity standards through Banking Act supervisory regulations.',
-        quoteKo: '은행법·은행업감독규정으로 바젤 III 자본·유동성 기준 국내 이행.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'BCBS',
-        member: 'FSS / FSC',
-        role: 'domestic transposition + RCAP',
-        url: 'https://www.bis.org/bcbs/basel3.htm',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'Financial Supervisory Service',
-        type: 'regulator',
-        references: ['Basel III'],
-        url: 'https://www.fss.or.kr/',
-      },
-    ],
-  },
-  "basel-climate-1": {
-    citations: [
-      {
-        source: 'BCBS climate-related financial risk principles',
-        url: 'https://www.bis.org/bcbs/publ/d532.htm',
-        quote:
-          'Supervisors expect banks to identify, measure, manage and disclose climate-related financial risks within the Basel framework.',
-      },
-      {
-        source: 'National Law Information Center · Banking Act',
-        url: 'https://www.law.go.kr/법령/은행법',
-        quote:
-          'Climate risk supervisory expectations sit on the Banking Act / FSS prudential framework used for Basel climate risk guidance.',
-        quoteKo:
-          '기후리스크 감독 기대가 은행법·금융감독원 건전성 감독 체계에 편입.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'NGFS / BCBS climate workstream',
-        member: 'Bank of Korea / FSS',
-        role: 'climate stress testing and supervisory expectations',
-        url: 'https://www.ngfs.net/',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'Financial Supervisory Service',
-        type: 'regulator',
-        references: ['climate risk', 'Basel'],
-        url: 'https://www.fss.or.kr/',
-      },
-    ],
-  },
-
-  // ── WHO FCTC Tobacco Control ───────────────────────────────────────
-  "who-fctc-001": {
-    citations: [
-      {
-        source: "Ministry of Health and Welfare · National Health Promotion Act",
-        url: "https://www.mohw.go.kr/",
-        quote:
-          "Korea's National Health Promotion Act amendments expanded pictorial health warnings and smoke-free areas, citing the WHO Framework Convention on Tobacco Control as the implementing framework.",
-        quoteKo:
-          '「국민건강증진법」 개정: 그림 건강경고 확대·금연구역 확대·담배 광고·판촉 제한. WHO FCTC Article 11(포장 경고) 및 Article 8(간접흡연 보호)을 이행 프레임워크로 명시 인용하며 보건복지부가 담배규제 협약 이행 계획을 제출합니다.',
-      },
-      {
-        source: "WHO Framework Convention on Tobacco Control",
-        url: "https://fctc.who.int/",
-        quote:
-          "FCTC Article 11: Each Party shall adopt and implement effective measures for health warnings on tobacco product packaging; Article 8: Parties shall protect persons from exposure to tobacco smoke in indoor workplaces, public transport, and indoor public places.",
-      },
-    ],
-  },
-
-  // ── Automotive Cybersecurity UN R155 ───────────────────────────────
-  "automotive-cyber-001": {
-    citations: [
-      {
-        source: "UNECE WP.29 · UN Regulation No. 155 (Cybersecurity)",
-        url: "https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security",
-        quote:
-          "UN Regulation No. 155 requires manufacturers to implement a Cybersecurity Management System (CSMS) and obtain type approval demonstrating protection against cyber threats throughout the vehicle lifecycle.",
-      },
-      {
-        source: "National Law Information Center · Motor Vehicle Management Act",
-        url: "https://www.law.go.kr/lsInfoP.do?lsId=001747",
-        quote:
-          "Korea's motor-vehicle safety standards were amended to require vehicle cybersecurity and software-update management systems, transposing UNECE WP.29 UN Regulations R155 and R156 into domestic type approval.",
-        quoteKo:
-          "「자동차관리법」 개정(2024.2.13): CSMS(사이버보안관리체계)·SUMS(소프트웨어업데이트관리체계) 의무화. 2025.8.14 신차종 적용, 2027.8.14 모든 신차. UN R155·R156 기반 + 국내 140개 상세 체크리스트. 국토교통부 자체 인증 체계로 WP.29 규정을 국내 형식승인으로 전환합니다.",
-      },
-    ],
-    intermediaries: [
-      {
-        name: "Korea Transportation Safety Authority (TS)",
-        type: "technical agency",
-        references: ["UN R155", "cybersecurity management system"],
-        url: "https://www.kotsa.or.kr/",
-      },
-    ],
-  },
-
-  // ── WCO SAFE / Korea AEO ───────────────────────────────────────────
-  "wco-safe-001": {
-    citations: [
-      {
-        source: "World Customs Organization · SAFE Framework of Standards",
-        url: "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx",
-        quote:
-          "The World Customs Organization (WCO) SAFE Framework of Standards (three pillars: customs-to-customs, customs-to-business AEO, customs-to-other-government-agencies/Single Window) secures and facilitates global trade; member administrations implement Authorized Economic Operator (AEO) programs, Mutual Recognition Arrangements (MRAs), and Single Window systems aligned with SAFE guidelines.",
-      },
-      {
-        source: "National Law Information Center · Customs Act (AEO provisions)",
-        url: "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EC%84%B8%EB%B2%95",
-        quote:
-          '「관세법」 제243조의2 및 「관세법 시행령」 AEO 제도 운영. AEO 지침 v5.0(2024): 4대 인증기준(법규준수·내부통제·재무건전성·안전관리 8세부) 및 3등급(AAA·AA·A). 2024.12.31 기준 970개사(수출입·보세운송·항공사·하역 등). UNI-PASS 단일창구(2004~) 전자통관. WCO SAFE 2025판 반영: MSME 참여·윤리강령·내부자위협 강화. 15개국 MRA 체결·협의. 관세청.',
-        quoteKo:
-          '「관세법」 제243조의2 및 「관세법 시행령」 AEO 제도 운영. AEO 지침 v5.0(2024): 4대 인증기준(법규준수·내부통제·재무건전성·안전관리 8세부) 및 3등급(AAA·AA·A). 2024.12.31 기준 970개사(수출입·보세운송·항공사·하역 등). UNI-PASS 단일창구(2004~) 전자통관. WCO SAFE 2025판 반영: MSME 참여·윤리강령·내부자위협 강화. 15개국 MRA 체결·협의. 관세청.',
-      },
-    ],
-  },
-
-  // ── IMDRF / Digital Medical Products Act ──────────────────────────
-  "imdrf-medical-001": {
-    citations: [
-      {
-        source: "Ministry of Food and Drug Safety · Digital Medical Products Act",
-        url: "https://www.mfds.go.kr/",
-        quote:
-          '「디지털의료제품법」(2025.1.24 시행, 법률 제20139호): SaMD·디지털병용제품·디지털건강지원기기 분류체계(IMDRF SaMD WG N12·N81·N41 반영). AI/ML 의료기기 심사지침(2025.1). 사이버보안 지침 개정(2024.11): 15→35개 요건(미·EU·국제기준 조화). PCCP 도입(소프트웨어/AI 반복업데이트 허용). KGMP·MDSAP 병합심사(2025.4.7). 이식형장기장기추적(2025.1.31). 식품의약품안전처(MFDS).',
-        quoteKo:
-          '「디지털의료제품법」(2025.1.24 시행, 법률 제20139호): SaMD·디지털병용제품·디지털건강지원기기 분류체계(IMDRF SaMD WG N12·N81·N41 반영). AI/ML 의료기기 심사지침(2025.1). 사이버보안 지침 개정(2024.11): 15→35개 요건(미·EU·국제기준 조화). PCCP 도입(소프트웨어/AI 반복업데이트 허용). KGMP·MDSAP 병합심사(2025.4.7). 이식형장기장기추적(2025.1.31). 식품의약품안전처(MFDS).',
-      },
-      {
-        source: "IMDRF · SaMD & Digital Health Harmonization",
-        url: "https://www.imdrf.org/",
-        quote:
-          "The International Medical Device Regulators Forum (IMDRF) publishes harmonized guidance on Software as a Medical Device (SaMD), AI/ML-enabled devices, cybersecurity lifecycle, and pre-determined change control plans (PCCP); member jurisdictions align domestic medical device acts and digital health regulations with IMDRF working group outputs.",
-      },
-    ],
-    intermediaries: [
-      {
-        name: "Korea Medical Device Industry Association (KMDIA)",
-        type: "industry association",
-        references: ["IMDRF", "Digital Medical Products Act"],
-        url: "http://www.kmdia.or.kr/",
-      },
-    ],
-  },
-
-  // ── Platform Competition Promotion Act (DMA echo) ──────────────────
-  "competition-pcpa-001": {
-    citations: [
-      {
-        source: "EU Digital Markets Act (Regulation 2022/1925)",
-        url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925",
-        quote:
-          "EU Digital Markets Act (DMA) establishes ex ante gatekeeper regulation for large platforms; jurisdictions worldwide draft parallel platform monopoly rules, oscillating between ex ante designation and ex post enforcement models under domestic political and trade pressure. Gatekeepers shall not treat their own services more favourably in ranking, shall not combine personal data across core platform services without consent, and shall ensure interoperability and data portability.",
-      },
-      {
-        source: "Legislative Portal · Platform Competition Promotion Act (PCPA) bill",
-        url: "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2123971/detailRP",
-        quote:
-          '공정위 PCPA(플랫폼경쟁촉진법) 발의(2023.12): DMA 직접 모방→2024.9 사후추정제로 후퇴→2025 이재명 정부 들어 사전지정제 복귀. "독점적 사업자" 임계값(시총·매출·월간이용자)·자기우대·타이·멀티호밍금지·MFN. 미국 USTR 압력("디지털 통상 규칙을 한국이나 EU가 정할 수 없다"). 대법원 2025년 네이버쇼핑 자기우대 무죄("형평의무 없음") — DMA식 이식의 사법적 한계.',
-        quoteKo:
-          '공정위 PCPA(플랫폼경쟁촉진법) 발의(2023.12): DMA 직접 모방→2024.9 사후추정제로 후퇴→2025 이재명 정부 들어 사전지정제 복귀. "독점적 사업자" 임계값(시총·매출·월간이용자)·자기우대·타이·멀티호밍금지·MFN. 미국 USTR 압력("디지털 통상 규칙을 한국이나 EU가 정할 수 없다"). 대법원 2025년 네이버쇼핑 자기우대 무죄("형평의무 없음") — DMA식 이식의 사법적 한계.',
-      },
-    ],
-    intermediaries: [
-      {
-        name: "Korea Fair Trade Commission (KFTC) Policy Division",
-        type: "regulator",
-        references: ["EU DMA", "platform gatekeeper"],
-        url: "https://www.ftc.go.kr/",
-      },
-    ],
-  },
-
-  // ── OECD CRS / AEOI ───────────────────────────────────────────────
-  "oecd-crs-001": {
-    citations: [
-      {
-        source: "National Tax Service · Automatic Exchange of Information (AXIS)",
-        url: "https://www.nts.go.kr/",
-        quote:
-          "Korea operates the AEOI/AXIS system for automatic exchange of financial-account information, implementing the OECD Common Reporting Standard (CRS) and due-diligence rules.",
-        quoteKo:
-          "국세청 AEOI/AXIS: 금융기관이 해외 납세자 계좌 정보를 수집·보고하고 매년 자동 교환. OECD CRS(Common Reporting Standard) 실사·보고 의무를 「국제조세조정에 관한 법률」 및 시행령으로 이행하며 100여 개국과 정보 교환 네트워크를 운영합니다.",
-      },
-      {
-        source: "OECD Common Reporting Standard",
-        url: "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0426",
-        quote:
-          "The CRS requires jurisdictions to obtain information from their financial institutions and automatically exchange that information with other jurisdictions on an annual basis.",
-      },
-    ],
-  },
-
-  // ── EU AI Office / GPAI governance ───────────────────────────────
-  'eu-ai-office-001': {
-    citations: [
-      {
-        source: 'European Commission · AI Office',
-        url: 'https://digital-strategy.ec.europa.eu/en/policies/ai-office',
-        quote:
-          'The AI Office supports implementation of the EU AI Act, coordinates GPAI model oversight, and aligns enforcement with international partners.',
-      },
-      {
-        source: 'National Law Information Center · AI Framework Act',
-        url: 'https://www.law.go.kr/lsInfoP.do?lsId=014820',
-        quote:
-          'The Korean AI Framework Act establishes a National AI Committee and centralized governance for high-risk AI, mirroring the institutional role of the EU AI Office.',
-        quoteKo:
-          '「인공지능기본법」: 대통령직속 국가인공지능전략위원회(법 제7조/시행령 제4~8조), AI안전연구소(AISI) 설립(법 제12조), 고위험·대규모첨단 AI 중앙 거버넌스 — EU AI Office의 AI법 이행·GPAI 모델 감독·국제 협력 조정 기능을 국내 제도로 병치하는 구조입니다.',
-      },
-    ],
-  },
-
-  // ── EU Cyber Resilience Act ────────────────────────────────────────
-  'eu-cra-001': {
-    citations: [
-      {
-        source: 'EU Cyber Resilience Act (Regulation 2024/2847)',
-        url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847',
-        quote:
-          'Products with digital elements placed on the EU market must meet essential cybersecurity requirements, vulnerability handling, and conformity assessment.',
-      },
-      {
-        source: 'National Law Information Center · Network Act',
-        url: 'https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsId=000030',
-        quote:
-          'Korea\'s Network Act and KISA product-security guidance provide the domestic baseline that EU CRA export-compliance pressure aligns against.',
-        quoteKo:
-          '「정보통신망 이용촉진 및 정보보호 등에 관한 법률」과 KISA 제품 보안 가이드가 EU CRA 수출 준수 압력이 정렬되는 국내 기준선입니다.',
-      },
-    ],
-  },
-
-  // ── Brazil PL 2630 ↔ Korea (comparative) ───────────────────────────
-  'brazil-kr-info-001': {
-    citations: [
-      {
-        source: 'Câmara dos Deputados · PL 2630/2020',
-        url: 'https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347820',
-        quote:
-          'Brazil\'s PL 2630 proposes platform duties on illegal content, transparency reporting, and judicial takedown — a primary Latin American comparator for information-offence governance.',
-      },
-      {
-        source: 'National Law Information Center · AI Framework Act (misinformation provisions)',
-        url: 'https://www.law.go.kr/lsInfoP.do?lsId=014820',
-        quote:
-          'Korea routes manipulated-information duties through the AI Framework Act (labeling and penalties on AI-generated content) rather than a standalone fake-news criminal code.',
-        quoteKo:
-          '한국은 독립 가짜뉴스 형사법 대신 AI Framework Act(허위조작정보·라벨링) 경로로 정보 규율을 설계합니다.',
-      },
-    ],
-  },
-
-  // ── ESG / Paris / carbon neutrality ────────────────────────────────
   'esg-1': {
     citations: [
       {
-        source: 'Paris Agreement (UNFCCC)',
-        url: 'https://unfccc.int/process-and-meetings/the-paris-agreement',
-        quote:
-          'Parties communicate successive NDCs and long-term strategies that drive domestic climate framework statutes.',
-      },
-      {
-        source: 'National Law Information Center · Carbon Neutrality Framework Act',
-        url: 'https://www.law.go.kr/법령/기후위기대응을위한탄소중립녹색성장기본법',
-        quote:
-          '「기후위기 대응을 위한 탄소중립·녹색성장 기본법」 statutory NDC and net-zero pathway.',
-        quoteKo:
-          '탄소중립기본법: NDC·탄소중립 목표와 이행 체계를 법정화.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'UNFCCC / Paris Agreement parties',
-        member: 'Ministry of Environment / 2050 Carbon Neutrality Commission track',
-        role: 'NDC communication and framework-act design',
-        url: 'https://unfccc.int/',
-      },
-    ],
-    publicComments: [
-      {
-        body: '탄소중립·녹색성장 기본법 시행령 일부개정 입법예고',
-        url: 'https://opinion.lawmaking.go.kr/gcom/ogLmPp/85746',
-        citesGlobal: true,
-        summary: 'Implementing-decree amendment notice under the Carbon Neutrality Framework Act (Paris NDC / green-growth instruments).',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'Korea Environment Institute (KEI)',
-        type: 'think-tank',
-        references: ['NDC', 'carbon neutrality'],
-        url: 'https://www.kei.re.kr/',
-      },
-      {
-        name: 'KDI / green growth research',
-        type: 'think-tank',
-        references: ['climate policy', 'green taxonomy'],
-        url: 'https://www.kdi.re.kr/',
-      },
-    ],
-  },
-  'unfccc-ndc-1': {
-    citations: [
-      {
-        source: 'Paris Agreement Art. 4 NDC',
-        url: 'https://unfccc.int/process-and-meetings/the-paris-agreement',
-        quote: 'Each Party shall prepare, communicate and maintain successive NDCs.',
-      },
-      {
-        source: 'Carbon Neutrality Framework Act',
-        url: 'https://www.law.go.kr/법령/기후위기대응을위한탄소중립녹색성장기본법',
-        quote: 'Domestic statute locks NDC and 2050 carbon neutrality pathway.',
-        quoteKo: 'NDC·2050 탄소중립 경로의 법정 근거.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'UNFCCC',
-        member: 'Ministry of Environment',
-        role: 'NDC filing and domestic framework act',
-        url: 'https://unfccc.int/',
-      },
-    ],
-  },
-  'oecd-mli-1': {
-    citations: [
-      {
-        source: 'OECD MLI (LEGAL-0346)',
-        url: 'https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0346',
-        quote: 'MLI modifies covered tax agreements to implement BEPS treaty measures.',
-      },
-      {
-        source: 'International Tax Coordination Act',
-        url: 'https://www.law.go.kr/법령/국제조세조정에관한법률',
-        quote: 'Korea applies MLI provisions through the international tax adjustment statute and treaty network.',
-        quoteKo: '국제조세조정법·조세조약 네트워크를 통한 MLI 적용.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OECD CFA / Inclusive Framework',
-        member: 'MOEF',
-        role: 'MLI deposit and covered tax agreement notifications',
-        url: 'https://www.oecd.org/en/topics/tax-treaties.html',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'Korea Institute of Public Finance',
-        type: 'think-tank',
-        references: ['MLI', 'tax treaties'],
-        url: 'https://www.kipf.re.kr/',
-      },
-    ],
-  },
-  'oecd-crs-1': {
-    citations: [
-      {
-        source: 'OECD CRS (LEGAL-0426)',
-        url: 'https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0426',
-        quote: 'CRS requires annual automatic exchange of financial-account information.',
-      },
-      {
-        source: 'International Tax Coordination Act / AEOI AXIS',
-        url: 'https://www.law.go.kr/법령/국제조세조정에관한법률',
-        quote: 'Korea implements CRS due diligence and reporting via 국제조세조정법 and NTS AXIS.',
-        quoteKo: '국제조세조정법·국세청 AXIS로 CRS 자동교환 이행.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OECD Global Forum on Transparency and Exchange of Information',
-        member: 'National Tax Service / MOEF',
-        role: 'AEOI peer review and CRS implementation',
-        url: 'https://www.oecd.org/en/topics/tax-transparency-and-international-co-operation.html',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'National Tax Service',
-        type: 'regulator',
-        references: ['CRS', 'AEOI', 'AXIS'],
-        url: 'https://www.nts.go.kr/',
-      },
-    ],
-  },
-  'csddd-001': {
-    citations: [
-      {
-        source: 'EU CSDDD',
-        url: 'https://commission.europa.eu/topics/business-and-industry/doing-business-eu/sustainability-due-diligence-responsible-business/corporate-sustainability-due-diligence_en',
-        quote:
-          'Large companies must identify, prevent and remediate adverse human-rights and environmental impacts in value chains.',
-      },
-      {
-        source: 'Trade / supply-chain policy path (대외무역법 anchor)',
-        url: 'https://www.law.go.kr/법령/대외무역법',
-        quote:
-          'Korean supply-chain due diligence policy discussion tracks EU CSDDD vocabulary through MOTIE industrial and trade channels.',
-        quoteKo:
-          '산업통상 경로의 공급망 실사 논의가 EU CSDDD 어휘와 정렬.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OECD RBC / MNE Guidelines community of practice',
-        member: 'MOTIE / Korea NCP',
-        role: 'responsible business conduct and due diligence framing',
-        url: 'https://mneguidelines.oecd.org/',
-      },
-    ],
-    publicComments: [
-      {
-        body: 'Platform / industrial due-diligence adjacent legislative notice (PCPA bill detail as process analog)',
-        url: 'https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2123971/detailRP',
-        citesGlobal: true,
-        summary: 'National Assembly bill detail page used as pin-pointable public process anchor for EU-style ex-ante economic regulation debates (CSDDD supply-chain track remains policy-stage).',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'KIEP',
-        type: 'think-tank',
-        references: ['CSDDD', 'trade', 'supply chain'],
-        url: 'https://www.kiep.go.kr/',
-      },
-      {
-        name: 'Korea NCP (OECD MNE Guidelines)',
-        type: 'national contact point',
-        references: ['RBC', 'due diligence'],
-        url: 'https://koreancp.kr/',
-      },
-    ],
-  },
-  'climate-001': {
-    citations: [
-      {
-        source: 'NGFS climate scenarios',
-        url: 'https://www.ngfs.net/ngfs-scenarios-portal/',
-        quote: 'Network for Greening the Financial System scenarios inform central-bank climate risk analysis.',
-      },
-      {
-        source: 'Bank of Korea Act / financial stability climate track',
-        url: 'https://www.law.go.kr/법령/한국은행법',
-        quote: 'BOK financial-stability climate work sits on the Bank of Korea Act mandate.',
-        quoteKo: '한국은행법 체계 하 금융안정·기후리스크 분석.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'NGFS',
-        member: 'Bank of Korea',
-        role: 'member central bank climate risk workstream',
-        url: 'https://www.ngfs.net/',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'Bank of Korea',
-        type: 'central bank',
-        references: ['NGFS', 'climate stress'],
-        url: 'https://www.bok.or.kr/',
-      },
-    ],
-  },
-  'digitalid-1': {
-    citations: [
-      {
-        source: 'World Bank DPI / digital ID framing',
-        url: 'https://www.worldbank.org/ext/en/topic/digital-and-ai/digital-public-infrastructure-and-services',
-        quote: 'Reusable interoperable digital identity as digital public infrastructure.',
-      },
-      {
-        source: 'Electronic Government Act',
-        url: 'https://www.law.go.kr/법령/전자정부법',
-        quote: 'Mobile ID and digital government services under 전자정부법.',
-        quoteKo: '전자정부법 기반 모바일 신분증·디지털 행정 서비스.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'World Bank ID4D / DPI community of practice',
-        member: 'Ministry of the Interior and Safety',
-        role: 'mobile ID / digital government ID rollout',
-        url: 'https://id4d.worldbank.org/',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'NIA / KOMSCO (credential infrastructure partners)',
-        type: 'technical agency',
-        references: ['mobile ID', 'DPI'],
-        url: 'https://www.nia.or.kr/',
-      },
-    ],
-  },
-  'oecd-ai-1': {
-    citations: [
-      {
-        source: 'OECD AI Principles',
-        url: 'https://oecd.ai/en/ai-principles',
-        quote: 'Human-centred, trustworthy AI principles for member jurisdictions.',
-      },
-      {
-        source: 'AI Framework Act',
-        url: 'https://www.law.go.kr/lsInfoP.do?lsId=014820',
-        quote: 'Domestic AI Basic Act purpose/principles track OECD soft law into statute.',
-        quoteKo: 'OECD AI 원칙이 인공지능 기본법 목적·원칙 조문에 반영.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OECD Working Party on AI Governance',
-        member: 'MSIT',
-        role: 'AI principles → domestic AI Framework Act',
-        url: 'https://oecd.ai/en/',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'NIA / KISA',
-        type: 'technical agency',
-        references: ['OECD AI', 'AI ethics'],
-        url: 'https://www.nia.or.kr/',
+        side: 'korean',
+        source: 'National Law Information Center · Carbon Neutrality Act, Article 8(4)',
+        url: 'https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법',
+        quote: 'The government must review its emission targets every five years, considering the Paris Agreement, and change them under the progression principle in Article 4 of the Agreement.',
+        quoteKo: '정부는 「파리협정」(이하 “협정”이라 한다) 등 국내외 여건을 고려하여 중장기감축목표, 부문별감축목표 및 연도별감축목표(이하 “중장기감축목표등”이라 한다)를 5년마다 재검토하고 필요할 경우 협정 제4조의 진전의 원칙에 따라 이를 변경하거나 새로 설정하여야 하며',
+        namesGlobal: '파리협정',
       },
     ],
   },
   'who-ihr-1': {
     citations: [
       {
-        source: 'WHO International Health Regulations',
-        url: 'https://www.who.int/health-topics/international-health-regulations',
-        quote: 'IHR framework for preventing and responding to the international spread of disease.',
+        side: 'korean',
+        source: 'National Law Information Center · Infectious Disease Control Act, reason for the 2009 rewrite',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001792',
+        quote: 'Because the WHO’s International Health Regulations now cover emerging infectious diseases, the act brings diseases under WHO surveillance under national control.',
+        quoteKo: '세계보건기구가 마련한 「국제보건규칙」의 관리 대상 질환에 신종 감염병 등이 포함됨에 따라 세계보건기구 감시대상 감염병을 국가적으로 관리하도록 하고',
+        namesGlobal: '국제보건규칙',
       },
       {
-        source: 'Infectious Disease Control and Prevention Act',
-        url: 'https://www.law.go.kr/법령/감염병의예방및관리에관한법률',
-        quote: 'Domestic IHR implementation through 감염병예방법 alert, isolation and reporting duties.',
-        quoteKo: '감염병예방법 위기경보·격리·보고 체계로 IHR 이행.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'WHO IHR Emergency Committee / WHA',
-        member: 'KDCA / MOHW',
-        role: 'IHR amendment domestic implementing track',
-        url: 'https://www.who.int/',
+        side: 'korean',
+        source: 'National Law Information Center · Quarantine Act rules, Article 2(1)',
+        url: 'https://www.law.go.kr/법령/검역법시행규칙',
+        quote: 'Areas for which the WHO gives outbreak information under the International Health Regulations can be named quarantine areas.',
+        quoteKo: '세계보건기구(WHO)가 「국제보건규칙(IHR)」에 따라 검역감염병 발생 정보를 제공한 국가 또는 지역',
+        namesGlobal: '국제보건규칙',
       },
     ],
-    intermediaries: [
+  },
+  'climate-001': {
+    citations: [
       {
-        name: 'Korea Disease Control and Prevention Agency (KDCA)',
-        type: 'agency',
-        references: ['IHR', 'pandemic preparedness'],
-        url: 'https://www.kdca.go.kr/',
+        side: 'korean',
+        source: 'Bank of Korea · Climate change research',
+        url: 'https://www.bok.or.kr/eng/main/contents.do?menuNo=400506',
+        quote: 'Using NGFS climate scenarios and Kalkuhl and Wenz (2020) damage functions, we empirically analyzed the extent of climate-related damage.',
+        namesGlobal: 'NGFS',
+      },
+    ],
+  },
+  'fatf-001': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Financial Transaction Reports Act, reason for the 2020 amendment',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=009244',
+        quote: 'The G20 and the Financial Action Task Force (FATF) set international standards against money laundering and ask members to carry them out. The act therefore places duties on virtual asset businesses.',
+        quoteKo: 'G20 정상회의와 자금세탁방지기구(FATF) 등의 국제기구에서는 자금세탁방지 및 공중협박자금조달금지를 위한 국제기준을 제정하고, 회원국들에게 이를 이행할 것을 요구하고 있음. 이에 가상자산사업자에 대해서도 자금세탁행위 및 공중협박자금조달행위의 효율적 방지를 위한 의무를 부과하고',
+        namesGlobal: 'FATF',
+      },
+    ],
+  },
+  'fatf-crypto-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Financial Transaction Reports Act, reason for the 2020 amendment',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=009244',
+        quote: 'The G20 and the Financial Action Task Force (FATF) set international standards against money laundering and ask members to carry them out. The act therefore places duties on virtual asset businesses.',
+        quoteKo: 'G20 정상회의와 자금세탁방지기구(FATF) 등의 국제기구에서는 자금세탁방지 및 공중협박자금조달금지를 위한 국제기준을 제정하고, 회원국들에게 이를 이행할 것을 요구하고 있음. 이에 가상자산사업자에 대해서도 자금세탁행위 및 공중협박자금조달행위의 효율적 방지를 위한 의무를 부과하고',
+        namesGlobal: 'FATF',
+      },
+    ],
+  },
+  'csddd-001': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'Industry ministry · Briefing with the European Commission, 7 December 2026',
+        url: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172507/view',
+        quote: 'The industry ministry held a company briefing on the EU Corporate Sustainability Due Diligence Directive with the European Commission’s justice department.',
+        quoteKo: '산업통상부(장관 김정관, 이하 산업부)는 12월 7일(월) 유럽연합(EU) 집행위원회 법무총국(DG JUST)과 함께 EU 공급망 실사지침(Corporate Sustainability Due Diligence Directive, 이하 “CSDDD”) 관련 기업 설명회를 개최하였다',
+        namesGlobal: 'CSDDD',
+      },
+      {
+        side: 'korean',
+        source: 'Industry ministry · Company meeting on the EU guideline, 13 July 2026',
+        url: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172019/view',
+        quote: 'The ministry met companies to respond to the EU consultation on guidelines for the due diligence directive.',
+        quoteKo: '산업통상부(장관 김정관, 이하 산업부)는 EU 집행위가 진행 중인 공급망 실사지침 가이드라인 마련을 위한 공개 의견수렴 (6.12~7.24) 절차에 대응하기 위해, 7월 13일(월) 유관기관과 주요 기업들과 함께 민관합동 간담회를 개최하였다',
+        namesGlobal: '공급망 실사',
+      },
+      {
+        side: 'korean',
+        source: 'Industry ministry · Briefings for small and mid-sized companies, 26 November 2024',
+        url: 'https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/169843/view',
+        quote: 'The ministry held a series of briefings on preparing for the EU directive.',
+        quoteKo: '산업통상자원부(장관 안덕근, 이하 산업부)는 한국생산성본부, 대한무역투자 진흥공사, 한국무역협회, 한국중견기업연합회, 중소벤처기업진흥공단과 공동으로 11.26.(화) 「유럽연합(EU) 공급망실사지침(CSDDD) 대응 릴레이 설명회」를 개최하였다',
+        namesGlobal: 'CSDDD',
+      },
+    ],
+  },
+  'basel-climate-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'Financial Supervisory Service · Climate stress test working group, 19 September 2022',
+        url: 'https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=56844&menuNo=200218',
+        quote: 'International climate policy is getting stronger, including the Basel Committee’s principles on supervising climate risk.',
+        quoteKo: 'EU의 탄소 국경세 도입, 바젤위원회의 기후리스크 감독원칙 제정* 등 국제사회의 기후변화 관련 정책 대응이 강화 중 * Principles for the effective management and supervision of climate-related financial risks',
+        namesGlobal: '바젤위원회',
+      },
+    ],
+  },
+  'automotive-cyber-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'Transport ministry · Regulatory impact analysis, notice 2025-913',
+        url: 'https://www.molit.go.kr/mta/USR/law/m_37141/dtl.jsp?r_id=9498',
+        quote: 'The rules were set in line with the certification procedures and criteria in the international standard, UN R155.',
+        quoteKo: '국제기준(UN R155)에서 정하고 있는 인증 절차, 인증기준 등과 조화하여 본 개정안을 규정함',
+        namesGlobal: 'UN R155',
+      },
+      {
+        side: 'korean',
+        source: 'Transport ministry · Regulatory impact analysis, notice 2025-913',
+        url: 'https://www.molit.go.kr/mta/USR/law/m_37141/dtl.jsp?r_id=9498',
+        quote: 'WP.29 of the UN Economic Commission for Europe published UN R155, the international standard on car cybersecurity, in June 2020.',
+        quoteKo: 'UNECE(유엔 유럽경제위원회) WP.29는 ‘20년 6월 자동차 사이버보안에 관한 국제기준인 UN R155를 발간하였음',
+        namesGlobal: 'UN R155',
+      },
+    ],
+  },
+  'basel-banking-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Banking Act, reason for the 2016 amendment',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001549',
+        quote: 'To reflect the Basel Committee’s capital reform, the act gives banks a legal basis to issue contingent capital securities.',
+        quoteKo: '은행 건전성 제고를 위한 바젤은행감독위원회의 자본 규제개혁 방안을 반영하기 위하여 은행의 자본확충을 위한 조건부자본증권의 발행근거를 마련하고',
+        namesGlobal: '바젤은행감독위원회',
+      },
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Banking Act, Article 34(3)',
+        url: 'https://www.law.go.kr/법령/은행법',
+        quote: 'When it sets prudential standards, the Financial Services Commission must fully reflect the principles on sound bank supervision recommended by the Bank for International Settlements.',
+        quoteKo: '제2항에 따라 금융위원회가 경영지도기준을 정할 때에는 국제결제은행이 권고하는 은행의 건전성 감독에 관한 원칙을 충분히 반영하여야 한다.',
+        namesGlobal: '국제결제은행',
+      },
+    ],
+  },
+  'imo-sulphur-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Marine Environment Management Act decree, reason for the 2019 amendment',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=010632',
+        quote: 'The limit on sulphur in ship fuel is tightened to reflect amendments to the 1973 convention on pollution from ships, as modified by the 1978 protocol (MARPOL).',
+        quoteKo: '「1978년 의정서에 의하여 개정된 선박으로부터의 오염방지를 위한 1973년 국제협약」의 개정사항을 반영하여 선박연료유의 황함유량 기준을 강화하고',
+        namesGlobal: '선박으로부터의 오염방지를 위한 1973년 국제협약',
       },
     ],
   },
   'codex-food-1': {
     citations: [
       {
-        source: 'FAO/WHO Codex Alimentarius',
-        url: 'https://www.fao.org/fao-who-codexalimentarius/en/',
-        quote: 'International food standards, guidelines and codes of practice.',
-      },
-      {
-        source: 'Food Sanitation Act Art. 7-2',
+        side: 'korean',
+        source: 'National Law Information Center · Food Sanitation Act, Article 7-2(2)',
         url: 'https://www.law.go.kr/법령/식품위생법',
-        quote: 'Korea must consider Codex and foreign standards when setting food criteria.',
-        quoteKo: '식품 기준 수립 시 코덱스·외국 기준 반영 의무.',
+        quote: 'When setting a recommended limit, the minister must consider the standards of the Codex Alimentarius Commission and other countries, or similar substances already covered for other foods.',
+        quoteKo: '② 식품의약품안전처장은 제1항에 따라 권장규격을 정할 때에는 국제식품규격위원회 및 외국의 규격 또는 다른 식품등에 이미 규격이 신설되어 있는 유사한 성분 등을 고려하여야 하고 심의위원회의 심의를 거쳐야 한다.',
+        namesGlobal: '국제식품규격위원회',
       },
     ],
-    committeeOverlap: [
+  },
+  'oecd-beps-1': {
+    citations: [
       {
-        body: 'Codex Alimentarius Commission',
-        member: 'MFDS (Codex contact / TFAMR host track)',
-        role: 'standards setting and domestic Food Sanitation Act criteria',
-        url: 'https://www.fao.org/fao-who-codexalimentarius/en/',
+        side: 'korean',
+        source: 'National Law Information Center · International Tax Adjustment Act, reason for the 2022 change',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000603',
+        quote: 'The change brings the Global anti-Base Erosion Rules, agreed by 141 countries in the OECD and G20 framework, into Korea and creates the legal basis for the tax.',
+        quoteKo: '141개국이 참여한 경제협력개발기구(OECD)와 주요 20개국(G20)의 포괄적 이행체계에서 합의한 글로벌최저한세 규칙(Global anti-Base Erosion Rules)을 국내에 도입하여 글로벌최저한세의 과세를 위한 법적 근거를 마련하는 한편',
+        namesGlobal: '글로벌최저한세 규칙(Global anti-Base Erosion Rules)',
       },
-    ],
-    intermediaries: [
       {
-        name: 'Ministry of Food and Drug Safety',
-        type: 'regulator',
-        references: ['Codex', 'HACCP', 'food standards'],
-        url: 'https://www.mfds.go.kr/',
+        side: 'korean',
+        source: 'National Law Information Center · International Tax Adjustment Act, reason for the December 2025 amendment',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000603',
+        quote: 'The amendment reflects administrative guidance agreed by the OECD and the Inclusive Framework, including a domestic top-up tax.',
+        quoteKo: '글로벌최저한세제도 하에서 국내 저율과세구성기업에 대한 과세권을 확보하기 위하여 내국추가세를 도입하는 등 경제협력개발기구(OECD)와 포괄적 이행체계에서 합의한 행정지침(Administrative Guidance)을 반영하려는 것임.',
+        namesGlobal: '경제협력개발기구(OECD)',
       },
     ],
   },
   'wipo-copyright-1': {
     citations: [
       {
-        source: 'WIPO Copyright Treaty / WPPT',
-        url: 'https://www.wipo.int/treaties/en/ip/wct/',
-        quote: 'Digital-era authors’ and performers’ rights including communication to the public.',
-      },
-      {
-        source: 'Copyright Act',
-        url: 'https://www.law.go.kr/법령/저작권법',
-        quote: 'WCT/WPPT transposed into 저작권법 transmission rights and TPMs.',
-        quoteKo: 'WCT·WPPT의 전송권·기술보호조치 등 저작권법 이행.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'WIPO Standing Committee on Copyright and Related Rights',
-        member: 'MCST / KCC copyright policy track',
-        role: 'treaty implementation and anti-piracy amendments',
-        url: 'https://www.wipo.int/',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'Korea Copyright Commission',
-        type: 'agency',
-        references: ['WCT', 'WPPT', 'online enforcement'],
-        url: 'https://www.copyright.or.kr/',
+        side: 'korean',
+        source: 'Culture ministry · Notice on the new Copyright Act, 29 June 2007',
+        url: 'https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=8780',
+        quote: 'The Copyright Act was fully rewritten to complete the international level of protection needed to join treaties such as the WIPO Performances and Phonograms Treaty (WPPT).',
+        quoteKo: 'WIPO실연·음반조약(WPPT)‘ 등 국제 조약가입을 위한 국제수준의 저작권 보호체계를 완비하기 위해 전부 개정한 저작권법, 시행령 및 시행규칙이 2007년 6월 29일 시행된다',
+        namesGlobal: 'WPPT',
       },
     ],
   },
-
-  // ── OPCW CWC → Korea Chemical Weapons Prohibition Act ─────────────
-  'opcw-cwc-1': {
+  'unfccc-ndc-1': {
     citations: [
       {
-        source: 'OPCW · Chemical Weapons Convention',
-        url: 'https://www.opcw.org/chemical-weapons-convention',
-        quote:
-          'The CWC prohibits development, production, stockpiling and use of chemical weapons and establishes industry verification and national implementation duties for states parties.',
-      },
-      {
-        source:
-          'National Law Information Center · Act on the Prohibition of Chemical and Biological Weapons and the Control of the Production, Export and Import of Specific Chemicals and Biological Agents',
-        url: 'https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률',
-        quote:
-          'Korea’s Chemical/Biological Weapons Prohibition Act implements CWC obligations through scheduled-chemical controls, export/import declaration, OPCW inspection reception, and national implementation reporting.',
-        quoteKo:
-          '「화학무기ㆍ생물무기의 금지와 특정화학물질ㆍ생물작용제 등의 제조ㆍ수출입 규제 등에 관한 법률」: 특정화학물질 제조·수출입 신고, OPCW 사찰 수검, 국가이행보고서 제출 등 CWC 국내 이행.',
-      },
-    ],
-    committeeOverlap: [
-      {
-        body: 'OPCW Conference of the States Parties / National Authority network',
-        member: 'MOFA / MOTIE national authority track',
-        role: 'CWC national implementation and industry declarations',
-        url: 'https://www.opcw.org/',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'Ministry of Foreign Affairs / Ministry of Trade, Industry and Energy',
-        type: 'ministry',
-        references: ['CWC', 'OPCW inspections', 'scheduled chemicals'],
-        url: 'https://www.mofa.go.kr/',
+        side: 'korean',
+        source: 'National Law Information Center · Carbon Neutrality Act, Article 8(4)',
+        url: 'https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법',
+        quote: 'The government must review its emission targets every five years, considering the Paris Agreement, and change them under the progression principle in Article 4 of the Agreement.',
+        quoteKo: '정부는 「파리협정」(이하 “협정”이라 한다) 등 국내외 여건을 고려하여 중장기감축목표, 부문별감축목표 및 연도별감축목표(이하 “중장기감축목표등”이라 한다)를 5년마다 재검토하고 필요할 경우 협정 제4조의 진전의 원칙에 따라 이를 변경하거나 새로 설정하여야 하며',
+        namesGlobal: '파리협정',
       },
     ],
   },
-  'opcw-cwc-industry-1': {
+  'oecd-ai-1': {
     citations: [
       {
-        source: 'OPCW industry inspections',
-        url: 'https://www.opcw.org/industry-inspections',
-        quote:
-          'States parties declare chemical industry facilities producing, processing or consuming scheduled chemicals above thresholds; OPCW conducts routine on-site inspections.',
-      },
-      {
-        source: 'Chemical/Biological Weapons Prohibition Act (Korea)',
-        url: 'https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률',
-        quote:
-          'Domestic industry declaration and inspection reception under the CWC implementing statute.',
-        quoteKo:
-          '화학무기·생물무기금지법 하 화학산업 시설 신고·OPCW 정기 사찰 수검.',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'MOTIE / national CWC authority',
-        type: 'ministry',
-        references: ['industry verification', 'national declaration'],
-        url: 'https://www.motie.go.kr/',
+        side: 'korean',
+        source: 'Science ministry · Guideline on high-impact AI',
+        url: 'https://ai.wiseuser.go.kr/uploads/information/%EA%B3%A0%EC%98%81%ED%96%A5_%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5_%ED%8C%90%EB%8B%A8_%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8.pdf',
+        quote: 'The definition of an AI system in the act follows concepts established through research in Korea and abroad, including the OECD’s report.',
+        quoteKo: '인공지능기본법의 인공지능시스템의 정의는 OECD의 보고서* 등 국내외 다양한 연구를 통해 확립된 개념 정의를 따르고 있으며',
+        namesGlobal: 'OECD의 보고서',
       },
     ],
   },
-
-  // ── High-confidence packs (2026-07 stabilization) ───────────────────
+  'who-fctc-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'Health ministry · New warnings on cigarette packs, 21 December 2020',
+        url: 'https://m.korea.kr/briefing/pressReleaseView.do?newsId=156428251',
+        quote: 'The guidelines for Article 11 of the WHO Framework Convention on Tobacco Control also advise that warning pictures and texts be revised regularly.',
+        quoteKo: '세계보건기구(WHO) 담배규제기본협약(FCTC) 지침 제11조에서도 경고그림과 문구를 주기적으로 수정·보완하도록 권고하고 있으며',
+        namesGlobal: '담배규제기본협약',
+      },
+    ],
+  },
+  'wco-safe-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Customs notice on trusted traders, Article 22(1)',
+        url: 'https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000286058',
+        quote: 'The commissioner may sign mutual recognition arrangements with customs authorities of countries that apply the WCO SAFE Framework of Standards.',
+        quoteKo: '① 관세청장은 「세계관세기구의 무역안전과 원활화를 위한 표준틀(WCO SAFE FRAMEWORK OF STANDARDS)」을 적용하고 있는 다른 나라의 관세당국과 상호인정약정(MRA, Mutual Recognition Arrangement)을 체결할 수 있다.',
+        namesGlobal: 'WCO SAFE FRAMEWORK',
+      },
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Customs Act decree, Article 259-2(1)4',
+        url: 'https://www.law.go.kr/법령/관세법시행령',
+        quote: 'Companies must also meet criteria the commissioner sets to reflect World Customs Organization standards on trade security.',
+        quoteKo: '그 밖에 세계관세기구에서 정한 수출입 안전관리에 관한 표준 등을 반영하여 관세청장이 정하는 기준을 갖출 것',
+        namesGlobal: '세계관세기구',
+      },
+    ],
+  },
+  'oecd-crs-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Financial account information exchange notice, Article 2(1)',
+        url: 'https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000273078',
+        quote: 'The notice must be interpreted in line with the information exchange agreements and the OECD Common Reporting Standard (CRS). Financial companies must follow both unless the notice says otherwise.',
+        quoteKo: '① 이 고시는 정보교환협정과 「OECD 공통보고기준(Common Reporting Standard)」 (이하 "CRS"라 한다)에 부합하도록 해석하여야 하며 금융거래회사등은 이 고시에서 특별히 정하는 경우를 제외하고는 정보교환협정과 CRS에 따라야 한다.',
+        namesGlobal: 'OECD 공통보고기준',
+      },
+    ],
+  },
+  'eu-cra-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'KISA · Training for security product companies, 15 September 2026',
+        url: 'https://www.kisa.or.kr/402/form?postSeq=2636',
+        quote: 'A KISA director says demands on handling security weaknesses are growing in Korea and abroad, including under the EU Cyber Resilience Act (CRA), so companies need to check from the development stage.',
+        quoteKo: '취약점 관리를 의무화하는 유럽연합(EU) 사이버복원력법(CRA) 등 국내외에서 보안 취약점 관리 요구가 강화되면서 개발 단계부터 취약점을 선제적으로 점검하고 대응하는 기업 역량이 중요해지고 있다',
+        namesGlobal: '사이버복원력법(CRA)',
+      },
+    ],
+  },
+  'un-crc-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Child Welfare Act, Article 4(6)',
+        url: 'https://www.law.go.kr/법령/아동복지법',
+        quote: 'National and local governments must set up and carry out the policies needed for the rights and welfare of children set out in the Convention on the Rights of the Child, and provide education and publicity.',
+        quoteKo: '국가와 지방자치단체는 「아동의 권리에 관한 협약」에서 규정한 아동의 권리 및 복지 증진 등을 위하여 필요한 시책을 수립ㆍ시행하고, 이에 필요한 교육과 홍보를 하여야 한다.',
+        namesGlobal: '아동의 권리에 관한 협약',
+      },
+    ],
+  },
+  'cedaw-gender-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Framework Act on Gender Equality, Article 40(5)',
+        url: 'https://www.law.go.kr/법령/양성평등기본법',
+        quote: 'Before submitting reports on treaties about women, such as the report on CEDAW, the government must first submit them to the National Assembly.',
+        quoteKo: '⑤ 정부는 유엔여성차별철폐협약 이행보고서 등 대한민국이 체결한 여성 관련 국제조약의 이행보고서를 제출하려는 때에는 이를 사전에 국회에 제출하여야 한다.',
+        namesGlobal: '유엔여성차별철폐협약',
+      },
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Framework Act on Gender Equality, Article 11(2)6',
+        url: 'https://www.law.go.kr/법령/양성평등기본법',
+        quote: 'The committee deals with checking how Korea carries out treaties on women, such as CEDAW.',
+        quoteKo: '유엔여성차별철폐협약 등 대한민국이 체결한 여성 관련 국제조약 이행 점검에 관한 사항',
+        namesGlobal: '유엔여성차별철폐협약',
+      },
+    ],
+  },
   'oecd-transfer-pricing-1': {
     citations: [
       {
-        source: 'OECD Transfer Pricing Guidelines',
-        url: 'https://www.oecd.org/en/topics/transfer-pricing.html',
-        quote:
-          "The OECD Transfer Pricing Guidelines for Multinational Enterprises and Tax Administrations provide the international standard for arm's length pricing of cross-border related-party transactions.",
-      },
-      {
-        source: 'National Law Information Center · International Tax Coordination Act',
-        url: 'https://www.law.go.kr/법령/국제조세조정에 관한 법률',
-        quote:
-          'Korea’s International Tax Coordination Act and corporate-tax decrees implement OECD-aligned arm’s-length methods and transfer-pricing documentation rules.',
-        quoteKo:
-          '국제조세조정에 관한 법률 및 법인세법 시행령: OECD 이전가격 지침에 부합하는 정상가격 산출방법·문서화 의무.',
-      },
-    ],
-    intermediaries: [
-      {
-        name: 'National Tax Service (NTS)',
-        type: 'agency',
-        references: ['transfer pricing documentation', 'OECD TP Guidelines'],
-        url: 'https://www.nts.go.kr/',
+        side: 'korean',
+        source: 'National Law Information Center · International Tax Adjustment Act, reason for the 2006 amendment',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000603',
+        quote: 'The amendment improves Korea’s transfer pricing rules by writing the recently revised OECD Transfer Pricing Guidelines into domestic tax law.',
+        quoteKo: '최근 개정된 경제협력개발기구(OECD) 이전가격과세지침(移轉價格課稅指針)을 국내 세법에 반영함으로써 우리나라의 이전가격세제를 개선하는 한편',
+        namesGlobal: '이전가격과세지침',
       },
     ],
   },
   'oecd-vat-guidelines-1': {
     citations: [
       {
-        source: 'OECD International VAT/GST Guidelines',
-        url: 'https://www.oecd.org/en/topics/consumption-taxes.html',
-        quote:
-          'The OECD VAT/GST Guidelines recommend destination-principle taxation for cross-border services and intangibles to prevent double taxation or unintended non-taxation.',
-      },
-      {
-        source: 'National Law Information Center · Value-Added Tax Act',
-        url: 'https://www.law.go.kr/법령/부가가치세법',
-        quote:
-          'Korea’s VAT Act applies destination-principle registration and collection duties to foreign suppliers of electronic services.',
-        quoteKo:
-          '부가가치세법: 전자적 용역 B2C에 대한 해외사업자 등록·납부 의무(목적지 원칙).',
-      },
-    ],
-  },
-  'oecd-tax-admin-3-1': {
-    citations: [
-      {
-        source: 'OECD Tax Administration 3.0',
-        url: 'https://www.oecd.org/en/topics/tax-administration.html',
-        quote:
-          'Tax Administration 3.0 envisages compliance embedded in digital platforms through real-time data, e-invoicing, and AI-assisted risk assessment.',
-      },
-      {
-        source: 'National Law Information Center · Framework Act on National Taxes',
-        url: 'https://www.law.go.kr/법령/국세기본법',
-        quote:
-          'Korea’s Hometax and digital tax-administration roadmap operationalize OECD Tax Administration 3.0 themes in domestic procedure law.',
-        quoteKo:
-          '국세기본법·홈택스·디지털 세정 로드맵: OECD Tax Administration 3.0 방향과 정합.',
+        side: 'korean',
+        source: 'Finance ministry · Statement on VAT for foreign digital services, 20 June 2019',
+        url: 'https://www.korea.kr/briefing/actuallyView.do?newsId=148861850',
+        quote: 'Taking international standards into account, including the OECD International VAT/GST Guidelines and the EU VAT Directive, the December 2018 amendment widened the digital services that are taxed.',
+        quoteKo: '국제적 기준*등을 감안하여 지난해 부가가치세법 개정(‘18.12월)시 과세대상 전자적 용역의 범위를 확대하였으며, * OECD 국제 부가가치세 가이드라인, EU 부가가치세 지침 등',
+        namesGlobal: 'OECD 국제 부가가치세 가이드라인',
       },
     ],
   },
   'oecd-harmful-tax-1': {
     citations: [
       {
-        source: 'OECD BEPS Action 5 (Harmful Tax Practices)',
-        url: 'https://www.oecd.org/en/topics/harmful-tax-practices.html',
-        quote:
-          'BEPS Action 5 requires substance (nexus) for preferential regimes and spontaneous exchange of taxpayer-specific rulings under FHTP peer review.',
-      },
-      {
-        source: 'National Law Information Center · Restriction of Special Taxation Act',
-        url: 'https://www.law.go.kr/법령/조세특례제한법',
-        quote:
-          'Korea’s Restriction of Special Taxation Act carries preferential regimes subject to OECD FHTP nexus and transparency expectations.',
-        quoteKo:
-          '조세특례제한법: 특혜제도 실질활동(nexus)·투명성 요건을 통한 BEPS Action 5 대응.',
+        side: 'korean',
+        source: 'Government statement on foreign investment, Korea Policy Briefing',
+        url: 'https://www.korea.kr/briefing/actuallyView.do?newsId=148868152',
+        quote: 'In 2019 corporate tax breaks for foreign investment were ended, unavoidably, in response to the EU naming Korea a non-cooperative tax jurisdiction.',
+        quoteKo: '2019년에는 EU의 조세 비협조국 지정에 대응하여 불가피하게 외국인투자에 대한 법인세 감면혜택이 폐지되었는데',
+        namesGlobal: 'EU의 조세 비협조국 지정',
       },
     ],
   },
   'iaea-nuclear-safety-1': {
     citations: [
       {
-        source: 'IAEA Safety Standards / Convention on Nuclear Safety',
-        url: 'https://www.iaea.org/topics/nuclear-power-reactors',
-        quote:
-          'IAEA Safety Standards and the Convention on Nuclear Safety set the global peer-review reference for nuclear installation safety and radiation protection.',
+        side: 'korean',
+        source: 'National Law Information Center · Nuclear Safety Act, reason for the act, 2011',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011435',
+        quote: 'The IAEA’s safety principles and the Convention on Nuclear Safety say that a safety regulator must be effectively independent of bodies that promote nuclear power.',
+        quoteKo: '국제원자력기구(IAEA)의 기본안전원칙 및 「원자력안전에 관한 협약」 등에서도 원자력안전기관은 그 책임을 다하기 위해서 원자력진흥조직이나 기구와 효과적으로 독립되어야 한다고 규정하고 있음.',
+        namesGlobal: '원자력안전에 관한 협약',
       },
       {
-        source: 'National Law Information Center · Nuclear Safety Act',
+        side: 'korean',
+        source: 'National Law Information Center · Nuclear Safety Act, Article 2-2',
         url: 'https://www.law.go.kr/법령/원자력안전법',
-        quote:
-          'Korea’s Nuclear Safety Act implements licensing, worker protection, waste, and emergency preparedness duties aligned with IAEA safety conventions.',
-        quoteKo:
-          '원자력안전법: 인허가·방사선방호·폐기물·방재 및 원자력안전위원회 독립규제 — IAEA 안전기준 국내 이행.',
+        quote: 'Safety management must follow the principles in international norms such as the Convention on Nuclear Safety.',
+        quoteKo: '「원자력안전협약」 등 국제규범에 따른 원칙을 준수할 것',
+        namesGlobal: '원자력안전협약',
       },
     ],
   },
   'iaea-fusion-1': {
     citations: [
       {
-        source: 'IAEA Fusion Energy / ITER',
-        url: 'https://www.iaea.org/topics/fusion',
-        quote:
-          'The IAEA coordinates international fusion research and supports ITER, the multi-nation demonstration pathway from experimental devices toward fusion power.',
-      },
-      {
-        source: 'National Law Information Center · Nuclear Energy Promotion Act',
-        url: 'https://www.law.go.kr/법령/원자력진흥법',
-        quote:
-          'Korea’s Nuclear Energy Promotion Act covers fusion R&D, KSTAR, and ITER participation as domestic implementation of IAEA fusion cooperation.',
-        quoteKo:
-          '원자력진흥법: KSTAR·ITER 참여 등 핵융합 R&D — IAEA 협력의 국내 법적 기반.',
+        side: 'korean',
+        source: 'National Law Information Center · Fusion Energy Development Promotion Act, Article 14',
+        url: 'https://www.law.go.kr/법령/핵융합에너지개발진흥법',
+        quote: 'The government must promote international cooperation, including taking part in joint international projects such as the ITER project.',
+        quoteKo: '정부는 핵융합에너지 연구개발을 촉진하기 위하여 다음 각 호의 국제협력 증진방안을 강구하여야 한다. 1. 국제핵융합에너지개발실험사업 등 국제공동연구개발사업 참여',
+        namesGlobal: '국제핵융합에너지개발실험사업',
       },
     ],
   },
-  'iaea-energy-1': {
+  'opcw-cwc-1': {
     citations: [
       {
-        source: 'IAEA peaceful uses of nuclear energy',
-        url: 'https://www.iaea.org/topics/energy',
-        quote:
-          'The IAEA supports member-state nuclear power programmes through safety infrastructure, capacity building, and peaceful-use frameworks.',
+        side: 'korean',
+        source: 'National Law Information Center · Chemical and Biological Weapons Act, reason for the act, 1996',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000317',
+        quote: 'The act controls making, importing and exporting certain chemicals so that Korea can carry out the Chemical Weapons Convention, which it is preparing to join.',
+        quoteKo: '우리나라가 가입을 추진중인 화학무기의개발·생산·비축·사용의금지및폐기에관한협약의 국내이행을 위하여 화학무기제조에 이용할 수 있는 특정화학물질의 제조 및 수출입등의 규제에 관하여 필요한 사항을 정하려는 것임.',
+        namesGlobal: '폐기에관한협약',
       },
       {
-        source: 'National Law Information Center · Electric Power Source Development Promotion Act',
-        url: 'https://www.law.go.kr/법령/전원개발촉진법',
-        quote:
-          'Korea’s power-source development statute frames nuclear (and other) generation planning within domestic energy law.',
-        quoteKo:
-          '전원개발촉진법: 원자력 포함 전원개발·수급 계획의 국내 법적 틀.',
+        side: 'korean',
+        source: 'National Law Information Center · Chemical and Biological Weapons Act, Article 1',
+        url: 'https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률',
+        quote: 'The act is for carrying out the Chemical Weapons Convention, the Biological Weapons Convention and Korea’s other international duties on such weapons.',
+        quoteKo: '이 법은 「화학무기의 개발ㆍ생산ㆍ비축ㆍ사용 금지 및 폐기에 관한 협약」 및 「세균무기(생물무기) 및 독소무기의 개발ㆍ생산 및 비축의 금지와 그 폐기에 관한 협약」의 시행과 그 밖에 화학무기 또는 생물무기의 금지ㆍ규제에 관하여 국제적으로 부담하는 의무의 이행을 위하여 화학무기와 생물무기의 제조 등을 금지하고 화학무기와 생물무기의 제조에 이용될 수 있는 특정화학물질ㆍ생물작용제 또는 독소의 제조ㆍ수출입 규제 등을 하는 데에 필요한 사항을 규정함을 목적으로 한다.',
+        namesGlobal: '화학무기의 개발ㆍ생산ㆍ비축ㆍ사용 금지 및 폐기에 관한 협약',
+      },
+    ],
+  },
+  'opcw-cwc-industry-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Chemical and Biological Weapons Act, Article 2(14)',
+        url: 'https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률',
+        quote: '“International inspection” means an inspection carried out under the Chemical Weapons Convention by the technical secretariat of the OPCW.',
+        quoteKo: '“국제사찰”이란 화학무기금지협약에 따른 국제기구의 기술사무국이 시행하는 사찰(査察)을 말한다.',
+        namesGlobal: '화학무기금지협약',
+      },
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Chemical and Biological Weapons Act, reason for the act, 1996',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000317',
+        quote: 'The act controls making, importing and exporting certain chemicals so that Korea can carry out the Chemical Weapons Convention, which it is preparing to join.',
+        quoteKo: '우리나라가 가입을 추진중인 화학무기의개발·생산·비축·사용의금지및폐기에관한협약의 국내이행을 위하여 화학무기제조에 이용할 수 있는 특정화학물질의 제조 및 수출입등의 규제에 관하여 필요한 사항을 정하려는 것임.',
+        namesGlobal: '폐기에관한협약',
       },
     ],
   },
   'wada-code-1': {
     citations: [
       {
-        source: 'WADA World Anti-Doping Code',
-        url: 'https://www.wada-ama.org/en/what-we-do/world-anti-doping-code',
-        quote:
-          'The World Anti-Doping Code harmonizes anti-doping policy with International Standards on testing, laboratories, TUEs, the prohibited list, and results management.',
+        side: 'korean',
+        source: 'National Law Information Center · National Sports Promotion Act, reason for the 2025 amendment',
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001605',
+        quote: '“Doping” is redefined to match the anti-doping rules of the World Anti-Doping Agency.',
+        quoteKo: '"도핑"을 세계도핑방지기구의 도핑방지규정에 맞게 재정의하고',
+        namesGlobal: '세계도핑방지기구',
       },
       {
-        source: 'Korea Anti-Doping Agency (KADA)',
-        url: 'https://www.kada.or.kr/',
-        quote:
-          'KADA implements WADA Code testing, education, results management, and TUE review under Korea’s domestic anti-doping rules.',
-        quoteKo:
-          '한국도핑방지위원회(KADA): WADA Code에 따른 검사·교육·결과관리·TUE 국내 이행.',
+        side: 'korean',
+        source: 'National Law Information Center · National Sports Promotion Act, Article 2(10)',
+        url: 'https://www.law.go.kr/법령/국민체육진흥법',
+        quote: '“Doping” means taking substances or using methods banned by ministry notice under standards set by the World Anti-Doping Agency, or refusing to give a sample.',
+        quoteKo: '“도핑”이란 세계도핑방지기구가 정한 기준에 따라 문화체육관광부장관이 고시하는 금지성분의 복용, 금지방법의 사용 또는 시료채취 불응 등의 행위를 하는 것을 말한다.',
+        namesGlobal: '세계도핑방지기구',
+      },
+    ],
+  },
+  'oecd-mli-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: 'National Law Information Center · Treaty No. 2459',
+        url: 'https://www.law.go.kr/LSW/trtyInfoR.do?trtySeq=14553',
+        quote: 'Adopted in Paris on 24 November 2016 and approved by the National Assembly on 10 December 2019, the convention takes effect for Korea on 1 September 2020 and is hereby promulgated.',
+        quoteKo: '2020년 9월 1일에 우리나라에 대해 발효되는 "세원잠식 및 소득이전 방지 목적의 조세조약 관련 조치 이행을 위한 다자협약"을 이에 공포합니다.',
+        namesGlobal: '다자협약',
+      },
+    ],
+  },
+  'maritime-recycling-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Ship Recycling Act, reason for the 2026 law",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=015094',
+        quote: "The law reflects the rules of the Hong Kong Convention, adopted by the IMO in May 2009, so that Korea complies with it and protects health, property and the environment.",
+        quoteKo: "2009년 5월 국제해사기구(IMO)가 채택한 「2009년 안전하고 환경친화적인 선박재활용을 위한 홍콩 국제협약」에서 규정하고 있는 사항을 국내법 제정을 통하여 반영함으로써 협약을 준수하고 국민의 건강 및 재산과 환경을 보호하려는 것임",
+        namesGlobal: "홍콩 국제협약",
+      },
+    ],
+  },
+  'oecd-anti-bribery-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Foreign Bribery Prevention Act, reason for the 2021 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001350',
+        quote: "In the 2018 Phase 4 evaluation, the OECD recommended extending the time limit for charging companies to match the one for individuals.",
+        quoteKo: "2018년 OECD는 우리나라에 대한 뇌물방지협약 4단계 평가에서 법인에 적용되는 공소시효를 자연인에 적용되는 공소시효와 동등한 수준으로 연장할 것을 권고하였으며",
+        namesGlobal: "뇌물방지협약 4단계 평가",
+      },
+    ],
+  },
+  'fatf-aml-cft-2': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Financial Transaction Reporting Act, reason for the 2014 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=009244',
+        quote: "Following the FATF Recommendations, the law makes the real owner part of basic customer checks, and the purpose and source of funds part of stricter checks.",
+        quoteKo: "자금세탁방지 국제기구(FATF)의 권고사항에 따라 고객의 실소유자에 관한 사항을 기본적 고객확인사항으로 규정하고, 거래의 목적과 자금의 출처 등을 강화된 고객확인사항으로 규정함으로써",
+        namesGlobal: "(FATF)의 권고사항",
+      },
+    ],
+  },
+  'wto-trade-facilitation-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Customs Act, reason for the 2014 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001556',
+        quote: "To carry out the WTO Trade Facilitation Agreement, which requires a review procedure, the act adds a review of advance decisions on customs value.",
+        quoteKo: "재심사 절차를 마련하도록 의무화하고 있는 세계무역기구 무역원활화협정의 국내적 이행을 위하여 과세가격 사전심사에 대한 재심사 절차를 마련함",
+        namesGlobal: "무역원활화협정",
+      },
+    ],
+  },
+  'wco-harmonized-system-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Customs Act, reason for the 1987 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001556',
+        quote: "As the Harmonized System Convention was due to take effect on 1 January 1988, the act changes the classification in the tariff table to prepare for it.",
+        quoteKo: "통일상품명및부호체계에관한국제협약이 1988년 1월 1일부터 발효될 예정으로 있어 이에 맞추어 동 협약의 국내시행에 대비하여 관세율표의 상품분류체계를",
+        namesGlobal: "통일상품명및부호체계에관한국제협약",
+      },
+    ],
+  },
+  'ilo-seafarers-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Seafarers Act, reason for the 2011 rewrite",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001740',
+        quote: "The act sets the working and living standards needed at home for ratifying the Maritime Labour Convention, 2006, adopted by the ILO.",
+        quoteKo: "2006년 국제노동기구(ILO)에서 채택한 선원의 근로 및 생활기준을 담은 「2006년 해사노동협약」의 국제발효와 협약비준을 위하여 국내 시행에 필요한 선원의 근로 및 생활기준 등을 정하고",
+        namesGlobal: "해사노동협약",
+      },
+    ],
+  },
+  'unhcr-refugee-convention-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Refugee Act, reason for the 2012 law",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011546',
+        quote: "By setting out how refugees are recognized and treated, the law brings Korean law into line with the Refugee Convention and other international law.",
+        quoteKo: "난민인정절차 및 난민 등의 처우에 관하여 구체적으로 규정함으로써 「난민의 지위에 관한 협약」 등 국제법과 국내법의 조화를 꾀하고",
+        namesGlobal: "난민의 지위에 관한 협약",
+      },
+    ],
+  },
+  'basel-transboundary-waste-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Waste Import and Export Act, reason for the 1992 law",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000154',
+        quote: "As the Basel Convention took effect on 5 May 1992, this law takes it into Korean law to prevent pollution from waste moved between countries.",
+        quoteKo: "유해폐기물의국가간이동및그처리의통제에관한바젤협약이 1992년 5월 5일부터 국제적으로 발효됨에 따라 이를 국내법으로 수용하여 폐기물의 국가간 이동으로 인한 환경오염을 방지하고",
+        namesGlobal: "바젤협약",
+      },
+    ],
+  },
+  'unclos-eez-2': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Exclusive Economic Zone Act, reason for the 1996 law",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001437',
+        quote: "As Korea ratified the UN Convention on the Law of the Sea on 29 January 1996, the law sets the exclusive economic zone the convention allows.",
+        quoteKo: "우리나라가 1996년 1월 29일 해양법에관한국제연합협약을 비준(1996·2·28, 발효)함에 따라 동협약에서 인정하고 있는 배타적경제수역의 범위를 설정하고",
+        namesGlobal: "해양법에관한국제연합협약",
+      },
+    ],
+  },
+  'wipo-patent-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Patent Act, reason for the 2002 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001455',
+        quote: "As the Patent Cooperation Treaty was amended and changed the translation deadline for international applications, the act is adjusted to match.",
+        quoteKo: "우리나라가 가입되어 있는 특허협력조약(PCT)이 개정되어 국제특허출원의 번역문제출기간 등이 변경됨에 따라 이에 맞게 관련조항을 정비하려는 것임",
+        namesGlobal: "특허협력조약(PCT)",
+      },
+    ],
+  },
+  'ramsar-wetlands-3': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Wetlands Conservation Act, reason for the 2007 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001989',
+        quote: "The change creates a national wetland committee to consider how to act on resolutions and recommendations from the members’ meetings of the Ramsar Convention.",
+        quoteKo: "물새서식처로서국제적으로중요한습지에관한협약 당사국 총회에서 결정된 결의문과 권고사항의 실행 등을 심의하기 위하여 국가습지심의위원회를 설치함",
+        namesGlobal: "물새서식처로서국제적으로중요한습지에관한협약",
+      },
+    ],
+  },
+  'korus-ip-enforcement': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Copyright Act, reason for the 2011 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000798',
+        quote: "Following the Korea–US Free Trade Agreement, the act counts temporary storage as copying, adds fair use and set damages, and changes other rules needed to carry out the agreement.",
+        quoteKo: "「대한민국과 미합중국 간의 자유무역협정 및 대한민국과 미합중국 간의 자유무역협정에 관한 서한교환」의 합의사항에 따라 일시적 저장의 복제 인정, 저작물의 공정한 이용제도 도입, 위조라벨 배포행위 등 저작권자 권리침해 행위 금지 및 법정손해배상제도의 도입 등 협정의 이행에 필요한 관련 규정을 개정함으로써",
+        namesGlobal: "대한민국과 미합중국 간의 자유무역협정",
+      },
+    ],
+  },
+  'imo-marpol-annex-vi-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Marine Environment Management Act, reason for the 2022 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=010379',
+        quote: "The change brings into Korean law the rules on the ship efficiency index and the carbon intensity indicator newly added by MARPOL.",
+        quoteKo: "해양오염방지협약이 새로 도입한 선박에너지효율지수 및 선박운항탄소집약도지수 관련 규제 사항을 현행법에 반영하기 위하여",
+        namesGlobal: "해양오염방지협약",
+      },
+    ],
+  },
+  'iaea-nuclear-safety-standards-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Nuclear Safety Act, reason for the 2011 law",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011435',
+        quote: "The IAEA’s Fundamental Safety Principles and the Convention on Nuclear Safety also say that a nuclear safety body must be effectively independent of bodies that promote nuclear power.",
+        quoteKo: "국제원자력기구(IAEA)의 기본안전원칙 및 「원자력안전에 관한 협약」 등에서도 원자력안전기관은 그 책임을 다하기 위해서 원자력진흥조직이나 기구와 효과적으로 독립되어야 한다고 규정하고 있음",
+        namesGlobal: "국제원자력기구(IAEA)의 기본안전원칙",
       },
     ],
   },

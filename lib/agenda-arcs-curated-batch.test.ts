@@ -5,13 +5,12 @@ import { resolveAgendaArc } from '@/lib/derive-agenda-arc';
 describe('CURATED_AGENDA_ARCS batch', () => {
   it('covers the high-confidence promotion set', () => {
     expect(Object.keys(CURATED_AGENDA_ARCS).length).toBeGreaterThanOrEqual(20);
-    expect(CURATED_AGENDA_ARCS['oecd-transfer-pricing-1']?.stages.length).toBeGreaterThanOrEqual(2);
     expect(CURATED_AGENDA_ARCS['fsb-crypto-1']?.stages.some((s) => s.kind === 'capability')).toBe(
       true,
     );
   });
 
-  it('resolves batch entries as curated', () => {
+  it('resolves a corrected entry as curated', () => {
     const resolved = resolveAgendaArc(undefined, {
       id: 'oecd-transfer-pricing-1',
       topic: 'OECD TP',
@@ -28,7 +27,7 @@ describe('CURATED_AGENDA_ARCS batch', () => {
       sourceVerified: true,
     });
     expect(resolved?.provenance).toBe('curated');
-    expect(resolved?.purpose).toMatch(/arm/i);
+    expect(resolved?.purpose).toMatch(/same group/);
     expect(resolved?.koreanPurpose).toBeTruthy();
     expect(resolved?.koreanPurposeKo).toMatch(/이전가격|국제조세/);
     expect(resolved?.reasoningEcho).toBeTruthy();

@@ -19,9 +19,9 @@ function TabLoading({ label }: { label: string }) {
 }
 
 // Tab-gated heavy views — loaded on demand so recharts stays out of first load.
-const ProvenanceFlow = dynamic(() => import('@/components/ProvenanceFlow').then(m => m.ProvenanceFlow), {
+const IdeaOrigins = dynamic(() => import('@/components/BodyGrid').then(m => m.IdeaOrigins), {
   ssr: false,
-  loading: () => <TabLoading label="Loading flow…" />,
+  loading: () => <TabLoading label="Loading chart…" />,
 });
 
 const PatternTimeline = dynamic(() => import('@/components/PatternTimeline').then(m => m.PatternTimeline), {
@@ -29,9 +29,9 @@ const PatternTimeline = dynamic(() => import('@/components/PatternTimeline').the
   loading: () => <TabLoading label="Loading timeline…" />,
 });
 
-const OriginMinistryMatrix = dynamic(() => import('@/components/OriginMinistryMatrix').then(m => m.OriginMinistryMatrix), {
+const MinistryOrigins = dynamic(() => import('@/components/BodyGrid').then(m => m.MinistryOrigins), {
   ssr: false,
-  loading: () => <TabLoading label="Loading matrix…" />,
+  loading: () => <TabLoading label="Loading chart…" />,
 });
 
 type TrackerTab = 'overview' | 'database' | 'map' | 'network' | 'timeline';
@@ -40,8 +40,8 @@ const TABS: Array<{ id: TrackerTab; labelEn: string; labelKo: string }> = [
   { id: 'database', labelEn: 'List', labelKo: '목록' },
   { id: 'timeline', labelEn: 'Timeline', labelKo: '타임라인' },
   { id: 'overview', labelEn: 'Overview', labelKo: '개요' },
-  { id: 'map', labelEn: 'Provenance', labelKo: '기원 흐름' },
-  { id: 'network', labelEn: 'Origins and ministries', labelKo: '기원과 부처' },
+  { id: 'map', labelEn: 'Where ideas came from', labelKo: '어디에서 왔나' },
+  { id: 'network', labelEn: 'Global bodies and ministries', labelKo: '국제기구와 부처' },
 ];
 
 function TabIntro({ titleEn, titleKo, descEn, descKo }: { titleEn: string; titleKo: string; descEn: string; descKo: string }) {
@@ -129,24 +129,24 @@ export default function TrackerContent({ laws }: { laws: LawEntry[] }) {
         {activeTab === 'map' && (
           <section>
             <TabIntro
-              titleEn="Provenance"
-              titleKo="기원 흐름"
-              descEn="The recorded path of each pattern from global origin to mechanism, Korean ministry and policy area. Select a bar to list the patterns that pass through it."
-              descKo="각 패턴이 글로벌 기원에서 전달 방식, 한국 부처, 정책 영역으로 이어지는 경로입니다. 막대를 선택하면 해당 패턴이 나열됩니다."
+              titleEn="Where ideas came from"
+              titleKo="어디에서 왔나"
+              descEn="Which global bodies stand behind each topic. The numbers are patterns, and red marks the main body in a topic. Select a number to see its patterns."
+              descKo="주제마다 어느 국제기구가 바탕이 되었는지 보여줍니다. 숫자는 패턴 수이고, 빨간색은 그 주제의 중심 기구입니다. 숫자를 선택하면 패턴이 나옵니다."
             />
-            <ProvenanceFlow />
+            <IdeaOrigins />
           </section>
         )}
 
         {activeTab === 'network' && (
           <section>
             <TabIntro
-              titleEn="Origins and ministries"
-              titleKo="기원과 부처"
-              descEn="How many patterns connect each family of global origins to each Korean ministry. Darker cells hold more patterns. Select a cell, row or column to list them."
-              descKo="글로벌 기원 그룹과 한국 부처를 잇는 패턴 수입니다. 진할수록 패턴이 많습니다. 셀·행·열을 선택하면 목록이 나타납니다."
+              titleEn="Global bodies and ministries"
+              titleKo="국제기구와 부처"
+              descEn="Which global bodies appear in the patterns of each Korean ministry. The numbers are patterns, and red marks the main body for a ministry. Select a number to see its patterns."
+              descKo="한국 부처마다 어느 국제기구와 이어지는지 보여줍니다. 숫자는 패턴 수이고, 빨간색은 그 부처의 중심 기구입니다. 숫자를 선택하면 패턴이 나옵니다."
             />
-            <OriginMinistryMatrix />
+            <MinistryOrigins />
           </section>
         )}
 

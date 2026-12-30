@@ -1,5 +1,7 @@
 'use client';
 
+import { agencyLabel } from '@/lib/ministry-names';
+import { influenceRouteNames } from '@/lib/influence-routes';
 import Link from 'next/link';
 import { useMemo } from 'react';
 import { useLocale } from '@/lib/locale-context';
@@ -13,8 +15,6 @@ import type { NamedInitiatorSummary } from '@/lib/named-initiator';
 import type { ThemeClustersSummary } from '@/lib/theme-clusters';
 import type { FamilyNetworkSummary } from '@/lib/family-network';
 import { familyLabel } from '@/lib/family-network';
-import type { FirstMoverSummary } from '@/lib/first-mover';
-import type { GlobalStandardsSummary } from '@/lib/global-standards';
 import dynamic from 'next/dynamic';
 import BarRows from '@/components/BarRows';
 import PageHeader from '@/components/PageHeader';
@@ -82,8 +82,6 @@ export default function LedgerContent({
   namedInitiators,
   themeClusters,
   familyNetwork,
-  firstMover,
-  standards,
   koreanResponse,
 }: {
   hero: EnrichedPattern | null;
@@ -94,10 +92,6 @@ export default function LedgerContent({
   themeClusters: ThemeClustersSummary;
   /** Per-origin-family aggregation, computed server-side. */
   familyNetwork: FamilyNetworkSummary;
-  /** Corpus-wide first-mover lag statistics, computed server-side. */
-  firstMover: FirstMoverSummary;
-  /** The standing global standards, computed server-side. */
-  standards: GlobalStandardsSummary;
   /** The Korean-side agency scoreboard, computed server-side. */
   koreanResponse: ReturnType<typeof koreanResponseSummary>;
 }) {
@@ -139,10 +133,10 @@ export default function LedgerContent({
   const mechanismDist = useMemo(() => {
     const counts = new Map<string, number>();
     for (const p of patterns) {
-      for (const m of p.influenceMechanism) counts.set(m, (counts.get(m) || 0) + 1);
+      for (const m of influenceRouteNames(p.influenceMechanism, isEnglish)) counts.set(m, (counts.get(m) || 0) + 1);
     }
     return [...counts.entries()].sort((a, b) => b[1] - a[1]);
-  }, [patterns]);
+  }, [patterns, isEnglish]);
 
   // ── Tier A ──────────────────────
   const topEchoes = useMemo(() => {
@@ -248,8 +242,8 @@ export default function LedgerContent({
   const metrics = [
     { label: isEnglish ? 'Patterns tracked' : '추적 패턴', value: patterns.length },
     { label: isEnglish ? 'Source-linked' : '출처 연결', value: verifiedCount },
-    { label: isEnglish ? 'Tier A, verified echo' : 'A등급, 검증된 패턴', value: tierACount },
-    { label: isEnglish ? 'Tier B, probable echo' : 'B등급, 유력한 패턴', value: tierBCount },
+    { label: isEnglish ? 'Tier A, documented link' : 'A등급, 문서로 확인된 연결', value: tierACount },
+    { label: isEnglish ? 'Tier B, likely link' : 'B등급, 가능성 높은 연결', value: tierBCount },
   ];
 
   const gapNotes = (gap: (typeof coverageGaps)[number]): string => {
@@ -375,21 +369,21 @@ export default function LedgerContent({
         </section>
 
         <section className="doc-section">
-          <h2 className="section-title">{isEnglish ? 'Theme clusters' : '테마 클러스터'}</h2>
+          <h2 className="section-title">{isEnglish ? 'Groups of similar patterns' : '비슷한 패턴 묶음'}</h2>
           <p className="mt-1 max-w-2xl text-sm text-ink-500">
             {isEnglish
-              ? `The corpus partitions into ${themeClusters.clusters.length} clusters by multilingual embedding similarity — each cluster is one global-instrument-to-Korean-law mapping. Ranked by cluster size, then tier-A evidence.`
-              : `코퍼스는 다국어 임베딩 유사도로 ${themeClusters.clusters.length}개 클러스터로 나뉩니다. 각 클러스터는 하나의 글로벌 기구-한국법 매핑입니다. 클러스터 크기, 그다음 A등급 근거 순으로 정렬합니다.`}
+              ? `A computer sorted all ${themeClusters.totalMembers} patterns into ${themeClusters.clusters.length} groups by how close their meaning is. The groups are approximate, so a few patterns sit in an unexpected one.`
+              : `컴퓨터가 ${themeClusters.totalMembers}개 패턴을 뜻이 가까운 것끼리 ${themeClusters.clusters.length}개 묶음으로 나눴습니다. 대략적인 분류라서 뜻밖의 묶음에 들어간 패턴도 있습니다.`}
           </p>
 
           <div className="mt-6 overflow-x-auto">
             <table className="w-full min-w-[44rem] text-sm">
               <thead>
                 <tr className="border-b border-ink-700 text-left text-ink-500">
-                  <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Cluster (canonical instance)' : '클러스터(정격 사례)'}</th>
+                  <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Group and an example' : '묶음과 예시'}</th>
                   <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
                   <th scope="col" className="px-2 py-2 text-right font-normal">Tier A</th>
-                  <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Top origins' : '최다 기원'}</th>
+                  <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Mostly from' : '주요 출처'}</th>
                   <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Earliest text' : '최초 문구'}</th>
                 </tr>
               </thead>
@@ -397,10 +391,11 @@ export default function LedgerContent({
                 {themeClusters.clusters.map(c => (
                   <tr key={c.id} className="border-b border-ink-800 align-top">
                     <th scope="row" className="py-3 pr-4 text-left font-normal">
-                      <Link href={`/pattern/${c.representativeId}`} className="text-link font-medium text-ink-100 hover:underline">
-                        {c.representativeTitle}
-                      </Link>
-                      <span className="mt-0.5 block text-xs text-ink-500">{c.label}</span>
+                      <span className="font-semibold text-ink-100">{isEnglish ? c.name.en : c.name.ko}</span>
+                      <span className="mt-0.5 block text-xs text-ink-500">
+                        {isEnglish ? 'Example: ' : '예: '}
+                        <Link href={`/pattern/${c.representativeId}`} className="text-link">{c.representativeTitle}</Link>
+                      </span>
                       {c.programs.length > 0 && (
                         <span className="mt-1 block text-xs text-ink-500">
                           {isEnglish ? 'Programs: ' : '프로그램: '}
@@ -411,7 +406,7 @@ export default function LedgerContent({
                     <td className="px-2 py-3 text-right font-semibold text-ink-100 font-mono-num">{c.size}</td>
                     <td className={`px-2 py-3 text-right font-mono-num ${c.tierA ? 'text-ink-100' : 'text-ink-600'}`}>{c.tierA}</td>
                     <td className="px-2 py-3 text-ink-300">
-                      {c.topOrigins.map(o => `${o.family} (${o.count})`).join(', ') || '—'}
+                      {c.topOrigins.map(o => `${familyLabel(o.family, isEnglish)} (${o.count})`).join(', ') || '—'}
                     </td>
                     <td className="py-3 pl-2 text-right font-mono-num text-ink-300">{c.earliestGlobalYear ?? '—'}</td>
                   </tr>
@@ -421,37 +416,37 @@ export default function LedgerContent({
           </div>
           <p className="mt-3 text-sm text-ink-500">
             {isEnglish
-              ? `${themeClusters.totalMembers} patterns, ${themeClusters.tierAPatterns} of them tier A. Cluster sizes sum to the full corpus — every pattern belongs to exactly one mapping.`
-              : `${themeClusters.totalMembers}개 패턴, 그중 ${themeClusters.tierAPatterns}개가 A등급입니다. 클러스터 합은 전체 코퍼스이며, 모든 패턴은 정확히 하나의 매핑에 속합니다.`}
+              ? `${themeClusters.totalMembers} patterns, ${themeClusters.tierAPatterns} of them tier A. Each pattern is in one group.`
+              : `${themeClusters.totalMembers}개 패턴, 그중 ${themeClusters.tierAPatterns}개가 A등급입니다. 패턴마다 한 묶음에만 들어갑니다.`}
           </p>
         </section>
 
         {topEchoes.length > 0 && (
           <section>
             <StatHeading
-              title={isEnglish ? 'Pattern themes (embedding clusters)' : '패턴 테마 (임베딩 클러스터)'}
+              title={isEnglish ? 'Groups of similar patterns' : '비슷한 패턴 묶음'}
               note={isEnglish
-                ? 'The whole corpus partitions into these clusters — every pattern belongs to exactly one global-to-Korea mapping theme. Each row links to its representative pattern.'
-                : '전체 코퍼스가 이 클러스터들로 나뉩니다. 모든 패턴은 하나의 글로벌-한국 매핑 테마에 속하며, 각 행은 정격 패턴으로 연결됩니다.'}
+                ? 'The same groups as above, each with one example.'
+                : '위와 같은 묶음이며, 묶음마다 예시가 하나씩 있습니다.'}
             />
             <div className="overflow-x-auto">
               <table className="w-full min-w-[44rem] text-sm">
                 <thead>
                   <tr className="border-b border-ink-700 text-left text-ink-500">
-                    <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Theme' : '테마'}</th>
+                    <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Group' : '묶음'}</th>
                     <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
                     <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Tier A' : 'A등급'}</th>
-                    <th scope="col" className="py-2 pl-2 font-normal">{isEnglish ? 'Representative' : '정격 사례'}</th>
+                    <th scope="col" className="py-2 pl-2 font-normal">{isEnglish ? 'Example' : '예시'}</th>
                   </tr>
                 </thead>
                 <tbody>
                   {themeClusters.clusters.map(c => (
                     <tr key={c.id} className="border-b border-ink-800 align-top">
                       <td className="py-2 pr-4">
-                        <span className="text-ink-200">{c.label}</span>
+                        <span className="text-ink-200">{isEnglish ? c.name.en : c.name.ko}</span>
                         {c.topOrigins.length > 0 && (
                           <span className="mt-0.5 block text-xs text-ink-500">
-                            {c.topOrigins.map(o => o.family).join(' · ')}
+                            {c.topOrigins.map(o => familyLabel(o.family, isEnglish)).join(' · ')}
                           </span>
                         )}
                       </td>
@@ -469,31 +464,31 @@ export default function LedgerContent({
             </div>
             <p className="mt-3 text-sm text-ink-500">
               {isEnglish
-                ? `${themeClusters.clusters.length} clusters cover all ${themeClusters.totalMembers} patterns.`
-                : `${themeClusters.clusters.length}개 클러스터가 전체 ${themeClusters.totalMembers}개 패턴을 덮습니다.`}
+                ? `${themeClusters.clusters.length} groups cover all ${themeClusters.totalMembers} patterns.`
+                : `${themeClusters.clusters.length}개 묶음이 전체 ${themeClusters.totalMembers}개 패턴을 덮습니다.`}
             </p>
           </section>
         )}
 
         {familyNetwork.families.length > 0 && (
           <section className="doc-section">
-            <h2 className="section-title">{isEnglish ? 'Origin families: the network view' : '기원별 계열: 네트워크 뷰'}</h2>
+            <h2 className="section-title">{isEnglish ? 'Where the ideas came from' : '어디에서 온 생각인가'}</h2>
             <p className="mt-1 max-w-2xl text-sm text-ink-500">
               {isEnglish
-                ? `Every corpus pattern traces to a global origin family — which programs carried it, and which Korean bodies intermediated it. Ranked by pattern count, then tier-A evidence.`
-                : `모든 코퍼스 패턴은 글로벌 기원 계열로 거슬러 올라갑니다. 어떤 프로그램이 옮겼고 어떤 한국 기구가 중개했는지 보여줍니다. 패턴 수, 그다음 A등급 근거 순으로 정렬합니다.`}
+                ? `The global bodies behind the patterns, the international programs they mention, and the Korean organisations recorded as go-betweens.`
+                : `패턴의 바탕이 된 국제기구, 언급된 국제 프로그램, 중간에서 이어 준 것으로 기록된 한국 기관입니다.`}
             </p>
 
             <div className="mt-6 overflow-x-auto">
               <table className="w-full min-w-[48rem] text-sm">
                 <thead>
                   <tr className="border-b border-ink-700 text-left text-ink-500">
-                    <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Family' : '계열'}</th>
+                    <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Global body' : '국제기구'}</th>
                     <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
                     <th scope="col" className="px-2 py-2 text-right font-normal">Tier A</th>
                     <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Earliest' : '최초'}</th>
-                    <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Named programs' : '명명된 프로그램'}</th>
-                    <th scope="col" className="py-2 pl-2 font-normal">{isEnglish ? 'Korean intermediaries' : '한국 중개 기구'}</th>
+                    <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'International programs' : '국제 프로그램'}</th>
+                    <th scope="col" className="py-2 pl-2 font-normal">{isEnglish ? 'Korean go-betweens' : '중간에서 이어 준 한국 기관'}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -502,10 +497,10 @@ export default function LedgerContent({
                       <th scope="row" className="py-3 pr-4 text-left font-normal">
                         {f.representativeId ? (
                           <Link href={`/pattern/${f.representativeId}`} className="font-medium text-ink-100 hover:underline">
-                            {familyLabel(f.family)}
+                            {familyLabel(f.family, isEnglish)}
                           </Link>
                         ) : (
-                          <span className="font-medium text-ink-100">{familyLabel(f.family)}</span>
+                          <span className="font-medium text-ink-100">{familyLabel(f.family, isEnglish)}</span>
                         )}
                       </th>
                       <td className="px-2 py-3 text-right font-semibold text-ink-100 font-mono-num">{f.patternCount}</td>
@@ -528,173 +523,27 @@ export default function LedgerContent({
             </div>
             <p className="mt-3 text-sm text-ink-500">
               {isEnglish
-                ? `${familyNetwork.familyCount} families cover all patterns; ${familyNetwork.tierAPatterns} tier-A patterns in total. A pattern citing several origins of one family counts once.`
-                : `${familyNetwork.familyCount}개 계열이 전체 패턴을 덮고, A등급 패턴은 총 ${familyNetwork.tierAPatterns}개입니다. 한 계열의 여러 기원을 인용해도 패턴은 한 번만 셉니다.`}
+                ? `A pattern that comes from several bodies is counted once for each, so the columns add up to more than the total.`
+                : `여러 기구에서 온 패턴은 기구마다 한 번씩 세므로, 열의 합은 전체보다 많습니다.`}
             </p>
           </section>
         )}
-
-        {firstMover.medianLag != null && (
-          <section className="doc-section">
-            <h2 className="section-title">{isEnglish ? 'First-mover lags' : '선행 시차'}</h2>
-            <p className="mt-1 max-w-2xl text-sm text-ink-500">
-              {isEnglish
-                ? `How long Korea takes to adopt a global policy instrument, measured from the global record's year to the Korean record's year. ${firstMover.withLag} of ${firstMover.total} patterns carry a computable pair; ${firstMover.medianLag} years is the median lag.`
-                : `한국이 글로벌 정책 수단을 수용하는 데 걸리는 시간입니다. 글로벌 기록 연도부터 한국 기록 연도까지 측정했으며, ${firstMover.total}개 중 ${firstMover.withLag}개가 계산 가능한 쌍이고 중위 시차는 ${firstMover.medianLag}년입니다.`}
-            </p>
-
-            <div className="ruled mt-6">
-              <div className="grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[11rem_minmax(0,1fr)]">
-                <span className="text-ink-500">{isEnglish ? 'Median lag' : '중위 시차'}</span>
-                <span className="font-mono-num text-ink-100">
-                  {firstMover.medianLag} {isEnglish ? 'years' : '년'}
-                </span>
-              </div>
-              <div className="grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[11rem_minmax(0,1fr)]">
-                <span className="text-ink-500">{isEnglish ? 'Korea-led' : '한국 선행'}</span>
-                <span className="font-mono-num text-ink-100">
-                  {firstMover.koreaLeads} · {isEnglish ? 'same-year' : '동일 연도'}{' '}
-                  {firstMover.sameYear} · {isEnglish ? 'lagged' : '시차'} {firstMover.lagged}
-                </span>
-              </div>
-              <div className="grid gap-x-4 gap-y-0.5 py-2.5 sm:grid-cols-[11rem_minmax(0,1fr)]">
-                <span className="text-ink-500">{isEnglish ? 'Lag distribution' : '시차 분포'}</span>
-                <span className="min-w-0 text-ink-200 break-words">
-                  {firstMover.buckets.map(b =>
-                    `${b.key}${b.key === '<=0' ? (isEnglish ? 'y' : '년') : (isEnglish ? 'y' : '년')}: ${b.count}`,
-                  ).join(' · ')}
-                </span>
-              </div>
-            </div>
-
-            <div className="mt-6 grid gap-8 md:grid-cols-2">
-              <div>
-                <h3 className="font-semibold text-ink-100">{isEnglish ? 'Fastest adoptions' : '가장 빠른 수용'}</h3>
-                <ul className="mt-2 space-y-1.5">
-                  {firstMover.fastest.map(o => (
-                    <li key={o.id} className="text-sm">
-                      <Link href={`/pattern/${o.id}`} className="font-medium text-ink-100 hover:underline">
-                        {o.title}
-                      </Link>{' '}
-                      <span className="text-ink-500 font-mono-num">
-                        {o.lagYears <= 0
-                          ? `${isEnglish ? 'Korea led by' : '한국이'} ${Math.abs(o.lagYears)}${isEnglish ? 'y' : '년 선행'}`
-                          : `${isEnglish ? 'same year' : '동일 연도'}`}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h3 className="font-semibold text-ink-100">{isEnglish ? 'Longest lags' : '가장 긴 시차'}</h3>
-                <ul className="mt-2 space-y-1.5">
-                  {firstMover.slowest.map(o => (
-                    <li key={o.id} className="text-sm">
-                      <Link href={`/pattern/${o.id}`} className="font-medium text-ink-100 hover:underline">
-                        {o.title}
-                      </Link>{' '}
-                      <span className="text-ink-500 font-mono-num">
-                        {o.lagYears} {isEnglish ? 'y' : '년'}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-            <p className="mt-3 text-sm text-ink-500">
-              {isEnglish
-                ? `Lag = Korean record year minus global record year. Negative means Korea's record predates the global one — usually localisation of an already-running programme. Patterns without a dated pair in either record are excluded.`
-                : `시차 = 한국 기록 연도 − 글로벌 기록 연도. 음수는 한국 기록이 글로벌 기록보다 빠르다는 뜻입니다(주로 이미 운영 중인 프로그램의 현지화). 양측 기록에 연도가 없는 패턴은 제외됩니다.`}
-            </p>
-          </section>
-        )}
-
-        <section className="doc-section">
-          <h2 className="section-title">{isEnglish ? 'Standing global standards' : '상설 글로벌 표준'}</h2>
-          <p className="mt-1 max-w-2xl text-sm text-ink-500">
-            {isEnglish
-              ? `Every standing global standard in the corpus, grouped by how Korea responded: ${standards.koreaLed.length} cases where the Korean record predates the standard, ${standards.sameYear.length} adopted in the same year, and ${standards.longWaits.length} long waits of 50+ years. Each row shows the Korean law that adopted the standard and, where recorded, the agency and mechanism.`
-              : `코퍼스 전체의 상설 글로벌 표준을 한국이 어떻게 대응했는지로 묶었습니다: 한국 기록이 표준보다 빠른 ${standards.koreaLed.length}건, 같은 해에 채택한 ${standards.sameYear.length}건, 50년 이상의 긴 기다림 ${standards.longWaits.length}건. 각 행에 표준을 채택한 한국 법과, 기록된 경우 담당 기관과 메커니즘을 표시합니다.`}
-          </p>
-
-          <div className="mt-6 space-y-8">
-            {([
-              {
-                key: 'koreaLed' as const,
-                en: 'Korea set the standard first',
-                ko: '한국이 먼저 기준을 만들었다',
-                noteEn: 'The Korean record predates the global standard — localisation of an already-running programme.',
-                noteKo: '한국 기록이 글로벌 표준보다 앞섭니다 — 이미 운영 중인 프로그램의 현지화.',
-              },
-              {
-                key: 'longWaits' as const,
-                en: 'The long waits',
-                ko: '긴 기다림',
-                noteEn: 'Standards 50+ years in the making before Korean law caught up.',
-                noteKo: '한국 법이 따라잡기까지 50년 이상 걸린 표준들입니다.',
-              },
-              {
-                key: 'sameYear' as const,
-                en: 'Adopted in the same year',
-                ko: '같은 해에 바로 채택',
-                noteEn: 'The sharpest echoes — Korea adopted the standard in the very year it took effect.',
-                noteKo: '가장 예리한 공명 — 표준이 시행된 해에 한국이 바로 채택했습니다.',
-              },
-            ] as const).map((group) => {
-              const rows = standards[group.key];
-              if (rows.length === 0) return null;
-              return (
-                <section key={group.key}>
-                  <StatHeading title={isEnglish ? group.en : group.ko} note={isEnglish ? group.noteEn : group.noteKo} />
-                  <ul className="mt-4 divide-y divide-ink-100 rounded-lg border border-ink-100">
-                    {rows.map((o) => (
-                      <li key={o.id} className="px-4 py-3">
-                        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                          <Link href={`/pattern/${o.id}`} className="text-link text-sm font-medium">
-                            {o.title}
-                          </Link>
-                          <span className="text-xs tabular-nums text-ink-500">
-                            {o.lagYears < 0
-                              ? isEnglish
-                                ? `${-o.lagYears}y Korea first`
-                                : `한국 ${-o.lagYears}년 선행`
-                              : isEnglish
-                                ? `${o.lagYears}y lag`
-                                : `${o.lagYears}년 시차`}
-                          </span>
-                          {o.koreanLaw && (
-                            <span className="text-xs text-ink-600">
-                              {isEnglish ? 'law' : '법령'}: {o.koreanLaw}
-                            </span>
-                          )}
-                        </div>
-                        {o.narrative && (
-                          <p className="mt-1 text-xs text-ink-500">{o.narrative}</p>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-              );
-            })}
-          </div>
-        </section>
 
         <section className="doc-section" id="who-answered">
-          <h2 className="section-title">{isEnglish ? 'Who answered' : '누가 대응했나'}</h2>
+          <h2 className="section-title">{isEnglish ? 'Which Korean agencies acted' : '어느 한국 기관이 움직였나'}</h2>
           <p className="mt-1 max-w-2xl text-sm text-ink-500">
             {isEnglish
-              ? `The global side has origin families and named initiators; this is the Korean half of the same ledger. ${koreanResponse.withAgency} of ${koreanResponse.corpus} patterns name the agency that answered the standard — ${koreanResponse.canonicalAgencies} canonical agencies across ${koreanResponse.families.length} families (the corpus carries ${koreanResponse.rawLabels} raw label strings, so parenthetical variants are collapsed to one institution). ${koreanResponse.tierAWithAgency} of ${koreanResponse.tierATotal} tier-A patterns name a Korean responder.`
-              : `글로벌 쪽에 기원 계열과 명명된 시작 주체가 있다면, 이것은 같은 장부의 한국 쪽 절반입니다. 패턴 ${koreanResponse.corpus}건 중 ${koreanResponse.withAgency}건이 표준에 대응한 기관을 기록했고 — 정규화된 기관 ${koreanResponse.canonicalAgencies}개가 ${koreanResponse.families.length}개 계열로 묶입니다(코퍼스는 원시 라벨 ${koreanResponse.rawLabels}종을 가지므로 괄호 변형은 한 기관으로 합칩니다). A등급 ${koreanResponse.tierATotal}건 중 ${koreanResponse.tierAWithAgency}건이 한국 대응 기관을 명시합니다.`}
+              ? `${koreanResponse.withAgency} of ${koreanResponse.corpus} patterns name the Korean agency responsible. There are ${koreanResponse.canonicalAgencies} agencies in all.`
+              : `${koreanResponse.corpus}건 중 ${koreanResponse.withAgency}건에 담당 한국 기관이 적혀 있습니다. 기관은 모두 ${koreanResponse.canonicalAgencies}곳입니다.`}
           </p>
 
           <div className="mt-6 space-y-8">
             <div>
               <StatHeading
-                title={isEnglish ? 'Agencies by family' : '계열별 기관 대응량'}
+                title={isEnglish ? 'By field' : '분야별'}
                 note={isEnglish
-                  ? 'Patterns answered, grouped by the ministry family of the lead agency. One lead agency per pattern, so the rows partition the corpus.'
-                  : 'Lead agency의 부처 계열별로 묶은 대응 패턴 수. 패턴마다 대표 기관 하나가 있어 행이 코퍼스를 그대로 분할합니다.'}
+                  ? 'Number of patterns, counted by the main agency in each.'
+                  : '패턴마다 대표 기관 하나를 기준으로 센 수입니다.'}
               />
               <BarRows
                 rows={koreanResponse.families.map(f => ({
@@ -705,33 +554,26 @@ export default function LedgerContent({
             </div>
             <div>
               <StatHeading
-                title={isEnglish ? 'Most frequent responders' : '가장 자주 대응한 기관'}
+                title={isEnglish ? 'Most active agencies' : '가장 많이 나온 기관'}
                 note={isEnglish
-                  ? 'Patterns answered by agency, count descending; ties break on the earliest dated Korean response. Korea-first = the Korean record predates the global text.'
-                  : '기관별 대응 패턴 수 내림차순, 동률은 가장 이른 한국 응답 연도 기준. 한국 우선 = 한국 기록이 글로벌 문구보다 빠릅니다.'}
+                  ? 'Number of patterns, with the earliest recorded year.'
+                  : '패턴 수와 가장 이른 기록 연도입니다.'}
               />
               <BarRows rows={koreanResponse.agencies.slice(0, 15).map(r => ({
-                label: r.agency + (r.earliestKoreanYear ? ` (${r.earliestKoreanYear})` : ''),
+                label: (isEnglish ? agencyLabel(r.agency) : r.agency) + (r.earliestKoreanYear ? `, ${r.earliestKoreanYear}` : ''),
                 value: r.patternCount,
               }))} />
-              {koreanResponse.agencies.some(r => r.koreaFirst > 0) && (
-                <p className="mt-3 text-sm text-ink-500">
-                  {isEnglish
-                    ? `${koreanResponse.agencies.reduce((s, r) => s + r.koreaFirst, 0)} patterns carry Korea-first evidence: the responding agency acted before the global text was dated.`
-                    : `${koreanResponse.agencies.reduce((s, r) => s + r.koreaFirst, 0)}개 패턴은 한국 우선 증거: 대응 기관이 글로벌 문구 기록 전에 움직였습니다.`}
-                </p>
-              )}
             </div>
           </div>
         </section>
 
         <details className="doc-section group">
           <summary className="cursor-pointer">
-            <h2 className="section-title inline">{isEnglish ? 'Corpus statistics' : '코퍼스 통계'}</h2>
+            <h2 className="section-title inline">{isEnglish ? 'More statistics' : '더 많은 통계'}</h2>
             <span className="mt-1 block text-sm text-ink-500">
               {isEnglish
-                ? 'Years, policy areas, origins, mechanisms, tags and gaps.'
-                : '연도, 정책 분야, 기원, 메커니즘, 태그, 결함.'}
+                ? 'Years, topics, global bodies, routes, tags and missing information.'
+                : '연도, 주제, 국제기구, 경로, 태그, 빠진 정보.'}
             </span>
           </summary>
 
@@ -746,14 +588,14 @@ export default function LedgerContent({
 
             <section>
               <StatHeading
-                title={isEnglish ? 'Evidence tier by policy area' : '정책 분야별 증거 등급'}
+                title={isEnglish ? 'Grades by topic' : '주제별 등급'}
                 note={isEnglish ? 'Number of patterns in each tier.' : '등급별 패턴 수.'}
               />
               <div className="overflow-x-auto">
                 <table className="w-full min-w-[32rem] text-sm">
                   <thead>
                     <tr className="border-b border-ink-700 text-left text-ink-500">
-                      <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Policy area' : '정책 분야'}</th>
+                      <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Topic' : '주제'}</th>
                       {['A', 'B', 'C', 'D'].map(t => (
                         <th key={t} scope="col" className="px-2 py-2 text-right font-normal">{t}</th>
                       ))}
@@ -782,19 +624,19 @@ export default function LedgerContent({
 
             <section>
               <StatHeading
-                title={isEnglish ? 'Who initiated each area' : '정책 분야별 최초 주체'}
+                title={isEnglish ? 'Earliest global body in each topic' : '주제별 가장 이른 국제기구'}
                 note={isEnglish
-                  ? 'For each policy area, the global body whose earliest dated text leads the field. Dated evidence decides; undated patterns are excluded.'
-                  : '정책 분야별로 가장 먼저 기록된 글로벌 문구의 주체. 연도 근거가 판정하며, 연도 없는 패턴은 제외됩니다.'}
+                  ? 'The global body with the earliest recorded year in each topic.'
+                  : '주제별로 가장 먼저 기록된 글로벌 문구의 주체. 연도 근거가 판정하며, 연도 없는 패턴은 제외됩니다.'}
               />
               <div className="overflow-x-auto">
                 <table className="w-full min-w-[36rem] text-sm">
                   <thead>
                     <tr className="border-b border-ink-700 text-left text-ink-500">
-                      <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Policy area' : '정책 분야'}</th>
-                      <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'First mover' : '최초 주체'}</th>
+                      <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Topic' : '주제'}</th>
+                      <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Global body' : '국제기구'}</th>
                       <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Earliest text' : '최초 문구'}</th>
-                      <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Global-first' : '글로벌 선행'}</th>
+                      <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Global text first' : '글로벌 문서가 먼저'}</th>
                       <th scope="col" className="py-2 pl-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
                     </tr>
                   </thead>
@@ -821,27 +663,20 @@ export default function LedgerContent({
 
             <section>
               <StatHeading
-                title={isEnglish ? 'Origin bodies ranked by dated evidence' : '연도 근거로 정렬한 기원 주체'}
+                title={isEnglish ? 'Global bodies that came first most often' : '가장 자주 앞선 국제기구'}
                 note={isEnglish
-                  ? 'Global-first count desc, then earliest recorded year. Answers "who tried and initiated this" from dated records, not volume alone.'
-                  : '글로벌 선행 횟수 내림차순, 그다음 최초 기록 연도. 볼륨이 아니라 연도 근거로 누가 먼저 이 패턴을 시작했는지 보여줍니다.'}
+                  ? 'Patterns where the recorded year of the global text is earlier.'
+                  : '글로벌 문서의 기록 연도가 더 이른 패턴 수입니다.'}
               />
               <BarRows rows={initiatorRows.slice(0, 15).map(r => ({
                 label: r.family + (r.firstYear ? ` (${r.firstYear})` : ''),
                 value: r.globalFirst,
               }))} />
-              {initiatorRows.some(r => r.koreaFirst > 0) && (
-                <p className="mt-3 text-sm text-ink-500">
-                  {isEnglish
-                    ? `${initiatorRows.reduce((s, r) => s + r.koreaFirst, 0)} patterns carry Korea-first evidence: the Korean text is dated before the global one.`
-                    : `${initiatorRows.reduce((s, r) => s + r.koreaFirst, 0)}개 패턴은 한국 우선 증거: 한국 문구가 글로벌 문구보다 먼저 기록되었습니다.`}
-                </p>
-              )}
             </section>
 
             <section>
               <StatHeading
-                title={isEnglish ? 'Named initiators: programs and actors' : '명명된 시작 주체: 프로그램과 행위자'}
+                title={isEnglish ? 'International programs and organisations' : '국제 프로그램과 기관'}
                 note={isEnglish
                   ? 'Concrete first movers the corpus names — programs (Paris Agreement, Sendai Framework, Basel II/III…) and the bridging actors documented for tier-A patterns. Ranked by dated evidence, not volume.'
                   : '코퍼스가 명명된 구체적인 시작 주체 — 프로그램(파리 협정, 센다이 프레임워크, 바젤 II/III…)과 A등급 패턴에 문서화된 중개 행위자. 볼륨이 아니라 연도 근거로 정렬합니다.'}
@@ -851,7 +686,7 @@ export default function LedgerContent({
                   <table className="w-full min-w-[36rem] text-sm">
                     <thead>
                       <tr className="border-b border-ink-700 text-left text-ink-500">
-                        <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Program / instrument' : '프로그램 / 기구'}</th>
+                        <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Program' : '프로그램'}</th>
                         <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
                         <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Tier A' : 'A등급'}</th>
                         <th scope="col" className="py-2 pl-2 text-right font-normal">{isEnglish ? 'Earliest text' : '최초 문구'}</th>
@@ -881,16 +716,16 @@ export default function LedgerContent({
 
             <section>
               <StatHeading
-                title={isEnglish ? 'Origins and policy areas' : '기원과 정책 분야'}
+                title={isEnglish ? 'Global bodies and topics' : '국제기구와 주제'}
                 note={isEnglish
-                  ? 'The six most frequent origins against the first five policy areas. Darker cells hold more patterns.'
-                  : '가장 빈번한 6개 기원과 앞쪽 5개 정책 분야. 진할수록 패턴이 많습니다.'}
+                  ? 'The six most frequent global bodies against the first five topics. Darker cells hold more patterns.'
+                  : '가장 빈번한 6개 기원과 앞쪽 5개 주제. 진할수록 패턴이 많습니다.'}
               />
               <div className="overflow-x-auto">
                 <table className="w-full min-w-[36rem] text-sm">
                   <thead>
                     <tr className="border-b border-ink-700 text-ink-500">
-                      <th scope="col" className="py-2 pr-4 text-left font-normal">{isEnglish ? 'Origin' : '기원'}</th>
+                      <th scope="col" className="py-2 pr-4 text-left font-normal">{isEnglish ? 'Global body' : '국제기구'}</th>
                       {originCategoryFlow.categories.map(catId => {
                         const cat = ECHO_CATEGORIES.find(c => c.id === catId);
                         return (
@@ -928,7 +763,7 @@ export default function LedgerContent({
             <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
               <section className="min-w-0">
                 <StatHeading
-                  title={isEnglish ? 'Origins' : '기원'}
+                  title={isEnglish ? 'Global bodies' : '국제기구'}
                   note={isEnglish
                     ? 'How often each global body family is recorded as an origin; name variants are collapsed.'
                     : '각 글로벌 기관군(계열)이 기원으로 기록된 횟수. 명칭 변형은 통합 집계됩니다.'}
@@ -947,21 +782,21 @@ export default function LedgerContent({
               </section>
               <section className="min-w-0">
                 <StatHeading
-                  title={isEnglish ? 'Influence mechanisms' : '영향 메커니즘'}
+                  title={isEnglish ? 'How ideas arrive' : '생각이 들어오는 경로'}
                   note={isEnglish ? 'The routes by which global wording reaches Korean policy.' : '글로벌 문구가 한국 정책에 들어오는 경로.'}
                 />
                 <BarRows rows={mechanismDist.map(([label, value]) => ({ label, value }))} />
               </section>
               <section className="min-w-0">
                 <StatHeading
-                  title={isEnglish ? 'Instrument types' : '규범 유형'}
+                  title={isEnglish ? 'Kinds of global document' : '글로벌 문서의 종류'}
                   note={isEnglish ? 'The kind of international instrument behind each pattern.' : '각 패턴의 바탕이 된 국제 규범의 종류.'}
                 />
                 <BarRows rows={softLawTypes.map(([label, value]) => ({ label, value }))} />
               </section>
               <section className="min-w-0">
                 <StatHeading
-                  title={isEnglish ? 'Agenda tags' : '의제 태그'}
+                  title={isEnglish ? 'Common tags' : '자주 쓰인 태그'}
                   note={isEnglish ? 'The ten tags attached to the most patterns.' : '가장 많은 패턴에 붙은 태그 10개.'}
                 />
                 <BarRows rows={networkAnalysis.slice(0, 10).map(n => ({ label: n.network, value: n.count }))} />
@@ -970,8 +805,8 @@ export default function LedgerContent({
 
             <section>
               <StatHeading
-                title={isEnglish ? 'Coverage gaps' : '커버리지 결함'}
-                note={isEnglish ? 'Policy areas where concepts, source links or confidence values are missing.' : '매칭 개념·검증·신뢰도 값이 누락된 정책 분야.'}
+                title={isEnglish ? 'Missing information' : '빠진 정보'}
+                note={isEnglish ? 'Topics where concepts, source links or confidence values are missing.' : '매칭 개념·검증·신뢰도 값이 누락된 주제.'}
               />
               {coverageGaps.length === 0 ? (
                 <p className="text-sm text-ink-500">{isEnglish ? 'No gaps recorded.' : '결함 없음.'}</p>

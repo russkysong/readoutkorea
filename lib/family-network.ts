@@ -17,9 +17,28 @@ import patternTemporal from '@/data/pattern-temporal.json';
 type TemporalRow = { globalYear?: number };
 const TEMPORAL = patternTemporal as Record<string, TemporalRow>;
 
-/** Human label for a family key (the taxonomy keys are already display-ready). */
-export function familyLabel(family: string): string {
-  return family === OTHER_FAMILY ? 'Other' : family;
+const FAMILY_NAMES: Record<string, { en: string; ko: string }> = {
+  'Financial': { en: 'Finance bodies', ko: '금융 기구' },
+  'Security': { en: 'Security bodies', ko: '안보 기구' },
+  'Standards': { en: 'Technical standards bodies', ko: '기술 표준 기구' },
+  'Trade & Customs': { en: 'Trade and customs bodies', ko: '무역·관세 기구' },
+  'Transport': { en: 'Transport bodies', ko: '교통 기구' },
+  'Food & Ag': { en: 'Food and farming bodies', ko: '식품·농업 기구' },
+  'Energy': { en: 'Energy bodies', ko: '에너지 기구' },
+  'Sport': { en: 'Sports bodies', ko: '스포츠 기구' },
+  'US / Alliance': { en: 'United States and allies', ko: '미국과 동맹국' },
+  'UN': { en: 'United Nations', ko: '유엔' },
+  'EU': { en: 'European Union', ko: '유럽연합' },
+  'WHO': { en: 'World Health Organization', ko: '세계보건기구' },
+  'ILO': { en: 'International Labour Organization', ko: '국제노동기구' },
+  'OECD': { en: 'OECD', ko: 'OECD' },
+  [OTHER_FAMILY]: { en: 'Other', ko: '기타' },
+};
+
+/** The plain name readers see for a family key. */
+export function familyLabel(family: string, isEnglish = true): string {
+  const name = FAMILY_NAMES[family];
+  return name ? (isEnglish ? name.en : name.ko) : family;
 }
 
 export interface FamilyNetworkStat {

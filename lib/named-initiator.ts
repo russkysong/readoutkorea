@@ -7,8 +7,7 @@
  *   1. `agenda_arc.startedWhere` — curated starting point (9 patterns).
  *   2. Named instruments in the global text (Paris Agreement, Sendai Framework,
  *      Agenda 2030 / SDGs, Basel II/III, …) — the program the text names.
- *   3. Named intermediaries from the mechanistic evidence — the bridging actor
- *      documented for tier-A patterns (22 of 39; zero in B/C/D).
+ *   3. Named intermediaries from the mechanistic evidence — the bridging actor.
  *
  * Every count is derived from the enriched pack, so `npm run check-data`
  * catches drift and no data file needs hand-editing.

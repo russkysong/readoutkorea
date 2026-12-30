@@ -47,12 +47,12 @@ export const LIKELIHOOD_RANK: Record<PredictedLikelihood, number> = {
  * ECHO_CATEGORIES.
  */
 export const PREDICTED_CATEGORY_LABELS: Record<string, { en: string; ko: string }> = {
-  ai: { en: 'AI & Digital', ko: 'AI·디지털' },
-  finance: { en: 'Finance', ko: '금융' },
-  esg: { en: 'ESG & Disclosure', ko: 'ESG·공시' },
-  'digital-id': { en: 'Digital ID / DPI', ko: '디지털 신원·DPI' },
-  'regulatory-emulation': { en: 'Regulatory Emulation', ko: '규제 모방' },
-  'standard-adoption': { en: 'Standard Adoption', ko: '표준 채택' },
+  ai: { en: 'Technology & AI', ko: '기술·AI' },
+  finance: { en: 'Money & tax', ko: '금융·세금' },
+  esg: { en: 'Business & sustainability', ko: '기업·지속가능성' },
+  'digital-id': { en: 'Privacy & digital ID', ko: '개인정보·디지털 신분증' },
+  'regulatory-emulation': { en: 'Following foreign laws', ko: '해외 법 따라가기' },
+  'standard-adoption': { en: 'Adopting global standards', ko: '국제 표준 도입' },
 };
 
 export function predictedCategoryLabel(id: string, isEnglish: boolean): string {

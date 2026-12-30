@@ -6,7 +6,7 @@
  */
 import quoteBankJson from '@/data/pattern-quote-bank.json';
 
-type Passage = { text: string; ref?: string; url: string };
+type Passage = { text: string; ref?: string; url: string; exact?: boolean };
 const quoteBank = quoteBankJson as unknown as Record<string, { global: Passage[]; korean: Passage[] }>;
 
 export type SourceKind = 'law' | 'agency';
@@ -197,7 +197,7 @@ export const DICTIONARY: DictionaryWord[] = [
         note: 'The plain word first, the borrowed one in brackets.',
       },
       {
-        patternId: 'cbdc-001',
+        patternId: 'cbdc-1',
         excerpt: '미래 디지털화폐 인프라를 시범 구축하고',
         english: 'build a pilot of future digital currency infrastructure',
         source: { en: 'Bank of Korea, CBDC page, Project Hangang', ko: '한국은행 CBDC 안내, 프로젝트 한강' },

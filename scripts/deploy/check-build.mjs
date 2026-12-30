@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const OUT = 'out';
-const MIN_PATTERNS = 572;
+const MIN_PATTERNS = 569;
 const problems = [];
 const need = (ok, message) => { if (!ok) problems.push(message); };
 const exists = (file) => fs.existsSync(path.join(OUT, file));

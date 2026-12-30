@@ -1,4 +1,5 @@
 /** Evidence brief that only uses quotes of 100 characters or more. */
+import { agencyLabel } from '@/lib/ministry-names';
 import type { EnrichedPattern } from '@/lib/pattern-enrichment';
 import { EVIDENCE_LABELS } from '@/lib/confidence-tier';
 import { getPilotCitations, longestGlobalQuote, longestKoreanQuote } from '@/lib/pilot-echo-evidence';
@@ -49,6 +50,7 @@ export interface EchoEvidenceBriefContent {
   matchedConcepts: { global: string; korean: string }[];
   origin: string;
   agency: string;
+  agencyEn: string;
   timeline: string;
   temporal: keyof typeof EVIDENCE_LABELS.temporal;
   globalQuote: CitationEvidence | null;
@@ -79,6 +81,7 @@ export function buildEchoEvidenceBrief(pattern: EnrichedPattern): EchoEvidenceBr
 
   const origin = pattern.echoOrigin[0] ?? pattern.agendaTags[0] ?? 'Global body';
   const agency = pattern.koreanAgency[0] ?? 'Korean agency';
+  const agencyEn = agencyLabel(agency);
   const timeline = pattern.yearRange || pattern.date;
   const concepts = pattern.matchedConcepts
     .slice(0, 3)
@@ -91,7 +94,7 @@ export function buildEchoEvidenceBrief(pattern: EnrichedPattern): EchoEvidenceBr
 
   const comparisonEn =
     `Global (${origin}): ${globalBody} ` +
-    `→ Korean echo (${agency}): ${koreanBody}`;
+    `→ Korean echo (${agencyEn}): ${koreanBody}`;
 
   const comparisonKo =
     `글로벌(${origin}): ${globalBody} ` +
@@ -101,7 +104,7 @@ export function buildEchoEvidenceBrief(pattern: EnrichedPattern): EchoEvidenceBr
   const conceptClauseKo = concepts ? ` 일치 용어: ${concepts}.` : '';
 
   const summaryEn = pattern.echoData?.agenda_arc?.reasoningEcho ??
-    `Compare ${origin} and ${agency} (${temporalEn}; ${timeline}).${conceptClauseEn}`;
+    `Compare ${origin} and ${agencyEn} (${temporalEn}; ${timeline}).${conceptClauseEn}`;
 
   const summaryKo = pattern.echoData?.agenda_arc?.reasoningEchoKo ??
     `${origin}과 ${agency}을 비교합니다(${temporalKo}; ${timeline}).${conceptClauseKo}`;
@@ -140,6 +143,7 @@ export function buildEchoEvidenceBrief(pattern: EnrichedPattern): EchoEvidenceBr
     matchedConcepts: pattern.matchedConcepts,
     origin,
     agency,
+    agencyEn,
     timeline,
     temporal,
     globalQuote,

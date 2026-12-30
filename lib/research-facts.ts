@@ -1,13 +1,12 @@
 /**
  * The solid research basis, derived at build time so nothing here can drift:
  * corpus figures come from the same summary modules the Ledger renders
- * (firstMoverSummary / namedInitiatorSummary), and the external studies are
+ * (namedInitiatorSummary / themeClusterStats), and the external studies are
  * fixed citations whose URLs are asserted against docs/SOURCES.md.
  *
  * The homepage teaser renders these; tests keep the numbers and citations honest.
  */
 
-import { firstMoverSummary, type FirstMoverSummary } from '@/lib/first-mover';
 import { namedInitiatorSummary } from '@/lib/named-initiator';
 import { themeClusterStats } from '@/lib/theme-clusters';
 import { enrichedPatterns } from '@/lib/pattern-enrichment';
@@ -27,10 +26,6 @@ export interface ResearchCitation {
 export interface ResearchFacts {
   /** Named external studies the homepage leans on. */
   citations: ResearchCitation[];
-  /** Median first-mover lag in years (corpus-derived; null when nothing is computable). */
-  medianLagYears: number | null;
-  /** Patterns with a computable lag. */
-  lagged: number;
   /** Corpus size. */
   total: number;
   /** Patterns whose tier-A grade carries a named initiator (strongest evidence, measured). */
@@ -42,8 +37,6 @@ export interface ResearchFacts {
   intermediaries: number;
   /** Theme clusters partitioning the corpus. */
   clusters: number;
-  /** The full first-mover summary, for the teaser's sub-figures. */
-  firstMover: FirstMoverSummary;
 }
 
 /**
@@ -64,8 +57,8 @@ const CITATIONS: ResearchCitation[] = [
     label: 'Lee & Strang (2006)',
     labelKo: 'Lee & Strang (2006)',
     title: 'The International Diffusion of Public-Sector Downsizing (International Organization 60(4))',
-    supports: 'Diffusion across OECD states is measurable — the same measurement this corpus applies to global-to-Korean adoption.',
-    supportsKo: 'OECD 국가 간 확산은 측정 가능 — 이 코퍼스가 글로벌→한국 도입에 쓰는 바로 그 측정.',
+    supports: 'A study of how public-sector downsizing spread between OECD countries.',
+    supportsKo: '공공부문 감축이 OECD 국가 사이에 어떻게 퍼졌는지 살핀 연구.',
     url: 'https://doi.org/10.1017/s0020818306060292',
   },
   {
@@ -76,31 +69,19 @@ const CITATIONS: ResearchCitation[] = [
     supportsKo: '명명된 지식 중개자가 글로벌↔국내 정책 사이 규범을 운반 — 이 기록이 이름 붙인 시작 주체.',
     url: 'https://doi.org/10.1017/S0020818300001442',
   },
-  {
-    label: 'Golder & Mina (2021)',
-    labelKo: 'Golder & Mina (2021)',
-    title: 'Policy Diffusion Research — a canonical survey (Journal of Policy Analysis and Management)',
-    supports: 'The learned-mechanism taxonomy of diffusion methods; this corpus grades which mechanism each adoption ran on.',
-    supportsKo: '확산 방법의 학습 메커니즘 분류 — 이 코퍼스는 각 수용이 어떤 메커니즘으로 움직였는지 등급을 깁니다.',
-    url: 'https://doi.org/10.1002/pam.22339',
-  },
 ];
 
 export function researchFacts(): ResearchFacts {
-  const fm = firstMoverSummary();
   const ni = namedInitiatorSummary();
   const tc = themeClusterStats();
   return {
     citations: CITATIONS,
-    medianLagYears: fm.medianLag,
-    lagged: fm.withLag,
     total: enrichedPatterns.length,
     tierAWithInitiator: ni.tierAWith,
     tierAPatterns: ni.tierAPatterns,
     programs: ni.programs.length,
     intermediaries: ni.intermediaries.length,
     clusters: tc.clusters.length,
-    firstMover: fm,
   };
 }
 
@@ -110,8 +91,6 @@ export function researchFacts(): ResearchFacts {
  */
 export function researchHeadline(facts: ResearchFacts) {
   return {
-    medianLagYears: facts.medianLagYears,
-    laggedOfTotal: `${facts.lagged} / ${facts.total}`,
     tierAWithInitiator: `${facts.tierAWithInitiator} / ${facts.tierAPatterns}`,
     programs: facts.programs,
     intermediaries: facts.intermediaries,

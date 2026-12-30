@@ -128,8 +128,8 @@ function FeaturedPatterns({ patterns }: { patterns: PatternListItem[] }) {
       <h2 className="section-title">{isEnglish ? 'Three examples' : '대표 사례 3건'}</h2>
       <p className="mt-1 mb-6 text-sm text-ink-500">
         {isEnglish
-          ? 'The closest texts by similarity score, one per policy area. Matched terms are marked on both sides.'
-          : '정책 분야별로 유사도가 가장 높은 텍스트입니다. 매칭 용어를 양쪽에 표시했습니다.'}
+          ? 'The closest texts by similarity score, one per topic. Matched terms are marked on both sides.'
+          : '주제별로 유사도가 가장 높은 텍스트입니다. 매칭 용어를 양쪽에 표시했습니다.'}
       </p>
       <div className="space-y-8">
         {featured.map(pattern => <FeaturedPair key={pattern.id} pattern={pattern} />)}
@@ -195,13 +195,13 @@ function FeaturedPair({ pattern }: { pattern: PatternListItem }) {
   );
 }
 
-/* ── Policy areas ──────────────────────────────────────────── */
+/* ── Topics ──────────────────────────────────────────── */
 
 function PolicyAreas({ counts, onBrowse }: { counts: Map<string, number>; onBrowse: (category: string) => void }) {
   const { isEnglish } = useLocale();
   return (
     <section className="doc-section">
-      <h2 className="section-title mb-4">{isEnglish ? 'Patterns by policy area' : '정책 분야별 패턴'}</h2>
+      <h2 className="section-title mb-4">{isEnglish ? 'Patterns by topic' : '주제별 패턴'}</h2>
       <ul className="ruled">
         {ECHO_CATEGORIES.filter(cat => counts.get(cat.id)).map(cat => {
           const note = CATEGORY_NOTES[cat.id];

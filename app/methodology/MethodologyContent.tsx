@@ -3,7 +3,7 @@ import Link from 'next/link';
 import PageHeader from '@/components/PageHeader';
 import { Spread } from '@/components/Facing';
 import CopyCitation from '@/components/CopyCitation';
-import type { ConfidenceTier } from '@/lib/confidence-tier';
+import { AGENCY_LINK_MIN_SCORE, AGENCY_LINK_MIN_TERMS, type ConfidenceTier } from '@/lib/confidence-tier';
 
 export type GradeStats = {
   total: number;
@@ -15,16 +15,16 @@ export type GradeStats = {
 };
 
 const TIER_NAME: Record<ConfidenceTier, string> = {
-  A: 'Verified echo',
-  B: 'Probable echo',
-  C: 'Suggestive similarity',
-  D: 'Weak signal',
+  A: 'Documented link',
+  B: 'Likely link',
+  C: 'Similar wording',
+  D: 'Weak match',
 };
 
 /** In the order lib/confidence-tier.ts applies them; lib/grading-page.test.ts holds the two together. */
 const TIER_RULE: Record<ConfidenceTier, ReactNode> = {
   A: 'A documented link, such as a citation of the global text in the Korean source, and the global text came first.',
-  B: 'An official Korean source with matching wording, and the global text came first.',
+  B: 'An official Korean source that passes the matched-terms and score test above, and the global text came first.',
   C: 'Some matching wording, but no documented link with the global text first.',
   D: 'No matching wording on record. The pair may be a coincidence, or a general template rather than one text echoing another.',
 };
@@ -89,8 +89,8 @@ export default function MethodologyContent({ stats }: { stats: GradeStats }) {
         <Test
           n={3}
           name="The documented link"
-          checks="Is there evidence of a route from one text to the other? A citation of the global text in the Korean source is the strongest. Short of that, an official Korean source (the national law site, the central bank or a regulator) with at least two matched terms counts as an agency link."
-          limit="An agency link shows that the Korean side is official, not that its authors read the global text. Only a citation shows that."
+          checks={`Is there evidence of a route from one text to the other? A citation of the global text in the Korean source is the strongest. Short of that, a checked official Korean source (the national law site, the central bank or a regulator) counts as an agency link if the pattern has at least ${AGENCY_LINK_MIN_TERMS} matched terms and a match score of ${AGENCY_LINK_MIN_SCORE} or more out of 100.`}
+          limit="An agency link shows that the Korean side is official, not that its authors read the global text. Only a citation shows that. The match score is a judgment, not a measurement."
         />
       </section>
 

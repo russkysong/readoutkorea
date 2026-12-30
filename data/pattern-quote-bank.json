@@ -3,126 +3,142 @@
     "global": [
       {
         "text": "Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated.",
-        "ref": "EU AI Act Art. 50(2)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
-      },
-      {
-        "text": "High-risk AI systems shall be designed and developed in such a way that they achieve an appropriate level of accuracy, robustness and cybersecurity.",
-        "ref": "EU AI Act Art. 15",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+        "ref": "EU AI Act, Article 50(2)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「인공지능 기본법」 및 시행령: 생성형 AI 산출물 라벨링·고지 의무 — 현실과 구분 어려운 가상 콘텐츠 등은 명확히 표시하도록 하여 EU AI법 투명성 어휘를 국내 조문으로 전환.",
-        "ref": "지능정보화기본법 / AI 기본법 시행 체계",
-        "url": "https://www.law.go.kr/법령/지능정보화기본법"
+        "text": "인공지능법(EU AI Act, (’24.5)) - 범용 AI 모델 관련 콘텐츠가 AI에 의해 생성되었음을 명시하는 투명성 의무 규정 - 딥페이크를 구성하는 이미지, 음성 또는 비디오 콘텐츠를 생성하거나 조작하는 인공지능시스템의 배포자는 해당 콘텐츠가 인위적으로 생성 또는 조작되었다는 것을 공개",
+        "ref": "Science ministry · AI transparency guideline, foreign examples",
+        "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=102&mPid=100&bbsSeqNo=81&nttSeqNo=3148988",
+        "exact": true
       },
       {
-        "text": "고위험 AI 및 생성형 AI 이용 시 사전 고지 의무와 국가인공지능전략위원회·AI안전연구소 거버넌스 조항이 병행된다.",
-        "ref": "인공지능 기본법 (2026.1 시행 체계)",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
-      }
-    ]
-  },
-  "ai-001": {
-    "global": [
+        "text": "② 인공지능사업자는 생성형 인공지능 또는 이를 이용한 제품 또는 서비스를 제공하는 경우 그 결과물이 생성형 인공지능에 의하여 생성되었다는 사실을 표시하여야 한다.",
+        "ref": "인공지능기본법 제31조제2항",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법",
+        "exact": true
+      },
       {
-        "text": "Providers of AI systems generating synthetic content shall ensure outputs are marked in a machine-readable format and detectable as artificially generated or manipulated.",
-        "ref": "EU AI Act Art. 50(2)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
-      }
-    ],
-    "korean": [
-      {
-        "text": "「인공지능 기본법」: 고위험·생성형 AI 사전 고지 및 산출물 표시 의무.",
-        "ref": "lsId=014820",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
+        "text": "③ 인공지능사업자는 인공지능시스템을 이용하여 실제와 구분하기 어려운 가상의 음향, 이미지 또는 영상 등의 결과물을 제공하는 경우 해당 결과물이 인공지능시스템에 의하여 생성되었다는 사실을 이용자가 명확하게 인식할 수 있는 방식으로 고지 또는 표시하여야 한다.",
+        "ref": "인공지능기본법 제31조제3항",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법",
+        "exact": true
       }
     ]
   },
   "oecd-ai-1": {
     "global": [
       {
-        "text": "AI actors should respect the rule of law, human rights and democratic values throughout the AI system lifecycle.",
-        "ref": "OECD AI Principles",
-        "url": "https://oecd.ai/en/ai-principles"
+        "text": "An AI system is a machine-based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.",
+        "ref": "OECD Recommendation on Artificial Intelligence",
+        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "OECD AI 원칙의 신뢰 가능 AI·인간 중심 가치가 인공지능 기본법 목적·원칙 조문에 반영.",
-        "ref": "인공지능 기본법",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
+        "text": "인공지능기본법의 인공지능시스템의 정의는 OECD의 보고서* 등 국내외 다양한 연구를 통해 확립된 개념 정의를 따르고 있으며",
+        "ref": "Science ministry · Guideline on high-impact AI",
+        "url": "https://ai.wiseuser.go.kr/uploads/information/%EA%B3%A0%EC%98%81%ED%96%A5_%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5_%ED%8C%90%EB%8B%A8_%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8.pdf",
+        "exact": true
+      },
+      {
+        "text": "“인공지능시스템”이란 다양한 수준의 자율성과 적응성을 가지고 주어진 목표를 위하여 실제 및 가상환경에 영향을 미치는 예측, 추천, 결정 등의 결과물을 추론하는 인공지능 기반 시스템을 말한다.",
+        "ref": "인공지능기본법 제2조제2호",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법",
+        "exact": true
       }
     ]
   },
   "cbdc-1": {
     "global": [
       {
-        "text": "Central banks worldwide are researching and piloting retail and wholesale CBDCs, including tokenized deposits and programmable payment experiments that set the vocabulary later adopted in national pilots.",
-        "ref": "BIS / Atlantic Council CBDC framing",
-        "url": "https://www.atlanticcouncil.org/cbdctracker/"
-      },
-      {
-        "text": "A majority of central banks surveyed by the BIS are actively researching or piloting CBDC designs.",
-        "ref": "BIS Innovation Hub · CBDC",
-        "url": "https://www.bis.org/about/bisih/topics/cbdc.htm"
+        "text": "the BIS is pleased to provide advice to the Bank of Korea on the design and implementation of the pilot.",
+        "ref": "BIS, joint report page, October 2023",
+        "url": "https://www.bis.org/publ/othp77.htm",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "한국은행 「프로젝트 한강」: 기관용 디지털화폐를 기반으로 예금토큰 등 민간 디지털 통화를 아우르는 네트워크를 시범 구축하고 국민 체험형 활용성 테스트를 공개.",
-        "ref": "BOK CBDC · Project Hangang",
-        "url": "https://www.bok.or.kr/portal/submain/submain/cbdc.do?menuNo=201136"
+        "text": "This joint report represents the Bank of Korea's own approach to CBDC after considering the BIS's input.",
+        "ref": "Bank of Korea and BIS joint report, October 2023",
+        "url": "https://www.bis.org/publ/othp77.htm",
+        "exact": true
+      },
+      {
+        "text": "이번 활용성 테스트에서는 일반 국민들 누구나 직접 현금처럼 이용할 수 있는 범용 디지털화폐 대신, 은행 등 금융기관만 이용할 수 있는 기관용 디지털화폐를 중심에 두고, 이를 기반으로 은행들이 고객들에게 발행하는 예금 토큰과 같은 다양한 민간 디지털 통화들을 아우를 수 있는 디지털화폐 네트워크를 시범 구축하였습니다.",
+        "ref": "한국은행, 디지털화폐 활용성 테스트",
+        "url": "https://www.bok.or.kr/portal/submain/submain/cbdc.do?menuNo=201136",
+        "exact": true
+      },
+      {
+        "text": "기관용 디지털화폐*를 기반으로 미래 디지털화폐 인프라를 시범 구축하고, 국민들이 실제 환경에서 디지털통화를 직접 사용하고 체험해보는 프로젝트입니다.",
+        "ref": "한국은행, 프로젝트 한강",
+        "url": "https://www.bok.or.kr/portal/submain/submain/cbdc.do?menuNo=201136",
+        "exact": true
       }
     ]
   },
   "fatf-001": {
     "global": [
       {
-        "text": "FATF Recommendation 15 requires jurisdictions to regulate virtual asset service providers and apply preventive measures; the Travel Rule extends originator/beneficiary information requirements to virtual asset transfers.",
-        "ref": "FATF Recommendations R.15 / R.16",
-        "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+        "text": "The FATF Recommendations set out a comprehensive and consistent framework of measures which countries should implement in order to combat money laundering and terrorist financing, as well as the financing of proliferation of weapons of mass destruction.",
+        "ref": "FATF, The FATF Recommendations",
+        "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「특정 금융거래정보의 보고 및 이용 등에 관한 법률」 체계 하 VASP 신고·트래블룰 이행 — FATF 가상자산 권고를 국내 금융정보 보고·감독 틀에 편입.",
-        "ref": "특정금융정보법",
-        "url": "https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률"
+        "text": "G20 정상회의와 자금세탁방지기구(FATF) 등의 국제기구에서는 자금세탁방지 및 공중협박자금조달금지를 위한 국제기준을 제정하고, 회원국들에게 이를 이행할 것을 요구하고 있음. 이에 가상자산사업자에 대해서도 자금세탁행위 및 공중협박자금조달행위의 효율적 방지를 위한 의무를 부과하고",
+        "ref": "National Law Information Center · Financial Transaction Reports Act, reason for the 2020 amendment",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=009244",
+        "exact": true
+      },
+      {
+        "text": "2. 가상자산을 이전하는 가상자산사업자는 가상자산을 이전받는 가상자산사업자에게 다음 각 목의 정보를 제공할 것 가. 가상자산을 보내는 고객과 가상자산을 받는 고객의 성명(법인ㆍ단체의 경우에는 법인ㆍ단체의 명칭 및 대표자 성명을 말한다) 나. 가상자산을 보내는 고객과 가상자산을 받는 고객의 가상자산주소(가상자산의 전송 기록 및 보관 내역의 관리를 위해 전자적으로 생성시킨 고유식별번호를 말한다)",
+        "ref": "특정금융정보법 시행령 제10조의10제2호",
+        "url": "https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률시행령",
+        "exact": true
       }
     ]
   },
   "fatf-crypto-1": {
     "global": [
       {
-        "text": "Countries should ensure that virtual asset service providers are regulated for AML/CFT purposes and subject to effective systems for monitoring.",
-        "ref": "FATF R.15",
-        "url": "https://www.fatf-gafi.org/en/topics/fatf-recommendations.html"
+        "text": "The FATF Recommendations set out a comprehensive and consistent framework of measures which countries should implement in order to combat money laundering and terrorist financing, as well as the financing of proliferation of weapons of mass destruction.",
+        "ref": "FATF, The FATF Recommendations",
+        "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "가상자산사업자 신고·고객확인·트래블룰 이행 의무가 특정금융정보법 체계에 편입.",
-        "ref": "특정금융정보법",
-        "url": "https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률"
+        "text": "G20 정상회의와 자금세탁방지기구(FATF) 등의 국제기구에서는 자금세탁방지 및 공중협박자금조달금지를 위한 국제기준을 제정하고, 회원국들에게 이를 이행할 것을 요구하고 있음. 이에 가상자산사업자에 대해서도 자금세탁행위 및 공중협박자금조달행위의 효율적 방지를 위한 의무를 부과하고",
+        "ref": "National Law Information Center · Financial Transaction Reports Act, reason for the 2020 amendment",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=009244",
+        "exact": true
       }
     ]
   },
   "esg-1": {
     "global": [
       {
-        "text": "The Paris Agreement commits parties to successive nationally determined contributions and long-term low-emission development strategies, creating soft-to-hard pathways for domestic climate statutes.",
-        "ref": "Paris Agreement",
+        "text": "Each Party’s successive nationally determined contribution will represent a progression beyond the Party’s then current nationally determined contribution.",
+        "ref": "Paris Agreement, Article 4(3)",
         "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
       }
     ],
     "korean": [
       {
-        "text": "「기후위기 대응을 위한 탄소중립·녹색성장 기본법」은 NDC·탄소중립 목표와 이행 체계를 법정화하여 파리협정 이후 국내 기후 프레임을 고정.",
-        "ref": "탄소중립·녹색성장 기본법",
-        "url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립녹색성장기본법"
+        "text": "정부는 「파리협정」(이하 “협정”이라 한다) 등 국내외 여건을 고려하여 중장기감축목표, 부문별감축목표 및 연도별감축목표(이하 “중장기감축목표등”이라 한다)를 5년마다 재검토하고 필요할 경우 협정 제4조의 진전의 원칙에 따라 이를 변경하거나 새로 설정하여야 하며",
+        "ref": "National Law Information Center · Carbon Neutrality Act, Article 8(4)",
+        "url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법",
+        "exact": true
       }
     ]
   },
@@ -130,15 +146,16 @@
     "global": [
       {
         "text": "Each Party shall prepare, communicate and maintain successive nationally determined contributions that it intends to achieve.",
-        "ref": "Paris Agreement Art. 4",
+        "ref": "Paris Agreement, Article 4(2)",
         "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
       }
     ],
     "korean": [
       {
-        "text": "탄소중립기본법은 국가 온실가스 감축목표(NDC)와 탄소중립 이행 체계를 법률로 규정.",
-        "ref": "탄소중립·녹색성장 기본법",
-        "url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립녹색성장기본법"
+        "text": "정부는 「파리협정」(이하 “협정”이라 한다) 등 국내외 여건을 고려하여 중장기감축목표, 부문별감축목표 및 연도별감축목표(이하 “중장기감축목표등”이라 한다)를 5년마다 재검토하고 필요할 경우 협정 제4조의 진전의 원칙에 따라 이를 변경하거나 새로 설정하여야 하며",
+        "ref": "National Law Information Center · Carbon Neutrality Act, Article 8(4)",
+        "url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법",
+        "exact": true
       }
     ]
   },
@@ -161,160 +178,233 @@
   "oecd-mli-1": {
     "global": [
       {
-        "text": "The Multilateral Convention to Implement Tax Treaty Related Measures to Prevent BEPS (MLI) modifies covered tax agreements to implement treaty anti-abuse and dispute-resolution standards.",
-        "ref": "OECD LEGAL-0346 (MLI)",
-        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0346"
+        "text": "allows governments to modify existing bilateral tax treaties in a synchronised and efficient manner to implement the tax treaty measures developed during the BEPS Project, without the need to expend resources renegotiating each treaty bilaterally.",
+        "ref": "OECD, BEPS Multilateral Instrument",
+        "url": "https://www.oecd.org/en/topics/sub-issues/beps-multilateral-instrument.html",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「국제조세조정에 관한 법률」 체계와 조세조약 네트워크 개정을 통해 MLI 조항을 국내 적용 — 다자 조세조약 개정 메커니즘의 국내 수용.",
-        "ref": "국제조세조정법",
-        "url": "https://www.law.go.kr/법령/국제조세조정에관한법률"
+        "text": "2020년 9월 1일에 우리나라에 대해 발효되는 \"세원잠식 및 소득이전 방지 목적의 조세조약 관련 조치 이행을 위한 다자협약\"을 이에 공포합니다.",
+        "ref": "National Law Information Center · Treaty No. 2459",
+        "url": "https://www.law.go.kr/LSW/trtyInfoR.do?trtySeq=14553",
+        "exact": true
       }
     ]
   },
   "oecd-beps-1": {
     "global": [
       {
-        "text": "The GloBE Model Rules establish a 15% global minimum effective tax rate for large MNEs through the Income Inclusion Rule and Undertaxed Profits Rule.",
-        "ref": "OECD Pillar Two / GloBE",
-        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0506"
+        "text": "The global minimum tax, which is based on the Global Anti-Base Erosion (GloBE) Model Rules, ensures that large multinational enterprises pay a minimum level of tax on their income in each jurisdiction where they operate",
+        "ref": "OECD, Global Minimum Tax",
+        "url": "https://www.oecd.org/en/topics/sub-issues/global-minimum-tax.html",
+        "exact": true
+      },
+      {
+        "text": "Model GloBE Rules Published 20 December 2021",
+        "ref": "OECD page on the Pillar Two model rules (archived copy)",
+        "url": "https://web.archive.org/web/20240522044509/https://www.oecd.org/tax/beps/tax-challenges-arising-from-the-digitalisation-of-the-economy-global-anti-base-erosion-model-rules-pillar-two.htm",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「국제조세조정에 관한 법률」 개정으로 IIR·UTPR 등 글로벌 최저한세 체계를 도입.",
-        "ref": "국제조세조정법",
-        "url": "https://www.law.go.kr/법령/국제조세조정에관한법률"
+        "text": "141개국이 참여한 경제협력개발기구(OECD)와 주요 20개국(G20)의 포괄적 이행체계에서 합의한 글로벌최저한세 규칙(Global anti-Base Erosion Rules)을 국내에 도입하여 글로벌최저한세의 과세를 위한 법적 근거를 마련하는 한편",
+        "ref": "National Law Information Center · International Tax Adjustment Act, reason for the 2022 change",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000603",
+        "exact": true
+      },
+      {
+        "text": "글로벌최저한세제도 하에서 국내 저율과세구성기업에 대한 과세권을 확보하기 위하여 내국추가세를 도입하는 등 경제협력개발기구(OECD)와 포괄적 이행체계에서 합의한 행정지침(Administrative Guidance)을 반영하려는 것임.",
+        "ref": "National Law Information Center · International Tax Adjustment Act, reason for the December 2025 amendment",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000603",
+        "exact": true
       }
     ]
   },
   "oecd-crs-1": {
     "global": [
       {
-        "text": "The CRS requires jurisdictions to obtain information from financial institutions and automatically exchange that information with other jurisdictions annually.",
-        "ref": "OECD CRS / LEGAL-0426",
-        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0426"
+        "text": "swiftly implement on a reciprocal basis the International Standards for Automatic Exchange of Information in Tax Matters. To this effect, Adherents should: a) transpose the International Standards for Automatic Exchange of Information in Tax Matters into domestic law",
+        "ref": "OECD Recommendation on Automatic Exchange of Information",
+        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0407",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "국제조세조정법 및 AEOI/AXIS 체계로 금융계좌 정보 자동교환을 이행.",
-        "ref": "국제조세조정법",
-        "url": "https://www.law.go.kr/법령/국제조세조정에관한법률"
+        "text": "① 이 고시는 정보교환협정과 「OECD 공통보고기준(Common Reporting Standard)」 (이하 \"CRS\"라 한다)에 부합하도록 해석하여야 하며 금융거래회사등은 이 고시에서 특별히 정하는 경우를 제외하고는 정보교환협정과 CRS에 따라야 한다.",
+        "ref": "National Law Information Center · Financial account information exchange notice, Article 2(1)",
+        "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000273078",
+        "exact": true
       }
     ]
   },
   "csddd-001": {
     "global": [
       {
-        "text": "The EU Corporate Sustainability Due Diligence Directive obliges large companies to identify, prevent, and remediate adverse human-rights and environmental impacts in value chains.",
-        "ref": "CSDDD / CS3D",
-        "url": "https://commission.europa.eu/topics/business-and-industry/doing-business-eu/sustainability-due-diligence-responsible-business/corporate-sustainability-due-diligence_en"
+        "text": "Member States shall ensure that companies conduct risk-based human rights and environmental due diligence as laid down in Articles 7 to 16",
+        "ref": "Directive (EU) 2024/1760, Article 5(1)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1760",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "공급망 실사·인권·환경 실사 정책 논의가 산업통상 경로로 유입 — EU CSDDD 어휘가 국내 공급망 안정·실사 프레임 논의와 정렬.",
-        "ref": "산업·공급망 정책 경로",
-        "url": "https://www.law.go.kr/법령/대외무역법"
+        "text": "산업통상부(장관 김정관, 이하 산업부)는 12월 7일(월) 유럽연합(EU) 집행위원회 법무총국(DG JUST)과 함께 EU 공급망 실사지침(Corporate Sustainability Due Diligence Directive, 이하 “CSDDD”) 관련 기업 설명회를 개최하였다",
+        "ref": "Industry ministry · Briefing with the European Commission, 7 December 2026",
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172507/view",
+        "exact": true
+      },
+      {
+        "text": "산업통상부(장관 김정관, 이하 산업부)는 EU 집행위가 진행 중인 공급망 실사지침 가이드라인 마련을 위한 공개 의견수렴 (6.12~7.24) 절차에 대응하기 위해, 7월 13일(월) 유관기관과 주요 기업들과 함께 민관합동 간담회를 개최하였다",
+        "ref": "Industry ministry · Company meeting on the EU guideline, 13 July 2026",
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172019/view",
+        "exact": true
+      },
+      {
+        "text": "산업통상자원부(장관 안덕근, 이하 산업부)는 한국생산성본부, 대한무역투자 진흥공사, 한국무역협회, 한국중견기업연합회, 중소벤처기업진흥공단과 공동으로 11.26.(화) 「유럽연합(EU) 공급망실사지침(CSDDD) 대응 릴레이 설명회」를 개최하였다",
+        "ref": "Industry ministry · Briefings for small and mid-sized companies, 26 November 2024",
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/169843/view",
+        "exact": true
       }
     ]
   },
   "digitalid-1": {
     "global": [
       {
-        "text": "Digital public infrastructure and digital identity frameworks emphasize reusable, interoperable ID as a foundation for inclusive digital services.",
-        "ref": "World Bank DPI / digital ID framing",
-        "url": "https://www.worldbank.org/ext/en/topic/digital-and-ai/digital-public-infrastructure-and-services"
+        "text": "digital public infrastructure, which refers to foundational systems and platforms that enable secure, trusted digital interactions across society. Examples include digital identification, online payment systems, and secure frameworks for sharing data.",
+        "ref": "World Bank, Digital Public Infrastructure and Services",
+        "url": "https://www.worldbank.org/ext/en/topic/digital-and-ai/digital-public-infrastructure-and-services",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "모바일 신분증·디지털 정부 신원 인프라 확대로 글로벌 DPI·디지털 ID 어휘가 행정 서비스 설계에 반영.",
-        "ref": "디지털 정부·신원 인프라",
-        "url": "https://www.law.go.kr/법령/전자정부법"
+        "text": "② 행정기관등의 장은 모바일신분증의 안전성과 신뢰성을 확보하기 위하여 모바일신분증의 발급ㆍ이용ㆍ폐기 등에 관하여 필요한 조치를 하여야 한다.",
+        "ref": "전자정부법 제10조의2제2항",
+        "url": "https://www.law.go.kr/법령/전자정부법",
+        "exact": true
+      },
+      {
+        "text": "③ 중앙사무관장기관의 장은 모바일신분증의 발급ㆍ이용ㆍ폐기 등에 공통적으로 적용되는 운영기반을 구축ㆍ운영할 수 있다.",
+        "ref": "전자정부법 제10조의2제3항",
+        "url": "https://www.law.go.kr/법령/전자정부법",
+        "exact": true
       }
     ]
   },
   "basel-banking-1": {
     "global": [
       {
-        "text": "Basel III establishes international capital adequacy, leverage, liquidity coverage and net stable funding standards for banks.",
-        "ref": "BCBS Basel III",
-        "url": "https://www.bis.org/bcbs/basel3.htm"
+        "text": "Basel III is an internationally agreed set of measures developed by the Basel Committee on Banking Supervision in response to the financial crisis of 2007-09. The measures aim to strengthen the regulation, supervision and risk management of banks.",
+        "ref": "BIS, Basel III",
+        "url": "https://www.bis.org/bcbs/basel3.htm",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「은행법」 및 「은행업감독규정」을 통해 바젤 III 자본·유동성 기준을 국내 이행.",
-        "ref": "은행법 / 은행업감독규정",
-        "url": "https://www.law.go.kr/법령/은행법"
+        "text": "은행 건전성 제고를 위한 바젤은행감독위원회의 자본 규제개혁 방안을 반영하기 위하여 은행의 자본확충을 위한 조건부자본증권의 발행근거를 마련하고",
+        "ref": "National Law Information Center · Banking Act, reason for the 2016 amendment",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001549",
+        "exact": true
+      },
+      {
+        "text": "제2항에 따라 금융위원회가 경영지도기준을 정할 때에는 국제결제은행이 권고하는 은행의 건전성 감독에 관한 원칙을 충분히 반영하여야 한다.",
+        "ref": "National Law Information Center · Banking Act, Article 34(3)",
+        "url": "https://www.law.go.kr/법령/은행법",
+        "exact": true
       }
     ]
   },
   "basel-climate-1": {
     "global": [
       {
-        "text": "Supervisors expect banks to identify, measure and manage climate-related financial risks within the Basel framework.",
-        "ref": "BCBS climate risk principles",
-        "url": "https://www.bis.org/bcbs/publ/d532.htm"
+        "text": "The Basel Committee on Banking Supervision has published principles for the effective management and supervision of climate-related financial risks.",
+        "ref": "Basel Committee, June 2022",
+        "url": "https://www.bis.org/bcbs/publ/d532.htm",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "금융감독원 기후리스크 감독 기대와 은행법·감독규정 체계 하 리스크 관리 요구.",
-        "ref": "은행법",
-        "url": "https://www.law.go.kr/법령/은행법"
+        "text": "EU의 탄소 국경세 도입, 바젤위원회의 기후리스크 감독원칙 제정* 등 국제사회의 기후변화 관련 정책 대응이 강화 중 * Principles for the effective management and supervision of climate-related financial risks",
+        "ref": "Financial Supervisory Service · Climate stress test working group, 19 September 2022",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=56844&menuNo=200218",
+        "exact": true
+      },
+      {
+        "text": "국내 10개 은행 및 보험사 등이 참여하는 기후 시나리오 공동작업반을 구성, 9.19 첫 회의(Kick-off)를 개최하였음",
+        "ref": "금융감독원 보도자료, 2022. 9. 19.",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=56844&menuNo=200218",
+        "exact": true
       }
     ]
   },
   "codex-food-1": {
     "global": [
       {
-        "text": "Codex Alimentarius develops international food standards, guidelines and codes of practice to protect consumer health and ensure fair food trade.",
-        "ref": "FAO/WHO Codex",
+        "text": "The Codex Alimentarius Commission develops international food standards, guidelines and codes of practice to protect consumer health and ensure fair food trade.",
+        "ref": "Codex Alimentarius",
         "url": "https://www.fao.org/fao-who-codexalimentarius/en/"
       }
     ],
     "korean": [
       {
-        "text": "「식품위생법」 제7조의2 등: 식품 기준 수립 시 코덱스 및 외국 기준 반영 의무.",
-        "ref": "식품위생법",
-        "url": "https://www.law.go.kr/법령/식품위생법"
+        "text": "② 식품의약품안전처장은 제1항에 따라 권장규격을 정할 때에는 국제식품규격위원회 및 외국의 규격 또는 다른 식품등에 이미 규격이 신설되어 있는 유사한 성분 등을 고려하여야 하고 심의위원회의 심의를 거쳐야 한다.",
+        "ref": "National Law Information Center · Food Sanitation Act, Article 7-2(2)",
+        "url": "https://www.law.go.kr/법령/식품위생법",
+        "exact": true
       }
     ]
   },
   "wipo-copyright-1": {
     "global": [
       {
-        "text": "The WIPO Copyright Treaty and WPPT update authors' and performers' rights for the digital environment, including the right of communication to the public.",
-        "ref": "WCT / WPPT",
-        "url": "https://www.wipo.int/treaties/en/ip/wct/"
+        "text": "Contracting Parties shall provide adequate legal protection and effective legal remedies against the circumvention of effective technological measures that are used by performers or producers of phonograms in connection with the exercise of their rights under this Treaty and that restrict acts, in respect of their performances or phonograms, which are not authorized by the performers or the producers of phonograms concerned or permitted by law.",
+        "ref": "WPPT, Article 18",
+        "url": "https://www.wipo.int/wipolex/en/text/295578",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "저작권법 개정으로 WCT·WPPT 디지털 전송권·기술보호조치 등을 국내 이행.",
-        "ref": "저작권법",
-        "url": "https://www.law.go.kr/법령/저작권법"
+        "text": "WIPO실연·음반조약(WPPT)‘ 등 국제 조약가입을 위한 국제수준의 저작권 보호체계를 완비하기 위해 전부 개정한 저작권법, 시행령 및 시행규칙이 2007년 6월 29일 시행된다",
+        "ref": "Culture ministry · Notice on the new Copyright Act, 29 June 2007",
+        "url": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=8780",
+        "exact": true
+      },
+      {
+        "text": "① 누구든지 정당한 권한 없이 고의 또는 과실로 제2조제28호가목의 기술적 보호조치를 제거ㆍ변경하거나 우회하는 등의 방법으로 무력화하여서는 아니 된다.",
+        "ref": "저작권법 제104조의2제1항",
+        "url": "https://www.law.go.kr/법령/저작권법",
+        "exact": true
       }
     ]
   },
   "who-ihr-1": {
     "global": [
       {
-        "text": "The International Health Regulations provide a framework for preventing and responding to the international spread of disease while avoiding unnecessary interference with traffic and trade.",
-        "ref": "WHO IHR",
-        "url": "https://www.who.int/health-topics/international-health-regulations"
+        "text": "the International Health Regulations (2005) (IHR) provide an overarching legal framework that defines States Parties’ (countries’) rights and obligations in managing public health risks, events and emergencies that have the potential to cross borders.",
+        "ref": "WHO, International Health Regulations",
+        "url": "https://www.who.int/health-topics/international-health-regulations",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「감염병의 예방 및 관리에 관한 법률」: 위기경보·격리·국제 보고 등 IHR 이행 국내 법제.",
-        "ref": "감염병예방법",
-        "url": "https://www.law.go.kr/법령/감염병의예방및관리에관한법률"
+        "text": "세계보건기구가 마련한 「국제보건규칙」의 관리 대상 질환에 신종 감염병 등이 포함됨에 따라 세계보건기구 감시대상 감염병을 국가적으로 관리하도록 하고",
+        "ref": "National Law Information Center · Infectious Disease Control Act, reason for the 2009 rewrite",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001792",
+        "exact": true
+      },
+      {
+        "text": "세계보건기구(WHO)가 「국제보건규칙(IHR)」에 따라 검역감염병 발생 정보를 제공한 국가 또는 지역",
+        "ref": "National Law Information Center · Quarantine Act rules, Article 2(1)",
+        "url": "https://www.law.go.kr/법령/검역법시행규칙",
+        "exact": true
       }
     ]
   },
@@ -337,53 +427,42 @@
   "un-crc-1": {
     "global": [
       {
-        "text": "States Parties shall take all appropriate legislative, administrative, social and educational measures to protect the child from all forms of physical or mental violence.",
-        "ref": "CRC Art. 19",
-        "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child"
+        "text": "States Parties shall undertake all appropriate legislative, administrative, and other measures for the implementation of the rights recognized in the present Convention.",
+        "ref": "Convention on the Rights of the Child, Article 4",
+        "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「아동복지법」 제4조 제6항: 「아동의 권리에 관한 협약」에서 규정한 권리·복지 증진 시책 수립·시행 의무.",
-        "ref": "아동복지법 제4조",
-        "url": "https://www.law.go.kr/법령/아동복지법/제4조"
+        "text": "국가와 지방자치단체는 「아동의 권리에 관한 협약」에서 규정한 아동의 권리 및 복지 증진 등을 위하여 필요한 시책을 수립ㆍ시행하고, 이에 필요한 교육과 홍보를 하여야 한다.",
+        "ref": "National Law Information Center · Child Welfare Act, Article 4(6)",
+        "url": "https://www.law.go.kr/법령/아동복지법",
+        "exact": true
       }
     ]
   },
   "cedaw-gender-1": {
     "global": [
       {
-        "text": "States Parties agree to pursue by all appropriate means a policy of eliminating discrimination against women.",
-        "ref": "CEDAW Art. 2",
-        "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-elimination-all-forms-discrimination-against-women"
+        "text": "States Parties undertake to submit to the Secretary-General of the United Nations, for consideration by the Committee, a report on the legislative, judicial, administrative or other measures which they have adopted to give effect to the provisions of the present Convention and on the progress made in this respect",
+        "ref": "CEDAW, Article 18(1)",
+        "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-elimination-all-forms-discrimination-against-women",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「양성평등기본법」 제11조·제40조: 유엔여성차별철폐협약 이행 점검 및 이행보고서 제출.",
-        "ref": "양성평등기본법",
-        "url": "https://www.law.go.kr/법령/양성평등기본법/제11조"
-      }
-    ]
-  },
-  "cbdc-001": {
-    "global": [
-      {
-        "text": "BIS Paper 114, published in January 2021, reports a late-2020 survey: 86% of responding central banks were engaged in CBDC work, about 60% were conducting experiments or proofs of concept, and 14% were moving toward development and pilot arrangements. This does not establish a decision to issue a CBDC.",
-        "ref": "BIS Papers No 114 · CBDC survey",
-        "url": "https://www.bis.org/publications/paper-114-ready-steady-go-results-third-bis-survey-central-bank-digital-currency.pdf"
+        "text": "⑤ 정부는 유엔여성차별철폐협약 이행보고서 등 대한민국이 체결한 여성 관련 국제조약의 이행보고서를 제출하려는 때에는 이를 사전에 국회에 제출하여야 한다.",
+        "ref": "National Law Information Center · Framework Act on Gender Equality, Article 40(5)",
+        "url": "https://www.law.go.kr/법령/양성평등기본법",
+        "exact": true
       },
       {
-        "text": "The Atlantic Council GeoEconomics Center's Central Bank Digital Currency (CBDC) Tracker catalogues retail and wholesale CBDC projects worldwide.",
-        "ref": "Atlantic Council CBDC Tracker",
-        "url": "https://www.atlanticcouncil.org/cbdctracker/"
-      }
-    ],
-    "korean": [
-      {
-        "text": "디지털화폐 활용성 테스트(프로젝트 한강) 기관용 디지털화폐를 기반으로 미래 디지털화폐 인프라를 시범 구축하고, 국민들이 실제 환경에서 디지털통화를 직접 사용하고 체험해보는 프로젝트입니다.",
-        "ref": "BOK CBDC Portal · Project Hangang",
-        "url": "https://www.bok.or.kr/portal/submain/submain/cbdc.do?menuNo=201136"
+        "text": "유엔여성차별철폐협약 등 대한민국이 체결한 여성 관련 국제조약 이행 점검에 관한 사항",
+        "ref": "National Law Information Center · Framework Act on Gender Equality, Article 11(2)6",
+        "url": "https://www.law.go.kr/법령/양성평등기본법",
+        "exact": true
       }
     ]
   },
@@ -408,115 +487,50 @@
       }
     ]
   },
-  "fatf-crypto-001": {
-    "global": [
-      {
-        "text": "The FATF Recommendations (especially R.15 on VASPs and the Travel Rule) oblige jurisdictions to regulate virtual asset service providers, mandate originator/beneficiary information sharing, and screen cross-border transactions; member states amend financial intelligence and asset protection laws to implement these standards. Recommendation 16 requires originating VASPs to obtain, hold, and transmi",
-        "ref": "FATF Recommendations · R.15 VASPs & R.16 Travel Rule",
-        "url": "https://www.fatf-gafi.org/en/topics/fatf-recommendations.html"
-      }
-    ],
-    "korean": [
-      {
-        "text": "「특정금융거래정보의보고및이용등에관한법률」 개정(2024~): VASP 진입규제 강화(주주·최소4명 AML전담인력·독립감사 기능)·재신고(3개월). Travel Rule 확대(2027.1.1): 국내 VASP간 전액 의무(현행 100만원 한도 폐지). 해외VASP·개인지갑 리스크등급(저위해허용·고위해금지)·1,000만원 이상 의심거래 KoFIU 의무신고. 「가상자산이용자보호법」(2024.7.19 시행): 고객자산 분리·오프라인 보관·보험·내부자거래·시세조작 금지. 금융위원회(FSC)·금융정보분석원(KoFIU).",
-        "ref": "National Law Information Center · Specific Financial Information Act",
-        "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%8A%B9%EC%A0%95%EA%B8%88%EC%9C%B5%EA%B1%B0%EB%9E%98%EC%A0%95%EB%B3%B4%EC%9D%98%EB%B3%B4%EA%B3%A0%EB%B0%8F%EC%9D%B4%EC%9A%A9%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0"
-      }
-    ]
-  },
-  "imo-sulphur-001": {
-    "global": [
-      {
-        "text": "From 1 January 2020, the limit for sulphur in fuel oil used on board ships operating outside designated Emission Control Areas is reduced to 0.50% m/m (mass by mass); within ECAs the limit remains 0.10%.",
-        "ref": "IMO · Sulphur 2020",
-        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/sulphur-2020.aspx"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Korean port-state-control and ship-fuel regulations reference MARPOL Annex VI sulphur limits (0.50% global cap / 0.10% ECA cap), transposing the IMO standard into domestic enforcement.",
-        "ref": "National Law Information Center · Marine Environment Management Act · 제44조 (fuel-oil sulphur standards)",
-        "url": "https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000395144"
-      }
-    ]
-  },
   "imo-sulphur-1": {
     "global": [
       {
-        "text": "From 1 January 2020, the limit for sulphur in fuel oil used on board ships operating outside designated Emission Control Areas is reduced to 0.50% m/m (mass by mass); within ECAs the limit remains 0.10%.",
-        "ref": "IMO · Sulphur 2020",
-        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/sulphur-2020.aspx"
+        "text": "the rule limits the sulphur in the fuel oil used on board ships operating outside designated emission control areas to 0.50% m/m (mass by mass) - a significant reduction from the previous limit of 3.5%.",
+        "ref": "IMO, Sulphur 2020",
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/sulphur-2020.aspx",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "Korean port-state-control and ship-fuel regulations reference MARPOL Annex VI sulphur limits (0.50% global cap / 0.10% ECA cap), transposing the IMO standard into domestic enforcement.",
-        "ref": "National Law Information Center · Marine Environment Management Act · 제44조 (fuel-oil sulphur standards)",
-        "url": "https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000395144"
-      }
-    ]
-  },
-  "oecd-beps-001": {
-    "global": [
+        "text": "「1978년 의정서에 의하여 개정된 선박으로부터의 오염방지를 위한 1973년 국제협약」의 개정사항을 반영하여 선박연료유의 황함유량 기준을 강화하고",
+        "ref": "National Law Information Center · Marine Environment Management Act decree, reason for the 2019 amendment",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=010632",
+        "exact": true
+      },
       {
-        "text": "The OECD Inclusive Framework on BEPS 2.0 Pillar Two introduces a global minimum effective tax rate of 15% for large multinational enterprises through the Income Inclusion Rule (IIR) and Undertaxed Profits Rule (UTPR); member jurisdictions transpose the GloBE Model Rules into domestic international tax adjustment acts.",
-        "ref": "OECD Inclusive Framework · BEPS 2.0 Pillar Two / GloBE Model Rules",
-        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0506"
-      }
-    ],
-    "korean": [
-      {
-        "text": "「국제조세조정에 관한 법률」 개정(2022.12.23): IIR·UTPR 도입, 2024년 회계연도부터 적용(연결매출 €750M 이상 MNE). 2023.12.31 추가개정: UTPR 2025년 시행 연기. 2024.12.10 세법개정: UTPR 안전항구·영구안전항구·GloBE 손실선택권·소득법인세법 일부 정비. 2025.2.28·3.21 시행령·시행규칙 개정: OECD 2024.6 행정지침 반영. 기획재정부·국세청.",
-        "ref": "National Law Information Center · International Tax Coordination Act",
-        "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EC%A0%9C%EC%A1%B0%EC%84%B8%EC%A1%B0%EC%A0%95%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0"
-      }
-    ]
-  },
-  "basel-banking-001": {
-    "global": [
-      {
-        "text": "Basel Committee on Banking Supervision (BCBS) Basel III framework establishes international capital adequacy, leverage ratio, liquidity coverage, and net stable funding standards; member jurisdictions transpose them into domestic prudential regulations, subject to Regulatory Consistency Assessment Programme (RCAP) peer review.",
-        "ref": "Basel Committee on Banking Supervision · Basel III framework",
-        "url": "https://www.bis.org/bcbs/basel3.htm"
-      }
-    ],
-    "korean": [
-      {
-        "text": "「은행업감독규정」·「세부규정」: 바젤3 국내 이행(2013.12~2020). CET1 4.5%·Tier1 6%·총자본 8%. 자본보존완충 2.5%·경기대응완충 1.0%(2024.5)·D-SIB 1.0%(2024.7). NSFR RCAP \"Compliant\"(2024.12). 대형익스포져 프레임워크 \"Largely Compliant\". 스트레스자본완충 제도화 연기. 금융위원회·금융감독원.",
-        "ref": "National Law Information Center · Banking Supervision Regulations",
-        "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000220174"
-      }
-    ]
-  },
-  "who-fctc-001": {
-    "global": [
-      {
-        "text": "FCTC Article 11: Each Party shall adopt and implement effective measures for health warnings on tobacco product packaging; Article 8: Parties shall protect persons from exposure to tobacco smoke in indoor workplaces, public transport, and indoor public places.",
-        "ref": "WHO Framework Convention on Tobacco Control",
-        "url": "https://fctc.who.int/"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Korea's National Health Promotion Act amendments expanded pictorial health warnings and smoke-free areas, citing the WHO Framework Convention on Tobacco Control as the implementing framework.",
-        "ref": "Ministry of Health and Welfare · National Health Promotion Act",
-        "url": "https://www.mohw.go.kr/"
+        "text": "국제협약의 개정사항을 반영하여 선박연료유의 황함유량 기준을 황산화물배출규제해역을 제외한 해역에서는 경유와 중유의 구분 없이 0.5퍼센트(무게 퍼센트) 이하로, 황산화물배출규제해역에서는 0.1퍼센트(무게 퍼센트) 이하로 강화함.",
+        "ref": "해양환경관리법 시행령 개정이유, 2019",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=010632",
+        "exact": true
       }
     ]
   },
   "who-fctc-1": {
     "global": [
       {
-        "text": "FCTC Article 11: Each Party shall adopt and implement effective measures for health warnings on tobacco product packaging; Article 8: Parties shall protect persons from exposure to tobacco smoke in indoor workplaces, public transport, and indoor public places.",
-        "ref": "WHO Framework Convention on Tobacco Control",
+        "text": "Article 11 asks each Party to adopt effective measures so that tobacco packages carry large, clear, visible and rotating health warnings.",
+        "ref": "WHO Framework Convention on Tobacco Control, Article 11",
         "url": "https://fctc.who.int/"
       }
     ],
     "korean": [
       {
-        "text": "Korea's National Health Promotion Act amendments expanded pictorial health warnings and smoke-free areas, citing the WHO Framework Convention on Tobacco Control as the implementing framework.",
-        "ref": "Ministry of Health and Welfare · National Health Promotion Act",
-        "url": "https://www.mohw.go.kr/"
+        "text": "세계보건기구(WHO) 담배규제기본협약(FCTC) 지침 제11조에서도 경고그림과 문구를 주기적으로 수정·보완하도록 권고하고 있으며",
+        "ref": "Health ministry · New warnings on cigarette packs, 21 December 2020",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156428251",
+        "exact": true
+      },
+      {
+        "text": "2개 이상의 건강경고 및 메시지를 표시하고, 이를 주기적으로 수정 및 보완해야 함",
+        "ref": "보건복지부 보도자료, 협약 제11조 요약",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156428251",
+        "exact": true
       }
     ]
   },
@@ -536,433 +550,180 @@
       }
     ]
   },
-  "automotive-cyber-001": {
-    "global": [
-      {
-        "text": "UN Regulation No. 155 requires manufacturers to implement a Cybersecurity Management System (CSMS) and obtain type approval demonstrating protection against cyber threats throughout the vehicle lifecycle.",
-        "ref": "UNECE WP.29 · UN Regulation No. 155 (Cybersecurity)",
-        "url": "https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Korea's motor-vehicle safety standards were amended to require vehicle cybersecurity and software-update management systems, transposing UNECE WP.29 UN Regulations R155 and R156 into domestic type approval.",
-        "ref": "National Law Information Center · Motor Vehicle Management Act",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=001747"
-      }
-    ]
-  },
   "automotive-cyber-1": {
     "global": [
       {
-        "text": "UN Regulation No. 155 requires manufacturers to implement a Cybersecurity Management System (CSMS) and obtain type approval demonstrating protection against cyber threats throughout the vehicle lifecycle.",
-        "ref": "UNECE WP.29 · UN Regulation No. 155 (Cybersecurity)",
+        "text": "UN Regulation No. 155 requires manufacturers to run a cyber security management system and to show, for each vehicle type, that cyber risks have been identified and managed.",
+        "ref": "UN Regulation No. 155",
         "url": "https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security"
       }
     ],
     "korean": [
       {
-        "text": "Korea's motor-vehicle safety standards were amended to require vehicle cybersecurity and software-update management systems, transposing UNECE WP.29 UN Regulations R155 and R156 into domestic type approval.",
-        "ref": "National Law Information Center · Motor Vehicle Management Act",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=001747"
-      }
-    ]
-  },
-  "wco-safe-001": {
-    "global": [
-      {
-        "text": "In June 2005 the WCO Council adopted the SAFE Framework of Standards to Secure and Facilitate Global Trade (SAFE Framework) that would act as a deterrent to international terrorism, to secure revenue collections and to promote trade facilitation worldwide. In 2007, the WCO’s flagship Customs-Business partnership programme - the Authorized Economic Operators (AEO) Programme - was introduced.",
-        "ref": "Official WCO SAFE complete adoption/AEO introduction/purpose paragraph",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
+        "text": "국제기준(UN R155)에서 정하고 있는 인증 절차, 인증기준 등과 조화하여 본 개정안을 규정함",
+        "ref": "Transport ministry · Regulatory impact analysis, notice 2025-913",
+        "url": "https://www.molit.go.kr/mta/USR/law/m_37141/dtl.jsp?r_id=9498",
+        "exact": true
       },
       {
-        "text": "The SAFE Framework has emerged as the global Customs community’s concerted response to threats to supply chain security, equally supporting facilitation of legitimate and secure businesses. It prescribes baseline standards that have been tested and are working well around the globe. This unique international instrument endeavors to usher in a safer world trade regime and also heralds a new approach to working methods and partnership for both Customs and business towards a common goal based on trust.",
-        "ref": "Official WCO SAFE complete adoption/AEO introduction/purpose paragraph",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
+        "text": "UNECE(유엔 유럽경제위원회) WP.29는 ‘20년 6월 자동차 사이버보안에 관한 국제기준인 UN R155를 발간하였음",
+        "ref": "Transport ministry · Regulatory impact analysis, notice 2025-913",
+        "url": "https://www.molit.go.kr/mta/USR/law/m_37141/dtl.jsp?r_id=9498",
+        "exact": true
       },
       {
-        "text": "The SAFE Framework, based on the previously described five core elements, rests on the three pillars of Customs-to-Customs network arrangements, Customs-to-Business partnerships andCustoms-to-other Government Agencies co-operation. The three-pillar strategy has many advantages. The pillars involve a set of standards that are consolidated to guarantee ease of understanding and rapid international implementation.",
-        "ref": "SAFE2025 complete ThreePillars paragraph; international instrument not automatic Korean enactment",
-        "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/facilitation/instruments-and-tools/tools/safe-package/safe-framework-2025_en.pdf?la=en"
-      },
-      {
-        "text": "The 2025 edition of the SAFE FoS reflects a modernized approach to the full spectrum of supply chain management and focuses on expanding inter-agency cooperation in new areas. Over the past four years, the WCO has worked diligently, in close collaboration with Customs administrations, Private Sector Consultative Group and various stakeholders, to review and identify the areas in this flagship international tool requiring an update to improve cooperation across WCO Members, AEOs and supply chain actors.",
-        "ref": "SAFE2025 complete international scope/update paragraph; domestic adoption not certified",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      },
-      {
-        "text": "Recognition that MSME’s should be part of the AEO programme . The WCO and its members determined it was time to expand the reach of AEO programmes to Micro-sized enterprises along with Small and Medium-sized Enterprises (MSMEs). A focus on inclusivity for the eligibility of AEO programmes and the tailoring of standards to the MSMEs' unique needs will serve to further expand opportunities for secure trade and increase sustainable economic growth of businesses of all sizes.",
-        "ref": "SAFE2025 complete international scope/update paragraph; domestic adoption not certified",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      },
-      {
-        "text": "A requirement for AEOs to adopt a Code of Conduct (Ethics) will serve to enhance the integrity and accountability of the supply chain for AEOs and Customs. The addition of this requirement, with a focus on ethics, demonstrates that AEOs are committed to the security of their organization which will facilitate future recognition as trusted traders. By improving integrity in the premises of AEOs, the implementation of Codes of Conduct will contribute to the overall security of international trade.",
-        "ref": "SAFE2025 complete international scope/update paragraph; domestic adoption not certified",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      },
-      {
-        "text": "Addressing insider threats and internal conspirators is a growing concern. The SAFE FoS 2025 expands upon the joint role that Customs and AEOs play in raising awareness and proactively implementing measures to combat this issue given the risk to the supply chain and security in the trade environment. Now both the AEOs and Customs are encouraged to make every effort to educate their personnel with regard to the risks posed by internal conspirators and insider threats to supply chain integrity.",
-        "ref": "SAFE2025 complete international scope/update paragraph; domestic adoption not certified",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      }
-    ],
-    "korean": [
-      {
-        "text": "제255조의2(수출입 안전관리 우수업체의 공인) ① 관세청장은 수출입물품의 제조ㆍ운송ㆍ보관 또는 통관 등 무역과 관련된 자가 시설, 서류 관리, 직원 교육 등에서 이 법 또는 「자유무역협정의 이행을 위한 관세법의 특례에 관한 법률」 등 수출입에 관련된 법령의 준수 여부, 재무 건전성 등 대통령령 으로 정하는 안전관리 기준을 충족하는 경우 수출입 안전관리 우수업체로 공인할 수 있다. ② 관세청장은 제1항에 따른 공인을 받기 위하여 심사를 요청한 자에 대하여 대통령령 으로 정하는 바에 따라 심사하여야 한다. ③ 제2항에 따른 심사를 요청하려는 자는 제출서류의 적정성, 개별 안전관리 기준의 충족 여부 등 관세청장이 정하여 고시하는 사항에 대하여 미리 관세청장에게 예비심사를 요청할 수 있다. ④ 관세청장은 제3항에 따른 예비심사를 요청한 자에게 예비심사 결과를 통보하여야 하고, 제2항에 따른 심사를 하는 경우 예비심사 결과를 고려하여야 한다. ⑤ 제1항에 따른 공인의 유효기간은 5년으로 하며, 대통령령 으로 정하는 바에 따라 공인을 갱신할 수 있다. ⑥ 제1항부터 제5항까지에서 규정한 사항 외에 수출입 안전관리 우수업체의 공인에 필요한 사항은 대통령령 으로 정한다. [전문개정 2021. 12. 21.]",
-        "ref": "Current CustomsAct complete 제255조의2(수출입 안전관리 우수업체의 공인); validity/suspension/cancellation conditions retained",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290673&chrClsCd=010202&efYd=20261002"
-      },
-      {
-        "text": "제255조의3(수출입 안전관리 우수업체에 대한 혜택 등) ① 관세청장은 제255조의2 에 따라 수출입 안전관리 우수업체로 공인된 업체(이하 “수출입안전관리우수업체”라 한다)에 통관절차 및 관세행정상의 혜택으로서 대통령령 으로 정하는 사항을 제공할 수 있다. ② 관세청장은 다른 국가의 수출입 안전관리 우수업체에 상호 조건에 따라 제1항에 따른 혜택을 제공할 수 있다. ③ 관세청장은 수출입안전관리우수업체가 제255조의4 제2항 에 따른 자율 평가 결과를 보고하지 아니하는 등 대통령령 으로 정하는 사유에 해당하는 경우 6개월의 범위에서 제1항에 따른 혜택의 전부 또는 일부를 정지할 수 있다. ④ 관세청장은 제3항에 따른 사유에 해당하는 업체에 그 사유의 시정을 명할 수 있다. [본조신설 2021. 12. 21.]",
-        "ref": "Current CustomsAct complete 제255조의3(수출입 안전관리 우수업체에 대한 혜택 등); validity/suspension/cancellation conditions retained",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290673&chrClsCd=010202&efYd=20261002"
-      },
-      {
-        "text": "제255조의5(수출입안전관리우수업체의 공인 취소 등) ① 관세청장은 수출입안전관리우수업체가 다음 각 호의 어느 하나에 해당하는 경우에는 공인을 취소할 수 있다. 다만, 제1호에 해당하는 경우에는 공인을 취소하여야 한다. <개정 2026. 8. 11.> 1. 거짓이나 그 밖의 부정한 방법으로 공인을 받거나 공인을 갱신받은 경우 2. 수출입안전관리우수업체가 양도, 양수, 분할 또는 합병 등으로 공인 당시의 업체와 동일하지 아니하다고 관세청장이 판단하는 경우 3. 제255조의2 제1항 에 따른 안전관리 기준을 충족하지 못하는 경우 4. 제255조의3 제3항 에 따른 정지 처분을 공인의 유효기간 동안 5회 이상 받은 경우 5. 제255조의3 제4항 에 따른 시정명령을 정당한 사유 없이 이행하지 아니한 경우 6. 그 밖에 수출입 관련 법령을 위반한 경우로서 대통령령 으로 정하는 경우 ② 제1항제1호 및 제6호(수출입 관련 법령에 따라 벌금형 이상의 형을 선고받거나 통고처분을 받은 경우만 해당한다)에 따라 공인이 취소된 자는 공인이 취소된 날부터 2년 이내에는 다시 공인받을 수 없다. <신설 2026. 8. 11.> [본조신설 2021. 12. 21.] [제목개정 2026. 8. 11.]",
-        "ref": "Current CustomsAct complete 제255조의5(수출입안전관리우수업체의 공인 취소 등); validity/suspension/cancellation conditions retained",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290673&chrClsCd=010202&efYd=20261002"
-      },
-      {
-        "text": "AEO 상호인정약정(MRA, Mutual Recognition Arrangement)은 상대국이 공인한 AEO기업에 대해 자국에서도 그 지위를 인정하기로 상호 합의하고, 세관검사 축소 등 통관절차상 혜택을 제공하는 관세당국 간 약정입니다. '24. 12월말 기준, 우리나라는 25개 주요 교역국과 AEO MRA를 체결하였습니다. ㅇ 전면이행(발효) - 19개국 ☞ 중국, 미국, 일본, 호주, 대만, 싱가포르, 홍콩, 인도, 말레이시아, 인도네시아, 멕시코, 아랍에미리트연합(UAE), 태국, 캐나다, 튀르키예, 뉴질랜드, 이스라엘, 페루, 도미니카공화국 ㅇ 전면이행(발효) 준비 - 6개국 ☞ 베트남, 영국, 사우디아라비아, 카자흐스탄, 몽골, 우루과이",
-        "ref": "ActualKCSprimaryreader turn213view0 lines265–274, posted2025-01-02, full2024yearend MRA statement/list; signed vsimplemented preserved",
-        "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?mi=10239&nttSn=10128275&nttSnUrl=4eab05ffc46687278af394859e135452"
-      },
-      {
-        "text": "AEO공인기준은 크게 법규준수도, 내부통제시스템, 재무건전성, 안전관리의 4가지 분야로 구성 되어 있으며, 각 분야의 대략적인 내용은 다음과 같습니다. 첫째 법규준수도는 관세청장이 정한 결격사유가 없어야하며 일정 수준 이상이어야 합니다. 둘째 내부통제시스템은 법규준수도를 향상시킬 수 있도록 업체가 자체적으로 구축하고 있는 체제로서 AEO고시에서 정한 수준 이상이어야 합니다. 셋째 재무건전성은 체납이 없어야 하며, 부채비율이 동종업계 평균의 200% 이내이거나 투자적격 업체이어야 합니다. 넷째 안전관리는 모두 8개 기준이 있으며, 거래업체, 운송수단 등 관리, 출입통제, 인사관리, 취급절차관리, 시설과 장비 관리, 정보기술 관리, 교육과 훈련의 각 분야에서 관세청장이 정한 수준 이상이어야 합니다.",
-        "ref": "Actualprimaryreader turn215view1 lines93–99/139–146, completecriteria/gradeconditions; attachedguidelines5.0label notfullattachment certification",
-        "url": "https://www.customs.go.kr/cvnci/cm/cntnts/cntntsView.do?cntntsId=5044&mi=10097"
-      },
-      {
-        "text": "AEO 공인 시 등급은 재무건전성과 안전관리 기준을 충족하고 내부통제시스템에 관한 평가점수가 80점 이상인 업체 중 법규준수도를 측정하여 다음과 같이 결정합니다. 단, 법규준수도가 70점 미만인 업체는 공인 대상에 포함 되지 않습니다. A등급 법규준수도 평가점수가 80점 이상인 업체 AA등급 법규준수도 평가점수가 90점 이상인 업체 AAA등급 종합인증 우수업체 중 갱신심사 결과 법규준수도가 95점 이상이면서 수출입 안전관리와 관련하여 다른 업체에 확대 적용할 수 있는 우수사례가 있는 업체. 이 경우 해당 우수사례는 공인등급을 상향할 때에 한번만 유효하다. 중소기업이 수출입 안전관리 우수업체로 공인을 받는데 지원한 실적이 우수한 업체 각 등급마다 부여되는 혜택은 조금씩 차이가 있습니다. 등급별 혜택은 공인의 필요성과 혜택에서 자세하게 확인 하실 수 있습니다.",
-        "ref": "Actualprimaryreader turn215view1 lines93–99/139–146, completecriteria/gradeconditions; attachedguidelines5.0label notfullattachment certification",
-        "url": "https://www.customs.go.kr/cvnci/cm/cntnts/cntntsView.do?cntntsId=5044&mi=10097"
+        "text": "제30조의9(자동차 사이버보안 관리체계 인증 등) ① 자동차의 종류ㆍ생산수량ㆍ기능 등을 고려하여 국토교통부령으로 정하는 자동차(이하 “인증 적용 자동차”라 한다)에 대하여 자동차자기인증을 하려는 자동차제작자등은 자동차 사이버보안 관리체계를 수립하여 국토교통부장관의 인증(이하 “자동차 사이버보안 관리체계 인증”이라 한다)을 받아야 한다.",
+        "ref": "자동차관리법 제30조의9제1항",
+        "url": "https://www.law.go.kr/법령/자동차관리법",
+        "exact": true
       }
     ]
   },
   "wco-safe-1": {
     "global": [
       {
-        "text": "In June 2005 the WCO Council adopted the SAFE Framework of Standards to Secure and Facilitate Global Trade (SAFE Framework) that would act as a deterrent to international terrorism, to secure revenue collections and to promote trade facilitation worldwide. In 2007, the WCO’s flagship Customs-Business partnership programme - the Authorized Economic Operators (AEO) Programme - was introduced.",
-        "ref": "Official WCO SAFE complete adoption/AEO introduction/purpose paragraph",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      },
-      {
-        "text": "The SAFE Framework has emerged as the global Customs community’s concerted response to threats to supply chain security, equally supporting facilitation of legitimate and secure businesses. It prescribes baseline standards that have been tested and are working well around the globe. This unique international instrument endeavors to usher in a safer world trade regime and also heralds a new approach to working methods and partnership for both Customs and business towards a common goal based on trust.",
-        "ref": "Official WCO SAFE complete adoption/AEO introduction/purpose paragraph",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      },
-      {
-        "text": "The SAFE Framework, based on the previously described five core elements, rests on the three pillars of Customs-to-Customs network arrangements, Customs-to-Business partnerships andCustoms-to-other Government Agencies co-operation. The three-pillar strategy has many advantages. The pillars involve a set of standards that are consolidated to guarantee ease of understanding and rapid international implementation.",
-        "ref": "SAFE2025 complete ThreePillars paragraph; international instrument not automatic Korean enactment",
-        "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/facilitation/instruments-and-tools/tools/safe-package/safe-framework-2025_en.pdf?la=en"
-      },
-      {
-        "text": "The 2025 edition of the SAFE FoS reflects a modernized approach to the full spectrum of supply chain management and focuses on expanding inter-agency cooperation in new areas. Over the past four years, the WCO has worked diligently, in close collaboration with Customs administrations, Private Sector Consultative Group and various stakeholders, to review and identify the areas in this flagship international tool requiring an update to improve cooperation across WCO Members, AEOs and supply chain actors.",
-        "ref": "SAFE2025 complete international scope/update paragraph; domestic adoption not certified",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      },
-      {
-        "text": "Recognition that MSME’s should be part of the AEO programme . The WCO and its members determined it was time to expand the reach of AEO programmes to Micro-sized enterprises along with Small and Medium-sized Enterprises (MSMEs). A focus on inclusivity for the eligibility of AEO programmes and the tailoring of standards to the MSMEs' unique needs will serve to further expand opportunities for secure trade and increase sustainable economic growth of businesses of all sizes.",
-        "ref": "SAFE2025 complete international scope/update paragraph; domestic adoption not certified",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      },
-      {
-        "text": "A requirement for AEOs to adopt a Code of Conduct (Ethics) will serve to enhance the integrity and accountability of the supply chain for AEOs and Customs. The addition of this requirement, with a focus on ethics, demonstrates that AEOs are committed to the security of their organization which will facilitate future recognition as trusted traders. By improving integrity in the premises of AEOs, the implementation of Codes of Conduct will contribute to the overall security of international trade.",
-        "ref": "SAFE2025 complete international scope/update paragraph; domestic adoption not certified",
-        "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
-      },
-      {
-        "text": "Addressing insider threats and internal conspirators is a growing concern. The SAFE FoS 2025 expands upon the joint role that Customs and AEOs play in raising awareness and proactively implementing measures to combat this issue given the risk to the supply chain and security in the trade environment. Now both the AEOs and Customs are encouraged to make every effort to educate their personnel with regard to the risks posed by internal conspirators and insider threats to supply chain integrity.",
-        "ref": "SAFE2025 complete international scope/update paragraph; domestic adoption not certified",
+        "text": "In June 2005 the WCO Council adopted the SAFE Framework of Standards to Secure and Facilitate Global Trade (SAFE Framework) that would act as a deterrent to international terrorism, to secure revenue collections and to promote trade facilitation worldwide.",
+        "ref": "WCO, SAFE Package",
         "url": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx"
       }
     ],
     "korean": [
       {
-        "text": "제255조의2(수출입 안전관리 우수업체의 공인) ① 관세청장은 수출입물품의 제조ㆍ운송ㆍ보관 또는 통관 등 무역과 관련된 자가 시설, 서류 관리, 직원 교육 등에서 이 법 또는 「자유무역협정의 이행을 위한 관세법의 특례에 관한 법률」 등 수출입에 관련된 법령의 준수 여부, 재무 건전성 등 대통령령 으로 정하는 안전관리 기준을 충족하는 경우 수출입 안전관리 우수업체로 공인할 수 있다. ② 관세청장은 제1항에 따른 공인을 받기 위하여 심사를 요청한 자에 대하여 대통령령 으로 정하는 바에 따라 심사하여야 한다. ③ 제2항에 따른 심사를 요청하려는 자는 제출서류의 적정성, 개별 안전관리 기준의 충족 여부 등 관세청장이 정하여 고시하는 사항에 대하여 미리 관세청장에게 예비심사를 요청할 수 있다. ④ 관세청장은 제3항에 따른 예비심사를 요청한 자에게 예비심사 결과를 통보하여야 하고, 제2항에 따른 심사를 하는 경우 예비심사 결과를 고려하여야 한다. ⑤ 제1항에 따른 공인의 유효기간은 5년으로 하며, 대통령령 으로 정하는 바에 따라 공인을 갱신할 수 있다. ⑥ 제1항부터 제5항까지에서 규정한 사항 외에 수출입 안전관리 우수업체의 공인에 필요한 사항은 대통령령 으로 정한다. [전문개정 2021. 12. 21.]",
-        "ref": "Current CustomsAct complete 제255조의2(수출입 안전관리 우수업체의 공인); validity/suspension/cancellation conditions retained",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290673&chrClsCd=010202&efYd=20261002"
+        "text": "① 관세청장은 「세계관세기구의 무역안전과 원활화를 위한 표준틀(WCO SAFE FRAMEWORK OF STANDARDS)」을 적용하고 있는 다른 나라의 관세당국과 상호인정약정(MRA, Mutual Recognition Arrangement)을 체결할 수 있다.",
+        "ref": "National Law Information Center · Customs notice on trusted traders, Article 22(1)",
+        "url": "https://www.law.go.kr/LSW/admRulInfoR.do?admRulSeq=2100000286058",
+        "exact": true
       },
       {
-        "text": "제255조의3(수출입 안전관리 우수업체에 대한 혜택 등) ① 관세청장은 제255조의2 에 따라 수출입 안전관리 우수업체로 공인된 업체(이하 “수출입안전관리우수업체”라 한다)에 통관절차 및 관세행정상의 혜택으로서 대통령령 으로 정하는 사항을 제공할 수 있다. ② 관세청장은 다른 국가의 수출입 안전관리 우수업체에 상호 조건에 따라 제1항에 따른 혜택을 제공할 수 있다. ③ 관세청장은 수출입안전관리우수업체가 제255조의4 제2항 에 따른 자율 평가 결과를 보고하지 아니하는 등 대통령령 으로 정하는 사유에 해당하는 경우 6개월의 범위에서 제1항에 따른 혜택의 전부 또는 일부를 정지할 수 있다. ④ 관세청장은 제3항에 따른 사유에 해당하는 업체에 그 사유의 시정을 명할 수 있다. [본조신설 2021. 12. 21.]",
-        "ref": "Current CustomsAct complete 제255조의3(수출입 안전관리 우수업체에 대한 혜택 등); validity/suspension/cancellation conditions retained",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290673&chrClsCd=010202&efYd=20261002"
+        "text": "그 밖에 세계관세기구에서 정한 수출입 안전관리에 관한 표준 등을 반영하여 관세청장이 정하는 기준을 갖출 것",
+        "ref": "National Law Information Center · Customs Act decree, Article 259-2(1)4",
+        "url": "https://www.law.go.kr/법령/관세법시행령",
+        "exact": true
       },
       {
-        "text": "제255조의5(수출입안전관리우수업체의 공인 취소 등) ① 관세청장은 수출입안전관리우수업체가 다음 각 호의 어느 하나에 해당하는 경우에는 공인을 취소할 수 있다. 다만, 제1호에 해당하는 경우에는 공인을 취소하여야 한다. <개정 2026. 8. 11.> 1. 거짓이나 그 밖의 부정한 방법으로 공인을 받거나 공인을 갱신받은 경우 2. 수출입안전관리우수업체가 양도, 양수, 분할 또는 합병 등으로 공인 당시의 업체와 동일하지 아니하다고 관세청장이 판단하는 경우 3. 제255조의2 제1항 에 따른 안전관리 기준을 충족하지 못하는 경우 4. 제255조의3 제3항 에 따른 정지 처분을 공인의 유효기간 동안 5회 이상 받은 경우 5. 제255조의3 제4항 에 따른 시정명령을 정당한 사유 없이 이행하지 아니한 경우 6. 그 밖에 수출입 관련 법령을 위반한 경우로서 대통령령 으로 정하는 경우 ② 제1항제1호 및 제6호(수출입 관련 법령에 따라 벌금형 이상의 형을 선고받거나 통고처분을 받은 경우만 해당한다)에 따라 공인이 취소된 자는 공인이 취소된 날부터 2년 이내에는 다시 공인받을 수 없다. <신설 2026. 8. 11.> [본조신설 2021. 12. 21.] [제목개정 2026. 8. 11.]",
-        "ref": "Current CustomsAct complete 제255조의5(수출입안전관리우수업체의 공인 취소 등); validity/suspension/cancellation conditions retained",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290673&chrClsCd=010202&efYd=20261002"
-      },
-      {
-        "text": "AEO 상호인정약정(MRA, Mutual Recognition Arrangement)은 상대국이 공인한 AEO기업에 대해 자국에서도 그 지위를 인정하기로 상호 합의하고, 세관검사 축소 등 통관절차상 혜택을 제공하는 관세당국 간 약정입니다. '24. 12월말 기준, 우리나라는 25개 주요 교역국과 AEO MRA를 체결하였습니다. ㅇ 전면이행(발효) - 19개국 ☞ 중국, 미국, 일본, 호주, 대만, 싱가포르, 홍콩, 인도, 말레이시아, 인도네시아, 멕시코, 아랍에미리트연합(UAE), 태국, 캐나다, 튀르키예, 뉴질랜드, 이스라엘, 페루, 도미니카공화국 ㅇ 전면이행(발효) 준비 - 6개국 ☞ 베트남, 영국, 사우디아라비아, 카자흐스탄, 몽골, 우루과이",
-        "ref": "ActualKCSprimaryreader turn213view0 lines265–274, posted2025-01-02, full2024yearend MRA statement/list; signed vsimplemented preserved",
-        "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?mi=10239&nttSn=10128275&nttSnUrl=4eab05ffc46687278af394859e135452"
-      },
-      {
-        "text": "AEO공인기준은 크게 법규준수도, 내부통제시스템, 재무건전성, 안전관리의 4가지 분야로 구성 되어 있으며, 각 분야의 대략적인 내용은 다음과 같습니다. 첫째 법규준수도는 관세청장이 정한 결격사유가 없어야하며 일정 수준 이상이어야 합니다. 둘째 내부통제시스템은 법규준수도를 향상시킬 수 있도록 업체가 자체적으로 구축하고 있는 체제로서 AEO고시에서 정한 수준 이상이어야 합니다. 셋째 재무건전성은 체납이 없어야 하며, 부채비율이 동종업계 평균의 200% 이내이거나 투자적격 업체이어야 합니다. 넷째 안전관리는 모두 8개 기준이 있으며, 거래업체, 운송수단 등 관리, 출입통제, 인사관리, 취급절차관리, 시설과 장비 관리, 정보기술 관리, 교육과 훈련의 각 분야에서 관세청장이 정한 수준 이상이어야 합니다.",
-        "ref": "Actualprimaryreader turn215view1 lines93–99/139–146, completecriteria/gradeconditions; attachedguidelines5.0label notfullattachment certification",
-        "url": "https://www.customs.go.kr/cvnci/cm/cntnts/cntntsView.do?cntntsId=5044&mi=10097"
-      },
-      {
-        "text": "AEO 공인 시 등급은 재무건전성과 안전관리 기준을 충족하고 내부통제시스템에 관한 평가점수가 80점 이상인 업체 중 법규준수도를 측정하여 다음과 같이 결정합니다. 단, 법규준수도가 70점 미만인 업체는 공인 대상에 포함 되지 않습니다. A등급 법규준수도 평가점수가 80점 이상인 업체 AA등급 법규준수도 평가점수가 90점 이상인 업체 AAA등급 종합인증 우수업체 중 갱신심사 결과 법규준수도가 95점 이상이면서 수출입 안전관리와 관련하여 다른 업체에 확대 적용할 수 있는 우수사례가 있는 업체. 이 경우 해당 우수사례는 공인등급을 상향할 때에 한번만 유효하다. 중소기업이 수출입 안전관리 우수업체로 공인을 받는데 지원한 실적이 우수한 업체 각 등급마다 부여되는 혜택은 조금씩 차이가 있습니다. 등급별 혜택은 공인의 필요성과 혜택에서 자세하게 확인 하실 수 있습니다.",
-        "ref": "Actualprimaryreader turn215view1 lines93–99/139–146, completecriteria/gradeconditions; attachedguidelines5.0label notfullattachment certification",
-        "url": "https://www.customs.go.kr/cvnci/cm/cntnts/cntntsView.do?cntntsId=5044&mi=10097"
-      }
-    ]
-  },
-  "imdrf-medical-001": {
-    "global": [
-      {
-        "text": "The International Medical Device Regulators Forum (IMDRF) publishes harmonized guidance on Software as a Medical Device (SaMD), AI/ML-enabled devices, cybersecurity lifecycle, and pre-determined change control plans (PCCP); member jurisdictions align domestic medical device acts and digital health regulations with IMDRF working group outputs.",
-        "ref": "IMDRF · SaMD & Digital Health Harmonization",
-        "url": "https://www.imdrf.org/"
-      }
-    ],
-    "korean": [
-      {
-        "text": "「디지털의료제품법」(2025.1.24 시행, 법률 제20139호): SaMD·디지털병용제품·디지털건강지원기기 분류체계(IMDRF SaMD WG N12·N81·N41 반영). AI/ML 의료기기 심사지침(2025.1). 사이버보안 지침 개정(2024.11): 15→35개 요건(미·EU·국제기준 조화). PCCP 도입(소프트웨어/AI 반복업데이트 허용). KGMP·MDSAP 병합심사(2025.4.7). 이식형장기장기추적(2025.1.31). 식품의약품안전처(MFDS).",
-        "ref": "Ministry of Food and Drug Safety · Digital Medical Products Act",
-        "url": "https://www.mfds.go.kr/"
+        "text": "제255조의2(수출입 안전관리 우수업체의 공인) ① 관세청장은 수출입물품의 제조ㆍ운송ㆍ보관 또는 통관 등 무역과 관련된 자가 시설, 서류 관리, 직원 교육 등에서 이 법 또는 「자유무역협정의 이행을 위한 관세법의 특례에 관한 법률」 등 수출입에 관련된 법령의 준수 여부, 재무 건전성 등 대통령령으로 정하는 안전관리 기준을 충족하는 경우 수출입 안전관리 우수업체로 공인할 수 있다.",
+        "ref": "관세법 제255조의2제1항",
+        "url": "https://www.law.go.kr/법령/관세법",
+        "exact": true
       }
     ]
   },
   "imdrf-medical-1": {
     "global": [
       {
-        "text": "The International Medical Device Regulators Forum (IMDRF) publishes harmonized guidance on Software as a Medical Device (SaMD), AI/ML-enabled devices, cybersecurity lifecycle, and pre-determined change control plans (PCCP); member jurisdictions align domestic medical device acts and digital health regulations with IMDRF working group outputs.",
-        "ref": "IMDRF · SaMD & Digital Health Harmonization",
-        "url": "https://www.imdrf.org/"
+        "text": "The term “Software as a Medical Device” is defined as software intended to be used for one or more medical purposes that perform these purposes without being part of a hardware medical device.",
+        "ref": "IMDRF, Software as a Medical Device: Key Definitions",
+        "url": "https://www.imdrf.org/documents/software-medical-device-samd-key-definitions"
       }
     ],
     "korean": [
       {
-        "text": "「디지털의료제품법」(2025.1.24 시행, 법률 제20139호): SaMD·디지털병용제품·디지털건강지원기기 분류체계(IMDRF SaMD WG N12·N81·N41 반영). AI/ML 의료기기 심사지침(2025.1). 사이버보안 지침 개정(2024.11): 15→35개 요건(미·EU·국제기준 조화). PCCP 도입(소프트웨어/AI 반복업데이트 허용). KGMP·MDSAP 병합심사(2025.4.7). 이식형장기장기추적(2025.1.31). 식품의약품안전처(MFDS).",
-        "ref": "Ministry of Food and Drug Safety · Digital Medical Products Act",
-        "url": "https://www.mfds.go.kr/"
-      }
-    ]
-  },
-  "competition-pcpa-001": {
-    "global": [
+        "text": "“디지털의료기기소프트웨어”란 디지털의료기기의 일부를 구성하거나 그 자체로 디지털의료기기인 소프트웨어로서 다음 각 목의 어느 하나에 해당하는 것을 말한다.",
+        "ref": "디지털의료제품법 제2조제7호",
+        "url": "https://www.law.go.kr/법령/디지털의료제품법",
+        "exact": true
+      },
       {
-        "text": "EU Digital Markets Act (DMA) establishes ex ante gatekeeper regulation for large platforms; jurisdictions worldwide draft parallel platform monopoly rules, oscillating between ex ante designation and ex post enforcement models under domestic political and trade pressure. Gatekeepers shall not treat their own services more favourably in ranking, shall not combine personal data across core platform ",
-        "ref": "EU Digital Markets Act (Regulation 2022/1925)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925"
-      }
-    ],
-    "korean": [
-      {
-        "text": "공정위 PCPA(플랫폼경쟁촉진법) 발의(2023.12): DMA 직접 모방→2024.9 사후추정제로 후퇴→2025 이재명 정부 들어 사전지정제 복귀. \"독점적 사업자\" 임계값(시총·매출·월간이용자)·자기우대·타이·멀티호밍금지·MFN. 미국 USTR 압력(\"디지털 통상 규칙을 한국이나 EU가 정할 수 없다\"). 대법원 2025년 네이버쇼핑 자기우대 무죄(\"형평의무 없음\") — DMA식 이식의 사법적 한계.",
-        "ref": "Legislative Portal · Platform Competition Promotion Act (PCPA) bill",
-        "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2123971/detailRP"
+        "text": "2. 전자적 침해행위(해킹, 컴퓨터 바이러스, 논리ㆍ메일폭탄, 서비스 거부 또는 고출력 전자기파 등의 방법으로 디지털의료기기의 안전성과 유효성, 성능 등에 영향을 미치는 행위를 말한다. 이하 같다)로부터의 취약점에 대한 지속적인 보완",
+        "ref": "디지털의료제품법, 제조업자등의 준수사항",
+        "url": "https://www.law.go.kr/법령/디지털의료제품법",
+        "exact": true
       }
     ]
   },
   "competition-pcpa-1": {
     "global": [
       {
-        "text": "EU Digital Markets Act (DMA) establishes ex ante gatekeeper regulation for large platforms; jurisdictions worldwide draft parallel platform monopoly rules, oscillating between ex ante designation and ex post enforcement models under domestic political and trade pressure. Gatekeepers shall not treat their own services more favourably in ranking, shall not combine personal data across core platform ",
-        "ref": "EU Digital Markets Act (Regulation 2022/1925)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925"
+        "text": "The gatekeeper shall not treat more favourably, in ranking and related indexing and crawling, services and products offered by the gatekeeper itself than similar services or products of a third party.",
+        "ref": "Digital Markets Act, Article 6(5)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1925",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "공정위 PCPA(플랫폼경쟁촉진법) 발의(2023.12): DMA 직접 모방→2024.9 사후추정제로 후퇴→2025 이재명 정부 들어 사전지정제 복귀. \"독점적 사업자\" 임계값(시총·매출·월간이용자)·자기우대·타이·멀티호밍금지·MFN. 미국 USTR 압력(\"디지털 통상 규칙을 한국이나 EU가 정할 수 없다\"). 대법원 2025년 네이버쇼핑 자기우대 무죄(\"형평의무 없음\") — DMA식 이식의 사법적 한계.",
-        "ref": "Legislative Portal · Platform Competition Promotion Act (PCPA) bill",
-        "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2123971/detailRP"
-      }
-    ]
-  },
-  "oecd-crs-001": {
-    "global": [
+        "text": "「(가칭)플랫폼 공정경쟁 촉진법」은 플랫폼 시장을 좌우할 정도로 힘이 큰 소수의 독과점 플랫폼을 규율 대상으로 하는 것으로서, 국내·외 사업자 구분 없이 적용될 예정입니다.",
+        "ref": "공정거래위원회 설명, 2024. 1. 2.",
+        "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148924309",
+        "exact": true
+      },
       {
-        "text": "The CRS requires jurisdictions to obtain information from their financial institutions and automatically exchange that information with other jurisdictions on an annual basis.",
-        "ref": "OECD Common Reporting Standard",
-        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0426"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Korea operates the AEOI/AXIS system for automatic exchange of financial-account information, implementing the OECD Common Reporting Standard (CRS) and due-diligence rules.",
-        "ref": "National Tax Service · Automatic Exchange of Information (AXIS)",
-        "url": "https://www.nts.go.kr/"
-      }
-    ]
-  },
-  "eu-ai-office-001": {
-    "global": [
-      {
-        "text": "The AI Office supports implementation of the EU AI Act, coordinates GPAI model oversight, and aligns enforcement with international partners.",
-        "ref": "European Commission · AI Office",
-        "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office"
-      }
-    ],
-    "korean": [
-      {
-        "text": "The Korean AI Framework Act establishes a National AI Committee and centralized governance for high-risk AI, mirroring the institutional role of the EU AI Office.",
-        "ref": "National Law Information Center · AI Framework Act",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
+        "text": "향후 유럽연합의 DMA의 집행이 이행되는 경우 DMA에서 규정한 법 위반행위 유형이나 판단기준 및 법 집행의 방법 등에 대한 평가가 가능하게 될 것이고, 최근 미국의 빅테크에 대한 반독점법 위반 소송도 지속적으로 증가하고 있는 상황이므로 플랫폼 관련 경쟁법적 문제에 대하여 우리나라가 참고할 수 있는 사례들이 누적될 것임",
+        "ref": "국회입법조사처, 2024",
+        "url": "https://assembly.go.kr/portal/bbs/B0000051/view.do?nttId=2827889&menuNo=600101",
+        "exact": true
       }
     ]
   },
   "eu-ai-office-1": {
     "global": [
       {
-        "text": "The AI Office supports implementation of the EU AI Act, coordinates GPAI model oversight, and aligns enforcement with international partners.",
-        "ref": "European Commission · AI Office",
-        "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office"
+        "text": "‘AI Office’ means the Commission’s function of contributing to the implementation, monitoring and supervision of AI systems and general-purpose AI models, and AI governance, provided for in Commission Decision of 24 January 2024",
+        "ref": "EU AI Act, Article 3(47)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "The Korean AI Framework Act establishes a National AI Committee and centralized governance for high-risk AI, mirroring the institutional role of the EU AI Office.",
-        "ref": "National Law Information Center · AI Framework Act",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
-      }
-    ]
-  },
-  "eu-cra-001": {
-    "global": [
+        "text": "제7조(국가인공지능전략위원회) ① 인공지능 발전과 신뢰 기반 조성 등을 위한 주요 정책 등에 관한 사항을 심의ㆍ의결하기 위하여 대통령 소속으로 국가인공지능전략위원회(이하 “위원회”라 한다)를 둔다.",
+        "ref": "인공지능기본법 제7조제1항",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법",
+        "exact": true
+      },
       {
-        "text": "Products with digital elements placed on the EU market must meet essential cybersecurity requirements, vulnerability handling, and conformity assessment.",
-        "ref": "EU Cyber Resilience Act (Regulation 2024/2847)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Korea\\",
-        "ref": "National Law Information Center · Network Act",
-        "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsId=000030"
+        "text": "제12조(인공지능안전연구소) ① 과학기술정보통신부장관은 인공지능과 관련하여 발생할 수 있는 위험으로부터 국민의 생명ㆍ신체ㆍ재산 등을 보호하고 인공지능사회의 신뢰 기반을 유지하기 위한 상태(이하 “인공지능안전”이라 한다)를 확보하기 위한 업무를 전문적이고 효율적으로 수행하기 위하여 인공지능안전연구소(이하 “안전연구소”라 한다)를 운영할 수 있다.",
+        "ref": "인공지능기본법 제12조제1항",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법",
+        "exact": true
       }
     ]
   },
   "eu-cra-1": {
     "global": [
       {
-        "text": "Products with digital elements placed on the EU market must meet essential cybersecurity requirements, vulnerability handling, and conformity assessment.",
-        "ref": "EU Cyber Resilience Act (Regulation 2024/2847)",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847"
+        "text": "identify and document vulnerabilities and components contained in products with digital elements, including by drawing up a software bill of materials in a commonly used and machine-readable format covering at the very least the top-level dependencies of the products",
+        "ref": "Cyber Resilience Act, Annex I, Part II(1)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "Korea\\",
-        "ref": "National Law Information Center · Network Act",
-        "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsId=000030"
-      }
-    ]
-  },
-  "brazil-kr-info-001": {
-    "global": [
+        "text": "취약점 관리를 의무화하는 유럽연합(EU) 사이버복원력법(CRA) 등 국내외에서 보안 취약점 관리 요구가 강화되면서 개발 단계부터 취약점을 선제적으로 점검하고 대응하는 기업 역량이 중요해지고 있다",
+        "ref": "KISA · Training for security product companies, 15 September 2026",
+        "url": "https://www.kisa.or.kr/402/form?postSeq=2636",
+        "exact": true
+      },
       {
-        "text": "Brazil\\",
-        "ref": "Câmara dos Deputados · PL 2630/2020",
-        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347820"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Korea routes manipulated-information duties through the AI Framework Act (labeling and penalties on AI-generated content) rather than a standalone fake-news criminal code.",
-        "ref": "National Law Information Center · AI Framework Act (misinformation provisions)",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
-      }
-    ]
-  },
-  "esg-001": {
-    "global": [
-      {
-        "text": "Parties communicate successive NDCs and long-term strategies that drive domestic climate framework statutes.",
-        "ref": "Paris Agreement (UNFCCC)",
-        "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
-      }
-    ],
-    "korean": [
-      {
-        "text": "「기후위기 대응을 위한 탄소중립·녹색성장 기본법」 statutory NDC and net-zero pathway.",
-        "ref": "National Law Information Center · Carbon Neutrality Framework Act",
-        "url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립녹색성장기본법"
-      }
-    ]
-  },
-  "unfccc-ndc-001": {
-    "global": [
-      {
-        "text": "Each Party shall prepare, communicate and maintain successive NDCs.",
-        "ref": "Paris Agreement Art. 4 NDC",
-        "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Domestic statute locks NDC and 2050 carbon neutrality pathway.",
-        "ref": "Carbon Neutrality Framework Act",
-        "url": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립녹색성장기본법"
+        "text": "제48조의6(정보통신망연결기기등에 관한 인증) ① 과학기술정보통신부장관은 제4항에 따른 인증시험대행기관의 시험 결과 정보통신망연결기기등이 제2항에 따른 인증기준에 적합한 경우 정보보호인증을 할 수 있다.",
+        "ref": "정보통신망법 제48조의6제1항",
+        "url": "https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률",
+        "exact": true
       }
     ]
   },
   "climate-001": {
     "global": [
       {
-        "text": "Network for Greening the Financial System scenarios inform central-bank climate risk analysis.",
-        "ref": "NGFS climate scenarios",
-        "url": "https://www.ngfs.net/ngfs-scenarios-portal/"
+        "text": "The NGFS climate scenarios provide a window into different plausible futures.",
+        "ref": "NGFS Scenarios Portal",
+        "url": "https://www.ngfs.net/ngfs-scenarios-portal/",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "BOK financial-stability climate work sits on the Bank of Korea Act mandate.",
-        "ref": "Bank of Korea Act / financial stability climate track",
-        "url": "https://www.law.go.kr/법령/한국은행법"
-      }
-    ]
-  },
-  "oecd-ai-001": {
-    "global": [
+        "text": "Using NGFS climate scenarios and Kalkuhl and Wenz (2020) damage functions, we empirically analyzed the extent of climate-related damage.",
+        "ref": "Bank of Korea · Climate change research",
+        "url": "https://www.bok.or.kr/eng/main/contents.do?menuNo=400506",
+        "exact": true
+      },
       {
-        "text": "Human-centred, trustworthy AI principles for member jurisdictions.",
-        "ref": "OECD AI Principles",
-        "url": "https://oecd.ai/en/ai-principles"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Domestic AI Basic Act purpose/principles track OECD soft law into statute.",
-        "ref": "AI Framework Act",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
-      }
-    ]
-  },
-  "codex-food-001": {
-    "global": [
-      {
-        "text": "International food standards, guidelines and codes of practice.",
-        "ref": "FAO/WHO Codex Alimentarius",
-        "url": "https://www.fao.org/fao-who-codexalimentarius/en/"
-      }
-    ],
-    "korean": [
-      {
-        "text": "Korea must consider Codex and foreign standards when setting food criteria.",
-        "ref": "Food Sanitation Act Art. 7-2",
-        "url": "https://www.law.go.kr/법령/식품위생법"
-      }
-    ]
-  },
-  "wipo-copyright-001": {
-    "global": [
-      {
-        "text": "Digital-era authors’ and performers’ rights including communication to the public.",
-        "ref": "WIPO Copyright Treaty / WPPT",
-        "url": "https://www.wipo.int/treaties/en/ip/wct/"
-      }
-    ],
-    "korean": [
-      {
-        "text": "WCT/WPPT transposed into 저작권법 transmission rights and TPMs.",
-        "ref": "Copyright Act",
-        "url": "https://www.law.go.kr/법령/저작권법"
+        "text": "Globally, the Bank participates in various working groups at international organizations, such as the NGFS and the G20, contributing to the development of global climate change response policies.",
+        "ref": "한국은행 영문 누리집",
+        "url": "https://www.bok.or.kr/eng/main/contents.do?menuNo=400506",
+        "exact": true
       }
     ]
   },
@@ -1102,15 +863,25 @@
   "crypto-tax-1": {
     "global": [
       {
-        "text": "The Crypto-Asset Reporting Framework (CARF) sets automatic exchange standards for crypto-asset transactions and holdings.",
-        "ref": "OECD CARF",
-        "url": "https://www.oecd.org/en/topics/sub-issues/crypto-asset-reporting-framework-and-amendments-to-the-common-reporting-standard.html"
+        "text": "it is therefore appropriate to ensure the widespread and consistent implementation of the Crypto-Asset Reporting Framework as an international standard by all jurisdictions hosting crypto-asset service providers",
+        "ref": "OECD/LEGAL/0407",
+        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0407"
       }
     ],
     "korean": [
       {
-        "text": "가상자산 과세·보고 논의가 CARF 정합 방향으로 국제조세·소득세 체계에 연계.",
-        "ref": "국제조세조정법",
+        "text": "① 이 고시는 정보교환협정과 「OECD 암호화자산 자동정보교환체계(Crypto Asset Reporting Framework)」(이하 \"CARF\"라 한다)에 부합하도록 해석하여야 하며 보고의무 암호화자산사업자는 이 고시에서 특별히 정하는 경우를 제외하고는 정보교환협정과 CARF에 따라야 한다.",
+        "ref": "정보교환협정에 따른 암호화자산정보자동교환 이행규정 제2조제1항",
+        "url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000273080"
+      },
+      {
+        "text": "2. 법 제36조제6항제2호에 따른 거래: 암호화자산(거래를 인증하고 보호할 수 있도록 암호화되어 안전하게 된 분산원장 또는 이와 유사한 기술에 기초하여 자산의 가치를 디지털 방식으로 표현한 것을 말한다. 이하 이 조에서 같다) 이용자의 성명, 주소, 조세목적상 거주관할권, 납세자번호, 암호화자산 거래 총액 및 그 밖에 이와 유사한 정보 또는 자료로서 재정경제부장관이 정하여 고시하는 정보 또는 자료",
+        "ref": "시행령 제75조제1항제2호",
+        "url": "https://www.law.go.kr/법령/국제조세조정에관한법률시행령"
+      },
+      {
+        "text": "⑥ 우리나라의 권한 있는 당국은 조세조약에 따라 체약상대국과 상호주의에 따른 정기적인 금융정보등[금융거래등(다음 각 호의 거래를 말한다. 이하 같다)의 내용에 관한 정보 또는 자료로서 대통령령으로 정하는 정보 또는 자료를 말한다. 이하 같다]의 교환을 위하여 필요한 경우 「금융실명거래 및 비밀보장에 관한 법률」 제4조 및 그 밖에 금융거래등 정보ㆍ자료의 제공에 관한 법률에도 불구하고 체약상대국의 조세 부과 및 징수와 납세의 관리에 필요한 거주자ㆍ내국법인 또는 비거주자ㆍ외국법인의 금융정보등의 제공을 금융거래회사등(금융거래등을 하는 자로서 대통령령으로 정하는 자를 말한다. 이하 같다)의 장에게 요구할 수 있다. (…) 2. 암호화자산(거래를 인증하고 보호할 수 있도록 암호화되어 안전하게 된 분산원장 또는 이와 유사한 기술에 기초하여 자산의 가치를 디지털 방식으로 표현한 것으로서 대통령령으로 정하는 자산을 말한다)을 대상으로 하는 거래 중 대통령령으로 정하는 거래",
+        "ref": "제36조제6항 및 제2호",
         "url": "https://www.law.go.kr/법령/국제조세조정에관한법률"
       }
     ]
@@ -1262,16 +1033,36 @@
   "childcare-ecec-1": {
     "global": [
       {
-        "text": "OECD early childhood education and care policy emphasizes integrated quality, access, and workforce standards for ECEC systems.",
-        "ref": "OECD ECEC",
-        "url": "https://www.oecd.org/en/topics/early-childhood-education-and-care.html"
+        "text": "Administrative integration, that is, shifting national responsibility for ECEC to one lead ministry, is another means of integrating policy at the national level.",
+        "ref": "OECD, Starting Strong II, p. 49",
+        "url": "https://www.oecd.org/en/publications/starting-strong-ii_9789264035461-en.html",
+        "exact": true
+      },
+      {
+        "text": "The team encouraged the Office of Government Policy Coordination to continue efforts to bring ministries together and work towards improving the integration of services at local level.",
+        "ref": "OECD, Starting Strong II, advice to Korea, p. 375",
+        "url": "https://www.oecd.org/en/publications/starting-strong-ii_9789264035461-en.html",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "영유아보육법 체계가 ECEC 통합·질 관리 정책의 국내 근거.",
-        "ref": "영유아보육법",
-        "url": "https://www.law.go.kr/법령/영유아보육법"
+        "text": "교육부장관은 인적자원개발정책, 영ㆍ유아 보육ㆍ교육, 학교교육ㆍ평생교육, 학술에 관한 사무를 관장한다.",
+        "ref": "정부조직법 제32조제1항",
+        "url": "https://www.law.go.kr/법령/정부조직법",
+        "exact": true
+      },
+      {
+        "text": "영유아 보육 및 교육에 관한 사무를 교육부로 일원화함.",
+        "ref": "정부조직법 2023년 개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=257315&chrClsCd=010202",
+        "exact": true
+      },
+      {
+        "text": "OECD와 대한민국 교육부는 2015.2.25.~26. 양일간 ‘한-OECD 유아교육․보육(ECEC) 정책 국제세미나’를 서울 플라자호텔에서 개최하여, 유아교육‧보육의 국제적 추세와 정책방향, OECD 주요 회원국의 유아교육‧보육 통합과 정책 사례를 공유함",
+        "ref": "Foreign ministry · Korea–OECD seminar, 2015",
+        "url": "https://www.mofa.go.kr/www/brd/m_3889/view.do?seq=354354",
+        "exact": true
       }
     ]
   },
@@ -1342,176 +1133,275 @@
   "opcw-cwc-1": {
     "global": [
       {
-        "text": "The Chemical Weapons Convention prohibits the development, production, stockpiling and use of chemical weapons and requires verification of chemical industry facilities.",
-        "ref": "OPCW CWC",
-        "url": "https://www.opcw.org/chemical-weapons-convention"
+        "text": "Each State Party to this Convention undertakes never under any circumstances: To develop, produce, otherwise acquire, stockpile or retain chemical weapons, or transfer, directly or indirectly, chemical weapons to anyone;",
+        "ref": "Chemical Weapons Convention, Article I",
+        "url": "https://www.opcw.org/chemical-weapons-convention/articles/article-i",
+        "exact": true
+      },
+      {
+        "text": "In order to fulfil its obligations under this Convention, each State Party shall designate or establish a National Authority to serve as the national focal point for effective liaison with the Organization and other States Parties. Each State Party shall notify the Organization of its National Authority at the time that this Convention enters into force for it.",
+        "url": "https://www.opcw.org/chemical-weapons-convention/articles/article-vii-national-implementation-measures",
+        "ref": "Chemical Weapons Convention, Article VII"
+      },
+      {
+        "text": "Geneva, 3 September 1992 Entry into force : 29 April 1997",
+        "ref": "UN Treaty Collection, Chemical Weapons Convention",
+        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-3&chapter=26&clang=_en",
+        "exact": true
+      },
+      {
+        "text": "Republic of Korea 14 Jan 1993 28 Apr 1997",
+        "ref": "UN Treaty Collection: Korea signed 14 January 1993, ratified 28 April 1997",
+        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-3&chapter=26&clang=_en",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「화학무기ㆍ생물무기의 금지와 특정화학물질ㆍ생물작용제 등의 제조ㆍ수출입 규제 등에 관한 법률」: CWC 이행을 위한 특정화학물질 제조·수출입 신고, OPCW 사찰 수검, 국가이행보고서 제출 의무.",
-        "ref": "화학무기·생물무기금지법",
-        "url": "https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률"
+        "text": "우리나라가 가입을 추진중인 화학무기의개발·생산·비축·사용의금지및폐기에관한협약의 국내이행을 위하여 화학무기제조에 이용할 수 있는 특정화학물질의 제조 및 수출입등의 규제에 관하여 필요한 사항을 정하려는 것임.",
+        "ref": "National Law Information Center · Chemical and Biological Weapons Act, reason for the act, 1996",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000317",
+        "exact": true
+      },
+      {
+        "text": "이 법은 「화학무기의 개발ㆍ생산ㆍ비축ㆍ사용 금지 및 폐기에 관한 협약」 및 「세균무기(생물무기) 및 독소무기의 개발ㆍ생산 및 비축의 금지와 그 폐기에 관한 협약」의 시행과 그 밖에 화학무기 또는 생물무기의 금지ㆍ규제에 관하여 국제적으로 부담하는 의무의 이행을 위하여 화학무기와 생물무기의 제조 등을 금지하고 화학무기와 생물무기의 제조에 이용될 수 있는 특정화학물질ㆍ생물작용제 또는 독소의 제조ㆍ수출입 규제 등을 하는 데에 필요한 사항을 규정함을 목적으로 한다.",
+        "ref": "National Law Information Center · Chemical and Biological Weapons Act, Article 1",
+        "url": "https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률",
+        "exact": true
+      },
+      {
+        "text": "누구든지 화학무기ㆍ생물무기를 개발ㆍ제조ㆍ획득ㆍ보유ㆍ비축ㆍ이전ㆍ운송 또는 사용하거나 이를 지원 또는 권유하여서는 아니 된다.",
+        "ref": "National Law Information Center · Chemical and Biological Weapons Act, Article 4-2(1)",
+        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
+        "exact": true
       }
     ]
   },
   "opcw-cwc-industry-1": {
     "global": [
       {
-        "text": "The Chemical Weapons Convention prohibits the development, production, stockpiling and use of chemical weapons and requires verification of chemical industry facilities.",
-        "ref": "OPCW CWC",
-        "url": "https://www.opcw.org/chemical-weapons-convention"
+        "text": "Each State Party shall, in accordance with its constitutional processes, adopt the necessary measures to implement its obligations under this Convention.",
+        "ref": "Chemical Weapons Convention, Article VII(1)",
+        "url": "https://www.opcw.org/chemical-weapons-convention/articles/article-vii-national-implementation-measures",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "「화학무기ㆍ생물무기의 금지와 특정화학물질ㆍ생물작용제 등의 제조ㆍ수출입 규제 등에 관한 법률」: CWC 이행을 위한 특정화학물질 제조·수출입 신고, OPCW 사찰 수검, 국가이행보고서 제출 의무.",
-        "ref": "화학무기·생물무기금지법",
-        "url": "https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률"
+        "text": "“국제사찰”이란 화학무기금지협약에 따른 국제기구의 기술사무국이 시행하는 사찰(査察)을 말한다.",
+        "ref": "National Law Information Center · Chemical and Biological Weapons Act, Article 2(14)",
+        "url": "https://www.law.go.kr/법령/화학무기ㆍ생물무기의금지와특정화학물질ㆍ생물작용제등의제조ㆍ수출입규제등에관한법률",
+        "exact": true
+      },
+      {
+        "text": "우리나라가 가입을 추진중인 화학무기의개발·생산·비축·사용의금지및폐기에관한협약의 국내이행을 위하여 화학무기제조에 이용할 수 있는 특정화학물질의 제조 및 수출입등의 규제에 관하여 필요한 사항을 정하려는 것임.",
+        "ref": "National Law Information Center · Chemical and Biological Weapons Act, reason for the act, 1996",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000317",
+        "exact": true
+      },
+      {
+        "text": "특정화학물질을 제조ㆍ가공하거나 소비하는 자(3종화학물질의 경우에는 제조하는 자만 해당한다)는 해마다 그 계획과 실적을 산업통상부장관에게 신고하여야 한다.",
+        "ref": "National Law Information Center · Chemical and Biological Weapons Act, Article 13(1)",
+        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
+        "exact": true
+      },
+      {
+        "text": "사찰대상자는 국제사찰을 거부ㆍ방해하거나 기피할 수 없으며, 사찰이 원활히 이루어질 수 있도록 협조하여야 한다.",
+        "ref": "National Law Information Center · Chemical and Biological Weapons Act, Article 17(4)",
+        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
+        "exact": true
       }
     ]
   },
   "brazil-kr-info-offence-1": {
     "global": [
       {
-        "text": "Brazil\\",
-        "ref": "Câmara dos Deputados · PL 2630/2020",
-        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347820"
+        "text": "Institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet.",
+        "ref": "Câmara dos Deputados, PL 2630/2020",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "Korea routes manipulated-information duties through the AI Framework Act (labeling and penalties on AI-generated content) rather than a standalone fake-news criminal code.",
-        "ref": "National Law Information Center · AI Framework Act (misinformation provisions)",
-        "url": "https://www.law.go.kr/lsInfoP.do?lsId=014820"
+        "text": "손해를 끼칠 의도 또는 부당한 이익을 얻을 목적으로 타인의 인격권이나 재산권 또는 공공의 이익을 침해하는 정보로서 다음 각 호의 어느 하나에 해당하는 정보(이하 “허위조작정보”라 한다)를 정보통신망을 통하여 유통하여서는 아니 된다. 다만, 풍자와 패러디는 제외한다.",
+        "ref": "정보통신망법 제44조의7제2항",
+        "url": "https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률",
+        "exact": true
       }
     ]
   },
   "oecd-transfer-pricing-1": {
     "global": [
       {
-        "text": "The OECD Transfer Pricing Guidelines for Multinational Enterprises and Tax Administrations provide the international standard for arm's length pricing of cross-border transactions between related parties, endorsed by over 130 jurisdictions.",
-        "ref": "OECD Transfer Pricing Guidelines",
-        "url": "https://www.oecd.org/en/topics/transfer-pricing.html"
+        "text": "follow, when reviewing, and if necessary, adjusting transfer pricing between associated enterprises for the purposes of determining taxable income, the Guidelines – considering the whole of the Guidelines and the interaction of the different chapters – for arriving at arm’s length pricing for transactions between associated enterprises",
+        "ref": "OECD Recommendation on transfer pricing",
+        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0279",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "국제조세조정에 관한 법률 제4조~제9조 및 법인세법 시행령을 통해 OECD 이전가격 지침에 부합하는 정상가격 산출방법을 규정하고, 국세청은 이전가격 문서화 가이드라인에 OECD 2022 지침을 반영했다.",
-        "ref": "국제조세조정에 관한 법률",
-        "url": "https://www.law.go.kr/법령/국제조세조정에 관한 법률"
+        "text": "최근 개정된 경제협력개발기구(OECD) 이전가격과세지침(移轉價格課稅指針)을 국내 세법에 반영함으로써 우리나라의 이전가격세제를 개선하는 한편",
+        "ref": "National Law Information Center · International Tax Adjustment Act, reason for the 2006 amendment",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000603",
+        "exact": true
       }
     ]
   },
   "oecd-vat-guidelines-1": {
     "global": [
       {
-        "text": "The OECD International VAT/GST Guidelines establish internationally agreed principles for VAT on cross-border trade in services and intangibles, recommending destination-principle taxation to prevent double taxation or unintended non-taxation.",
-        "ref": "OECD International VAT/GST Guidelines",
-        "url": "https://www.oecd.org/en/topics/consumption-taxes.html"
+        "text": "for business-to-business supplies, the jurisdiction in which the customer is located has the taxing rights over internationally traded services or intangibles.",
+        "ref": "OECD VAT/GST Guidelines, Guideline 3.2",
+        "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0430",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "부가가치세법은 OECD VAT 지침의 목적지 원칙을 반영하여 전자적 용역 B2C 거래 시 해외사업자의 국내 VAT 등록·납부 의무를 도입하고 글로벌 IT 기업 과세를 시행한다.",
-        "ref": "부가가치세법",
-        "url": "https://www.law.go.kr/법령/부가가치세법"
+        "text": "국제적 기준*등을 감안하여 지난해 부가가치세법 개정(‘18.12월)시 과세대상 전자적 용역의 범위를 확대하였으며, * OECD 국제 부가가치세 가이드라인, EU 부가가치세 지침 등",
+        "ref": "Finance ministry · Statement on VAT for foreign digital services, 20 June 2019",
+        "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148861850",
+        "exact": true
+      },
+      {
+        "text": "금년 7월 1일 부터 국외사업자가 국내소비자에게 공급하는 ’클라우드컴퓨팅·광고게재·중개용역*‘도 과세대상에 포함되었습니다.",
+        "ref": "기획재정부, 2019. 6. 20.",
+        "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148861850",
+        "exact": true
       }
     ]
   },
   "oecd-tax-admin-3-1": {
     "global": [
       {
-        "text": "OECD Tax Administration 3.0 sets a digital for digital-era tax administration — real-time data, e-invoicing, and taxpayer services that many Inclusive Framework members transpose into domestic tax basic acts and e-filing systems.",
-        "ref": "OECD Tax Administration 3.0",
-        "url": "https://www.oecd.org/en/topics/tax-administration.html"
+        "text": "This report sets out a vision for the digital transformation of tax administration, under which taxation becomes more of a seamless and frictionless process over time.",
+        "ref": "OECD, Tax Administration 3.0",
+        "url": "https://www.oecd.org/en/publications/tax-administration-3-0-the-digital-transformation-of-tax-administration_ca274cc5-en.html",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "국세기본법 및 국세청 디지털 세정 체계는 OECD Tax Administration 3.0이 제시한 전자신고·데이터 활용·납세자 서비스 방향과 정합하도록 정비되어 왔다.",
-        "ref": "국세기본법",
-        "url": "https://www.law.go.kr/법령/국세기본법"
+        "text": "납세서비스, 공정 과세, 세정 역량 3대 분야를 중심으로 과제를 발굴·개발하여 2028년부터 본격적으로 AI 국세행정 서비스를 개시할 계획입니다.",
+        "ref": "국세청 브리핑, 2025",
+        "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156724711",
+        "exact": true
       }
     ]
   },
   "oecd-harmful-tax-1": {
     "global": [
       {
-        "text": "BEPS Action 5 requires jurisdictions to counter harmful tax practices through transparency and substance requirements for preferential regimes, coordinated under the OECD Inclusive Framework peer review.",
-        "ref": "OECD BEPS Action 5",
-        "url": "https://www.oecd.org/en/topics/harmful-tax-practices.html"
+        "text": "Korea has harmful preferential tax regimes and did not commit to amending or abolishing them by 31 December 2018.",
+        "ref": "EU Council conclusions, 5 December 2017",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-15429-2017-INIT/en/pdf",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "조세특례제한법은 조세감면·특례제도의 투명성과 실질요건을 정비하는 국내 이행 축으로, OECD BEPS Action 5 유해조세관행 대응 논의와 맞물린다.",
-        "ref": "조세특례제한법",
-        "url": "https://www.law.go.kr/법령/조세특례제한법"
+        "text": "2019년에는 EU의 조세 비협조국 지정에 대응하여 불가피하게 외국인투자에 대한 법인세 감면혜택이 폐지되었는데",
+        "ref": "Government statement on foreign investment, Korea Policy Briefing",
+        "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148868152",
+        "exact": true
+      },
+      {
+        "text": "EU 리스트 관련해서 외국인 투자에 대한 내·외국인 자본 간 법인세 감면 차별을 해소했습니다.",
+        "ref": "기획재정부 세법개정안 브리핑, 2018",
+        "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156284169",
+        "exact": true
       }
     ]
   },
   "iaea-nuclear-safety-1": {
     "global": [
       {
-        "text": "The IAEA Safety Standards establish a global reference for protecting people and the environment from ionizing radiation; the Convention on Nuclear Safety provides a legally binding peer-review framework under IAEA auspices.",
-        "ref": "IAEA Safety Standards / CNS",
-        "url": "https://www.iaea.org/topics/nuclear-power-reactors"
+        "text": "Each Contracting Party shall take the appropriate steps to ensure an effective separation between the functions of the regulatory body and those of any other body or organization concerned with the promotion or utilization of nuclear energy.",
+        "ref": "Convention on Nuclear Safety, Article 8(2)",
+        "url": "https://www.iaea.org/sites/default/files/infcirc449.pdf",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "원자력안전법은 원자로·핵연료주기시설 인허가, 방사선 작업종사자 안전, 방사성폐기물 관리, 방사능방재, 원자력안전위원회의 독립 규제 권한을 규정하며 IAEA 안전기준과 원자력안전협약의 국내 이행 기반이다.",
-        "ref": "원자력안전법",
-        "url": "https://www.law.go.kr/법령/원자력안전법"
+        "text": "국제원자력기구(IAEA)의 기본안전원칙 및 「원자력안전에 관한 협약」 등에서도 원자력안전기관은 그 책임을 다하기 위해서 원자력진흥조직이나 기구와 효과적으로 독립되어야 한다고 규정하고 있음.",
+        "ref": "National Law Information Center · Nuclear Safety Act, reason for the act, 2011",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011435",
+        "exact": true
+      },
+      {
+        "text": "「원자력안전협약」 등 국제규범에 따른 원칙을 준수할 것",
+        "ref": "National Law Information Center · Nuclear Safety Act, Article 2-2",
+        "url": "https://www.law.go.kr/법령/원자력안전법",
+        "exact": true
       }
     ]
   },
   "iaea-fusion-1": {
     "global": [
       {
-        "text": "The IAEA coordinates international fusion research and supports ITER — the largest fusion experiment, involving 35 nations including Korea — advancing fusion from experimental devices toward demonstration plants.",
-        "ref": "IAEA Fusion / ITER",
-        "url": "https://www.iaea.org/topics/fusion"
+        "text": "In southern France, 34 nations* are collaborating to build the world's largest tokamak, a magnetic fusion device that has been designed to prove the feasibility of fusion as a large-scale and carbon-free source of energy",
+        "ref": "ITER Organization, In a Few Lines",
+        "url": "https://www.iter.org/few-lines",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "원자력진흥법은 핵융합을 포함한 원자력 연구·개발·이용 촉진 체계를 규정하며 KSTAR 운영, ITER 참여, 핵융합 기술개발 로드맵 등 IAEA 협력의 국내 이행 기반을 제공한다.",
-        "ref": "원자력진흥법",
-        "url": "https://www.law.go.kr/법령/원자력진흥법"
+        "text": "정부는 핵융합에너지 연구개발을 촉진하기 위하여 다음 각 호의 국제협력 증진방안을 강구하여야 한다. 1. 국제핵융합에너지개발실험사업 등 국제공동연구개발사업 참여",
+        "ref": "National Law Information Center · Fusion Energy Development Promotion Act, Article 14",
+        "url": "https://www.law.go.kr/법령/핵융합에너지개발진흥법",
+        "exact": true
       }
     ]
   },
   "iaea-energy-1": {
     "global": [
       {
-        "text": "The IAEA supports peaceful uses of nuclear energy, including power development, capacity building, and safety infrastructure for member states expanding or maintaining nuclear power programmes.",
-        "ref": "IAEA Nuclear Energy",
-        "url": "https://www.iaea.org/topics/energy"
+        "text": "The Agency shall seek to accelerate and enlarge the contribution of atomic energy to peace, health and prosperity throughout the world.",
+        "ref": "IAEA Statute, Article II",
+        "url": "https://www.iaea.org/about/statute",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "전원개발촉진법은 전력수급과 전원개발 사업을 규율하며 원자력을 포함한 전원 구성·촉진 정책의 국내 법적 틀을 제공한다.",
-        "ref": "전원개발촉진법",
-        "url": "https://www.law.go.kr/법령/전원개발촉진법"
+        "text": "제1조(목적) 이 법은 전원개발사업(電源開發事業)을 효율적으로 추진함으로써 전력수급의 안정을 도모하고, 국민경제의 발전에 이바지함을 목적으로 한다.",
+        "ref": "전원개발촉진법 제1조",
+        "url": "https://www.law.go.kr/법령/전원개발촉진법",
+        "exact": true
+      },
+      {
+        "text": "“전원설비(電源設備)”란 발전(發電)ㆍ송전(送電) 및 변전(變電)을 위한 전기사업용 전기설비와 그 부대시설을 말한다.",
+        "ref": "전원개발촉진법 제2조제1호",
+        "url": "https://www.law.go.kr/법령/전원개발촉진법",
+        "exact": true
       }
     ]
   },
   "wada-code-1": {
     "global": [
       {
-        "text": "The World Anti-Doping Code is the core document harmonizing anti-doping policies worldwide, working with International Standards on testing, laboratories, TUEs, the prohibited list, privacy, compliance, education, and results management.",
-        "ref": "WADA World Anti-Doping Code",
-        "url": "https://www.wada-ama.org/en/what-we-do/world-anti-doping-code"
+        "text": "The World Anti-Doping Code (Code) is the core document that harmonizes anti-doping policies, rules and regulations within sport organizations and among public authorities around the world.",
+        "ref": "WADA, The World Anti-Doping Code",
+        "url": "https://www.wada-ama.org/en/what-we-do/world-anti-doping-code",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "한국도핑방지위원회(KADA)는 WADA Code에 따른 도핑검사·교육·결과관리·TUE 심의를 수행하며, 개정 Code를 반영한 국내 도핑방지규정을 운영한다.",
-        "ref": "KADA / 도핑방지규정",
-        "url": "https://www.kada.or.kr/"
+        "text": "\"도핑\"을 세계도핑방지기구의 도핑방지규정에 맞게 재정의하고",
+        "ref": "National Law Information Center · National Sports Promotion Act, reason for the 2025 amendment",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001605",
+        "exact": true
+      },
+      {
+        "text": "“도핑”이란 세계도핑방지기구가 정한 기준에 따라 문화체육관광부장관이 고시하는 금지성분의 복용, 금지방법의 사용 또는 시료채취 불응 등의 행위를 하는 것을 말한다.",
+        "ref": "National Law Information Center · National Sports Promotion Act, Article 2(10)",
+        "url": "https://www.law.go.kr/법령/국민체육진흥법",
+        "exact": true
       }
     ]
   },
@@ -1793,13 +1683,20 @@
         "text": "In this manner, it sets out, in a single instrument, the right of the world’s 1.5 million seafarers to decent conditions of work in almost every aspect of their working and living conditions, including minimum age, employment agreements, hours of work and rest, payment of wages, paid annual leave, repatriation, on board medical care, the use of recruitment and placement services, accommodation, food and catering, health and safety protection and accident prevention, and complaint procedures for seafarers.",
         "ref": "ILO Maritime Labour Convention — working and living conditions",
         "url": "https://www.ilo.org/international-labour-standards/maritime-labour-convention-2006"
+      },
+      {
+        "text": "was adopted by the 94th (Maritime) Session of the International Labour Conference (ILC) on 23 February",
+        "ref": "ILO page on the Maritime Labour Convention",
+        "url": "https://www.ilo.org/international-labour-standards/maritime-labour-convention-2006",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제113조(국제협약의 준수 등) ① 구직ㆍ구인등록기관, 선원관리사업자 또는 해양수산부장관의 허가를 받아 공적 업무를 수행하는 해양수산 관련 단체나 기관은 선원의 노동권을 보호하고 증진하는 방식으로 선원의 직업소개사업을 운영하여야 하고, 선원의 직업소개와 관련하여 이 법, 「해운법」 및 해사노동협약으로 정하는 사항을 준수하여야 한다.",
-        "ref": "선원법 제113조(1) — 해사노동협약 준수",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290771&chrClsCd=010202&efYd=20261002"
+        "text": "2006년 국제노동기구(ILO)에서 채택한 선원의 근로 및 생활기준을 담은 「2006년 해사노동협약」의 국제발효와 협약비준을 위하여 국내 시행에 필요한 선원의 근로 및 생활기준 등을 정하고",
+        "ref": "선원법 (법률 제11024호, 2011.8.4 전부개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001740",
+        "exact": true
       }
     ]
   },
@@ -2337,13 +2234,20 @@
         "text": "The Harmonized Commodity Description and Coding System generally referred to as \"Harmonized System\" or simply \"HS\" is a multipurpose international product nomenclature developed by the World Customs Organization (WCO).",
         "ref": "WCO Harmonized System — international product nomenclature",
         "url": "https://www.wcoomd.org/en/topics/nomenclature/overview.aspx"
+      },
+      {
+        "text": "entered into force on 1 January 1988",
+        "ref": "WCO page with the Harmonized System Convention",
+        "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs_convention.aspx",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제84조(품목분류체계의 수정) 재정경제부장관은 「통일상품명 및 부호체계에 관한 국제협약」에 따른 관세협력이사회의 권고 또는 결정 등 대통령령 으로 정하는 사유로 다음 각 호에 따른 표 또는 품목분류의 품목을 수정할 필요가 있는 경우 그 세율이 변경되지 아니하는 경우에는 대통령령 으로 정하는 바에 따라 품목을 신설 또는 삭제하거나 다시 분류할 수 있다. <개정 2025. 10. 1.> 1. 별표 관세율표 2. 제73조 및 제76조 에 따라 대통령령 으로 정한 품목분류 3. 「통일상품명 및 부호체계에 관한 국제협약」 및 별표 관세율표를 기초로 재정경제부장관이 품목을 세분하여 고시하는 관세ㆍ통계통합품목분류표(이하 “품목분류표”라 한다)",
-        "ref": "관세법 제84조 — HS 협약에 따른 분류체계 수정",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290673&chrClsCd=010202&efYd=20261002"
+        "text": "통일상품명및부호체계에관한국제협약이 1988년 1월 1일부터 발효될 예정으로 있어 이에 맞추어 동 협약의 국내시행에 대비하여 관세율표의 상품분류체계를",
+        "ref": "관세법 (법률 제3981호, 1987.12.4 개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001556",
+        "exact": true
       }
     ]
   },
@@ -2369,13 +2273,20 @@
         "text": "The TFA contains provisions for expediting the movement, release and clearance of goods, including goods in transit. It also sets out measures for effective cooperation between customs and other appropriate authorities on trade facilitation and customs compliance issues. It further contains provisions for technical assistance and capacity building in this area.",
         "ref": "WTO TFA — expedited clearance and customs cooperation",
         "url": "https://www.wto.org/english/tratop_e/tradfa_e/tradfa_e.htm"
+      },
+      {
+        "text": "On 27 November 2014, members adopted a Protocol of Amendment to insert the new Agreement into the existing legal WTO framework.",
+        "ref": "WTO introduction to the Trade Facilitation Agreement",
+        "url": "https://www.wto.org/english/tratop_e/tradfa_e/tradfa_introduction_e.htm",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제327조(국가관세종합정보시스템의 구축 및 운영) ① 관세청장은 전자통관의 편의를 증진하고, 외국세관과의 세관정보 교환을 통하여 수출입의 원활화와 교역안전을 도모하기 위하여 전산처리설비와 데이터베이스에 관한 국가관세종합정보시스템(이하 “관세정보시스템”이라 한다)을 구축ㆍ운영할 수 있다. <개정 2023. 12. 31.> ② 세관장은 관세청장이 정하는 바에 따라 관세정보시스템의 전산처리설비를 이용하여 이 법에 따른 신고ㆍ신청ㆍ보고ㆍ납부 등과 법령에 따른 허가ㆍ승인 또는 그 밖의 조건을 갖출 필요가 있는 물품의 증명 및 확인신청 등(이하 “전자신고등”이라 한다)을 하게 할 수 있다. <개정 2023. 12. 31.> ③ 세관장은 관세청장이 정하는 바에 따라 관세정보시스템 또는 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제2조 제1항 제1호 에 따른 정보통신망으로서 이 법에 따른 송달을 위하여 관세정보시스템과 연계된 정보통신망(이하 “연계정보통신망”이라 한다)을 이용하여 전자신고등의 승인ㆍ허가ㆍ수리 등에 대한 교부ㆍ통지ㆍ통고 등(이하 “전자송달”이라 한다)을 할 수 있다. <개정 2020. 12. 22., 2023. 12. 31.> ④ 전자신고등을 할 때에는 관세청장이 정하는 바에 따라 관계 서류를 관세정보시스템의 전산처리설비를 이용하여 제출하게 하거나, 그 제출을 생략하게 하거나 간소한 방법으로 하게 할 수 있다. <개정 2023. 12. 31.>",
-        "ref": "관세법 제327조(1)–(4) — 전자통관과 서류 간소화",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290673&chrClsCd=010202&efYd=20261002"
+        "text": "재심사 절차를 마련하도록 의무화하고 있는 세계무역기구 무역원활화협정의 국내적 이행을 위하여 과세가격 사전심사에 대한 재심사 절차를 마련함",
+        "ref": "관세법 (법률 제12847호, 2014.12.23 개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001556",
+        "exact": true
       }
     ]
   },
@@ -2475,38 +2386,14 @@
         "text": "The Convention entered into force in 1992.",
         "url": "https://www.basel.int/TheConvention/Overview/tabid/1271/Default.aspx",
         "ref": "Basel Convention overview"
-      },
-      {
-        "text": "The overarching objective of the Basel Convention is to protect human health and the environment against the adverse effects of hazardous wastes and other wastes requiring special consideration.",
-        "url": "https://www.basel.int/TheConvention/Overview/tabid/1271/Default.aspx",
-        "ref": "Basel Convention overview"
-      },
-      {
-        "text": "Its scope of application covers a wide range of wastes defined as &ldquo;hazardous wastes&rdquo; based on their origin and/or composition and their characteristics, as well as four types of wastes defined as &ldquo;other wastes&rdquo; - household waste, incinerator ash, certain plastic wastes and certain electronic and electrical wastes.",
-        "url": "https://www.basel.int/TheConvention/Overview/tabid/1271/Default.aspx",
-        "ref": "Basel Convention overview"
-      },
-      {
-        "text": "hazardous wastes may not be exported to Antarctica, to a State not party to the Basel Convention, or to a party having banned the import of hazardous wastes (article 4).",
-        "url": "https://www.basel.int/TheConvention/Overview/tabid/1271/Default.aspx",
-        "ref": "Basel Convention overview"
-      },
-      {
-        "text": "The regulatory system is the cornerstone of the Basel Convention as originally adopted. Based on the concept of prior informed consent, it requires that, before an export may take place, the authorities of the State of export notify the authorities of the prospective States of import and transit, providing them with detailed information on the intended movement. The movement may only proceed if and when all States concerned have given their written consent (articles 6 and 7).",
-        "url": "https://www.basel.int/TheConvention/Overview/tabid/1271/Default.aspx",
-        "ref": "Basel Convention overview"
       }
     ],
     "korean": [
       {
-        "text": "제1조(목적) 이 법은 「유해폐기물의 국가 간 이동 및 그 처리의 통제에 관한 바젤협약」 및 같은 협약에 따른 양자간ㆍ다자간 또는 지역적 협정을 시행하고, 폐기물의 수출ㆍ수입 및 국내 경유를 규제함으로써 폐기물의 국가 간 이동으로 인한 환경오염을 방지하여 국제협력을 증진하며, 환경보전과 국민생활의 질적향상에 이바지함을 목적으로 한다. [전문개정 2017. 4. 18.]",
-        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276799",
-        "ref": "폐기물국가간이동법 제1조"
-      },
-      {
-        "text": "제6조(수출입규제폐기물의 수출허가) ① 수출입규제폐기물을 수출하려는 자는 대통령령 으로 정하는 바에 따라 기후에너지환경부장관의 허가를 받아야 한다. 허가받은 사항을 변경하려는 경우에도 또한 같다. <개정 2017. 4. 18., 2025. 10. 1.> ② 기후에너지환경부장관은 수출입규제폐기물의 수출허가 신청 또는 변경허가 신청을 받은 경우에는 다음 각 호의 어느 하나에 해당하는 경우에만 이를 허가할 수 있다. <개정 2017. 4. 18., 2025. 10. 1.> 1. 국내에서 해당 폐기물을 환경적으로 건전하고 적정하게 처리하기 위하여 필요한 기술과 시설을 가지고 있지 아니한 경우 2. 해당 폐기물이 수입국의 재활용을 위한 산업의 원료로 필요한 경우 ③ 기후에너지환경부장관은 제2항에 따른 수출허가를 하려는 경우에는 수출하려는 수출입규제폐기물의 수입국 및 경유국의 동의를 받아야 한다. 다만, 대통령령 으로 정하는 경우에는 동의 없이 허가할 수 있다. <개정 2017. 4. 18., 2025. 10. 1.> ④ 기후에너지환경부장관은 제2항에 따라 허가를 하는 경우에는 필요한 조건을 붙일 수 있다. <개정 2025. 10. 1.> ⑤ 기후에너지환경부장관은 제2항에 따른 허가를 할 때 물리적ㆍ화학적 특성이 같은 수출입규제폐기물을 국내의 같은 세관 및 수입국의 같은 세관을 통하여 같은 자에게 두 번 이상 수출하는 경우에는 12개월의 범위에서 기간을 정하여 한꺼번에 허가할 수 있다. <개정 2017. 4. 18., 2025. 10. 1.> ⑥ 제5항에 따라 한꺼번에 허가를 받은 자는 수출입규제폐기물을 수출할 때마다 「관세법」 제241조 에 따른 신고일의 10일 전까지 대통령령 으로 정하는 자료를 기후에너지환경부장관에게 제출하여야 한다. <신설 2020. 3. 31., 2025. 10. 1.> ⑦ 제1항에 따라 수출허가 또는 변경허가를 받은 자는 다른 자에게 자기의 명의나 상호를 사용하여 수출입규제폐기물을 수출하게 하거나 수출입규제폐기물 수출허가서 또는 변경허가서를 빌려주어서는 아니 된다. <신설 2020. 3. 31.> ⑧ 제1항에 따라 수출입규제폐기물을 수출하려는 자는 「폐기물관리법」 제13조 에 따른 폐기물의 처리 기준ㆍ방법에 따라 수출입규제폐기물을 처리하여야 한다. <신설 2020. 3. 31.> [전문개정 2013. 7. 30.] [제목개정 2017. 4. 18.]",
-        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276799",
-        "ref": "폐기물국가간이동법 제6조"
+        "text": "유해폐기물의국가간이동및그처리의통제에관한바젤협약이 1992년 5월 5일부터 국제적으로 발효됨에 따라 이를 국내법으로 수용하여 폐기물의 국가간 이동으로 인한 환경오염을 방지하고",
+        "ref": "폐기물국가간이동법 (법률 제4534호, 1992.12.8 제정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000154",
+        "exact": true
       }
     ]
   },
@@ -2707,37 +2594,6 @@
         "text": "제26조(전략물자 수출입통제 협의회) ①산업통상부장관과 관계 행정기관의 장은 전략물자등의 수출입통제와 관련된 부처간 협의를 위하여 공동으로 전략물자 수출입통제 협의회(이하 이 조에서 “협의회”라 한다)를 구성할 수 있다. <개정 2008. 2. 29., 2013. 3. 23., 2016. 1. 27., 2025. 10. 1.> ②협의회의 회의는 관계 행정기관의 소관 업무별로 그 소관 관계 행정기관의 장이 주재한다. ③협의회의 구성원인 각 행정기관의 장은 전략물자등의 수출입통제에 필요하면 대통령령 으로 정하는 정보수사기관의 장 또는 관세청장에게 조사ㆍ지원을 요청할 수 있다. <개정 2013. 7. 30., 2016. 1. 27.> ④ 제3항에 따른 정보수사기관의 장 또는 관세청장은 전략물자등의 무허가수출등 행위를 인지한 경우에는 협의회의 각 행정기관의 장에게 통보하는 등 필요한 조치를 취할 수 있다. <신설 2016. 1. 27., 2020. 3. 18.> ⑤협의회의 구성과 운영에 필요한 사항은 대통령령 으로 정한다. <개정 2016. 1. 27.> [제30조에서 이동, 종전 제26조는 삭제 <2024. 2. 20.>]",
         "ref": "대외무역법 제26조 전체 (시행 2026-01-02)",
         "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276491&chrClsCd=010202&efYd=20260102"
-      }
-    ]
-  },
-  "opcw-cwc-national-authority-2": {
-    "global": [
-      {
-        "text": "In order to fulfil its obligations under this Convention, each State Party shall designate or establish a National Authority to serve as the national focal point for effective liaison with the Organization and other States Parties. Each State Party shall notify the Organization of its National Authority at the time that this Convention enters into force for it.",
-        "ref": "CWC Article VII paragraph4, complete national-authority designation/notification provision",
-        "url": "https://www.opcw.org/chemical-weapons-convention/articles/article-vii-national-implementation-measures"
-      },
-      {
-        "text": "Republic of Korea (The Republic of Korea) Ministry of Foreign Affairs and Trade",
-        "ref": "OPCW Section IV National Authorities,IV.125; historical directory, date not verified",
-        "url": "https://www.opcw.org/sites/default/files/documents/_migrated/content_uploads/section4.pdf"
-      },
-      {
-        "text": "Signature 14 January 1993 Ratification, accession or succession 28 April 1997 Entry into Force 29 April 1997",
-        "ref": "OPCW Republic of Korea member record,signature/ratification/entry dates",
-        "url": "https://www.opcw.org/about-us/member-states/republic-korea"
-      }
-    ],
-    "korean": [
-      {
-        "text": "제13조(특정화학물질의 제조량 등의 신고) ① 특정화학물질을 제조ㆍ가공하거나 소비하는 자(3종화학물질의 경우에는 제조하는 자만 해당한다)는 해마다 그 계획과 실적을 산업통상부장관에게 신고하여야 한다. <개정 2013. 3. 23., 2025. 10. 1.> ② 단일유기화학물질을 제조하는 자는 해마다 그 실적을 산업통상부장관에게 신고하여야 한다. <개정 2013. 3. 23., 2025. 10. 1.> ③ 특정화학물질을 수출하거나 수입한 자는 해마다 그 실적을 산업통상부장관에게 신고하여야 한다. 다만, 제11조 제2항 및 제12조 제2항 에 따른 신고를 한 자는 그러하지 아니하다. <개정 2013. 3. 23., 2025. 10. 1.> ④ 제1항부터 제3항까지의 규정에 따른 신고 대상의 구체적 범위 및 신고기간과 그 밖에 필요한 사항은 대통령령 으로 정한다. ⑤ 제1항부터 제3항까지의 규정에 따라 신고를 받은 산업통상부장관은 그 내용을 지체 없이 외교부장관과 관계 중앙행정기관의 장에게 통보하여야 한다. <개정 2013. 3. 23., 2025. 10. 1.> [전문개정 2011. 4. 14.]",
-        "ref": "생화학무기법 제13조 전체 (시행2025-10-01)",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001"
-      },
-      {
-        "text": "제14조(시설협정의 체결) ① 외교부장관은 국제기구와 화학무기금지협약의 검증부속서에 따른 국제사찰의 대상이 되는 시설(화학무기금지협약에 따른 일정한 구역을 포함한다. 이하 “사찰대상시설”이라 한다)에 대하여 필요한 시설협정을 체결한다. <개정 2013. 3. 23.> ② 외교부장관은 제1항에 따른 시설협정을 체결하려는 경우에는 미리 사찰대상시설을 관장하는 중앙행정기관의 장(이하 “주무관청”이라 한다)과 협의하여야 하고, 필요하다고 인정할 때에는 미리 사찰대상시설을 소유 또는 운영하는 자(이하 “사찰대상자”라 한다)의 의견을 듣거나 관계 시설 명세서 및 설계도면 등을 제출하게 할 수 있다. <개정 2013. 3. 23.> [전문개정 2011. 4. 14.] 제15조(국제사찰에 대한 조치) ① 외교부장관은 국제기구로부터 사찰실시계획을 통보받았을 때에는 즉시 그 사실을 주무관청에 통보하여야 한다. <개정 2013. 3. 23.> ② 주무관청은 제1항에 따른 통보를 받았을 때에는 즉시 사찰 실시에 필요한 조치를 하여야 한다. ③ 주무관청은 제2항에 따른 조치를 할 때 필요한 경우에는 관계 행정기관의 장 또는 지방자치단체의 장에게 협조를 요청할 수 있다. 이 경우 요청을 받은 관계 행정기관의 장이나 지방자치단체의 장은 특별한 사유가 없으면 이에 따라야 한다. [전문개정 2011. 4. 14.] 제16조(국제사찰단의 권한 등) ① 국제사찰단과 주무관청의 관계 공무원은 사찰대상시설에서 서류 및 장부의 검사, 시료의 채취, 사진 촬영과 시설 관계자의 진술 청취를 할 수 있으며, 그 밖에 시설협정에 따른 권한을 행사할 수 있다. ② 국제사찰단 소속 사찰관(이하 “사찰관”이라 한다)과 주무관청의 관계 공무원은 그 권한을 표시하는 증표를 지니고 이를 사찰대상자에게 보여 주어야 한다. [전문개정 2011. 4. 14.] 제17조(주무관청의 권한과 사찰대상자의 권리 등) ① 주무관청은 국제사찰을 하는 전(全) 기간 동안 화학무기금지협약에 따른 피사찰(被査察) 당사국 대표로서의 권한을 행사하고 국제사찰에 대한 책임을 진다. ② 사찰대상자는 국제사찰의 시작 전이나 진행 중에 화학무기금지협약에 따른 국제사찰의 대상이 되지 아니하는 시설ㆍ설비 또는 비밀 자료나 그 밖의 정보를 보호하기 위하여 필요한 조치를 할 수 있다. ③ 사찰대상자는 국제사찰 과정에서 사찰관의 질문 내용이 통보된 사찰 목적과 관련이 없는 경우에는 답변을 거부할 수 있다. 다만, 사찰단장이 다시 같은 내용의 질문을 서면으로 제시하는 경우에는 답변을 거부하는 데에 필요한 해명 자료를 제출하여야 한다. ④ 사찰대상자는 국제사찰을 거부ㆍ방해하거나 기피할 수 없으며, 사찰이 원활히 이루어질 수 있도록 협조하여야 한다. [전문개정 2011. 4. 14.]",
-        "ref": "생화학무기법 제14조–제17조 전체 (시행2025-10-01)",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001"
       }
     ]
   },
@@ -3009,42 +2865,6 @@
         "text": "연도별 국방비 배분 추이를 1975년부터 2025년까지 각 해의 국방비(억 원), 국내총생산[GDP] 대비 국방비(%), 정부재정대비 국방비(%), 국방비증가율(%)을 안내합니다. 연도 국방비 GDP대비(%) (2020년 기준) 정부재정대비(%) 국방비증가율(%) 1975 4,588 4.28 28.9 57.7 1976 7,327 4.98 32.4 59.7 1977 9,626 5.09 33.5 31.4 1978 12,223 4.78 34.8 27.0 1979 15,366 4.66 29.5 25.7 1980 22,465 5.56 34.7 46.2 1981 26,979 5.33 33.6 20.1 1982 31,207 5.34 33.5 15.7 1983 32,741 4.71 31.4 4.9 1984 33,061 4.11 29.6 1.0 1985 36,892 4.09 29.4 11.6 1986 41,580 3.93 30.1 12.7 1987 47,454 3.79 29.6 14.1 1988 55,202 3.67 30.0 16.3 1989 60,148 3.52 27.3 9.0 1990 66,378 3.21 24.2 10.4 1991 74,524 2.98 27.4 12.3 1992 84,100 2.94 25.1 12.8 1993 92,154 2.83 24.2 9.6 1994 100,753 2.62 23.3 9.3 1995 110,744 2.45 21.3 9.9 1996 122,434 2.41 21.1 10.6 1997 137,865 2.46 20.4 12.6 1998 146,275 2.63 20.8 6.1 1999 137,490 2.24 17.2 △6.0 2000 144,390 2.14 16.7 5.0 2001 153,884 2.10 16.3 6.6 2002 163,640 2.01 15.5 6.3 2003 174,264 2.01 15.6 6.5 2004 189,412 2.01 16.0 8.7 2005 208,226 2.09 15.5 9.9 2006 225,129 2.15 15.5 8.1 2007 244,972 2.16 15.7 8.8 2008 266,490 2.22 15.2 8.8 2009 285,326 2.27 14.5 7.1 2010 295,627 2.14 14.7 3.6 2011 314,031 2.17 15.0 6.2 2012 329,576 2.19 14.8 5.0 2013 343,453 2.19 14.5 4.2 2014 357,056 2.18 14.4 4.0 2015 374,560 2.15 14.5 4.9 2016 387,995 2.12 14.5 3.6 2017 403,347 2.09 14.7 4.0 2018 431,581 2.15 14.3 7.0 2019 466,971 2.29 14.1 8.2 2020 501,527 2.44 14.1 7.4 2021 528,401 2.38 13.9 5.4 2022 546,112 2.35 13.0 3.4 2023 570,143 2.37 12.8 4.4 2024 594,244 (2.34) 13.2 4.2 2025 612,469 (2.32) 12.9 3.1 2026 658,642 (2.37) 13.0 7.5",
         "url": "https://www.mnd.go.kr/mnd/193/subview.do",
         "ref": "국방부 국방예산 추이, 연도별 국방비 배분 추이 본예산 기준 전체 표; 금액 억원·비율%"
-      }
-    ]
-  },
-  "opcw-national-authority-1": {
-    "global": [
-      {
-        "text": "In order to fulfil its obligations under this Convention, each State Party shall designate or establish a National Authority to serve as the national focal point for effective liaison with the Organization and other States Parties. Each State Party shall notify the Organization of its National Authority at the time that this Convention enters into force for it.",
-        "url": "https://www.opcw.org/chemical-weapons-convention/articles/article-vii-national-implementation-measures",
-        "ref": "CWC Article VII paragraph4, complete national-authority designation/notification provision"
-      },
-      {
-        "text": "Republic of Korea (The Republic of Korea) Ministry of Foreign Affairs and Trade",
-        "url": "https://www.opcw.org/sites/default/files/documents/_migrated/content_uploads/section4.pdf",
-        "ref": "OPCW Section IV National Authorities,IV.125; historical directory, date not verified"
-      },
-      {
-        "text": "Signature 14 January 1993 Ratification, accession or succession 28 April 1997 Entry into Force 29 April 1997",
-        "url": "https://www.opcw.org/about-us/member-states/republic-korea",
-        "ref": "OPCW Republic of Korea member record,signature/ratification/entry dates"
-      }
-    ],
-    "korean": [
-      {
-        "text": "제13조(특정화학물질의 제조량 등의 신고) ① 특정화학물질을 제조ㆍ가공하거나 소비하는 자(3종화학물질의 경우에는 제조하는 자만 해당한다)는 해마다 그 계획과 실적을 산업통상부장관에게 신고하여야 한다. <개정 2013. 3. 23., 2025. 10. 1.> ② 단일유기화학물질을 제조하는 자는 해마다 그 실적을 산업통상부장관에게 신고하여야 한다. <개정 2013. 3. 23., 2025. 10. 1.> ③ 특정화학물질을 수출하거나 수입한 자는 해마다 그 실적을 산업통상부장관에게 신고하여야 한다. 다만, 제11조 제2항 및 제12조 제2항 에 따른 신고를 한 자는 그러하지 아니하다. <개정 2013. 3. 23., 2025. 10. 1.> ④ 제1항부터 제3항까지의 규정에 따른 신고 대상의 구체적 범위 및 신고기간과 그 밖에 필요한 사항은 대통령령 으로 정한다. ⑤ 제1항부터 제3항까지의 규정에 따라 신고를 받은 산업통상부장관은 그 내용을 지체 없이 외교부장관과 관계 중앙행정기관의 장에게 통보하여야 한다. <개정 2013. 3. 23., 2025. 10. 1.> [전문개정 2011. 4. 14.]",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 제13조 전체 (시행2025-10-01)"
-      },
-      {
-        "text": "제14조(시설협정의 체결) ① 외교부장관은 국제기구와 화학무기금지협약의 검증부속서에 따른 국제사찰의 대상이 되는 시설(화학무기금지협약에 따른 일정한 구역을 포함한다. 이하 “사찰대상시설”이라 한다)에 대하여 필요한 시설협정을 체결한다. <개정 2013. 3. 23.> ② 외교부장관은 제1항에 따른 시설협정을 체결하려는 경우에는 미리 사찰대상시설을 관장하는 중앙행정기관의 장(이하 “주무관청”이라 한다)과 협의하여야 하고, 필요하다고 인정할 때에는 미리 사찰대상시설을 소유 또는 운영하는 자(이하 “사찰대상자”라 한다)의 의견을 듣거나 관계 시설 명세서 및 설계도면 등을 제출하게 할 수 있다. <개정 2013. 3. 23.> [전문개정 2011. 4. 14.] 제15조(국제사찰에 대한 조치) ① 외교부장관은 국제기구로부터 사찰실시계획을 통보받았을 때에는 즉시 그 사실을 주무관청에 통보하여야 한다. <개정 2013. 3. 23.> ② 주무관청은 제1항에 따른 통보를 받았을 때에는 즉시 사찰 실시에 필요한 조치를 하여야 한다. ③ 주무관청은 제2항에 따른 조치를 할 때 필요한 경우에는 관계 행정기관의 장 또는 지방자치단체의 장에게 협조를 요청할 수 있다. 이 경우 요청을 받은 관계 행정기관의 장이나 지방자치단체의 장은 특별한 사유가 없으면 이에 따라야 한다. [전문개정 2011. 4. 14.] 제16조(국제사찰단의 권한 등) ① 국제사찰단과 주무관청의 관계 공무원은 사찰대상시설에서 서류 및 장부의 검사, 시료의 채취, 사진 촬영과 시설 관계자의 진술 청취를 할 수 있으며, 그 밖에 시설협정에 따른 권한을 행사할 수 있다. ② 국제사찰단 소속 사찰관(이하 “사찰관”이라 한다)과 주무관청의 관계 공무원은 그 권한을 표시하는 증표를 지니고 이를 사찰대상자에게 보여 주어야 한다. [전문개정 2011. 4. 14.] 제17조(주무관청의 권한과 사찰대상자의 권리 등) ① 주무관청은 국제사찰을 하는 전(全) 기간 동안 화학무기금지협약에 따른 피사찰(被査察) 당사국 대표로서의 권한을 행사하고 국제사찰에 대한 책임을 진다. ② 사찰대상자는 국제사찰의 시작 전이나 진행 중에 화학무기금지협약에 따른 국제사찰의 대상이 되지 아니하는 시설ㆍ설비 또는 비밀 자료나 그 밖의 정보를 보호하기 위하여 필요한 조치를 할 수 있다. ③ 사찰대상자는 국제사찰 과정에서 사찰관의 질문 내용이 통보된 사찰 목적과 관련이 없는 경우에는 답변을 거부할 수 있다. 다만, 사찰단장이 다시 같은 내용의 질문을 서면으로 제시하는 경우에는 답변을 거부하는 데에 필요한 해명 자료를 제출하여야 한다. ④ 사찰대상자는 국제사찰을 거부ㆍ방해하거나 기피할 수 없으며, 사찰이 원활히 이루어질 수 있도록 협조하여야 한다. [전문개정 2011. 4. 14.]",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 제14조–제17조 전체 (시행2025-10-01)"
-      },
-      {
-        "text": "The Republic of Korea reiterates its firm position that the use of chemical weapons cannot be tolerated anywhere, anytime, by anyone or under any circumstances and those responsible for the use of chemical weapons must be held accountable. In this regard, we express our grave concern that the chemical weapons issues in Syria remain unresolved. Cooperation between Syria and the OPCW has deteriorated, as seen in a few members of the TS being denied access to the country. We continue to fully support the relevant ongoing work of the TS, including the Fact- Finding Mission (FFM), the Declaration Assessment Team (DAT), and the Investigation and Identification Team (IIT), and its utmost efforts to fulfill its mandate in a transparent, independent, impartial and professional way. In particular, we are deeply concerned over the findings in the IIT reports that there are reasonable grounds to believe that the Syrian Arab Air Force used chemical weapons in several cases. We urge Syria to immediately and fully cooperate with the Secretariat to redress the situation and comply with the Convention as requested by the decisions of the OPCW policy-making organs (PMO).",
-        "url": "https://www.opcw.org/sites/default/files/documents/2023/05/ROK_National%20Statement_RC-5_F.pdf",
-        "ref": "Republic of Korea national statement,Fifth CWC Review Conference2023,complete Syria/accountability passage"
       }
     ]
   },
@@ -4135,60 +3955,22 @@
       },
       {
         "text": "The Director General of the World Intellectual Property Organization (WIPO) presents his compliments to the Minister for Foreign Affairs and has the honor to notify him of the deposit by the Government of the Republic of Korea, on May 10, 1984, of its instrument of accession to the Patent Cooperation Treaty (PCT), done at Washington on June 19, 1970. The said instrument contains the following reservation: \"The Republic of Korea declares, pursuant to Article 64, paragraph (1), of the said Treaty, this it is not bound by the provision of Chapter II of the Treaty concerning international preliminary examination.\" The said Treaty will enter into force, with respect to the Republic of Korea, three months after the date on which the said instrument of accession was deposited, that is, on August 10, 1984.",
-        "ref": "PCT Notification44 — accession, initial reservation, entry into force",
+        "ref": "PCT Notification 44 — accession, initial reservation, entry into force",
         "url": "https://www.wipo.int/wipolex/en/treaties/notifications/details/treaty_pct_44"
       },
       {
-        "text": "(1) Applications for the protection of inventions in any of the Contracting States may be filed as international applications under this Treaty. (2) An international application shall contain, as specified in this Treaty and the Regulations, a request, a description, one or more claims, one or more drawings (where required), and an abstract. (3) The abstract merely serves the purpose of technical information and cannot be taken into account for any other purpose, particularly not for the purpose of interpreting the scope of the protection sought. (4) The international application shall: (i) be in a prescribed language; (ii) comply with the prescribed physical requirements; (iii) comply with the prescribed requirement of unity of invention; (iv) be subject to the payment of the prescribed fees.",
-        "ref": "PCT Article3 complete application requirements",
-        "url": "https://www.wipo.int/en/web/pct-system/texts/articles/a3"
-      },
-      {
-        "text": "Accession contained a declaration provided for in Article 64(1)(a). This declaration was withdrawn on June 1, 1990, with effect from September 1, 1990. (see PCT Notification No. 57 )",
-        "ref": "WIPO PCT Korean remarks: historical reservation withdrawal",
-        "url": "https://www.wipo.int/wipolex/en/treaties/parties/remarks/KR/6"
-      },
-      {
-        "text": "Article 12 Reinstatement of Rights After a Finding of Due Care or Unintentionality by the Office (1) [ Request ] A Contracting Party shall provide that, where an applicant or owner has failed to comply with a time limit for an action in a procedure before the Office, and that failure has the direct consequence of causing a loss of rights with respect to an application or patent, the Office shall reinstate the rights of the applicant or owner with respect to the application or patent concerned, if: (i) a request to that effect is made to the Office in accordance with the requirements prescribed in the Regulations; (ii) the request is filed, and all of the requirements in respect of which the time limit for the said action applied are complied with, within the time limit prescribed in the Regulations; (iii) the request states the reasons for the failure to comply with the time limit; and (iv) the Office finds that the failure to comply with the time limit occurred in spite of due care required by the circumstances having been taken or, at the option of the Contracting Party, that any delay was unintentional. (2) [ Exceptions ] No Contracting Party shall be required to provide for the reinstatement of rights under paragraph (1) with respect to the exceptions prescribed in the Regulations. (3) [ Fees ] A Contracting Party may require that a fee be paid in respect of a request under paragraph (1) . (4) [ Evidence ] A Contracting Party may require that a declaration or other evidence in support of the reasons referred to in paragraph (1)(iii) be filed with the Office within a time limit fixed by the Office. (5) [ Opportunity to Make Observations in Case of Intended Refusal ] A request under paragraph (1) may not be refused, totally or in part, without the requesting party being given the opportunity to make observations on the intended refusal within a reasonable time limit.",
-        "ref": "PLT Article12 complete qualified provisions",
-        "url": "https://www.wipo.int/wipolex/en/text/597000"
+        "text": "Adopted: Washington - June 19, 1970 Amended: September 28, 1979 Modified: ○ February 3, 1984 ○ October 3, 2001",
+        "ref": "WIPO page on the Patent Cooperation Treaty",
+        "url": "https://www.wipo.int/treaties/en/registration/pct/",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제192조(국제출원을 할 수 있는 자) 지식재산처장에게 국제출원을 할 수 있는 자는 다음 각 호의 어느 하나에 해당하는 자로 한다. <개정 2025. 10. 1.> 1. 대한민국 국민 2. 국내에 주소 또는 영업소를 가진 외국인 3. 제1호 또는 제2호에 해당하는 자가 아닌 자로서 제1호 또는 제2호에 해당하는 자를 대표자로 하여 국제출원을 하는 자 4. 총리령 으로 정하는 요건에 해당하는 자 [전문개정 2014. 6. 11.]",
-        "ref": "특허법 제192조 전체 — 2025-11-11 시행본",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=279827&chrClsCd=010202&efYd=20251111"
-      },
-      {
-        "text": "제193조(국제출원) ① 국제출원을 하려는 자는 총리령 으로 정하는 언어로 작성한 출원서와 발명의 설명ㆍ청구범위ㆍ필요한 도면 및 요약서를 지식재산처장에게 제출하여야 한다. <개정 2025. 10. 1.> ② 제1항의 출원서에는 다음 각 호의 사항을 적어야 한다. 1. 해당 출원이 「특허협력조약」에 따른 국제출원이라는 표시 2. 해당 출원된 발명의 보호가 필요한 「특허협력조약」 체약국(締約國)의 지정 3. 제2호에 따라 지정된 체약국(이하 “지정국”이라 한다) 중 「특허협력조약」 제2조 (iv)의 지역특허를 받으려는 경우에는 그 취지 4. 출원인의 성명이나 명칭ㆍ주소나 영업소 및 국적 5. 대리인이 있으면 그 대리인의 성명 및 주소나 영업소 6. 발명의 명칭 7. 발명자의 성명 및 주소(지정국의 법령에서 발명자에 관한 사항을 적도록 규정되어 있는 경우만 해당한다) ③ 제1항의 발명의 설명은 그 발명이 속하는 기술분야에서 통상의 지식을 가진 사람이 쉽게 실시할 수 있도록 명확하고 상세하게 적어야 한다. ④ 제1항의 청구범위는 보호를 받으려는 사항을 명확하고 간결하게 적어야 하며, 발명의 설명에 의하여 충분히 뒷받침되어야 한다. ⑤ 제1항부터 제4항까지에서 규정한 사항 외에 국제출원에 관하여 필요한 사항은 총리령 으로 정한다. <개정 2025. 10. 1.> [전문개정 2014. 6. 11.]",
-        "ref": "특허법 제193조 전체 — 2025-11-11 시행본",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=279827&chrClsCd=010202&efYd=20251111"
-      },
-      {
-        "text": "제194조(국제출원일의 인정 등) ① 지식재산처장은 국제출원이 지식재산처에 도달한 날을 「특허협력조약」 제11조 의 국제출원일(이하 “국제출원일”이라 한다)로 인정하여야 한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러하지 아니하다. <개정 2025. 10. 1.> 1. 출원인이 제192조 각 호의 어느 하나에 해당하지 아니하는 경우 2. 제193조 제1항 에 따른 언어로 작성되지 아니한 경우 3. 제193조 제1항 에 따른 발명의 설명 또는 청구범위가 제출되지 아니한 경우 4. 제193조 제2항 제1호 ㆍ제2호에 따른 사항 및 출원인의 성명이나 명칭을 적지 아니한 경우 ② 지식재산처장은 국제출원이 제1항 각 호의 어느 하나에 해당하는 경우에는 기간을 정하여 서면으로 절차를 보완할 것을 명하여야 한다. <개정 2025. 10. 1.> ③ 지식재산처장은 국제출원이 도면에 관하여 적고 있으나 그 출원에 도면이 포함되어 있지 아니하면 그 취지를 출원인에게 통지하여야 한다. <개정 2025. 10. 1.> ④ 지식재산처장은 제2항에 따른 절차의 보완명령을 받은 자가 지정된 기간에 보완을 한 경우에는 그 보완에 관계되는 서면의 도달일을, 제3항에 따른 통지를 받은 자가 총리령 으로 정하는 기간에 도면을 제출한 경우에는 그 도면의 도달일을 국제출원일로 인정하여야 한다. 다만, 제3항에 따른 통지를 받은 자가 총리령 으로 정하는 기간에 도면을 제출하지 아니한 경우에는 그 도면에 관한 기재는 없는 것으로 본다. <개정 2025. 10. 1.> [전문개정 2014. 6. 11.]",
-        "ref": "특허법 제194조 전체 — 2025-11-11 시행본",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=279827&chrClsCd=010202&efYd=20251111"
-      },
-      {
-        "text": "제199조(국제출원에 의한 특허출원) ① 「특허협력조약」에 따라 국제출원일이 인정된 국제출원으로서 특허를 받기 위하여 대한민국을 지정국으로 지정한 국제출원은 그 국제출원일에 출원된 특허출원으로 본다. ② 제1항에 따라 특허출원으로 보는 국제출원(이하 “국제특허출원”이라 한다)에 관하여는 제42조의2 , 제42조의3 및 제54조 를 적용하지 아니한다. [전문개정 2014. 6. 11.]",
-        "ref": "특허법 제199조 전체 — 2025-11-11 시행본",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=279827&chrClsCd=010202&efYd=20251111"
-      },
-      {
-        "text": "제201조(국제특허출원의 국어번역문) ① 국제특허출원을 외국어로 출원한 출원인은 「특허협력조약」 제2조 (xi)의 우선일(이하 “우선일”이라 한다)부터 2년 7개월(이하 “국내서면제출기간”이라 한다) 이내에 다음 각 호의 국어번역문을 지식재산처장에게 제출하여야 한다. 다만, 국어번역문의 제출기간을 연장하여 달라는 취지를 제203조 제1항 에 따른 서면에 적어 국내서면제출기간 만료일 전 1개월부터 그 만료일까지 제출한 경우(그 서면을 제출하기 전에 국어번역문을 제출한 경우는 제외한다)에는 국내서면제출기간 만료일부터 1개월이 되는 날까지 국어번역문을 제출할 수 있다. <개정 2025. 10. 1.> 1. 국제출원일까지 제출한 발명의 설명, 청구범위 및 도면(도면 중 설명부분에 한정한다)의 국어번역문 2. 국제특허출원의 요약서의 국어번역문 ② 제1항에도 불구하고 국제특허출원을 외국어로 출원한 출원인이 「특허협력조약」 제19조 (1)에 따라 청구범위에 관한 보정을 한 경우에는 국제출원일까지 제출한 청구범위에 대한 국어번역문을 보정 후의 청구범위에 대한 국어번역문으로 대체하여 제출할 수 있다. ③ 제1항에 따라 국어번역문을 제출한 출원인은 국내서면제출기간(제1항 단서에 따라 취지를 적은 서면이 제출된 경우에는 연장된 국어번역문 제출 기간을 말한다. 이하 이 조에서 같다)에 그 국어번역문을 갈음하여 새로운 국어번역문을 제출할 수 있다. 다만, 출원인이 출원심사의 청구를 한 후에는 그러하지 아니하다. ④ 제1항에 따른 출원인이 국내서면제출기간에 제1항에 따른 발명의 설명 및 청구범위의 국어번역문을 제출하지 아니하면 그 국제특허출원을 취하한 것으로 본다. ⑤ 특허출원인이 국내서면제출기간의 만료일(국내서면제출기간에 출원인이 출원심사의 청구를 한 경우에는 그 청구일을 말하며, 이하 “기준일”이라 한다)까지 제1항에 따라 발명의 설명, 청구범위 및 도면(도면 중 설명부분에 한정한다)의 국어번역문(제3항 본문에 따라 새로운 국어번역문을 제출한 경우에는 마지막에 제출한 국어번역문을 말한다. 이하 이 조에서 “최종 국어번역문”이라 한다)을 제출한 경우에는 국제출원일까지 제출한 발명의 설명, 청구범위 및 도면(도면 중 설명부분에 한정한다)을 최종 국어번역문에 따라 국제출원일에 제47조 제1항 에 따른 보정을 한 것으로 본다. ⑥ 특허출원인은 제47조 제1항 및 제208조 제1항 에 따라 보정을 할 수 있는 기간에 최종 국어번역문의 잘못된 번역을 총리령 으로 정하는 방법에 따라 정정할 수 있다. 이 경우 정정된 국어번역문에 관하여는 제5항을 적용하지 아니한다. <개정 2025. 10. 1.> ⑦ 제6항 전단에 따라 제47조 제1항 제1호 또는 제2호 에 따른 기간에 정정을 하는 경우에는 마지막 정정 전에 한 모든 정정은 처음부터 없었던 것으로 본다. <신설 2016. 2. 29.> ⑧ 제2항에 따라 보정 후의 청구범위에 대한 국어번역문을 제출하는 경우에는 제204조 제1항 및 제2항 을 적용하지 아니한다. <개정 2016. 2. 29.> [전문개정 2014. 6. 11.]",
-        "ref": "특허법 제201조 전체 — 2025-11-11 시행본",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=279827&chrClsCd=010202&efYd=20251111"
-      },
-      {
-        "text": "특허법 [시행 2013. 7. 1.] [법률 제11654호, 2013. 3. 22., 일부개정] 【제정·개정이유】 [일부개정] ◇ 개정이유 특허출원인의 편의를 증진하기 위하여 특허에 관한 국제규범인 「특허법조약」의 취지에 따라 특허출원의 회복 기회를 확대하고, 수수료의 반환 대상을 확대하는 한편, 그 밖에 현행 제도의 운영상 나타난 일부 미비점을 개선ㆍ보완하려는 것임. ◇ 주요내용 가. 공동출원 대상의 명확화(안 제44조) 2인 이상이 공동으로 발명하여 특허를 받을 권리가 공유인 경우에만 공유자 전원이 공동으로 출원하도록 하고 있어 공동발명자는 아니지만 지분양도 등에 따라 특허를 받을 수 있는 권리를 공유하게 된 경우 승계인도 공동으로 특허출원하여야 하는지에 대하여 논란이 되고 있으므로 이를 포함하도록 명확히 함. 나. 전문기관의 업무 정지 명령 시 청문 실시(안 제58조의2제2항) 선행기술 조사를 수행하는 전문기관이 거짓이나 그 밖의 부정한 방법으로 전문기관으로 지정되었거나 지정기준에 맞지 않는 경우 그 지정을 취소하거나 6개월 이내의 기간을 정하여 업무의 정지를 명할 수 있는데, 전문기관의 지정을 취소하려고 할 때에만 청문을 하던 것을 업무의 정지를 명할 때에도 청문을 하도록 함. 다. 특허출원의 회복 기회 확대(안 제67조의3 신설) 「특허법조약」의 취지를 반영하여 특허출원인이 책임질 수 없는 사유로 출원심사의 청구기간 또는 재심사의 청구기간을 지키지 못하여 특허출원이 취하되거나 특허거절결정이 확정된 것으로 인정되는 경우에는 그 사유가 소멸한 날부터 2개월 이내에 출원심사의 청구 또는 재심사의 청구가 가능하도록 함. 라. 수수료의 반환 대상 확대(안 제84조제1항제4호) 특허출원인의 편의를 높이기 위하여 특허출원 후 1개월 이내에 특허출원을 취하ㆍ포기한 경우 특허출원료와 심사청구료만 반환받을 수 있도록 되어 있던 것을 특허출원의 우선권주장 신청료도 반환받을 수 있도록 함. <법제처 제공>",
-        "ref": "2013 Act11654 full amendment reasons — explicit PLT-inspired restoration reform",
-        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all"
-      },
-      {
-        "text": "제67조의3(특허출원의 회복) ① 특허출원인이 정당한 사유로 다음 각 호의 어느 하나에 해당하는 기간을 지키지 못하여 특허출원이 취하되거나 특허거절결정이 확정된 것으로 인정되는 경우에는 그 사유가 소멸한 날부터 2개월 이내에 출원심사의 청구 또는 재심사의 청구를 할 수 있다. 다만, 그 기간의 만료일부터 1년이 지난 때에는 그러하지 아니하다. <개정 2021. 10. 19.> 1. 제59조 제2항 또는 제3항 에 따라 출원심사의 청구를 할 수 있는 기간 2. 제67조의2 제1항 에 따라 재심사의 청구를 할 수 있는 기간 ② 제1항에 따른 출원심사의 청구 또는 재심사의 청구가 있는 경우에는 제59조 제5항 에도 불구하고 그 특허출원은 취하되지 아니한 것으로 보거나 특허거절결정이 확정되지 아니한 것으로 본다. [본조신설 2013. 3. 22.]",
-        "ref": "특허법 제67조의3 전체 — 정당한 사유·2개월·1년 한계",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=279827&chrClsCd=010202&efYd=20251111"
+        "text": "우리나라가 가입되어 있는 특허협력조약(PCT)이 개정되어 국제특허출원의 번역문제출기간 등이 변경됨에 따라 이에 맞게 관련조항을 정비하려는 것임",
+        "ref": "특허법 (법률 제6768호, 2002.12.11 개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001455",
+        "exact": true
       }
     ]
   },
@@ -4960,61 +4742,36 @@
   "oecd-childcare-1": {
     "global": [
       {
-        "text": "The government should also continue to improve the accessibility of public childcare. Public childcare facilities have longer waiting lists for admission than private childcare facilities, especially in bigger cities (KICCE, 2018). Interregional differences in the supply of childcare centers and kindergartens are key factors explaining the limited success of the 2012-13 childcare subsidy expansion in terms of labour force participation among mothers (Min and Lee, 2020). Moreover, some empirical analyses suggest that greater availability of public childcare correlates with higher fertility rates (Lee, 2022; Min and Lee, 2020). Expanding public childcare in regions and localities with a current shortage of quality childcare should be considered.",
-        "ref": "OECD2024 publicchildcare access fullparagraph",
-        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/07/oecd-economic-surveys-korea-2024_9343c046/c243e16a-en.pdf"
+        "text": "The government should also continue to improve the accessibility of public childcare.",
+        "ref": "OECD Economic Surveys: Korea 2024, chapter 5",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/07/oecd-economic-surveys-korea-2024_9343c046/c243e16a-en.pdf",
+        "exact": true
       },
       {
-        "text": "Monitoring and enforcement measures for private childcare centers should be improved. Korea has a split early childcare and education system where private childcare centres lie under the Ministry of Health and Welfare and private kindergartens under the Ministry of Education, and there is no nationally unified or integrated monitoring and enforcement system. Kindergartens are subject to stricter criteria than childcare, including the requirement for teachers to hold tertiary education degrees (Kim et al., 2019). According to a survey, more than 90% of parents are satisfied with private kindergardens (KICCE, 2018). The government is planning to unify the management bodies of childcare centres and kindergartens under the Ministry of Education, which is a positive step and should be implemented as planned. Adopting standardised quality assessment tools and an integrated monitoring system for early childhood education and care would help improve the quality of childcare facilities, as seen in many OECD countries such as Italy, Germany and Finland (OECD, 2016a). Higher entry barriers for kindergartens also extend to debt limits. Private childcare facilities are allowed to have debt up to 50% of total investments, whereas private kindergardens are required to have zero debt. According to a government survey, most childcare experts believe that the 50% debt ratio in childcare facilities is high, leading to lower quality of services, as it may force facilities to prioritise revenue generation for debt servicing, resulting in cost-cutting measures such as staffing, resources, and maintenance (MOHW, 2017). Regulation and governance of childcare and kindergartens should be unified, and standards for childcare raised to the level currently applicable to kindergartens.",
-        "ref": "OECD2024 completequality/monitoring paragraph historicaladministration context",
-        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/07/oecd-economic-surveys-korea-2024_9343c046/c243e16a-en.pdf"
+        "text": "Public childcare reduces the financial burden of having children, and liberates mothers' time, facilitating female labour supply.",
+        "ref": "OECD Economic Surveys: Korea 2024, chapter 5",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/07/oecd-economic-surveys-korea-2024_9343c046/c243e16a-en.pdf",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제12조(국공립어린이집의 설치 등) ① 국가나 지방자치단체는 국공립어린이집을 설치(국공립어린이집 외의 어린이집을 기부채납 받거나 무상임차 등 사용계약을 통하여 전환하는 경우를 포함한다)ㆍ운영하여야 한다. 이 경우 국공립어린이집은 제11조의 보육계획에 따라 다음 각 호의 지역에 우선적으로 설치하여야 한다. <개정 2011. 6. 7., 2013. 8. 13., 2017. 3. 14., 2018. 12. 24., 2023. 8. 16.> 1. 도시 저소득주민 밀집 주거지역 및 농어촌지역 등 취약지역 2. 삭제 <2018. 12. 24.> 3. 「산업입지 및 개발에 관한 법률」 제2조제8호에 따른 산업단지 지역 ② 국가나 지방자치단체가 제1항에 따라 국공립어린이집을 설치할 경우 제6조제1항에 따른 지방보육정책위원회의 심의를 거쳐야 한다. <신설 2018. 12. 24.> ③ 국가나 지방자치단체는 「주택법」 제2조제3호에 따른 공동주택에 같은 법 제35조에 따라 설치되어야 하는 어린이집을 국공립어린이집으로 운영하여야 한다. 다만, 「공동주택관리법」 제2조제1항제7호에 따른 입주자등의 과반수가 국공립어린이집으로의 운영에 찬성하지 아니하는 경우 등 대통령령으로 정하는 경우에는 그러하지 아니하다. <신설 2018. 12. 24., 2020. 12. 29.> ④ 제3항에 따라 국공립어린이집을 설치ㆍ운영하여야 하는 공동주택의 규모와 국공립어린이집의 설치ㆍ운영에 필요한 사항은 대통령령으로 정한다. <신설 2018. 12. 24.> [전문개정 2007. 10. 17.] [제목개정 2011. 6. 7.]",
-        "ref": "제12조(",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286057&chrClsCd=010202&efYd=20260519"
-      },
-      {
-        "text": "제30조(어린이집 평가) ① 교육부장관은 영유아의 안전과 보육서비스의 질 향상을 위하여 어린이집의 보육환경, 보육과정 운영, 보육인력의 전문성 및 이용자 만족도 등에 대하여 정기적으로 평가를 실시하여야 한다. <개정 2023. 12. 26.> ② 교육부장관은 제1항에 따른 평가 결과에 따라 어린이집 보육서비스의 관리, 어린이집 운영 지원 등 필요한 지원을 할 수 있다. <개정 2023. 12. 26., 2024. 1. 2.> ③ 교육부장관은 제1항에 따른 어린이집 평가 결과를 영역별로 공표하여야 한다. <개정 2023. 12. 26., 2024. 1. 2.> ④ 교육부장관은 제1항에 따라 평가를 받은 어린이집에 다음 각 호의 어느 하나에 해당하는 사유가 발생한 경우에는 그 평가 결과의 효력을 중단하고 재평가를 실시하여야 한다. <개정 2023. 12. 26., 2024. 1. 2.> 1. 거짓이나 그 밖의 부정한 방법으로 평가를 받은 경우 2. 어린이집의 설치ㆍ운영자가 이 법을 위반하여 금고 이상의 형을 선고받고 그 형이 확정된 경우 3. 제40조제2호 또는 제3호에 따라 보조금의 반환명령을 받았거나 제45조, 제45조의2 또는 제46조부터 제48조까지의 규정에 따른 행정처분을 받은 경우로서 교육부령으로 정하는 경우 4. 어린이집의 대표자 또는 보육교직원이 「아동복지법」 제17조를 위반하거나 「아동ㆍ청소년의 성보호에 관한 법률」 제2조제2호의 아동ㆍ청소년대상 성범죄를 저지른 경우 ⑤ 교육부장관은 제1항에 따라 평가를 받은 어린이집의 보육서비스의 질 관리를 위하여 평가 후 필요한 지원을 제공할 수 있다. <개정 2023. 12. 26., 2024. 1. 2.> ⑥ 제1항, 제3항 및 제4항에 따른 평가시기 및 방법, 평가 결과의 효력 중단 및 재평가, 평가결과 공표의 내용 및 방법 등 필요한 사항은 교육부령으로 정한다. <개정 2023. 12. 26., 2024. 1. 2.> [전문개정 2018. 12. 11.] 제30조의2(공공형어린이집의 지정) ① 교육부장관은 어린이집 운영의 공공성 및 관리체계를 강화하기 위하여 어린이집의 종류 등 교육부령으로 정하는 요건을 갖춘 어린이집을 공공형어린이집으로 지정할 수 있다. <개정 2023. 12. 26., 2024. 1. 2.> ② 제1항에 따라 지정된 공공형어린이집의 설치ㆍ운영자는 교육부령으로 정하는 공공형어린이집 운영기준을 준수하여야 한다. <개정 2023. 12. 26.> ③ 제1항에 따른 공공형어린이집 지정의 유효기간은 지정을 받은 달의 다음 달 1일부터 3년으로 하고, 3년 단위로 재지정할 수 있다. ④ 제1항에 따른 지정의 절차 및 제3항에 따른 재지정의 기준ㆍ절차 등에 관하여 필요한 사항은 교육부령으로 정한다. <개정 2023. 12. 26.> [본조신설 2021. 6. 8.] 제30조의3(공공형어린이집의 지정 취소) ① 교육부장관은 제30조의2제1항에 따라 지정된 공공형어린이집이 다음 각 호의 어느 하나에 해당하는 경우에는 그 지정을 취소할 수 있다. 다만, 제1호에 해당하는 경우에는 그 지정을 취소하여야 한다. <개정 2023. 12. 26.> 1. 거짓이나 그 밖의 부정한 방법으로 지정을 받은 경우 2. 제30조의2제1항에 따른 지정 요건 또는 같은 조 제4항에 따른 재지정 기준을 충족하지 못하게 된 경우 3. 제30조의2제2항에 따른 공공형어린이집 운영기준을 위반한 경우 ② 제1항에 따른 지정 취소에 필요한 사항은 교육부령으로 정한다. <개정 2023. 12. 26.> [본조신설 2021. 6. 8.] 제5장 건강ㆍ영양 및 안전",
-        "ref": "제30조(",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286057&chrClsCd=010202&efYd=20260519"
-      },
-      {
-        "text": "제34조(무상보육) ① 국가와 지방자치단체는 영유아에 대한 보육을 무상으로 하되, 그 내용 및 범위는 대통령령으로 정한다. ② 국가와 지방자치단체는 장애아 및 「다문화가족지원법」 제2조제1호에 따른 다문화가족의 자녀의 무상보육에 대하여는 대통령령으로 정하는 바에 따라 그 대상의 여건과 특성을 고려하여 지원할 수 있다. ③ 제1항에 따른 무상보육 실시에 드는 비용은 대통령령으로 정하는 바에 따라 국가나 지방자치단체가 부담하거나 보조하여야 한다. ④ 교육부장관은 어린이집 표준보육비용 등을 조사하고 그 결과를 바탕으로 예산의 범위에서 관계 행정기관의 장과 협의하여 제3항에 따른 국가 및 지방자치단체가 부담하는 비용을 정할 수 있다. <개정 2023. 12. 26.> ⑤ 국가와 지방자치단체는 자녀가 2명 이상인 경우에 대하여 추가적으로 지원할 수 있다. ⑥ 제12조제1항 후단에도 불구하고 국가와 지방자치단체는 제1항 및 제2항에 따른 무상보육을 받으려는 영유아와 장애아 및 다문화가족의 자녀를 보육하기 위하여 필요한 어린이집을 설치ㆍ운영하여야 한다. <개정 2018. 12. 24.> ⑦ 교육부장관은 제4항에 따른 표준보육비용을 결정하기 위하여 필요한 조사를 3년마다 실시하며, 조사 결과를 바탕으로 물가상승률, 최저임금 상승률 등 교육부장관이 정하는 사항을 반영하여 제6조에 따른 중앙보육정책위원회의 심의를 거쳐 매년 표준보육비용을 결정하여야 한다. <신설 2019. 1. 15., 2023. 6. 13., 2023. 12. 26.> ⑧ 제7항에 따른 조사의 방법과 내용 등에 필요한 사항은 교육부령으로 정한다. <신설 2019. 1. 15., 2023. 12. 26.> [전문개정 2013. 1. 23.]",
-        "ref": "제34조(",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286057&chrClsCd=010202&efYd=20260519"
-      },
-      {
-        "text": "교육부(장관 최교진)는 2026년부터 유아 무상교육·보육 지원 대상을 4~5세로 확대한다. 교육부는 대통령 공약* 및 국정과제**에 따라 국가책임형 유아교육·보육을 실현하고, 학부모 양육비 부담을 경감하기 위해 2025년 7월부터 5세 유아 약 27.8만 명을 대상으로 무상교육·보육 지원을 시작하였다. * 대통령 공약 : 5세부터 단계적으로 유아교육비·보육료 지원 확대 ** 국정과제 101-3번 : 3~5세 단계적 무상교육·보육 실현",
-        "ref": "MOE3March2026 announcement/2025age5support andnationaltask",
-        "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=105471&lev=0&m=020402&s=moe"
+        "text": "교육부는 대통령 공약* 및 국정과제**에 따라 국가책임형 유아교육·보육을 실현하고, 학부모 양육비 부담을 경감하기 위해 2025년 7월부터 5세 유아 약 27.8만 명을 대상으로 무상교육·보육 지원을 시작하였다.",
+        "ref": "교육부 보도자료, 2026.03.03",
+        "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=105471&lev=0&m=020402&s=moe",
+        "exact": true
       },
       {
         "text": "올해는 무상교육·보육 지원 대상을 어린이집·유치원 4~5세까지 확대한다. 이를 통해 유아 약 50.3만 명을 대상으로 학부모가 추가로 부담 중인 비용(유치원 유아교육비 및 방과후 과정비, 어린이집 기타 필요경비)을 지원하여, 실질적인 무상교육·보육을 실현하고자 한다.",
-        "ref": "MOE2026 age4–5coverage/additionalcostsupport",
-        "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=105471&lev=0&m=020402&s=moe"
+        "ref": "교육부 보도자료, 2026.03.03",
+        "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=105471&lev=0&m=020402&s=moe",
+        "exact": true
       },
       {
-        "text": "제19조(평가) ①교육감은 유아교육을 효율적으로 하기 위하여 필요하면 유치원 운영실태 등에 대한 평가를 할 수 있다. <개정 2008. 2. 29., 2010. 3. 24., 2012. 1. 26.> ② 교육부장관은 필요한 경우 각 시ㆍ도 교육청의 유아교육 전반에 대한 평가를 실시할 수 있다. <개정 2012. 1. 26., 2013. 3. 23.> ③ 제1항과 제2항에 따른 평가를 실시한 경우 교육부장관 및 교육감은 평가의 결과를 공개하여야 한다. <신설 2020. 1. 29.> ④ 제1항과 제2항에 따른 평가의 대상ㆍ기준 및 절차와 제3항에 따른 평가결과의 공개 등에 필요한 사항은 대통령령으로 정한다. <신설 2012. 1. 26., 2020. 1. 29.>",
-        "ref": "유아교육법 제19조(",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286061&chrClsCd=010202&efYd=20260519"
-      },
-      {
-        "text": "제24조(무상교육) ① 초등학교 취학직전 3년의 유아교육은 무상(無償)으로 실시하되, 무상의 내용 및 범위는 대통령령으로 정한다. <개정 2012. 3. 21.> ②제1항에 따라 무상으로 실시하는 유아교육에 드는 비용은 국가 및 지방자치단체가 부담하되, 유아의 보호자에게 지원하는 것을 원칙으로 한다. <개정 2010. 3. 24.> ③ 제2항에 따라 국가 및 지방자치단체가 부담하는 비용은 제4항의 표준유아교육비를 기준으로 교육부장관이 예산의 범위에서 관계 행정기관의 장과 협의하여 고시한다. <신설 2012. 3. 21., 2013. 3. 23.> ④ 교육부장관은 제5조제1항에 따른 중앙유아교육위원회의 심의를 거쳐 표준유아교육비를 정한다. <신설 2012. 3. 21., 2013. 3. 23.> ⑤ 제2항에 따른 지원방법, 제3항에 따른 비용 고시 및 제4항에 따른 표준유아교육비 산정 등에 관하여 필요한 사항은 교육부령으로 정한다. <개정 2012. 3. 21., 2013. 3. 23.>",
-        "ref": "유아교육법 제24조(",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286061&chrClsCd=010202&efYd=20260519"
-      },
-      {
-        "text": "어린이집 설립주체별로 민간, 국공립, 가정 어린이집 등의 순으로 높은 이용률 을 보였으나 2022년 국공립 어린이집 이용률 목표인 40%는 달성하지 못하였으며, 직장어린이집 이용률이 증가하고는 있으나 6% 내외 수준을 보였다. 2019~2023년간 설립주체별 어린이집 이용률은 민간 어린이집의 비중이 40% 대로 가장 높았으며, 대체로 국공립 어린이집, 가정 어린이집 등의 순으로 높았다. 연도별 추이를 살펴보면, 민간 어린이집의 경우 2019년 48.6%에서 2023년 41.5%로, 가정 어린이집의 경우 20.0%에서 15.8%로 감소하는 경향을 보였다. 사 회복지법인 어린이집, 법인 · 단체 등 어린이집도 감소세를 보였다. 반면, 국공립 어린이집은 2019년 17.0%에서 2023년 28.3%로, 직장 어린이집 은 4.8%에서 6.1%로 증가세를 보였다. 다만, 직장 어린이집의 경우, 고용보험기금 을 재원으로 하는 직장어린이집지원 사업 등을 통해 지속적인 지원을 통해 이용률 이 증가하고는 있으나, 여전히 타 어린이집 유형 대비 낮은 수준이 지속되었다.",
-        "ref": "NABO childcare historicalutilization account2019–2023",
-        "url": "https://nabo.go.kr/board/file/down.do?fid=33318651"
-      },
-      {
-        "text": "한편, 어린이집과 관련한 정부의 목표를 살펴보면, 2017년 7월 발표된 정부의 100대 국정과제에서는 ‘국정과제 48. 미래세대 투자를 통한 저출산 극복’의 일환으 로, ‘2022년 국공립 어린이집 이용률 40% 달성’을 목표로 설정한 바 있다.62) 그러 나 2022년 국공립 어린이집 이용률은 25.3%로 목표를 달성하지 못하였다. 62) 참고로, 2024년 6월 발표된 ｢저출생 추세 반전을 위한 대책｣에서는 ‘2027년까지 공공보육 50% 달 성’을 목표로 설정한 바 있다. 이 때, 공공보육 이용률은 ‘전체 어린이집 이용 아동수 대비 국공립 · 직장 · 사회복지법인 어린이집 이용 아동수’를 의미하며, 2023년 공공보육 이용률은 40% 수준이었다.",
-        "ref": "NABO2017/2022target andfootnote62 broaderpubliccare definition",
-        "url": "https://nabo.go.kr/board/file/down.do?fid=33318651"
+        "text": "OECD는 정책 권고사항으로 ▲숙련 외국인력 비자 규제 완화 ▲연공서열 위주 임금체계 개선과 유연근무 활성화 ▲육아휴직 활용도 제고 ▲주거 부담 완화 ▲보육서비스 질 제고 등을 제안했다.",
+        "ref": "Korea Policy Briefing, 11 July 2024 (on the survey, not on the support)",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148931352",
+        "exact": true
       }
     ]
   },
@@ -5022,60 +4779,32 @@
     "global": [
       {
         "text": "Article 1. - Definition of the term \"refugee\" A. For the purposes of the present Convention, the term \"refugee\" shall apply to any person who: (1) Has been considered a refugee under the Arrangements of 12 May 1926 and 30 June 1928 or under the Conventions of 28 October 1933 and 10 February 1938, the Protocol of 14 September 1939 or the Constitution of the International Refugee Organization; Decisions of non-eligibility taken by the International Refugee Organization during the period of its activities shall not prevent the status of refugee being accorded to persons who fulfil the conditions of paragraph 2 of this section; 2 (2) As a result of events occurring before 1 January 1951 and owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of his nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of that country; or who, not having a nationality and being outside the country of his former habitual residence as a result of such events, is unable or, owing to such fear, is unwilling to return to it. In the case of a person who has more than one nationality, the term \"the country of his nationality\" shall mean each of the countries of which he is a national, and a person shall not be deemed to be lacking the protection of the country of his nationality if, without any valid reason based on well- founded fear, he has not availed himself of the protection of one of the countries of which he is a national. B. (1) For the purposes of this Convention, the words \"events occurring before 1 January 1951\" in article 1, section A, shall be understood to mean either ( a ) \"events occurring in Europe before 1 January 1951\"; or ( b ) \"events occurring in Europe or elsewhere before 1 January 1951\"; and each Contracting State shall make a declaration at the time of signature, ratification or accession, specifying which of these meanings it applies for the purpose of its obligations under this Convention. (2) Any Contracting State which has adopted alternative ( a ) may at any time extend its obligations by adopting alternative ( b ) by means of a notification addressed to the Secretary-General of the United Nations. C. This Convention shall cease to apply to any person falling under the terms of section A if: (1) He has voluntarily re-availed himself of the protection of the country of his nationality; or (2) Having lost his nationality, he has voluntarily reacquired it; or (3) He has acquired a new nationality, and enjoys the protection of the country of his new nationality; or (4) He has voluntarily re-established himself in the country which he left or outside which he remained owing to fear of persecution; or (5) He can no longer, because the circumstances in connection with which he has been recognized as a refugee have ceased to exist, continue to refuse to avail himself of the protection of the country of his nationality; Provided that this paragraph shall not apply to a refugee falling under section A (1) of this article who is able to invoke compelling reasons arising out of previous persecution for refusing to avail himself of the protection of the country of nationality; (6) Being a person who has no nationality he is, because the circumstances in connection with which he has been recognized as a refugee have ceased to exist, able to return to the country of his former habitual residence; Provided that this paragraph shall not apply to a refugee falling under section A (1) of this article who is able to invoke compelling reasons arising out of previous persecution for refusing to return to the country of his former habitual residence. D. This Convention shall not apply to persons who are at present receiving from organs or agencies of the United Nations other than the United Nations High Commissioner for Refugees protection or assistance. When such protection or assistance has ceased for any reason, without the position of such persons being definitively settled in accordance with the relevant resolutions adopted by the General Assembly of the United Nations, these persons shall ipso facto be entitled to the benefits of this Convention. 3 E. This Convention shall not apply to a person who is recognized by the competent authorities of the country in which he has taken residence as having the rights and obligations which are attached to the possession of the nationality of that country. F. The provisions of this Convention shall not apply to any person with respect to whom there are serious reasons for considering that: ( a ) He has committed a crime against peace, a war crime, or a crime against humanity, as defined in the international instruments drawn up to make provision in respect of such crimes; ( b ) He has committed a serious non-political crime outside the country of refuge prior to his admission to that country as a refugee; ( c ) He has been guilty of acts contrary to the purposes and principles of the United Nations.",
-        "ref": "RefugeeConvention fullArticle1 inclusion/cessation/exclusions",
+        "ref": "Refugee Convention, Article 1",
         "url": "https://www.ohchr.org/sites/default/files/Documents/ProfessionalInterest/refugees.pdf"
       },
       {
         "text": "Article 33. - Prohibition of expulsion or return (\"refoulement\") 1. No Contracting State shall expel or return (\" refouler \") a refugee in any manner whatsoever to the frontiers of territories where his life or freedom would be threatened on account of his race, religion, nationality, membership of a particular social group or political opinion. 2. The benefit of the present provision may not, however, be claimed by a refugee whom there are reasonable grounds for regarding as a danger to the security of the country in which he is, or who, having been convicted by a final judgement of a particularly serious crime, constitutes a danger to the community of that country.",
-        "ref": "RefugeeConvention fullArticle33 prohibition/exception",
+        "ref": "Refugee Convention, Article 33",
         "url": "https://www.ohchr.org/sites/default/files/Documents/ProfessionalInterest/refugees.pdf"
       },
       {
         "text": "Article I GENERAL PROVISION 1. The States Parties to the present Protocol undertake to apply articles 2 to 34 inclusive of the Convention to refugees as hereinafter defined. 2. For the purpose of the present Protocol, the term \" refugee \" shall, except as regards the application of paragraph 3 of this article, mean any person within the definition of article 1 of the Convention as if the words \" As a result of events occurring before 1 January 1951 and ...\" and the words \"... as a result of such events \", in article 1 A (2) were omitted.",
-        "ref": "ProtocolArticleI1–2 temporalextension",
+        "ref": "1967 Protocol, Article I",
         "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20606/volume-606-I-8791-English.pdf"
       },
       {
-        "text": "3. The present Protocol shall be applied by the States Parties hereto without any geographic limitation, save that existing declarations made by States already Parties to the Convention in accordance with article 1 B (1) (a) of the Convention, shall, unless extended under article 1 B (2) thereof, apply also under the present Protocol.",
-        "ref": "ProtocolArticleI3 geographiclimitation/existingdeclarations",
-        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20606/volume-606-I-8791-English.pdf"
-      },
-      {
-        "text": "Republic of Korea 3 Dec 1992 a",
-        "ref": "UNdepositaryProtocolKorea3Dec1992 accession; a=accession",
-        "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=V-5&chapter=5&clang=_en"
-      },
-      {
-        "text": "Article VIII ENTRY INTO FORCE 1. The present Protocol shall come into force on the day of deposit of the sixth instrument of accession. 2. For each State acceding to the Protocol after the deposit of the sixth instru ment of accession, the Protocol shall come into force on the date of deposit by such State of its instrument of accession.",
-        "ref": "ProtocolArticleVIII fullentryrule",
-        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20606/volume-606-I-8791-English.pdf"
-      },
-      {
-        "text": "Article 3 1. No State Party shall expel, return (\"refouler\") or extradite a person to another State where there are substantial grounds for believing that he would be in danger of being subjected to torture. 2. For the purpose of determining whether there are such grounds, the competent authorities shall take into account all relevant considerations including, where applicable, the existence in the State concerned of a consistent pattern of gross, flagrant or mass violations of human rights.",
-        "ref": "CAT fullArticle3 torture-risknonrefoulement/relevantconsiderations",
-        "url": "https://www.ohchr.org/Documents/ProfessionalInterest/cat.pdf"
+        "text": "Convention relating to the Status of Refugees Geneva, 28 July 1951",
+        "ref": "UN Audiovisual Library of International Law",
+        "url": "https://legal.un.org/avl/ha/prsr/prsr.html",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제2조(정의) 이 법에서 사용하는 용어의 뜻은 다음과 같다. 1. “난민”이란 인종, 종교, 국적, 특정 사회집단의 구성원인 신분 또는 정치적 견해를 이유로 박해를 받을 수 있다고 인정할 충분한 근거가 있는 공포로 인하여 국적국의 보호를 받을 수 없거나 보호받기를 원하지 아니하는 외국인 또는 그러한 공포로 인하여 대한민국에 입국하기 전에 거주한 국가(이하 “상주국”이라 한다)로 돌아갈 수 없거나 돌아가기를 원하지 아니하는 무국적자인 외국인을 말한다. 2. “난민으로 인정된 사람”(이하 “난민인정자”라 한다)이란 이 법에 따라 난민으로 인정을 받은 외국인을 말한다. 3. “인도적 체류 허가를 받은 사람”(이하 “인도적체류자”라 한다)이란 제1호에는 해당하지 아니하지만 고문 등의 비인도적인 처우나 처벌 또는 그 밖의 상황으로 인하여 생명이나 신체의 자유 등을 현저히 침해당할 수 있다고 인정할 만한 합리적인 근거가 있는 사람으로서 대통령령 으로 정하는 바에 따라 법무부장관으로부터 체류허가를 받은 외국인을 말한다. 4. “난민인정을 신청한 사람”(이하 “난민신청자”라 한다)이란 대한민국에 난민인정을 신청한 외국인으로서 다음 각 목의 어느 하나에 해당하는 사람을 말한다. 가. 난민인정 신청에 대한 심사가 진행 중인 사람 나. 난민불인정결정이나 난민불인정결정에 대한 이의신청의 기각결정을 받고 이의신청의 제기기간이나 행정심판 또는 행정소송의 제기기간이 지나지 아니한 사람 다. 난민불인정결정에 대한 행정심판 또는 행정소송이 진행 중인 사람 5. “재정착희망난민”이란 대한민국 밖에 있는 난민 중 대한민국에서 정착을 희망하는 외국인을 말한다. 6. “외국인”이란 대한민국의 국적을 가지지 아니한 사람을 말한다.",
-        "ref": "제2조(",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188376&chrClsCd=010202&efYd=20161220"
-      },
-      {
-        "text": "제3조(강제송환의 금지) 난민인정자와 인도적체류자 및 난민신청자는 난민협약 제33조 및 「고문 및 그 밖의 잔혹하거나 비인도적 또는 굴욕적인 대우나 처벌의 방지에 관한 협약」 제3조에 따라 본인의 의사에 반하여 강제로 송환되지 아니한다.",
-        "ref": "제3조(",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188376&chrClsCd=010202&efYd=20161220"
-      },
-      {
-        "text": "1992년 5월 28일 제22회 국무회의 심의를 거치고 1992년 11월 11일 제159회 정기국회 제14차 본회의 가입동의를 얻어 1992년 12월 3일 국제연합 사무총장에게 외무부장관 명의의 가입서를 기탁함으로써 1993년 3월 3일자로 대한민국에 대하여 발효하는 \"난민의 지위에 관한 협약\"을 이에 공포한다.",
-        "ref": "Official convention promulgation accession1992-12-03/inforce1993-03-03",
-        "url": "https://www.law.go.kr/LSW/trtyMInfoP.do?trtySeq=176"
-      },
-      {
-        "text": "난민법 [시행 2013. 7. 1.] [법률 제11298호, 2012. 2. 10., 제정] 【제정·개정이유】 [제정] ◇ 제정이유 대한민국은 1992년 12월 「난민의 지위에 관한 협약」 및 동 협약 의정서에 가입한 이래 「출입국관리법」에서 난민에 관한 인정절차를 규율하고 있으나, 다른 선진국에 비해 난민을 충분히 받아들이고 있지 아니하여 국제사회에서 그 책임을 다하고 있지 못하고, 난민인정 절차의 신속성, 투명성, 공정성에 대하여 국내외적으로 지속적인 문제제기가 있어 왔으며, 난민신청자가 최소한의 생계를 유지할 수 있는 수단이 봉쇄되어 있고, 난민인정을 받은 자의 경우에도 난민의 지위에 관한 협약이 보장하는 권리조차도 누리지 못하는 등 난민 등의 처우에 있어서도 많은 문제점이 노정되고 있는바, 난민인정절차 및 난민 등의 처우에 관하여 구체적으로 규정함으로써 「난민의 지위에 관한 협약」 등 국제법과 국내법의 조화를 꾀하고, 인권선진국으로 나아가는 초석을 다지려는 것임.",
-        "ref": "OriginalAct11298 enactment2012-02-10/entry2013-07-01 andinternationalharmony purpose",
-        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=011546&lsRvsGubun=all"
+        "text": "난민인정절차 및 난민 등의 처우에 관하여 구체적으로 규정함으로써 「난민의 지위에 관한 협약」 등 국제법과 국내법의 조화를 꾀하고",
+        "ref": "난민법 (법률 제11298호, 2012.2.10 제정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011546",
+        "exact": true
       }
     ]
   },
@@ -5877,54 +5606,25 @@
       {
         "text": "The Hong Kong Convention was adopted at a diplomatic conference held in Hong Kong, China, in May 2009, and entered into force on 26 June 2025, following the fulfilment in June 2023 of all required entry-into-force criteria listed below: not less than 15 States; not less than 40% of the world's merchant shipping by gross tonnage; and ship recycling capacity of not less than 3% of the gross tonnage of the combined merchant shipping of those States mentioned above.",
         "url": "https://www.imo.org/en/ourwork/environment/pages/ship-recycling.aspx",
-        "ref": "IMO Ship Recycling substantive overview; complete topic block"
+        "ref": "IMO page on ship recycling"
       },
       {
         "text": "Under the Hong Kong Convention ships must have on board an Inventory of Hazardous Materials specific to each ship, which must be prepared,  verified and kept up to date, in line with IMO guidelines. Following that initial verification survey, ships will be required to have additional surveys during the life of the ship, and a final survey prior to recycling. Ships flying the flag of a Party to the Hong Kong Convention can only be dismantled at authorized ship recycling facilities that comply with the standards set forth in the Convention.",
         "url": "https://www.imo.org/en/ourwork/environment/pages/ship-recycling.aspx",
-        "ref": "IMO Ship Recycling substantive overview; complete topic block"
+        "ref": "IMO page on ship recycling"
       },
       {
         "text": "Ship recycling facilities/yards operating within the jurisdiction of a Party to the Convention must be authorized by the Competent Authority(ies) of that Party. Each yard must prepare a Ship Recycling Facility Plan addressing: worker safety and training; protection of human health and the environment; roles and responsibilities of personnel; emergency preparedness and response; and monitoring, reporting and record-keeping systems, taking into account the relevant IMO guidelines. Before a ship can be recycled, the ship recycling facility must provide a Ship Recycling Plan which is specific to each vessel that is to be recycled. It must specify the way an individual ship will be recycled, depending on its particulars and its inventory.",
         "url": "https://www.imo.org/en/ourwork/environment/pages/ship-recycling.aspx",
-        "ref": "IMO Ship Recycling substantive overview; complete topic block"
+        "ref": "IMO page on ship recycling"
       }
     ],
     "korean": [
       {
-        "text": "제17조(선박재활용 계획의 승인 등) ① 선박재활용업자는 선박을 재활용하고자 하는 경우 해양수산부령으로 정하는 바에 따라 선박재활용 계획을 작성하여 해양경찰청장에게 승인을 신청하여야 한다. ② 해양경찰청장은 제1항에 따른 신청을 받은 경우 그 내용이 이 법에 적합한 경우에는 선박재활용 계획을 승인하여야 한다. 이 경우 승인서 발급 및 선박소유자에 대한 승인 사실 통보 등에 필요한 사항은 해양수산부령으로 정한다. ③ 선박재활용업자는 제2항에 따라 승인을 받은 선박재활용 계획을 변경하려는 경우 해양수산부령으로 정하는 바에 따라 해양경찰청장으로부터 선박재활용 계획의 변경승인을 받아야 한다. ④ 해양경찰청장은 선박재활용 계획이 미흡하거나 그 계획대로 실시되지 아니한 것으로 인정되는 경우 필요한 시정명령을 할 수 있다. ⑤ 제2항에 따라 선박재활용 계획의 승인을 받은 경우에는 「해양환경관리법」 제111조에 따른 선박해체의 신고를 한 것으로 본다. ⑥ 해양경찰청장은 제2항에 따른 선박재활용 계획의 승인 사항을 해양수산부령으로 정하는 바에 따라 해양수산부장관에게 보고하여야 한다.",
-        "url": "https://www.law.go.kr/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=00&joNo=0017&lsId=&lsiSeq=285209&urlMode=lsScJoRltInfoR",
-        "ref": "국제선박재활용법 제17조 전체; 시행 2027-04-01"
-      },
-      {
-        "text": "제1조(목적) 이 법은 「2009년 안전하고 환경친화적인 선박재활용을 위한 홍콩 국제협약」(이하 “국제협약”이라 한다)의 이행을 위하여 국제항해에 종사하는 선박과 그 선박이 이용하는 재활용시설의 기준에 관한 사항을 정함으로써 선박의 유해물질을 체계적으로 관리하고, 선박재활용시설 근로자의 안전 및 보건을 증진하며, 선박재활용 과정에서의 환경적 위해(危害)를 방지하여 국민의 생명과 재산 및 환경을 보호하는 것을 목적으로 한다.",
-        "url": "https://www.law.go.kr/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=00&joNo=0001&lsId=&lsiSeq=285209&urlMode=lsScJoRltInfoR",
-        "ref": "국제선박재활용법 제1조 전체; 시행 2027-04-01"
-      },
-      {
-        "text": "제3조(적용 범위) ① 이 법은 「선박법」 제2조에 따른 대한민국 선박으로서 국제항해에 종사하는 총톤수 500톤 이상의 선박과 그 선박을 재활용하려는 선박재활용시설에 대하여 적용한다. 다만, 국제항해에 종사하지 아니하는 선박으로서 외국에서 수리 등을 위하여 일시적으로 국제항해에 사용되는 선박은 제외한다. ② 대한민국 선박 이외의 선박으로서 국제항해에 종사하는 총톤수 500톤 이상의 선박(이하 “외국선박”이라 한다)이 대한민국 관할수역에 입항하거나 입항 예정인 경우에는 제7조, 제8조제2항ㆍ제3항, 제12조, 제18조, 제21조, 제25조, 제26조제4항, 제30조, 제32조 및 제33조에 한정하여 이 법을 적용한다. ③ 제1항 및 제2항에도 불구하고 군함 및 비상업적인 목적으로 사용되는 국가, 지방자치단체 또는 「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관이 소유하거나 운항하는 선박에 대하여는 이 법을 적용하지 아니한다. ④ 이 법은 해양사고로 인하여 선박의 침몰 또는 좌초 등이 발생한 경우 해양사고 수습의 목적으로 해당 선박의 일부 또는 전부를 해체할 때는 적용하지 아니한다.",
-        "url": "https://www.law.go.kr/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=00&joNo=0003&lsId=&lsiSeq=285209&urlMode=lsScJoRltInfoR",
-        "ref": "국제선박재활용법 제3조 전체; 시행 2027-04-01"
-      },
-      {
-        "text": "제6조(국가의 책무) ① 해양수산부장관은 선박재활용 과정이 사람과 환경에 미치는 악영향을 예방 및 제거하고, 선박의 운항 수명 동안 선박 안전, 사람의 건강, 환경 보호를 위하여 필요한 시책을 수립 및 시행하여야 한다. ② 해양수산부장관은 외국정부 및 국제기구 등과 선박재활용에 관한 기술협력, 정보교환, 공동 조사ㆍ연구 등 효율적인 국제협력을 추진하거나 국제화에 필요한 지원을 할 수 있다. ③ 해양수산부장관은 안전하고 환경친화적인 선박재활용에 기여하는 기술의 지속적인 개발과 실현을 촉진하여야 한다. ④ 해양수산부장관은 이 법의 적용을 받지 아니하는 대한민국 선박 및 선박재활용시설이 이 법에 준하여 선박재활용을 실시할 수 있도록 노력하여야 한다.",
-        "url": "https://www.law.go.kr/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=00&joNo=0006&lsId=&lsiSeq=285209&urlMode=lsScJoRltInfoR",
-        "ref": "국제선박재활용법 제6조 전체; 시행 2027-04-01"
-      },
-      {
-        "text": "제14조(선박재활용시설의 인증 등) ① 선박재활용업자는 최초로 선박을 재활용하려는 경우 근로자의 안전과 환경적 위해를 예방하는 조치 등 대통령령으로 정하는 인증기준을 갖추어 해양수산부령으로 정하는 바에 따라 해양수산부장관에게 인증을 신청하여야 한다. 이 경우 선박재활용업자는 해양수산부령으로 정하는 바에 따라 선박재활용시설 운영계획서를 작성하여야 한다. ② 해양수산부장관은 제1항에 따른 신청을 받은 경우 해양수산부령으로 정하는 바에 따라 인증심사를 하고 인증심사에 합격한 선박재활용업자에게 선박재활용시설 인증서를 발급하여야 한다. ③ 선박재활용업자는 제2항에 따라 인증받은 사항을 변경하려는 경우 해양수산부령으로 정하는 바에 따라 해양수산부장관으로부터 선박재활용시설의 변경인증을 받아야 한다. ④ 그 밖에 선박재활용시설의 인증에 관한 절차 등은 해양수산부령으로 정한다.",
-        "url": "https://www.law.go.kr/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=00&joNo=0014&lsId=&lsiSeq=285209&urlMode=lsScJoRltInfoR",
-        "ref": "국제선박재활용법 제14조 전체; 시행 2027-04-01"
-      },
-      {
-        "text": "제7조(선박의 유해물질 규제) 누구든지 선박에 유해물질을 설치 및 사용하여서는 아니 된다. 다만, 해양수산부령으로 정하는 기준을 충족하는 경우에는 그러하지 아니하다.",
-        "url": "https://www.law.go.kr/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=00&joNo=0007&lsId=&lsiSeq=285209&urlMode=lsScJoRltInfoR",
-        "ref": "국제선박재활용법 제7조 전체; 시행 2027-04-01"
-      },
-      {
-        "text": "제8조(유해물질목록) ① 선박소유자는 선박에 사용되는 유해물질에 대하여 해양수산부령으로 정하는 바에 따라 유해물질목록을 작성하고 해양수산부장관의 검인을 받아야 한다. ② 선박소유자는 제1항에 따라 검인을 받은 유해물질목록을 선박의 모든 운항 기간 동안 적절하게 유지 및 관리하여야 한다. ③ 선박소유자는 유해물질목록을 선박에 비치하여야 한다.",
-        "url": "https://www.law.go.kr/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=00&joNo=0008&lsId=&lsiSeq=285209&urlMode=lsScJoRltInfoR",
-        "ref": "국제선박재활용법 제8조 전체; 시행 2027-04-01"
+        "text": "2009년 5월 국제해사기구(IMO)가 채택한 「2009년 안전하고 환경친화적인 선박재활용을 위한 홍콩 국제협약」에서 규정하고 있는 사항을 국내법 제정을 통하여 반영함으로써 협약을 준수하고 국민의 건강 및 재산과 환경을 보호하려는 것임",
+        "ref": "국제선박재활용법 (법률 제21512호, 2026.3.31 제정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=015094",
+        "exact": true
       }
     ]
   },
@@ -6063,23 +5763,20 @@
         "text": "The exclusive economic zone shall not extend beyond 200 nautical miles from the baselines from which the breadth of the territorial sea is measured.",
         "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part5.htm",
         "ref": "UNCLOS article 57: EEZ shall not extend beyond 200 nautical miles"
+      },
+      {
+        "text": "United Nations Convention on the Law of the Sea of 10 December 1982",
+        "ref": "UN Division for Ocean Affairs and the Law of the Sea",
+        "url": "https://www.un.org/depts/los/convention_agreements/convention_overview_convention.htm",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제2조(배타적 경제수역과 대륙붕의 범위) ① 대한민국의 배타적 경제수역은 협약에 따라 「영해 및 접속수역법」 제2조 에 따른 기선(基線)(이하 “기선”이라 한다)으로부터 그 바깥쪽 200해리의 선까지에 이르는 수역 중 대한민국의 영해를 제외한 수역으로 한다. <개정 2017. 3. 21.> ② 대한민국의 대륙붕은 협약에 따라 영해 밖으로 영토의 자연적 연장에 따른 대륙변계(大陸邊界)의 바깥 끝까지 또는 대륙변계의 바깥 끝이 200해리에 미치지 아니하는 경우에는 기선으로부터 200해리까지의 해저지역의 해저와 그 하층토로 이루어진다. 다만, 대륙변계가 기선으로부터 200해리 밖까지 확장되는 곳에서는 협약에 따라 정한다. <신설 2017. 3. 21.> ③ 대한민국과 마주 보고 있거나 인접하고 있는 국가(이하 “관계국”이라 한다) 간의 배타적 경제수역과 대륙붕의 경계는 제1항 및 제2항에도 불구하고 국제법을 기초로 관계국과의 합의에 따라 획정한다. <개정 2017. 3. 21.> [전문개정 2011. 4. 4.] [제목개정 2017. 3. 21.]",
-        "url": "https://www.law.go.kr/법령/배타적%20경제수역법",
-        "ref": "배타적경제수역법 제2조; 법률 제14605호, 시행 2017-03-21"
-      },
-      {
-        "text": "제3조(배타적 경제수역과 대륙붕에서의 권리) ① 대한민국은 협약에 따라 배타적 경제수역에서 다음 각 호의 권리를 가진다. <개정 2017. 3. 21.> 1. 해저의 상부 수역, 해저 및 그 하층토(下層土)에 있는 생물이나 무생물 등 천연자원의 탐사ㆍ개발ㆍ보존 및 관리를 목적으로 하는 주권적 권리와 해수(海水), 해류 및 해풍(海風)을 이용한 에너지 생산 등 경제적 개발 및 탐사를 위한 그 밖의 활동에 관한 주권적 권리 2. 다음 각 목의 사항에 관하여 협약에 규정된 관할권 가. 인공섬ㆍ시설 및 구조물의 설치ㆍ사용 나. 해양과학 조사 다. 해양환경의 보호 및 보전 3. 협약에 규정된 그 밖의 권리 ② 대한민국은 협약에 따라 대륙붕에서 다음 각 호의 권리를 가진다. <신설 2017. 3. 21.> 1. 대륙붕의 탐사를 위한 주권적 권리 2. 해저와 하층토의 광물, 그 밖의 무생물자원 및 정착성 어종에 속하는 생물체(협약 제77조 제4항 에 규정된 정착성 어종에 속하는 생물체를 말한다)의 개발을 위한 주권적 권리 3. 협약에 규정된 그 밖의 권리 [전문개정 2011. 4. 4.] [제목개정 2017. 3. 21.]",
-        "url": "https://www.law.go.kr/법령/배타적%20경제수역법",
-        "ref": "배타적경제수역법 제3조; 법률 제14605호, 시행 2017-03-21"
-      },
-      {
-        "text": "제5조(대한민국의 권리 행사 등) ① 외국과의 협정으로 달리 정하는 경우를 제외하고 대한민국의 배타적 경제수역과 대륙붕에서는 제3조 에 따른 권리를 행사하거나 보호하기 위하여 대한민국의 법령을 적용한다. 배타적 경제수역과 대륙붕의 인공섬ㆍ시설 및 구조물에서의 법률관계에 대하여도 또한 같다. <개정 2017. 3. 21.> ② 제3조 에 따른 대한민국의 배타적 경제수역에서의 권리는 대한민국과 관계국 간에 별도의 합의가 없는 경우 대한민국과 관계국의 중간선 바깥쪽 수역에서는 행사하지 아니한다. 이 경우 “중간선”이란 그 선상(線上)의 각 점으로부터 대한민국의 기선상의 가장 가까운 점까지의 직선거리와 관계국의 기선상의 가장 가까운 점까지의 직선거리가 같게 되는 선을 말한다. ③ 대한민국의 배타적 경제수역과 대륙붕에서 제3조 에 따른 권리를 침해하거나 그 배타적 경제수역과 대륙붕에 적용되는 대한민국의 법령을 위반한 혐의가 있다고 인정되는 자에 대하여 관계 기관은 협약 제111조 에 따른 추적권(追跡權)의 행사, 정선(停船)ㆍ승선ㆍ검색ㆍ나포 및 사법절차를 포함하여 필요한 조치를 할 수 있다. <개정 2017. 3. 21.> [전문개정 2011. 4. 4.]",
-        "url": "https://www.law.go.kr/법령/배타적%20경제수역법",
-        "ref": "배타적경제수역법 제5조, 중간선 바깥쪽 권리 불행사"
+        "text": "우리나라가 1996년 1월 29일 해양법에관한국제연합협약을 비준(1996·2·28, 발효)함에 따라 동협약에서 인정하고 있는 배타적경제수역의 범위를 설정하고",
+        "ref": "배타적 경제수역법 (법률 제5151호, 1996.8.8 제정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001437",
+        "exact": true
       }
     ]
   },
@@ -6293,72 +5990,6 @@
       }
     ]
   },
-  "chemical-weapons-cwc-1": {
-    "global": [
-      {
-        "text": "Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on their Destruction Geneva, 3 September 1992 Entry into force : 29 April 1997, in accordance with article XXI(1). Registration : 29 April 1997, No. 33757 Status : Signatories : 165. Parties : 193",
-        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-3&chapter=26&clang=_en",
-        "ref": "UNTC CWC: Geneva 3 September 1992; entry into force 29 April 1997; 193 parties"
-      },
-      {
-        "text": "The Convention was opened for signature in Paris, from 13 January to 15 January 1993. Thereafter, it remained open for signature at the Headquarters of the United Nations in New York, until its entry into force, in accordance with article XVIII.",
-        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-3&chapter=26&clang=_en",
-        "ref": "UNTC CWC: opened for signature in Paris, 13–15 January 1993"
-      },
-      {
-        "text": "Participant Signature Ratification, Accession(a), Acceptance(A), Succession(d)",
-        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-3&chapter=26&clang=_en",
-        "ref": "UNTC CWC column legend"
-      },
-      {
-        "text": "Republic of Korea 14 Jan 1993 28 Apr 1997",
-        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-3&chapter=26&clang=_en",
-        "ref": "UNTC CWC row: Republic of Korea signature 14 Jan 1993, ratification 28 Apr 1997"
-      }
-    ],
-    "korean": [
-      {
-        "text": "[시행 2025. 10. 1.] [법률 제21065호, 2025. 10. 1., 타법개정]",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 법률 제21065호, 2025-10-01 타법개정·시행"
-      },
-      {
-        "text": "제1조(목적) 이 법은 「화학무기의 개발ㆍ생산ㆍ비축ㆍ사용 금지 및 폐기에 관한 협약」 및 「세균무기(생물무기) 및 독소무기의 개발ㆍ생산 및 비축의 금지와 그 폐기에 관한 협약」의 시행과 그 밖에 화학무기 또는 생물무기의 금지ㆍ규제에 관하여 국제적으로 부담하는 의무의 이행을 위하여 화학무기와 생물무기의 제조 등을 금지하고 화학무기와 생물무기의 제조에 이용될 수 있는 특정화학물질ㆍ생물작용제 또는 독소의 제조ㆍ수출입 규제 등을 하는 데에 필요한 사항을 규정함을 목적으로 한다.",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 제1조"
-      },
-      {
-        "text": "13. “국제기구”란 화학무기금지협약 제8조 에 따라 설립되는 화학무기금지기구를 말한다.",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 제2조 제13호"
-      },
-      {
-        "text": "제4조(국제기구와의 협력 등) 외교부장관은 화학무기금지협약이나 「세균무기(생물무기) 및 독소무기의 개발ㆍ생산 및 비축의 금지와 그 폐기에 관한 협약」(이하 “생물무기금지협약”이라 한다)의 이행과 관련하여 정부를 대표하여 국제기구와 다른 협약당사국과의 협력 및 교섭 업무를 담당한다.",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 제4조"
-      },
-      {
-        "text": "제4조의2(화학무기ㆍ생물무기 금지 의무) ① 누구든지 화학무기ㆍ생물무기를 개발ㆍ제조ㆍ획득ㆍ보유ㆍ비축ㆍ이전ㆍ운송 또는 사용하거나 이를 지원 또는 권유하여서는 아니 된다. ② 누구든지 화학무기ㆍ생물무기를 개발 또는 제조할 목적으로 화학물질ㆍ생물작용제 또는 독소를 제조ㆍ획득ㆍ보유ㆍ비축ㆍ이전ㆍ운송하거나 사용하여서는 아니 된다.",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 제4조의2"
-      },
-      {
-        "text": "제5조(1종화학물질의 제조허가) ① 1종화학물질을 제조하려는 자는 제조 목적, 제조시설과 제조량 등에 관하여 대통령령 으로 정하는 요건과 절차에 따라 산업통상부장관의 허가를 받아야 한다. 허가받은 사항을 변경하려는 경우에도 또한 같다. 다만, 산업통상부령 으로 정하는 경미한 사항을 변경하려는 경우에는 그 사항을 산업통상부장관에게 신고하여야 한다. <개정 2013. 3. 23., 2025. 10. 1.> ② 산업통상부장관은 제1항 단서에 따른 변경신고를 받은 경우 그 내용을 검토하여 이 법에 적합하면 신고를 수리하여야 한다.",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 제5조 제1항·제2항"
-      },
-      {
-        "text": "부 칙 <법률 제5162호, 1996. 8. 16.>",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 부칙 법률 제5162호, 1996-08-16"
-      },
-      {
-        "text": "제1조 (시행일) 이 법은 협약이 우리나라에 대하여 그 효력을 발생하는 날부터 시행한다.",
-        "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=276643&chrClsCd=010202&efYd=20251001",
-        "ref": "생화학무기법 부칙 제5162호 제1조"
-      }
-    ]
-  },
   "unclos-territorial-sea-2": {
     "global": [
       {
@@ -6435,34 +6066,10 @@
     ],
     "korean": [
       {
-        "text": "[시행 2026. 8. 11.] [법률 제21336호, 2026. 2. 10., 일부개정]",
-        "url": "https://www.law.go.kr/법령/저작권법",
-        "ref": "저작권법 법률 제21336호, 2026-08-11 시행"
-      },
-      {
-        "text": "제125조의2(법정손해배상의 청구) ① 저작재산권자등은 고의 또는 과실로 권리를 침해한 자에 대하여 사실심(事實審)의 변론이 종결되기 전에는 실제 손해액이나 제125조 또는 제126조 에 따라 정하여지는 손해액을 갈음하여 침해된 각 저작물등마다 1천만원(영리를 목적으로 고의로 권리를 침해한 경우에는 5천만원) 이하의 범위에서 상당한 금액의 배상을 청구할 수 있다. ② 둘 이상의 저작물을 소재로 하는 편집저작물과 2차적저작물은 제1항을 적용하는 경우에는 하나의 저작물로 본다. ③ 저작재산권자등이 제1항에 따른 청구를 하기 위해서는 침해행위가 일어나기 전에 제53조부터 제55조 까지의 규정( 제90조 및 제98조 에 따라 준용되는 경우를 포함한다)에 따라 그 저작물등이 등록되어 있어야 한다.",
-        "url": "https://www.law.go.kr/법령/저작권법",
-        "ref": "저작권법 제125조의2 제1항–제3항"
-      },
-      {
-        "text": "제104조의6(영상저작물 녹화 등의 금지) 누구든지 저작권으로 보호되는 영상저작물을 상영 중인 영화상영관등에서 저작재산권자의 허락 없이 녹화기기를 이용하여 녹화하거나 공중송신하여서는 아니 된다. [본조신설 2011. 12. 2.]",
-        "url": "https://www.law.go.kr/법령/저작권법",
-        "ref": "저작권법 제104조의6"
-      },
-      {
-        "text": "제137조(벌칙) ①다음 각 호의 어느 하나에 해당하는 자는 1년 이하의 징역 또는 1천만원 이하의 벌금에 처한다. <개정 2009. 4. 22., 2011. 12. 2., 2020. 2. 4., 2026. 2. 10.> 1. 저작자 아닌 자를 저작자로 하여 실명ㆍ이명을 표시하여 저작물을 공표한 자 2. 실연자 아닌 자를 실연자로 하여 실명ㆍ이명을 표시하여 실연을 공연 또는 공중송신하거나 복제물을 배포한 자 3. 제14조 제2항 을 위반한 자 3의2. 제104조의4 제3호 에 해당하는 행위를 한 자 3의3. 제104조의6 을 위반한 자",
-        "url": "https://www.law.go.kr/법령/저작권법",
-        "ref": "저작권법 제137조 제1항, 제104조의6 위반"
-      },
-      {
-        "text": "② 제1항제3호의3의 미수범은 처벌한다.",
-        "url": "https://www.law.go.kr/법령/저작권법",
-        "ref": "저작권법 제137조 제2항"
-      },
-      {
-        "text": "제104조의4(암호화된 방송 신호의 무력화 등의 금지) 누구든지 다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다. 1. 암호화된 방송 신호를 방송사업자의 허락 없이 복호화(復號化)하는 데에 주로 사용될 것을 알거나 과실로 알지 못하고, 그러한 목적을 가진 장치ㆍ제품ㆍ주요부품 또는 프로그램 등 유ㆍ무형의 조치를 제조ㆍ조립ㆍ변경ㆍ수입ㆍ수출ㆍ판매ㆍ임대하거나 그 밖의 방법으로 전달하는 행위. 다만, 제104조의2 제1항 제1호 ㆍ제2호 또는 제4호에 해당하는 경우에는 그러하지 아니하다. 2. 암호화된 방송 신호가 정당한 권한에 의하여 복호화된 경우 그 사실을 알고 그 신호를 방송사업자의 허락 없이 영리를 목적으로 다른 사람에게 공중송신하는 행위 3. 암호화된 방송 신호가 방송사업자의 허락없이 복호화된 것임을 알면서 그러한 신호를 수신하여 청취 또는 시청하거나 다른 사람에게 공중송신하는 행위 [본조신설 2011. 12. 2.]",
-        "url": "https://www.law.go.kr/법령/저작권법",
-        "ref": "저작권법 제104조의4"
+        "text": "「대한민국과 미합중국 간의 자유무역협정 및 대한민국과 미합중국 간의 자유무역협정에 관한 서한교환」의 합의사항에 따라 일시적 저장의 복제 인정, 저작물의 공정한 이용제도 도입, 위조라벨 배포행위 등 저작권자 권리침해 행위 금지 및 법정손해배상제도의 도입 등 협정의 이행에 필요한 관련 규정을 개정함으로써",
+        "ref": "저작권법 (법률 제11110호, 2011.12.2 개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=000798",
+        "exact": true
       }
     ]
   },
@@ -8137,6 +7744,12 @@
   "imo-marpol-annex-vi-1": {
     "global": [
       {
+        "text": "In 2021, IMO adopted a new set of technical and operational measures ( resolution MEPC.328(76) ), namely the Energy Efficiency Existing Ship Index (EEXI) and the Carbon Intensity Indicator (CII) which enter into force on 1 January 2023.",
+        "ref": "IMO page on the energy efficiency of ships",
+        "url": "https://www.imo.org/en/ourwork/environment/pages/improving%20the%20energy%20efficiency%20of%20ships.aspx",
+        "exact": true
+      },
+      {
         "text": "Adoption: 1973 (Convention), 1978 (1978 Protocol), 1997 (Protocol - Annex VI); Entry into force: 2 October 1983 (Annexes I and II).",
         "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-prevention-of-pollution-from-ships-(marpol).aspx",
         "ref": "IMO MARPOL convention page"
@@ -8149,9 +7762,10 @@
     ],
     "korean": [
       {
-        "text": "제44조(연료유의 황함유량 기준 등) ① 선박의 소유자는 배출규제해역과 그 밖의 해역으로 구분하여 대통령령 으로 정하는 황함유량 기준을 초과하는 연료유를 사용해서는 아니 된다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러하지 아니하다. <개정 2020. 3. 24., 2022. 10. 18.> 1. 해양수산부령 으로 정하는 기준에 적합한 배기가스정화장치를 설치ㆍ가동하여 해양수산부령 으로 정하는 황산화물 배출제한 기준량 이하로 황산화물 배출량을 감축하는 경우 2. 이 항 각 호 외의 부분 본문에 따른 황함유량 기준을 충족하는 연료유를 공급받기 위하여 노력하였음에도 불구하고 해당 선박이 운항하는 해역의 인근 항만에서 황함유량 기준을 충족하는 연료유를 공급받을 수 없는 경우로서 해양수산부령 으로 정하는 바에 따라 해양수산부장관의 인정을 받은 경우",
-        "url": "https://www.law.go.kr/법령/해양환경관리법",
-        "ref": "해양환경관리법 제44조제1항"
+        "text": "해양오염방지협약이 새로 도입한 선박에너지효율지수 및 선박운항탄소집약도지수 관련 규제 사항을 현행법에 반영하기 위하여",
+        "ref": "해양환경관리법 (법률 제19013호, 2022.10.18 개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=010379",
+        "exact": true
       }
     ]
   },
@@ -9922,13 +9536,20 @@
         "text": "Under the “three pillars” of the Convention, the Contracting Parties commit to: work towards the wise use of all their wetlands; designate suitable wetlands for the list of Wetlands of International Importance (the “Ramsar List”) and ensure their effective management; cooperate internationally on transboundary wetlands, shared wetland systems and shared species.",
         "url": "https://www.ramsar.org/about/the-convention-on-wetlands-and-its-mission",
         "ref": "Three pillars"
+      },
+      {
+        "text": "Ramsar 02/02/1971",
+        "ref": "UN Treaty Collection, Ramsar Convention",
+        "url": "https://treaties.un.org/pages/showDetails.aspx?objid=0800000280104c20",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제11조(보전계획의 수립ㆍ시행) ① 기후에너지환경부장관, 해양수산부장관 또는 시ㆍ도지사는 관계 행정기관의 장과 협의하여 습지보호지역등에 대한 보전계획(이하 “보전계획”이라 한다)을 수립ㆍ시행하여야 한다. <개정 2025. 10. 1.> ② 보전계획에는 다음 각 호의 사항이 포함되어야 한다. 다만, 제4호 및 제5호는 하천구역 내 습지보호지역등에 관한 보전계획을 수립ㆍ시행할 때 적용하고, 이 경우 해당 하천관리청과 협의하여야 한다. <개정 2021. 1. 5.> 1. 습지의 보전에 관한 기본적인 사항 2. 제12조 에 따른 습지보전ㆍ이용시설의 설치에 관한 사항 3. 습지의 보전과 이용ㆍ관리에 관한 사항 4. 「하천법」 제25조 에 따라 수립된 하천기본계획에서 계획하는 유수 소통능력의 확보와 유지에 관한 사항 5. 육역화(陸域化) 방지 및 하천 수생태계(水生態界) 보전에 관한 사항 ③ 보전계획의 수립 방법ㆍ절차 등에 관하여 필요한 사항은 대통령령 으로 정한다. [전문개정 2014. 3. 24.]",
-        "url": "https://www.law.go.kr/법령/습지보전법",
-        "ref": "제11조"
+        "text": "물새서식처로서국제적으로중요한습지에관한협약 당사국 총회에서 결정된 결의문과 권고사항의 실행 등을 심의하기 위하여 국가습지심의위원회를 설치함",
+        "ref": "습지보전법 (법률 제8291호, 2007.1.26 개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001989",
+        "exact": true
       }
     ]
   },
@@ -11272,9 +10893,14 @@
     ],
     "korean": [
       {
-        "text": "제42조(청소년유해매체물의 표시) 전기통신사업자의 전기통신역무를 이용하여 일반에게 공개를 목적으로 정보를 제공하는 자(이하 “정보제공자”라 한다) 중 「청소년 보호법」 제2조 제2호 마목 에 따른 매체물로서 같은 법 제2조 제3호 에 따른 청소년유해매체물을 제공하려는 자는 대통령령 으로 정하는 표시방법에 따라 그 정보가 청소년유해매체물임을 표시하여야 한다. <개정 2011. 9. 15.> [전문개정 2008. 6. 13.]",
-        "url": "https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률",
-        "ref": "제42조"
+        "text": "② 정부는 관계 중앙행정기관의 장, 지방자치단체의 장, 「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관의 장 및 「정보통신기반 보호법」 제5조제1항에 따른 관리기관의 장(이하 이 항에서 “관계기관등의 장”이라 한다)으로 하여금 제1항의 대책 및 제3항의 기술지침에 따라 소관 정보통신망 및 정보통신시스템에 양자보안체계를 구축하기 위한 계획을 수립하고 시행하도록 요구할 수 있다. 이 경우 관계기관등의 장은 그 요구에 따라야 한다.",
+        "url": "https://www.law.go.kr/법령/양자과학기술및양자산업육성에관한법률",
+        "ref": "제18조의2제2항"
+      },
+      {
+        "text": "9. “양자보안”이란 양자컴퓨팅 기술의 발전으로 인하여 발생하는 보안 위협에 대응하기 위하여 양자과학기술 및 암호기술 등을 활용하여 사이버 보안을 강화하는 모든 기술, 시스템 및 절차를 말한다.",
+        "ref": "제2조제9호",
+        "url": "https://www.law.go.kr/법령/양자과학기술및양자산업육성에관한법률"
       }
     ]
   },
@@ -13247,57 +12873,6 @@
       }
     ]
   },
-  "oecd-beps-pillar2-korea": {
-    "global": [
-      {
-        "text": "The global minimum tax, which is based on the Global Anti-Base Erosion (GloBE) Model Rules, ensures that large multinational enterprises pay a minimum level of tax on their income in each jurisdiction where they operate, thereby reducing the incentive for profit shifting and placing a floor under tax competition, bringing an end to the race to the bottom on corporate tax rates.",
-        "url": "https://www.oecd.org/en/topics/global-minimum-tax.html",
-        "ref": "Global minimum tax"
-      },
-      {
-        "text": "The GloBE rules introduced in domestic law are designed to work together with those of other jurisdictions to create a co-ordinated and comprehensive system of minimum taxation that imposes a top-up tax on profits arising in a jurisdiction whenever the effective tax rate, determined on a jurisdictional basis, is below the minimum rate.",
-        "url": "https://www.oecd.org/en/topics/global-minimum-tax.html",
-        "ref": "Global minimum tax"
-      },
-      {
-        "text": "These rules require in-scope large multinational enterprise groups (MNE Groups) to calculate their income, and the taxes on that income, on a jurisdictional basis.",
-        "url": "https://www.oecd.org/en/topics/global-minimum-tax.html",
-        "ref": "Global minimum tax"
-      },
-      {
-        "text": "Where this calculation results in an effective tax rate (ETR) that is below 15%, the rules require the MNE Group to pay a top-up tax that will bring the total amount of tax on the MNE Group’s excess profits (GloBE Income – Substance Based Income Exclusion) in that low-tax jurisdiction up to the 15% rate.",
-        "url": "https://www.oecd.org/en/topics/global-minimum-tax.html",
-        "ref": "Global minimum tax"
-      },
-      {
-        "text": "The GloBE rules operate as a common approach.",
-        "url": "https://www.oecd.org/en/topics/global-minimum-tax.html",
-        "ref": "Global minimum tax"
-      },
-      {
-        "text": "This means that members of the Inclusive Framework have decided that it is not necessary for jurisdictions to adopt the GloBE rules but have agreed, that if a jurisdiction chooses to do so, it must implement and administer them in a way that is consistent with the outcomes provided under the GloBE rules including the agreed rule order.",
-        "url": "https://www.oecd.org/en/topics/global-minimum-tax.html",
-        "ref": "Global minimum tax"
-      },
-      {
-        "text": "Even if they do not implement the rules, agreement on a common approach means that one jurisdiction accepts the application of the GloBE rules by another in respect of MNEs operating in its jurisdiction.",
-        "url": "https://www.oecd.org/en/topics/global-minimum-tax.html",
-        "ref": "Global minimum tax"
-      },
-      {
-        "text": "Consistent domestic implementation of parallel rules will result in transparent and predictable outcomes across jurisdictions, with resulting benefits for taxpayers and tax administrations alike.",
-        "url": "https://www.oecd.org/en/topics/global-minimum-tax.html",
-        "ref": "Global minimum tax"
-      }
-    ],
-    "korean": [
-      {
-        "text": "제73조의2(내국추가세액 계산을 위한 글로벌최저한세소득ㆍ결손의 계산) 제73조의6 에 따른 내국추가세액 계산을 위한 글로벌최저한세소득ㆍ결손의 계산에 관하여는 제66조 를 준용한다. [본조신설 2025. 12. 23.]",
-        "url": "https://www.law.go.kr/법령/국제조세조정에관한법률",
-        "ref": "국제조세조정에 관한 법률 제73조의2"
-      }
-    ]
-  },
   "oecd-beps-cbcr-1": {
     "global": [
       {
@@ -14747,60 +14322,10 @@
     ],
     "korean": [
       {
-        "text": "제3조(뇌물공여자 등의 형사책임) ① 국제상거래와 관련하여 부정한 이익을 얻을 목적으로 외국공무원등에게 그 업무와 관련하여 뇌물을 약속 또는 공여하거나 공여의 의사를 표시한 자는 5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다. 이 경우 범죄행위로 얻은 이익(이익이 공여액보다 적거나 산정할 수 없는 경우에는 공여액)이 1천만원을 초과할 때에는 5년 이하의 징역 또는 그 이익(이익이 공여액보다 적거나 산정할 수 없는 경우에는 공여액)의 2배 이상 5배 이하에 해당하는 벌금에 처한다. <개정 2020. 2. 4.> ② 제1항의 행위에 공할 목적으로 제3자에게 뇌물을 교부하거나 그 정을 알면서 교부를 받은 자도 제1항의 형과 같다. <신설 2018. 12. 18.> ③ 제1항 또는 제2항의 경우 다음 각 호의 어느 하나에 해당하는 경우는 예외로 한다. <개정 2018. 12. 18.> 1. 외국공무원등이 속한 국가의 법령에 따라 그 지급이 허용되거나 요구되는 경우 2. 삭제 <2014. 10. 15.> ④ 제1항 또는 제2항의 죄를 범하여 징역에 처하는 경우에는 제1항 또는 제2항에서 정한 벌금을 병과(倂科)한다. <개정 2018. 12. 18.> [전문개정 2010. 3. 24.]",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EC%A0%9C%EC%83%81%EA%B1%B0%EB%9E%98%EC%97%90%20%EC%9E%88%EC%96%B4%EC%84%9C%20%EC%99%B8%EA%B5%AD%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%87%8C%EB%AC%BC%EB%B0%A9%EC%A7%80%EB%B2%95",
-        "ref": "국제뇌물방지법 제3조"
-      },
-      {
-        "text": "제4조(양벌규정) 법인의 대표자나 대리인, 사용인, 그 밖의 종업원이 그 법인의 업무에 관하여 제3조 제1항 의 위반행위를 하면 그 행위자를 벌하는 외에 그 법인도 10억원 이하의 벌금에 처한다. 이 경우 범죄행위로 얻은 이익(이익이 공여액보다 적거나 산정할 수 없는 경우에는 공여액)이 5억원을 초과할 때에는 그 이익(이익이 공여액보다 적거나 산정할 수 없는 경우에는 공여액)의 2배 이상 5배 이하에 해당하는 벌금에 처한다. 다만, 법인이 그 위반행위를 방지하기 위하여 해당 업무에 관하여 상당한 주의와 감독을 게을리하지 아니한 경우에는 그러하지 아니하다. <개정 2020. 2. 4.> [전문개정 2010. 3. 24.]",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EC%A0%9C%EC%83%81%EA%B1%B0%EB%9E%98%EC%97%90%20%EC%9E%88%EC%96%B4%EC%84%9C%20%EC%99%B8%EA%B5%AD%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%87%8C%EB%AC%BC%EB%B0%A9%EC%A7%80%EB%B2%95",
-        "ref": "국제뇌물방지법 제4조"
-      },
-      {
-        "text": "부 칙 <법률 제5588호, 1998. 12. 28.> 이 법은 경제협력개발기구의 국제상거래에있어서외국공무원에대한뇌물제공행위방지를위한협약이 우리나라에 대하여 그 효력을 발생하는 날부터 시행한다.",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EC%A0%9C%EC%83%81%EA%B1%B0%EB%9E%98%EC%97%90%20%EC%9E%88%EC%96%B4%EC%84%9C%20%EC%99%B8%EA%B5%AD%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%87%8C%EB%AC%BC%EB%B0%A9%EC%A7%80%EB%B2%95",
-        "ref": "부칙 법률 제5588호"
-      }
-    ]
-  },
-  "oecd-early-childhood-1": {
-    "global": [
-      {
-        "text": "Although participation is not compulsory in all countries, in more than half of OECD countries with available data, the enrolment of children in early childhood education and care at age 5 is nearly universal.",
-        "url": "https://www.oecd.org/en/topics/early-childhood-education-and-care.html",
-        "ref": "Early childhood education and care"
-      },
-      {
-        "text": "Enrolment rates are lower and highly variable across countries for younger children, especially those under age 3.",
-        "url": "https://www.oecd.org/en/topics/early-childhood-education-and-care.html",
-        "ref": "Early childhood education and care"
-      },
-      {
-        "text": "While per-child expenditures in pre-primary education have generally increased in recent years, they vary greatly across OECD countries.",
-        "url": "https://www.oecd.org/en/topics/early-childhood-education-and-care.html",
-        "ref": "Early childhood education and care"
-      },
-      {
-        "text": "Major cost drivers include child-to-staff ratios and teacher compensation; the OECD is exploring how investments in different areas can support better outcomes for children.",
-        "url": "https://www.oecd.org/en/topics/early-childhood-education-and-care.html",
-        "ref": "Early childhood education and care"
-      },
-      {
-        "text": "The Early Childhood Education and Care (ECEC) programme conducts analysis and develops new data to support countries in reviewing and improving their early childhood services and systems.",
-        "url": "https://www.oecd.org/en/topics/early-childhood-education-and-care.html",
-        "ref": "Early childhood education and care"
-      },
-      {
-        "text": "The Starting Strong Teaching and Learning International Survey (TALIS Starting Strong) is an international, large-scale survey of staff and leaders in early childhood education and care (ECEC).",
-        "url": "https://www.oecd.org/en/topics/early-childhood-education-and-care.html",
-        "ref": "Early childhood education and care"
-      }
-    ],
-    "korean": [
-      {
-        "text": "제6조(유아교육진흥원) ①국가 및 지방자치단체는 유아교육에 관한 연구와 정보제공, 프로그램 및 교재 개발, 유치원교원 연수 및 평가, 유아 체험교육 등을 담당하는 유아교육진흥원을 설치하거나 해당 업무를 교육관련연구기관 등에 위탁할 수 있다. <개정 2010. 3. 24., 2012. 3. 21.> ②제1항에 따른 유아교육진흥원의 설치ㆍ운영 및 위탁 등에 필요한 사항은 대통령령으로 정한다. <개정 2010. 3. 24.>",
-        "url": "https://www.law.go.kr/법령/%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EB%B2%95",
-        "ref": "유아교육법 제6조"
+        "text": "2018년 OECD는 우리나라에 대한 뇌물방지협약 4단계 평가에서 법인에 적용되는 공소시효를 자연인에 적용되는 공소시효와 동등한 수준으로 연장할 것을 권고하였으며",
+        "ref": "국제뇌물방지법 (법률 제18470호, 2021.10.8 개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001350",
+        "exact": true
       }
     ]
   },
@@ -15101,13 +14626,20 @@
         "text": "These include a robust framework of laws, regulations and operational measures to ensure national authorities can take effective action to detect and disrupt financial flows that fuel crime and terrorism, and punish those responsible for illegal activity.",
         "url": "https://www.fatf-gafi.org/en/topics/fatf-recommendations.html",
         "ref": "FATF Recommendations"
+      },
+      {
+        "text": "Adopted on 16 February 2012 and regularly updated since.",
+        "ref": "FATF Recommendations page (archived copy)",
+        "url": "https://web.archive.org/web/2024/https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제18조(징역과 벌금의 병과) 제16조 및 제17조 에 규정된 죄를 범한 자에게는 징역과 벌금을 병과(竝科)할 수 있다. <개정 2020. 3. 24.> [전문개정 2011. 5. 19.] [제15조에서 이동 <2020. 3. 24.>]",
-        "url": "https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률",
-        "ref": "특정금융정보법 제18조"
+        "text": "자금세탁방지 국제기구(FATF)의 권고사항에 따라 고객의 실소유자에 관한 사항을 기본적 고객확인사항으로 규정하고, 거래의 목적과 자금의 출처 등을 강화된 고객확인사항으로 규정함으로써",
+        "ref": "특정금융정보법 (법률 제12716호, 2014.5.28 개정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=009244",
+        "exact": true
       }
     ]
   },
@@ -15181,21 +14713,18 @@
         "ref": "IAEA safety standards"
       },
       {
-        "text": "While the first one of these establishes the fundamental safety objective and principles of protection and safety, the second set out the requirements that must be met to ensure the protection of people and the environment, both now and in the future.",
-        "url": "https://www.iaea.org/resources/safety-standards",
-        "ref": "IAEA safety standards"
-      },
-      {
-        "text": "The Safety Guides provide recommendations and guidance on how to comply with the requirements.",
-        "url": "https://www.iaea.org/resources/safety-standards",
-        "ref": "IAEA safety standards"
+        "text": "An effective legal and governmental framework for safety, including an independent regulatory body, must be established and sustained.",
+        "ref": "IAEA Fundamental Safety Principles (SF-1), Principle 2",
+        "url": "https://www-pub.iaea.org/MTCD/publications/PDF/Pub1273_web.pdf",
+        "exact": true
       }
     ],
     "korean": [
       {
-        "text": "제4조(종합계획의 시행) ① 위원회는 제3조제4항에 따라 확정된 종합계획을 관계 부처의 장에게 통보하여야 하며, 위원회와 관계 부처의 장은 종합계획에 따라 소관 사항에 대하여 5년마다 부문별 시행계획을 수립하고, 부문별 시행계획에 따라 연도별 세부사업추진계획을 수립ㆍ시행하여야 한다. ② 위원회와 관계 부처의 장은 제1항에 따른 부문별 시행계획을 수립하는 때에는 필요하면 다른 관계 부처의 장과 협의를 거쳐 부문별 시행계획을 확정하고, 관계 부처의 장은 확정된 부문별 시행계획을 위원회에 통보하여야 한다.",
-        "url": "https://www.law.go.kr/법령/%EC%9B%90%EC%9E%90%EB%A0%A5%EC%95%88%EC%A0%84%EB%B2%95",
-        "ref": "원자력안전법 제4조"
+        "text": "국제원자력기구(IAEA)의 기본안전원칙 및 「원자력안전에 관한 협약」 등에서도 원자력안전기관은 그 책임을 다하기 위해서 원자력진흥조직이나 기구와 효과적으로 독립되어야 한다고 규정하고 있음",
+        "ref": "원자력안전법 (법률 제10911호, 2011.7.25 제정) 제정·개정이유",
+        "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=011435",
+        "exact": true
       }
     ]
   },
@@ -16548,6 +16077,83 @@
         "text": "제3조(사용 및 이전 금지) 누구든지 다음 각 호의 어느 하나에 해당하는 무기를 사용하거나 이전하여서는 아니 된다. 1. 국내에 보급된 표준적인 지뢰탐지장비를 사용하여 탐지작업(探知作業)을 하는 경우 탐지요원이나 탐지장비와 직접 닿지 아니하여도 지뢰탐지장비의 자장효과(磁場效果) 등으로 인하여 폭파되도록 만들어진 지뢰, 부비트랩 또는 그 밖의 장치 2. 국내에 보급된 표준적인 지뢰탐지장비를 사용하여서는 탐지할 수 없고, 무게 8그램의 쇳조각에서 생기는 것 이상의 반응신호가 발생하지 아니하는 대인지뢰 3. 원격투발지뢰인 대인지뢰로서 다음 각 목의 요건을 갖추지 아니한 지뢰 가. 쏘거나 떨어뜨린 후 30일 이내에 그 대인지뢰 총수량의 90퍼센트 이상이 자동으로 폭발할 것 나. 쏘거나 떨어뜨린 후 120일 이내에 그 대인지뢰 총수량의 99.9퍼센트 이상이 자동으로 폭발하거나 지뢰로서의 기능이 자동으로 소멸할 것 [전문개정 2010. 3. 17.]",
         "ref": "Article3 entire; detection and self-destruction conditions retained",
         "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=153871&efYd=20140810&chrClsCd=010202"
+      }
+    ]
+  },
+  "pred-tokenized-securities-1": {
+    "global": [
+      {
+        "text": "The DLT Pilot Regime has started applying in the EU as of 23 March 2023.",
+        "ref": "ESMA",
+        "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime"
+      },
+      {
+        "text": "they may be issued as uncertificated or ledger-based securities in accordance with Article 973c or 973d",
+        "ref": "Swiss Code of Obligations, Art. 622",
+        "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en#art_622"
+      },
+      {
+        "text": "‘distributed ledger’ means an information repository that keeps records of transactions and that is shared across, and synchronised between, a set of DLT network nodes using a consensus mechanism",
+        "ref": "Regulation (EU) 2022/858, Article 2(2)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2022/858/oj"
+      }
+    ],
+    "korean": [
+      {
+        "text": "① 전자등록기관 및 계좌관리기관은 주식등의 전자등록 및 관리에 분산원장등을 이용할 수 있다. 다만, 발행인계좌관리기관은 분산원장등만을 이용하여야 한다.",
+        "ref": "제23조의2제1항",
+        "url": "https://www.law.go.kr/법령/주식ㆍ사채등의전자등록에관한법률/(21318,20260203)"
+      },
+      {
+        "text": "① 발행인계좌관리기관이 되려는 자는 금융위원회에 등록하여야 한다.",
+        "ref": "제19조의2제1항",
+        "url": "https://www.law.go.kr/법령/주식ㆍ사채등의전자등록에관한법률/(21318,20260203)"
+      },
+      {
+        "text": "3의2. “분산원장”이란 정보가 다수 참여자에 의하여 시간 순서 등 대통령령으로 정하는 일정한 기준에 따라 기재되고, 공동 관리 및 기술적 조치를 통하여 무단 삭제 및 사후적 변경으로부터 보호되는 장부 및 그 관리체계 또는 이에 준하는 것으로서 대통령령으로 정하는 것을 말한다.",
+        "ref": "제2조제3호의2",
+        "url": "https://www.law.go.kr/법령/주식ㆍ사채등의전자등록에관한법률/(21318,20260203)"
+      }
+    ]
+  },
+  "pred-ai-safety-redteaming-1": {
+    "global": [
+      {
+        "text": "perform model evaluation in accordance with standardised protocols and tools reflecting the state of the art, including conducting and documenting adversarial testing of the model with a view to identifying and mitigating systemic risks",
+        "ref": "Article 55(1)(a)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      },
+      {
+        "text": "assess and mitigate possible systemic risks at Union level, including their sources",
+        "ref": "Article 55(1)(b)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      },
+      {
+        "text": "keep track of, document, and report, without undue delay, to the AI Office and, as appropriate, to national competent authorities, relevant information about serious incidents and possible corrective measures to address them",
+        "ref": "Article 55(1)(c)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      },
+      {
+        "text": "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 10²⁵.",
+        "ref": "Article 51(2)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      }
+    ],
+    "korean": [
+      {
+        "text": "① 인공지능사업자는 학습에 사용된 누적 연산량이 대통령령으로 정하는 기준 이상인 인공지능시스템의 안전성을 확보하기 위하여 다음 각 호의 사항을 이행하여야 한다. 1. 인공지능 수명주기 전반에 걸친 위험의 식별ㆍ평가 및 완화 2. 인공지능 관련 안전사고를 모니터링하고 대응하는 위험관리체계 구축",
+        "ref": "제32조제1항",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법"
+      },
+      {
+        "text": "① 법 제32조제1항에서 “대통령령으로 정하는 기준 이상인 인공지능시스템”이란 다음 각 호의 기준을 모두 충족하는 인공지능시스템을 말한다. 1. 학습에 사용된 누적 연산량이 10의 26승 부동소수점연산 이상일 것 2. 인공지능기술의 발전 수준을 고려할 때 현재 인공지능시스템에 활용되는 인공지능기술 중 최첨단의 인공지능기술을 적용하여 구성ㆍ운영되고 있을 것 3. 인공지능시스템의 위험도가 사람의 생명, 신체의 안전 및 기본권에 광범위하고 중대한 영향을 미칠 우려가 있을 것",
+        "ref": "시행령 제24조제1항",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법시행령"
+      },
+      {
+        "text": "④ 인공지능사업자는 제1항에 따른 위험평가 결과를 검증하기 위하여 외부 기관 또는 전문가의 도움을 받을 수 있다.",
+        "ref": "고시 제5조제4항",
+        "url": "https://www.law.go.kr/행정규칙/인공지능안전성확보의무의이행방법등에관한고시"
       }
     ]
   }

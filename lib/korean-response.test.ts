@@ -53,7 +53,7 @@ describe('korean-response — agency family normalization', () => {
   });
 });
 
-describe('korean-response — corpus summary (574-pattern corpus)', () => {
+describe('korean-response — corpus summary (569-pattern corpus)', () => {
   it('covers every pattern with koreanAgency and totals the corpus', () => {
     expect(summary.corpus).toBe(enrichedPatterns.length);
     expect(summary.withAgency).toBeLessThanOrEqual(summary.corpus);

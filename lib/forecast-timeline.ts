@@ -1,18 +1,7 @@
 /**
- * The forecast timeline — clean written dates and a watchlist for what is due
- * next. Two jobs:
- *
- * 1. PROVE the track record: every forecast carries FORECAST_WRITTEN_ON, the
- *    date it was first written down (git: 2026-12-03 public snapshot, 17bd35f),
- *    so "we predicted X" is a claim with a timestamp, not a vibe.
- * 2. WATCH 2027: which forecasts have an expected window that reaches 2027 and
- *    are not yet settled (neither passed nor contradicted). Those are the open
- *    questions to re-check against law.go.kr when 2027 arrives.
- *
- * Pure functions over data/predicted-patterns.json + lib/forecast-review.ts.
- * Tests live in forecast-timeline.test.ts and enforce: every forecast has a
- * written date; written date is never after the review date; watchlist members
- * are exactly the unsettled ones whose window touches 2027.
+ * When each forecast was written and checked, and what to re-check next.
+ * No forecast counts as correct: the check looked at whether a forecast holds
+ * up, and what it found already adopted was not predicted.
  */
 import { predictedPatterns, type PredictedPattern } from '@/app/lib/predictedPatterns';
 import { FORECAST_REVIEW, type ForecastReview } from '@/lib/forecast-review';
@@ -26,6 +15,19 @@ export const FORECAST_WRITTEN_ON = '2026-12-03';
 
 /** Date FORECAST_REVIEW was checked against published Korean law. */
 export const FORECAST_REVIEWED_ON = '2026-12-28';
+
+/** Forecasts checked again after that date, article by article on law.go.kr. */
+export const FORECAST_RECHECK = {
+  on: '2026-12-30',
+  ids: [
+    'pred-ai-content-labeling',
+    'pred-ai-medical-device',
+    'pred-ai-safety-redteaming',
+    'pred-crypto-tax-carf',
+    'pred-tokenized-securities',
+    'pred-quantum-safe-crypto',
+  ],
+};
 
 /** Year literals named in a window, e.g. '2026–2028' → [2026, 2028]. */
 export function windowYears(estimatedWindow: string): number[] {
@@ -75,21 +77,12 @@ export function windowTouches(forecasts: PredictedPattern[], year: number): Pred
   return forecasts.filter((f) => windowReaches(f.prediction.estimatedWindow, year));
 }
 
-/** A forecast is settled once the review says it passed or was contradicted. */
-export function isSettled(review: ForecastReview): boolean {
-  return review === 'passed' || review === 'contradicted';
-}
-
-/**
- * The watchlist for a year: unsettled forecasts (adopted = codified but not
- * yet a corpus pattern; unsupported = no Korean law yet, either way) whose
- * expected window reaches that year. These are what to re-check.
- */
+/** The watchlist for a year: forecasts Korea could still adopt whose expected window reaches it. */
 export function watchlistFor(forecasts: PredictedPattern[], year: number): PredictedPattern[] {
-  return windowTouches(forecasts, year).filter((f) => !isSettled(FORECAST_REVIEW[f.id]));
+  return windowTouches(forecasts, year).filter((f) => ['passed', 'unsupported'].includes(FORECAST_REVIEW[f.id]));
 }
 
-/** Aggregate counts for the timeline scoreboard. */
+/** Counts per review result. */
 export function forecastTimelineSummary() {
   const counts: Record<ForecastReview, number> = { passed: 0, adopted: 0, contradicted: 0, unsupported: 0 };
   for (const id of Object.keys(FORECAST_REVIEW)) counts[FORECAST_REVIEW[id]] += 1;
@@ -97,8 +90,8 @@ export function forecastTimelineSummary() {
     total: Object.keys(FORECAST_REVIEW).length,
     writtenOn: FORECAST_WRITTEN_ON,
     reviewedOn: FORECAST_REVIEWED_ON,
-    settled: counts.passed + counts.contradicted,
-    cameReal: counts.passed + counts.adopted,
+    recheckedOn: FORECAST_RECHECK.on,
+    rechecked: FORECAST_RECHECK.ids.length,
     ...counts,
   };
 }

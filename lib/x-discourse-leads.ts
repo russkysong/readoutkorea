@@ -27,26 +27,6 @@ export const PILOT_DISCOURSE_LEADS: Record<string, DiscourseLead[]> = {
       exampleUrl: 'https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=375777',
     },
   ],
-  'ai-1': [
-    {
-      cluster: 'Cluster A — Judicial + information control',
-      refs: ['E1', 'E4', 'K4'],
-      summaryEn:
-        'X threads (Brazil–Korea judicial/fake-news parallels; Avaaz→EU DSA pressure) and KCI papers on EU digital-norm transfer flagged AI labeling as a high-salience echo lane — led to re-checking EU AI Act Art. 50 vs 「인공지능기본법」.',
-      summaryKo:
-        'X 스레드(브라질·한국 사법/가짜뉴스 병행, Avaaz→EU DSA 압력)와 EU 규범 이전 KCI 논문이 AI 라벨링을 고관심 패턴 축으로 지목 — EU AI법 제50조 대 「인공지능기본법」 재대조로 이어짐.',
-      exampleUrl: 'https://x.com/viiv_333/status/2044240680680337768',
-    },
-    {
-      cluster: 'Cluster B — EU institutional push',
-      refs: ['K4'],
-      summaryEn:
-        'Academic discourse (KCI) documents EU AI Act / DSA as formally received in Korea — institutional framing that complements primary law.go.kr anchors.',
-      summaryKo:
-        '학술 담론(KCI)은 EU AI법·DSA가 한국에 형식적으로 수용되는 과정을 기록 — law.go.kr 1차 출처를 보완하는 제도적 맥락.',
-      exampleUrl: 'https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003255536',
-    },
-  ],
   'deepfake-1': [
     {
       cluster: 'Cluster A — synthetic media',
@@ -79,17 +59,6 @@ export const PILOT_DISCOURSE_LEADS: Record<string, DiscourseLead[]> = {
       exampleUrl: 'https://www.pressian.com/pages/articles/2026020510044068521',
     },
   ],
-  'competition-pcpa-1': [
-    {
-      cluster: 'Cluster B — EU DMA model',
-      refs: ['E4', 'K4'],
-      summaryEn:
-        'EU gatekeeper / NGO-pressure discourse (DSA thread) cross-fed KFTC PCPA debates citing DMA obligations explicitly.',
-      summaryKo:
-        'EU 게이트키퍼·NGO 압력 담론(DSA 스레드)이 DMA 의무를 명시 인용하는 공정위 PCPA 논의와 교차.',
-      exampleUrl: 'https://threadreaderapp.com/thread/1997724099464897020.html',
-    },
-  ],
   'fake-news-1': [
     {
       cluster: 'Cluster A',
@@ -117,9 +86,9 @@ export const PILOT_DISCOURSE_LEADS: Record<string, DiscourseLead[]> = {
       cluster: 'Cluster A',
       refs: ['E1', 'K6'],
       summaryEn:
-        'Same Brazil–Korea judicial/fake-news thread motivated the PL 2630 ↔ AI Act comparative pattern.',
+        'Same Brazil–Korea judicial/fake-news thread motivated the comparison of Brazil’s Bill 2630 with Korea’s Network Act.',
       summaryKo:
-        '동일 브라질–한국 사법/가짜뉴스 스레드가 PL 2630 ↔ AI법 비교 패턴을 촉발.',
+        '동일 브라질–한국 사법/가짜뉴스 스레드가 브라질 법안 2630호와 정보통신망법의 비교로 이어짐.',
       exampleUrl: 'https://x.com/viiv_333/status/2044240680680337768',
     },
   ],
@@ -184,17 +153,6 @@ export const PILOT_DISCOURSE_LEADS: Record<string, DiscourseLead[]> = {
         'Multilateral tax-governance discourse on Korea’s middle-power broker role surfaced CRS/AEOI implementation timing.',
       summaryKo:
         '한국 중견국 조세 거버넌스 담론이 CRS/AEOI 이행 시점을 표면화.',
-    },
-  ],
-  'eu-ai-office-1': [
-    {
-      cluster: 'Cluster B — EU institutional',
-      refs: ['K4', 'E4'],
-      summaryEn:
-        'EU AI Office / DSA NGO-pressure discourse (Avaaz thread) and KCI norm-transfer papers led to re-checking Korea’s National AI Committee mirror.',
-      summaryKo:
-        'EU AI Office·DSA NGO 압력 담론(Avaaz)과 KCI 규범 이전 논문이 국가인공지능위원회 거울 구조 재대조로 이어짐.',
-      exampleUrl: 'https://threadreaderapp.com/thread/1997724099464897020.html',
     },
   ],
   'automotive-cyber-1': [

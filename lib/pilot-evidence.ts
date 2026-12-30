@@ -2,6 +2,10 @@
 import { getPilotCitations, longestGlobalQuote, longestKoreanQuote } from '@/lib/pilot-echo-evidence';
 import { PILOT_PATTERN_IDS, type PilotPatternId } from '@/lib/pilot-patterns';
 
+export const MIN_GLOBAL_QUOTE = 100;
+/** Korean says as much in fewer characters. */
+export const MIN_KOREAN_QUOTE = 60;
+
 export interface PilotEvidenceValidation {
   patternId: string;
   ok: boolean;
@@ -27,11 +31,11 @@ export function validatePilotEvidence(patternId: PilotPatternId): PilotEvidenceV
 
   const global = longestGlobalQuote(citations);
   const korean = longestKoreanQuote(citations);
-  const hasGlobalQuote = (global?.quote.trim().length ?? 0) >= 100;
-  const hasKoreanQuote = ((korean?.quoteKo ?? korean?.quote)?.trim().length ?? 0) >= 100;
+  const hasGlobalQuote = (global?.quote.trim().length ?? 0) >= MIN_GLOBAL_QUOTE;
+  const hasKoreanQuote = ((korean?.quoteKo ?? korean?.quote)?.trim().length ?? 0) >= MIN_KOREAN_QUOTE;
 
-  if (!hasGlobalQuote) errors.push('missing substantive global-source quote (≥100 chars)');
-  if (!hasKoreanQuote) errors.push('missing substantive Korean-source quote (≥100 chars)');
+  if (!hasGlobalQuote) errors.push(`missing substantive global-source quote (≥${MIN_GLOBAL_QUOTE} chars)`);
+  if (!hasKoreanQuote) errors.push(`missing substantive Korean-source quote (≥${MIN_KOREAN_QUOTE} chars)`);
 
   return {
     patternId,

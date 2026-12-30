@@ -11,7 +11,6 @@ import { matrixKoreaRows } from '@/lib/matrix-korea-proof';
 import { EVIDENCE_LABELS, type ConfidenceTier } from '@/lib/confidence-tier';
 import { NAV, OTHER_PAGES } from '@/lib/navigation';
 import { researchFacts, type ResearchFacts } from '@/lib/research-facts';
-import { globalStandardsSummary, type GlobalStandardsSummary } from '@/lib/global-standards';
 import type { FacingRecord, HomeData } from '@/lib/home-data';
 
 /* ── How-it-works steps ────────────────────────────────────── */
@@ -39,74 +38,74 @@ const steps = [
 /* ── The Kelly chain: 10 governance networks condensed to 5 moves ───────── */
 const chain = [
   {
-    titleEn: 'Seed',
-    titleKo: '씨앗',
-    descEn: 'Advocacy and research networks propose an idea and build the evidence for it.',
-    descKo: '옹호·연구 네트워크가 아이디어를 제시하고 근거를 쌓습니다.',
+    titleEn: 'An idea starts',
+    titleKo: '생각이 시작된다',
+    descEn: 'Campaign groups and researchers propose an idea and gather evidence for it.',
+    descKo: '시민단체와 연구자가 생각을 제안하고 근거를 모읍니다.',
   },
   {
-    titleEn: 'Set',
-    titleKo: '고정',
-    descEn: 'Policy bodies and standard-setters write it into frameworks and soft-law standards.',
-    descKo: '정책·기준 설정 기구가 이를 프레임워크와 연성법 표준으로 굳힙니다.',
+    titleEn: 'It becomes a standard',
+    titleKo: '표준이 된다',
+    descEn: 'Global bodies write it into guidelines and shared standards.',
+    descKo: '국제기구가 이를 지침과 공통 표준으로 씁니다.',
   },
   {
-    titleEn: 'Define',
-    titleKo: '정의',
-    descEn: 'Treaty bodies and expert committees settle its interpretation and train officials in it.',
-    descKo: '조약기구·전문가 위원회가 「올바른」 해석을 고정하고 관료를 교육합니다.',
+    titleEn: 'Experts explain it',
+    titleKo: '전문가가 풀이한다',
+    descEn: 'Expert committees decide what it means and train officials.',
+    descKo: '전문가 위원회가 뜻을 정하고 공무원을 교육합니다.',
   },
   {
-    titleEn: 'Embed',
-    titleKo: '내재화',
-    descEn: 'It enters Korean statutes and agency rules, and compliance is then scored.',
-    descKo: '한국의 법령·기관 규칙이 되고, 채점표가 이행을 평가합니다.',
+    titleEn: 'It enters Korean law',
+    titleKo: '한국 법에 들어온다',
+    descEn: 'It becomes part of Korean laws and agency rules, and progress is then scored.',
+    descKo: '한국 법령과 기관 규칙의 일부가 되고, 이행 정도를 평가받습니다.',
   },
   {
-    titleEn: 'Lock in',
-    titleKo: '고리 닫기',
-    descEn: 'Courts, treaty bodies and funding conditions maintain it.',
-    descKo: '법원·조약기구·자금이 이 모든 것을 유지합니다.',
+    titleEn: 'It stays',
+    titleKo: '자리를 잡는다',
+    descEn: 'Courts, treaty committees and funding conditions keep it in place.',
+    descKo: '법원, 조약 위원회, 자금 조건이 이를 유지합니다.',
   },
 ];
 
-/* ── Recurring diffusion mechanisms (plain-language, from the glossary) ──── */
+/* ── Common ways an idea arrives, in plain words ──── */
 const mechanisms = [
   {
-    termEn: 'Soft law',
-    termKo: '연성법',
-    defEn: 'Non-binding guidelines and frameworks that still become the default.',
-    defKo: '구속력은 없지만 사실상 기본값이 되는 가이드라인·프레임워크.',
+    termEn: 'Rules that are not binding',
+    termKo: '구속력 없는 규칙',
+    defEn: 'Guidelines that no one is forced to follow, but most end up following (soft law).',
+    defKo: '꼭 따라야 하는 것은 아니지만 대부분 따르게 되는 지침 (연성법).',
   },
   {
-    termEn: 'Epistemic communities',
-    termKo: '인식 공동체',
-    defEn: 'Expert networks, such as central bankers and regulators, that share methods across borders.',
-    defKo: '중앙은행가·규제당국 등 같은 각본을 국경 너머로 옮기는 전문가 네트워크.',
+    termEn: 'Expert networks',
+    termKo: '전문가 네트워크',
+    defEn: 'Specialists, such as central bankers and regulators, who share methods across borders.',
+    defKo: '중앙은행가나 규제 담당자처럼 국경을 넘어 방법을 나누는 전문가들.',
   },
   {
-    termEn: 'Emulation',
-    termKo: '모방',
-    defEn: 'Copying what peer countries and global bodies have already adopted.',
-    defKo: '동료 국가·국제기구가 이미 채택한 것을 따라 함.',
+    termEn: 'Copying other countries',
+    termKo: '다른 나라 따라 하기',
+    defEn: 'Adopting what similar countries and global bodies already use.',
+    defKo: '비슷한 나라와 국제기구가 이미 쓰는 것을 받아들임.',
   },
   {
-    termEn: 'Coercion via standards',
-    termKo: '표준을 통한 강제',
-    defEn: 'Voluntary standards that become audit and disclosure requirements in practice.',
-    defKo: '기업이 비용을 치르는 감사·공시로 굳어지는 「자율」 표준.',
+    termEn: 'Pressure through standards',
+    termKo: '표준을 통한 압력',
+    defEn: 'Voluntary standards that become audit and reporting requirements in practice.',
+    defKo: '자율 표준이 실제로는 감사와 보고 의무가 됨.',
   },
   {
-    termEn: 'Policy learning',
-    termKo: '정책 학습',
-    defEn: "Studying and importing another country's successful policy.",
-    defKo: '다른 국가의 성공한 정책을 학습하여 도입.',
+    termEn: 'Learning from other countries',
+    termKo: '다른 나라에서 배우기',
+    defEn: 'Studying a policy that worked elsewhere and bringing it home.',
+    defKo: '다른 나라에서 효과가 있던 정책을 살펴보고 들여옴.',
   },
   {
-    termEn: 'Judicial dialogue',
-    termKo: '사법 대화',
-    defEn: 'Korean courts citing international rulings, embedding global norms into national law.',
-    defKo: '한국 법원이 국제 판결을 인용하여 글로벌 규범을 국내법에 내재화.',
+    termEn: 'Courts citing foreign rulings',
+    termKo: '외국 판결 인용',
+    defEn: 'Korean courts referring to international rulings in their own decisions.',
+    defKo: '한국 법원이 판결에서 국제 판결을 참고함.',
   },
 ];
 
@@ -163,57 +162,17 @@ function PartHead({ children, ko }: { children: string; ko?: boolean }) {
 }
 
 /** The measured facts shown in the "solid facts" teaser — derived from researchFacts(). */
-function factRows(facts: ResearchFacts, isEnglish: boolean) {
-  const lag = facts.medianLagYears;
-  const lagLabel = isEnglish ? 'Median first-mover lag' : '선행 시차 중앙값';
-  const lagValue = lag === null
-    ? (isEnglish ? 'not computable yet' : '아직 계산 불가')
-    : `${lag} ${isEnglish ? 'years' : '년'} (${facts.lagged} of ${facts.total} patterns)`;
-  const initLabel = isEnglish ? 'Tier-A patterns naming their initiator' : '시작 주체를 명시한 A등급 패턴';
-  const initValue = `${facts.tierAWithInitiator} of ${facts.tierAPatterns} — across ${facts.programs} programs and ${facts.intermediaries} intermediaries`;
-  const clusterLabel = isEnglish ? 'Theme clusters partitioning the corpus' : '코퍼스를 나누는 테마 클러스터';
-  const clusterValue = `${facts.clusters} clusters — every pattern assigned`;
-  const diffLabel = isEnglish ? 'Patterns with both sources checked' : '양쪽 출처 확인된 패턴';
+function factRows(facts: ResearchFacts, bothChecked: number, isEnglish: boolean) {
+  const initLabel = isEnglish ? 'Tier A patterns that name who was involved' : '관련 주체가 적힌 A등급 패턴';
+  const initValue = isEnglish ? `${facts.tierAWithInitiator} of ${facts.tierAPatterns}` : `${facts.tierAPatterns}건 중 ${facts.tierAWithInitiator}건`;
+  const clusterLabel = isEnglish ? 'Groups of similar patterns' : '비슷한 패턴 묶음';
+  const clusterValue = `${facts.clusters}`;
+  const checkedLabel = isEnglish ? 'Patterns with both sources checked' : '양쪽 출처 확인된 패턴';
   return [
-    { n: '1', label: lagLabel, value: lagValue },
-    { n: '2', label: initLabel, value: initValue },
-    { n: '3', label: clusterLabel, value: clusterValue },
-    { n: '4', label: diffLabel, value: isEnglish ? `the ${facts.lagged} lagged patterns are the diffusion measurement` : `시차가 계산된 ${facts.lagged}건이 곧 확산 측정값` },
+    { n: '1', label: initLabel, value: initValue },
+    { n: '2', label: clusterLabel, value: clusterValue },
+    { n: '3', label: checkedLabel, value: isEnglish ? `${bothChecked} of ${facts.total}` : `${facts.total}건 중 ${bothChecked}건` },
   ];
-}
-
-/** One block of standing-standard rows (home section). */
-function StandardBlock({
-  title,
-  note,
-  items,
-  isEnglish,
-  lagFormat,
-}: {
-  title: string;
-  note: string;
-  items: GlobalStandardsSummary['koreaLed'];
-  isEnglish: boolean;
-  lagFormat: (lagYears: number) => string;
-}) {
-  if (items.length === 0) return null;
-  return (
-    <div>
-      <dt className="font-semibold text-ink-100">{title}</dt>
-      <dd className="text-ink-500 text-sm">{note}</dd>
-      <ul className="mt-2 space-y-1.5">
-        {items.map((o) => (
-          <li key={o.id} className="grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-2">
-            <span className="font-mono-num text-ink-500 shrink-0">{lagFormat(o.lagYears)}</span>
-            <span className="min-w-0">
-              <Link href={`/pattern/${o.id}`} className="text-link">{o.title}</Link>
-              {o.koreanLaw && <span className="text-ink-500"> — {o.koreanLaw}</span>}
-            </span>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
 }
 
 export function HomeContent({ data }: { data: HomeData }) {
@@ -246,7 +205,6 @@ export function HomeContent({ data }: { data: HomeData }) {
   const { isEnglish } = useLocale();
   const [latestChange, setLatestChange] = useState<{ date: string; title: string } | null>(null);
   const facts: ResearchFacts = useMemo(() => researchFacts(), []);
-  const standards: GlobalStandardsSummary = useMemo(() => globalStandardsSummary(), []);
 
   useEffect(() => {
     fetch('/changelog.json')
@@ -264,7 +222,6 @@ export function HomeContent({ data }: { data: HomeData }) {
     { en: 'Both sources checked', ko: '양쪽 출처 확인', value: data.bothChecked },
     { en: 'Global bodies', ko: '글로벌 기관', value: data.origins },
     { en: 'Korean agencies', ko: '한국 기관', value: data.agencies },
-    { en: 'Median adoption gap (years)', ko: '도입 시차 중앙값(년)', value: data.gaps.median },
     { en: 'Forecasts, our estimates', ko: '예측(자체 추정)', value: data.forecastTotal },
   ];
 
@@ -471,14 +428,12 @@ export function HomeContent({ data }: { data: HomeData }) {
           className="pb-16 lg:pb-24"
           left={
             <>
-              <h2 id="contents-title" className="facing-head pt-4 lg:text-[1.5rem]">{isEnglish ? 'Contents by policy area' : '정책 분야별 차례'}</h2>
+              <h2 id="contents-title" className="facing-head pt-4 lg:text-[1.5rem]">{isEnglish ? 'Browse by topic' : '주제별로 보기'}</h2>
               <ul className="mt-4">
                 {data.areas.map((a) => (
                   <li key={a.id}>
                     <Link href={`/tracker?category=${a.id}`} className="group flex min-h-[2.25rem] items-baseline gap-2 hover:text-signal-primary">
-                      <span>{a.label}</span>
-                      <span aria-hidden className="min-w-4 flex-1 translate-y-[-0.2em] border-b border-dotted border-ink-700" />
-                      <span className="font-mono-num">{a.count}</span>
+                      <span>{isEnglish ? a.label : a.labelKo}</span>
                     </Link>
                   </li>
                 ))}
@@ -534,11 +489,11 @@ export function HomeContent({ data }: { data: HomeData }) {
           className="pb-14 lg:pb-20"
           left={
             <>
-              <PartHead>{isEnglish ? 'Why Korean law echoes global agendas' : '왜 한국 법에 글로벌 의제가 나타나는가'}</PartHead>
+              <PartHead>{isEnglish ? 'How a global idea reaches Korean law' : '글로벌 생각이 한국 법에 들어오는 과정'}</PartHead>
               <p className="mt-3 text-ink-400">
                 {isEnglish
-                  ? 'Soft law from UN, OECD, BIS and EU bodies reaches Korean statutes through expert and agency networks, sometimes with its wording largely intact. The process can be described in five stages.'
-                  : 'UN·OECD·BIS·EU의 연성법은 전문가·기관 네트워크를 거쳐 한국 법령에 도달하며, 표현이 거의 그대로 남는 경우도 있습니다. 그 과정은 다섯 단계로 설명할 수 있습니다.'}
+                  ? 'Guidelines from the UN, OECD, BIS and EU reach Korean law through experts and government agencies, sometimes with much of the wording unchanged. It often happens in five steps.'
+                  : 'UN·OECD·BIS·EU의 지침은 전문가와 정부 기관을 거쳐 한국 법에 들어오며, 표현이 거의 그대로 남기도 합니다. 흔히 다섯 단계를 거칩니다.'}
               </p>
               <ol className="mt-5 space-y-3">
                 {chain.map((s, i) => (
@@ -555,13 +510,12 @@ export function HomeContent({ data }: { data: HomeData }) {
           }
           right={
             <>
-              <PartHead>{isEnglish ? 'Recurring mechanisms' : '반복되는 메커니즘'}</PartHead>
+              <PartHead>{isEnglish ? 'Common ways it happens' : '흔한 경로'}</PartHead>
               <dl className="mt-3 space-y-3">
                 {mechanisms.map((m) => (
                   <div key={m.termEn}>
                     <dt className="inline font-semibold">
-                      {isEnglish ? m.termEn : m.termKo}{' '}
-                      <span lang={isEnglish ? 'ko' : undefined} className="text-[0.9em] font-normal text-ink-500">{isEnglish ? m.termKo : m.termEn}</span>
+                      {isEnglish ? m.termEn : m.termKo}
                     </dt>
                     <dd className="text-ink-400">{isEnglish ? m.defEn : m.defKo}</dd>
                   </div>
@@ -583,14 +537,14 @@ export function HomeContent({ data }: { data: HomeData }) {
           className="pb-14 lg:pb-20"
           left={
             <>
-              <PartHead>{isEnglish ? 'The solid facts' : '확실한 사실'}</PartHead>
+              <PartHead>{isEnglish ? 'About this record' : '이 기록에 대하여'}</PartHead>
               <p className="mt-3 text-ink-400">
                 {isEnglish
-                  ? 'Every figure below is computed from the corpus at build time, and each rests on a named study — not on impression.'
-                  : '아래 숫자는 전부 빌드 때 코퍼스로부터 계산되며, 각각 이름 있는 연구에 근거합니다. 인상이 아니라 측정입니다.'}
+                  ? 'Every figure below is counted from the record each time the site is built.'
+                  : '아래 숫자는 사이트를 만들 때마다 기록에서 직접 셉니다.'}
               </p>
               <dl className="mt-5 space-y-3">
-                {factRows(facts, isEnglish).map((f) => (
+                {factRows(facts, data.bothChecked, isEnglish).map((f) => (
                   <div key={f.label} className="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-2">
                     <span className="font-mono-num text-ink-500">{f.n}</span>
                     <p>
@@ -627,82 +581,14 @@ export function HomeContent({ data }: { data: HomeData }) {
         />
       </section>
 
-      {/* ═══════ STANDING STANDARDS: grouped by how Korea responded ═══════ */}
-      <section id="standing-standards" className="scroll-mt-20">
-        <Spread
-          rule
-          sides="loose"
-          className="pb-14 lg:pb-20"
-          left={
-            <>
-              <PartHead>{isEnglish ? 'Standing global standards' : '상설 글로벌 표준'}</PartHead>
-              <p className="mt-3 text-ink-400">
-                {isEnglish
-                  ? 'The standing global standards — conventions, benchmarks, treaties — that Korean law and policy adopt. Grouped by how Korea responded.'
-                  : '한국 법령과 정책이 채택하는 상설 글로벌 표준 — 협정, 기준, 조약. 한국이 어떻게 대응했는지로 나눕니다.'}
-              </p>
-              <dl className="mt-5 space-y-4">
-                <StandardBlock
-                  title={isEnglish ? 'Korea set the standard first' : '한국이 먼저 기준을 만들었다'}
-                  note={isEnglish ? 'Korea wrote the law before the standard took hold globally.' : '글로벌 기준이 굳어지기 전에 한국이 먼저 법을 만들었습니다.'}
-                  items={standards.koreaLed}
-                  isEnglish={isEnglish}
-                  lagFormat={(n) => (n < 0
-                    ? (isEnglish ? `${Math.abs(n)}y Korea first` : `한국 ${Math.abs(n)}년 선행`)
-                    : (isEnglish ? 'same year' : '같은 해'))}
-                />
-                <StandardBlock
-                  title={isEnglish ? 'The long waits' : '긴 기다림'}
-                  note={isEnglish ? 'Standards 50+ years in the making before Korean law caught up.' : '한국법이 따라잡기까지 50년 이상 걸린 표준들입니다.'}
-                  items={standards.longWaits}
-                  isEnglish={isEnglish}
-                  lagFormat={(n) => (isEnglish ? `${n}y lag` : `${n}년 시차`)}
-                />
-              </dl>
-              <p className="mt-5 text-sm">
-                <Link href="/ledger" className="text-link">
-                  {isEnglish ? `${standards.measured} of ${standards.total} patterns measured → the Ledger` : `${standards.total}건 중 ${standards.measured}건 측정됨 → 원장 보기`}
-                </Link>
-              </p>
-            </>
-          }
-          right={
-            <>
-              <PartHead>{isEnglish ? 'Adopted in the same year' : '같은 해에 바로 채택'}</PartHead>
-              <p className="mt-3 text-ink-400">
-                {isEnglish
-                  ? 'Global standards Korea adopted in the very same year they took effect — the sharpest echoes in the record.'
-                  : '글로벌 표준이 시행된 해에 한국이 바로 채택한 사례 — 기록에서 가장 예리한 메아리.'}
-              </p>
-              <ul className="mt-4 space-y-2">
-                {standards.sameYear.slice(0, 8).map((o) => (
-                  <li key={o.id} className="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-2">
-                    <span className="font-mono-num text-ink-500">0</span>
-                    <p>
-                      <Link href={`/pattern/${o.id}`} className="text-link">{o.title}</Link>
-                      {o.koreanLaw && <span className="text-ink-500"> — {o.koreanLaw}</span>}
-                    </p>
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-5 text-sm">
-                <Link href="/ledger" className="text-link">
-                  {isEnglish ? `All ${standards.sameYear.length} same-year adoptions` : `같은 해 채택 ${standards.sameYear.length}건 전체`}
-                </Link>
-              </p>
-            </>
-          }
-        />
-      </section>
-
       {/* Full width: the ten networks are a table, not a pair. */}
       <section id="matrix" className="page scroll-mt-20 pb-16 lg:pb-24">
         <div className="doc-section">
-          <h2 className="section-title">{isEnglish ? 'The ten networks and their Korean evidence' : '10개 네트워크와 한국 실증'}</h2>
+          <h2 className="section-title">{isEnglish ? 'Who carries an idea into Korean law' : '누가 생각을 한국 법으로 옮기는가'}</h2>
           <p className="mb-5 mt-2 text-ink-500">
             {isEnglish
-              ? 'Framework: James P. Kelly III. Figures are patterns recorded per network. Open a row for the evidence.'
-              : '틀: James P. Kelly III. 숫자는 네트워크별 패턴 수입니다. 행을 열면 근거가 보입니다.'}
+              ? 'Ten kinds of groups, based on a framework by James P. Kelly III. Open a row for Korean examples.'
+              : 'James P. Kelly III의 틀을 바탕으로 나눈 열 가지 집단입니다. 행을 열면 한국 사례가 보입니다.'}
           </p>
           <div className="ruled">
             {matrixKoreaRows.map((row, i) => {
@@ -712,14 +598,14 @@ export function HomeContent({ data }: { data: HomeData }) {
                   <summary className="list-none cursor-pointer flex items-baseline gap-3 py-3 [&::-webkit-details-marker]:hidden">
                     <span className="shrink-0 w-7 text-ink-500 font-mono-num">{row.n}</span>
                     <div className="min-w-0 flex-1 sm:grid sm:grid-cols-[14rem_minmax(0,1fr)] sm:gap-4">
-                      <div className="font-semibold text-ink-100 group-hover:underline underline-offset-4">{row.title}</div>
-                      <div className="text-ink-400">{row.role}</div>
+                      <div className="font-semibold text-ink-100 group-hover:underline underline-offset-4">{isEnglish ? row.name : row.nameKo}</div>
+                      <div className="text-ink-400">{isEnglish ? row.role : row.roleKo}</div>
                     </div>
-                    <span className="shrink-0 w-10 text-right text-ink-100 font-mono-num">{net.count}</span>
                     <ChevronDown className="shrink-0 self-center w-4 h-4 text-ink-500 transition-transform duration-200 group-open:rotate-180" aria-hidden />
                   </summary>
 
                   <div className="pl-10 pb-6 space-y-4 max-w-[46rem] text-readable text-ink-300">
+                    <p className="text-sm text-ink-500">{isEnglish ? `Kelly’s term: ${row.title}` : `켈리의 용어: ${row.title}`}</p>
                     <p>{row.koreaProof}</p>
                     {!isEnglish && <p>{row.koreaProofKo}</p>}
                     <p>
@@ -736,7 +622,7 @@ export function HomeContent({ data }: { data: HomeData }) {
                         {net.count > 4 && (
                           <li>
                             <Link href={`/tracker?category=${net.firstArea}`} className="text-link">
-                              {isEnglish ? `${net.count - 4} more in all patterns` : `전체 목록에서 ${net.count - 4}건 더 보기`}
+                              {isEnglish ? 'More in all patterns' : '전체 목록에서 더 보기'}
                             </Link>
                           </li>
                         )}

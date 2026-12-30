@@ -8,17 +8,14 @@ describe('researchFacts', () => {
 
   it('computes corpus figures from the same summaries the Ledger renders', () => {
     expect(facts.total).toBeGreaterThan(500);
-    expect(facts.lagged).toBeGreaterThan(0);
-    expect(facts.lagged).toBeLessThanOrEqual(facts.total);
-    expect(facts.medianLagYears).toBeGreaterThanOrEqual(0);
     expect(facts.tierAWithInitiator).toBeLessThanOrEqual(facts.tierAPatterns);
     expect(facts.clusters).toBe(14);
   });
 
   it('carries a named study for each playbook citation, each with a DOI or canonical URL', () => {
-    // Golder & Mina (2021), Kelly (2008), Lee & Strang (2006), Haas (1992):
+    // Kelly (2008), Lee & Strang (2006), Haas (1992):
     // every study in RESEARCH_PLAYBOOK §1b must surface on the site.
-    expect(facts.citations.length).toBeGreaterThanOrEqual(4);
+    expect(facts.citations.length).toBe(3);
     const urls = facts.citations.map((c) => c.url);
     expect(new Set(urls).size, 'citation URLs must be unique').toBe(urls.length);
     for (const c of facts.citations) {
@@ -50,7 +47,6 @@ describe('researchFacts', () => {
 
   it('produces a headline block whose strings embed the derived figures', () => {
     const h = researchHeadline(facts);
-    expect(h.laggedOfTotal).toBe(`${facts.lagged} / ${facts.total}`);
     expect(h.tierAWithInitiator).toBe(`${facts.tierAWithInitiator} / ${facts.tierAPatterns}`);
     expect(h.programs).toBeGreaterThan(0);
     expect(h.intermediaries).toBeGreaterThan(0);

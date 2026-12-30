@@ -38,12 +38,9 @@ describe('pattern-quote-bank', () => {
   });
 
   it('resolves dual ids the same way enrichment does (p.id then echoData.id)', () => {
-    // Prefer list id when both packs exist.
-    expect(quoteBank['ai-1']).toBeDefined();
-    expect(quoteBank['ai-001']).toBeDefined();
-    expect(resolveQuotePack('ai-1', 'ai-001')).toBe(quoteBank['ai-1']);
-
-    // Fall through to echo id when list id has no pack.
-    expect(resolveQuotePack('__missing_list_id__', 'ai-001')).toBe(quoteBank['ai-001']);
+    const listed = patterns.find((p) => quoteBank[p.id])!.id;
+    const other = Object.keys(quoteBank).find((id) => id !== listed)!;
+    expect(resolveQuotePack(listed, other)).toBe(quoteBank[listed]);
+    expect(resolveQuotePack('__missing_list_id__', other)).toBe(quoteBank[other]);
   });
 });

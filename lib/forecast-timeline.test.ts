@@ -2,11 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { predictedPatterns } from '@/app/lib/predictedPatterns';
 import { FORECAST_REVIEW } from '@/lib/forecast-review';
 import {
+  FORECAST_RECHECK,
   FORECAST_REVIEWED_ON,
   FORECAST_WRITTEN_ON,
   forecastTimeline,
   forecastTimelineSummary,
-  isSettled,
   shippedTimeline,
   shippedWatchlist,
   windowReaches,
@@ -24,6 +24,8 @@ describe('forecast timeline', () => {
 
   it('never reviews a forecast before it was written', () => {
     expect(FORECAST_REVIEWED_ON >= FORECAST_WRITTEN_ON).toBe(true);
+    expect(FORECAST_RECHECK.on >= FORECAST_REVIEWED_ON).toBe(true);
+    for (const id of FORECAST_RECHECK.ids) expect(FORECAST_REVIEW[id], id).toBeTruthy();
   });
 
   it('parses year windows and reaches by interval, not by literal', () => {
@@ -37,62 +39,45 @@ describe('forecast timeline', () => {
     expect(windowReaches('no year here', 2027)).toBe(false);
   });
 
-  it('counts the settled verdicts consistently', () => {
-    expect(isSettled('passed')).toBe(true);
-    expect(isSettled('contradicted')).toBe(true);
-    expect(isSettled('adopted')).toBe(false);
-    expect(isSettled('unsupported')).toBe(false);
-  });
-
   it('builds a timeline entry per forecast with its review verdict', () => {
     const timeline = shippedTimeline();
     expect(timeline.map((t) => t.id)).toEqual(Object.keys(FORECAST_REVIEW).sort());
     for (const t of timeline) expect(t.review).toBe(FORECAST_REVIEW[t.id]);
   });
 
-  it('summarises the track record', () => {
+  it('puts every forecast in one of four groups', () => {
     const s = forecastTimelineSummary();
     expect(s.total).toBe(31);
-    expect(s.passed).toBe(7);
-    expect(s.adopted).toBe(6);
+    expect(s.passed).toBe(8);
+    expect(s.adopted).toBe(5);
     expect(s.contradicted).toBe(10);
     expect(s.unsupported).toBe(8);
-    expect(s.cameReal).toBe(13);
-    expect(s.settled).toBe(17);
+    expect(s.passed + s.adopted + s.contradicted + s.unsupported).toBe(s.total);
   });
 
-  it('puts the adopted six inside their expected windows', () => {
-    // cameReal = passed + adopted; every one must have a window we can check
-    const real = shippedTimeline().filter((t) => t.review === 'passed' || t.review === 'adopted');
-    expect(real).toHaveLength(13);
-    for (const t of real) expect(windowYears(t.estimatedWindow).length, t.id).toBeGreaterThan(0);
+  it('names a window for every open or adopted forecast', () => {
+    for (const t of shippedTimeline().filter((f) => f.review === 'passed' || f.review === 'adopted'))
+      expect(windowYears(t.estimatedWindow).length, t.id).toBeGreaterThan(0);
   });
 });
 
 describe('forecast watchlist', () => {
-  it('2027 watchlist holds only unsettled forecasts reaching 2027', () => {
+  it('2027 watchlist leaves out everything adopted or contradicted', () => {
     const watch = shippedWatchlist(2027);
-    expect(watch.length).toBeGreaterThan(0);
+    expect(watch).toHaveLength(13);
     for (const f of watch) {
-      expect(isSettled(FORECAST_REVIEW[f.id]), f.id).toBe(false);
+      expect(['passed', 'unsupported'], f.id).toContain(FORECAST_REVIEW[f.id]);
       expect(windowTouches([f], 2027), f.id).toHaveLength(1);
     }
   });
 
-  it('watchlistFor matches windowTouches minus settled, exactly', () => {
-    for (const year of [2026, 2027, 2028, 2030]) {
-      const expected = windowTouches(predictedPatterns, year).filter((f) => !isSettled(FORECAST_REVIEW[f.id]));
-      expect(watchlistFor(predictedPatterns, year).map((f) => f.id)).toEqual(expected.map((f) => f.id));
-    }
-  });
-
-  it('the 2027 watchlist carries the unsettled high-likelihood finance items', () => {
+  it('the 2027 watchlist carries the high-likelihood finance items', () => {
     const ids = shippedWatchlist(2027).map((f) => f.id);
     expect(ids).toContain('pred-defi-kyc-aml'); // high, 2027–2029, unsupported
   });
 
   it('generic binding works on any subset', () => {
-    const subset = predictedPatterns.filter((f) => f.id === 'pred-cbam'); // passed, 2026–2029
+    const subset = predictedPatterns.filter((f) => f.id === 'pred-crypto-tax-carf'); // adopted, 2026–2027
     expect(watchlistFor(subset, 2027)).toEqual([]);
     expect(windowTouches(subset, 2027)).toHaveLength(1);
   });

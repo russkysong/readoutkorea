@@ -31,9 +31,9 @@ describe('ministryOf', () => {
   it('collapses agency variants to one canonical ministry', () => {
     const a = ministryOf('과학기술정보통신부');
     const b = ministryOf('과학기술정보통신부 (Ministry of Science and ICT)');
-    expect(a?.en).toBe('Ministry of Science and ICT');
+    expect(a?.common).toBe('Ministry of Science and ICT');
     expect(b?.en).toBe(a?.en);
-    expect(a?.short).toBe('MSIT');
+    expect(a?.ko).toBe('과학기술정보통신부');
   });
 
   it('returns null for empty agency', () => {

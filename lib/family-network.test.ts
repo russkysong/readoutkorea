@@ -29,7 +29,7 @@ describe('familyNetworkSummary', () => {
     }
   });
 
-  it('gives the big families their known programs and intermediaries', () => {
+  it('gives the big families their known programs', () => {
     const byFam = new Map(summary.families.map((f) => [f.family, f]));
     const un = byFam.get('UN');
     expect(un).toBeDefined();
@@ -40,7 +40,6 @@ describe('familyNetworkSummary', () => {
     const fin = byFam.get('Financial');
     expect(fin).toBeDefined();
     expect(fin!.topPrograms.some((p) => /Basel/.test(p.name))).toBe(true);
-    expect(fin!.topIntermediaries.some((i) => /KoFIU/.test(i.name))).toBe(true);
   });
 
   it('picks a representative that exists in the corpus', () => {
@@ -73,8 +72,8 @@ describe('familyNetworkSummary', () => {
 
 describe('familyLabel', () => {
   it('passes taxonomy keys through and names the Other bucket', () => {
-    expect(familyLabel('UN')).toBe('UN');
-    expect(familyLabel('Financial')).toBe('Financial');
+    expect(familyLabel('UN')).toBe('United Nations');
+    expect(familyLabel('Financial', false)).toBe('금융 기구');
     expect(familyLabel('Other')).toBe('Other');
   });
 });

@@ -1,5 +1,6 @@
 'use client';
 
+import { influenceRouteNames } from '@/lib/influence-routes';
 import { useState } from 'react';
 import { useLocale } from '@/lib/locale-context';
 import type { EnrichedPattern } from '@/lib/pattern-enrichment';
@@ -11,10 +12,10 @@ import TierBadge from '@/components/TierBadge';
 // free-text input, so retrieved text can never act as instructions.
 
 const TIER_LABEL_EN: Record<string, string> = {
-  A: 'verified echo', B: 'probable echo', C: 'suggestive similarity', D: 'weak signal',
+  A: 'documented link', B: 'likely link', C: 'similar wording', D: 'weak match',
 };
 const TIER_LABEL_KO: Record<string, string> = {
-  A: '검증된 패턴', B: '개연성 있는 패턴', C: '유사성 시사', D: '약한 신호',
+  A: '문서로 확인된 연결', B: '가능성 높은 연결', C: '비슷한 표현', D: '약한 일치',
 };
 
 type QKey = 'why' | 'sources' | 'weak' | 'first' | 'flow' | 'scored';
@@ -98,9 +99,9 @@ export default function EvidenceQA({ pattern, verificationNotes, globalArchived,
             <span className="text-ink-400">{tierLabel}</span>
           </p>
           <ul className="space-y-1 text-ink-400">
-            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Semantic' : '의미'}</span>{EVIDENCE_LABELS.semantic[sc.semantic][lang]}</li>
-            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Temporal' : '시점'}</span>{EVIDENCE_LABELS.temporal[sc.temporal][lang]}</li>
-            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Linkage' : '연결'}</span>{EVIDENCE_LABELS.linkage[sc.linkage][lang]}</li>
+            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Wording' : '표현'}</span>{EVIDENCE_LABELS.semantic[sc.semantic][lang]}</li>
+            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Timing' : '시점'}</span>{EVIDENCE_LABELS.temporal[sc.temporal][lang]}</li>
+            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Connection' : '연결'}</span>{EVIDENCE_LABELS.linkage[sc.linkage][lang]}</li>
           </ul>
           {pattern.echoData?.notes && (
             <p>{isEnglish ? pattern.echoData.notes : pattern.agendaArc?.reasoningEchoKo ?? pattern.echoData.notes}</p>
@@ -174,11 +175,11 @@ export default function EvidenceQA({ pattern, verificationNotes, globalArchived,
       {open === 'flow' && (
         <AnswerBlock>
           <p>
-            <span className="text-ink-500 mr-2">{isEnglish ? 'Linkage' : '연결'}</span>
+            <span className="text-ink-500 mr-2">{isEnglish ? 'Connection' : '연결'}</span>
             {EVIDENCE_LABELS.linkage[sc.linkage][lang]}
           </p>
           {pattern.influenceMechanism.length > 0 && (
-            <p>{pattern.influenceMechanism.join(', ')}</p>
+            <p>{influenceRouteNames(pattern.influenceMechanism, isEnglish).join(', ')}</p>
           )}
           {mech && (mech.citations?.length || mech.committeeOverlap?.length || mech.publicComments?.length || mech.intermediaries?.length) ? (
             <ul className="space-y-1 text-ink-400">
@@ -282,9 +283,9 @@ export default function EvidenceQA({ pattern, verificationNotes, globalArchived,
               : '등급은 세 가지 독립적 증거 축 — 의미 정렬, 시점 선행, 메커니즘 연결 — 을 삼각측량합니다. 이 패턴의 평가:'}
           </p>
           <ul className="space-y-1 text-ink-400">
-            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Semantic' : '의미'}</span>{EVIDENCE_LABELS.semantic[sc.semantic][lang]}</li>
-            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Temporal' : '시점'}</span>{EVIDENCE_LABELS.temporal[sc.temporal][lang]}</li>
-            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Linkage' : '연결'}</span>{EVIDENCE_LABELS.linkage[sc.linkage][lang]}</li>
+            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Wording' : '표현'}</span>{EVIDENCE_LABELS.semantic[sc.semantic][lang]}</li>
+            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Timing' : '시점'}</span>{EVIDENCE_LABELS.temporal[sc.temporal][lang]}</li>
+            <li><span className="text-ink-500 mr-2">{isEnglish ? 'Connection' : '연결'}</span>{EVIDENCE_LABELS.linkage[sc.linkage][lang]}</li>
           </ul>
           {pattern.confidence > 0 && !pattern.echoData?.evidence_scorecard && (
             <p className="text-ink-500">

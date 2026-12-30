@@ -1,5 +1,7 @@
 'use client';
 
+import { agencyLabel } from '@/lib/ministry-names';
+import { influenceRouteNames } from '@/lib/influence-routes';
 import Link from 'next/link';
 import { useLocale } from '@/lib/locale-context';
 import { archivedSnapshot, archiveMatchQuality, echoCategoryLabel } from '@/lib/echo-categories';
@@ -66,7 +68,7 @@ export default function EchoHeroCard({ pattern }: { pattern: EnrichedPattern }) 
     },
   ];
 
-  const mechanism = pattern.influenceMechanism.slice(0, 3).join(' · ');
+  const mechanism = influenceRouteNames(pattern.influenceMechanism, isEnglish).slice(0, 3).join(' · ');
 
   /* Exact primary sources, so readers can verify the claim themselves. Falls back to
      the base global/Korean source URLs when no curated source list exists. */
@@ -87,7 +89,7 @@ export default function EchoHeroCard({ pattern }: { pattern: EnrichedPattern }) 
     {
       key: 'korean',
       label: isEnglish ? 'Korean side, our summary' : '한국, 자체 요약',
-      who: pattern.koreanAgency[0] ?? '',
+      who: isEnglish ? agencyLabel(pattern.koreanAgency[0] ?? '') : pattern.koreanAgency[0] ?? '',
       body: highlightPaired(koreanText, pattern.matchedConcepts, 'korean', 'mark-korean'),
     },
   ];

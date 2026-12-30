@@ -53,16 +53,15 @@ describe('pattern detail render (real EnrichedPattern)', () => {
 
     const html = renderToStaticMarkup(createElement(EchoEvidenceBriefSSR, { pattern }));
     expect(html).toContain('data-ssr-echo-brief="true"');
-    expect(html).toContain('86% of responding central banks');
+    expect(html).toContain('the BIS is pleased to provide advice to the Bank of Korea');
     expect(html).toContain('예금 토큰과 같은 다양한 민간 디지털 통화');
   });
 
-  it('EchoEvidenceBriefSSR includes X discourse section for ai-1 (discovery only)', () => {
-    const pattern = getEnrichedPattern('ai-1')!;
+  it('EchoEvidenceBriefSSR includes X discourse section for cbdc-1 (discovery only)', () => {
+    const pattern = getEnrichedPattern('cbdc-1')!;
     const html = renderToStaticMarkup(createElement(EchoEvidenceBriefSSR, { pattern }));
     expect(html).toContain('X / discourse discovery leads');
     expect(html).toContain('not tier evidence');
-    expect(html).toContain('Article 50');
   });
 
   it('PatternDetailClient renders server brief slot without line-clamp-6', () => {
@@ -84,7 +83,7 @@ describe('pattern detail render (real EnrichedPattern)', () => {
     expect(container.innerHTML).not.toContain('line-clamp-6');
     const scoped = within(screen.getByTestId('echo-evidence-brief'));
     expect(scoped.getByRole('heading', { name: /Echo Evidence Brief/i })).toBeInTheDocument();
-    expect(scoped.getByText(/86% of responding central banks/i)).toBeInTheDocument();
+    expect(scoped.getByText(/the BIS is pleased to provide advice to the Bank of Korea/i)).toBeInTheDocument();
     expect(scoped.getAllByText(/예금 토큰/i).length).toBeGreaterThanOrEqual(1);
   });
 });

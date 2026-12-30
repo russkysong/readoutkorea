@@ -13,6 +13,7 @@ export type LawEntry = { key: string; name: string; url: string; ids: string[] }
 /** Short titles used in the record for the same statute. */
 const SHORT_TITLES: Record<string, string> = {
   탄소중립기본법: '기후위기대응을위한탄소중립녹색성장기본법',
+  인공지능발전과신뢰기반조성등에관한기본법: '인공지능기본법',
   자본시장법: '자본시장과금융투자업에관한법률',
   재난안전법: '재난및안전관리기본법',
   정보통신망법: '정보통신망이용촉진및정보보호등에관한법률',

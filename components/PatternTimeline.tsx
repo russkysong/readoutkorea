@@ -237,9 +237,9 @@ export function PatternTimeline() {
           </select>
         </label>
         <label>
-          {label('Policy area', '정책 분야')}
+          {label('Topic', '주제')}
           <select value={category} onChange={(e) => choose({ category: e.target.value })} className={fieldClass}>
-            <option value="all">{isEnglish ? 'All policy areas' : '전체 분야'}</option>
+            <option value="all">{isEnglish ? 'All topics' : '전체 주제'}</option>
             {ECHO_CATEGORIES.map((c) => <option key={c.id} value={c.id}>{isEnglish ? c.labelEn : c.labelKo}</option>)}
           </select>
         </label>

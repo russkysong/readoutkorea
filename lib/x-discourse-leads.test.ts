@@ -6,15 +6,14 @@ import { getEnrichedPattern } from '@/lib/pattern-enrichment';
 
 describe('X discourse discovery leads', () => {
   it('maps discourse leads to key pilot patterns from x_discourse scan', () => {
-    expect(PILOT_DISCOURSE_LEADS['ai-1']?.length).toBeGreaterThan(0);
-    expect(PILOT_DISCOURSE_LEADS['ai-1'][0].exampleUrl).toMatch(/x\.com|kci\.go\.kr/);
+    expect(PILOT_DISCOURSE_LEADS['cbdc-1'][0].exampleUrl).toMatch(/mofa\.go\.kr/);
     expect(getDiscourseLeadsForPattern('cbdc-1').length).toBeGreaterThan(0);
   });
 
-  it('includes discourse leads in brief for ai-1 without affecting hasContent gate', () => {
-    const brief = buildEchoEvidenceBrief(getEnrichedPattern('ai-1')!);
+  it('includes discourse leads in brief for cbdc-1 without affecting hasContent gate', () => {
+    const brief = buildEchoEvidenceBrief(getEnrichedPattern('cbdc-1')!);
     expect(brief.discourseLeads.length).toBeGreaterThan(0);
-    expect(brief.discourseLeads[0].summaryEn).toMatch(/X|EU|KCI/i);
+    expect(brief.discourseLeads[0].summaryEn).toMatch(/BIS/);
   });
 
   it('at least half of pilot patterns have mapped discourse context', () => {

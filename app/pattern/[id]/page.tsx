@@ -42,10 +42,10 @@ export function generateStaticParams() {
 }
 
 const TIER_PHRASE: Record<string, string> = {
-  A: 'Verified echo',
-  B: 'Probable echo',
-  C: 'Suggestive similarity',
-  D: 'Weak signal',
+  A: 'Documented link',
+  B: 'Likely link',
+  C: 'Similar wording',
+  D: 'Weak match',
 };
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {

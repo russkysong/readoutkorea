@@ -3,8 +3,13 @@
  */
 export interface MatrixKoreaRow {
   n: number;
+  /** Kelly's own name for the network. Also the key into NETWORK_CATEGORY_MAP. */
   title: string;
+  /** The plain name readers see. */
+  name: string;
+  nameKo: string;
   role: string;
+  roleKo: string;
   koreaProof: string;
   /** One-line Korean summary for citizens / 한국 실증. */
   koreaProofKo: string;
@@ -26,13 +31,13 @@ export interface MatrixKoreaRow {
 export const NETWORK_CATEGORY_MAP: Record<string, string[]> = {
   'Advocacy networks': ['immigration', 'esg', 'rights', 'health', 'labor'],
   'Research networks': ['ai', 'climate', 'esg', 'education', 'environment'],
-  'Policy networks': ['finance', 'tax', 'trade'],
+  'Policy networks': ['finance', 'trade'],
   'Standards-setting networks': ['ai', 'digital-id', 'finance', 'esg', 'security', 'labor'],
   'Interpretive networks': ['immigration', 'esg', 'ai', 'rights'],
   'Explanatory networks': ['climate', 'esg', 'education'],
   'Implementation networks': ['digital-id', 'finance', 'esg', 'ai', 'health', 'environment'],
   'Assessment networks': ['esg', 'climate', 'ai', 'environment', 'education'],
-  'Enforcement networks': ['immigration', 'tax', 'trade', 'security', 'rights', 'labor'],
+  'Enforcement networks': ['immigration', 'trade', 'security', 'rights', 'labor'],
   'Funding networks': ['finance', 'esg', 'climate', 'health'],
 };
 
@@ -40,7 +45,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 1,
     title: 'Advocacy networks',
-    role: 'Push emerging rights claims across institutions and publics.',
+    name: 'Campaign groups',
+    nameKo: '시민·옹호 단체',
+    role: 'Push new ideas about rights.',
+    roleKo: '권리에 관한 새로운 생각을 알립니다.',
     koreaProof:
       'Korean civil-society legal NGOs and bar associations file cases, submit UPR stakeholder briefs, and work with UNHCR on asylum and detention — transnational advocacy feeding domestic debate.',
     koreaProofKo:
@@ -59,7 +67,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 2,
     title: 'Research networks',
-    role: 'Produce evidence and framing that legitimizes change.',
+    name: 'Researchers',
+    nameKo: '연구자',
+    role: 'Publish studies that support a change.',
+    roleKo: '변화를 뒷받침하는 연구를 냅니다.',
     koreaProof:
       'International research bodies profile Korea’s asylum and detention system with country reports and data gaps; that evidence becomes the baseline for “reform” talking points.',
     koreaProofKo:
@@ -77,7 +88,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 3,
     title: 'Policy networks',
-    role: 'Turn norms into drafts, practice, and agency alignment.',
+    name: 'Policy planners',
+    nameKo: '정책 기획자',
+    role: 'Turn an idea into plans and draft rules.',
+    roleKo: '생각을 계획과 규칙 초안으로 만듭니다.',
     koreaProof:
       'Ministry of Justice runs immigration and refugee administration; deportation rules and legislative drafts track court rulings and treaty dialogue — the bridge between “Geneva language” and 한국 행정.',
     koreaProofKo:
@@ -96,7 +110,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 4,
     title: 'Standards-setting networks',
-    role: 'Adopt soft-law standards outside treaty ratification.',
+    name: 'Standard setters',
+    nameKo: '표준을 만드는 기구',
+    role: 'Write shared standards that countries can follow without signing a treaty.',
+    roleKo: '조약 없이도 각국이 따를 수 있는 공통 표준을 씁니다.',
     koreaProof:
       'Korea adopts ISSB-style climate disclosure momentum, CBDC/BIS-style pilots, and regulator-led “best practice” — standards arrive through 금융위/FSC and central bank channels.',
     koreaProofKo:
@@ -115,7 +132,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 5,
     title: 'Interpretive networks',
-    role: 'Treaty bodies define “correct” implementation scope.',
+    name: 'Treaty experts',
+    nameKo: '조약 전문가',
+    role: 'Decide what a treaty or standard asks countries to do.',
+    roleKo: '조약이나 표준이 각국에 무엇을 요구하는지 정합니다.',
     koreaProof:
       'UN treaty bodies issue concluding observations and Views on Korea; those texts set the “correct” reading that the state must answer in follow-up — including ICCPR (자유권규약) dialogue.',
     koreaProofKo:
@@ -134,7 +154,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 6,
     title: 'Explanatory networks',
-    role: 'Train officials and firms on the “right” reading.',
+    name: 'Trainers and advisers',
+    nameKo: '교육·자문 기관',
+    role: 'Explain the rules to officials and companies.',
+    roleKo: '공무원과 기업에 규칙을 설명합니다.',
     koreaProof:
       'NHRCK (국가인권위원회) investigations on immigration detention and recommendations “explain” rights norms to agencies — shaping what counts as acceptable practice.',
     koreaProofKo:
@@ -153,7 +176,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 7,
     title: 'Implementation networks',
-    role: 'Drive legislation, procurement, and institutional change.',
+    name: 'Government agencies',
+    nameKo: '정부 기관',
+    role: 'Put the rules into law and daily practice.',
+    roleKo: '규칙을 법과 실무로 옮깁니다.',
     koreaProof:
       'Statutes encode soft-law ideas: 난민법 (Refugee Act), 인공지능기본법 (AI labeling), CBDC pilots — implementation is where Geneva becomes 법령 on paper.',
     koreaProofKo:
@@ -170,7 +196,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 8,
     title: 'Assessment networks',
-    role: 'Rankings and peer review that pressure compliance.',
+    name: 'Reviewers and rankings',
+    nameKo: '평가·순위 기관',
+    role: 'Compare and score how well countries follow the rules.',
+    roleKo: '각국이 규칙을 얼마나 따르는지 비교하고 점수를 매깁니다.',
     koreaProof:
       'UPR cycles and OHCHR compilations grade Korea’s record; civil-society shadow reports add parallel scores — periodic “report cards” that diplomats cite.',
     koreaProofKo:
@@ -187,7 +216,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 9,
     title: 'Enforcement networks',
-    role: 'Sanctions, litigation, and accountability mechanisms.',
+    name: 'Courts and enforcers',
+    nameKo: '법원·집행 기관',
+    role: 'Use courts, penalties and sanctions when rules are broken.',
+    roleKo: '규칙을 어기면 재판, 처벌, 제재를 합니다.',
     koreaProof:
       'Constitutional Court: 2023 unconstitutional ruling on indefinite detention under 출입국관리법 제63조 제1항; UN Human Rights Committee Views on airport transit — enforcement beyond statutes.',
     koreaProofKo:
@@ -206,7 +238,10 @@ export const matrixKoreaRows: MatrixKoreaRow[] = [
   {
     n: 10,
     title: 'Funding networks',
-    role: 'Grants and finance that sustain the other nine layers.',
+    name: 'Funders',
+    nameKo: '자금 지원 기관',
+    role: 'Pay for the work of the other nine groups.',
+    roleKo: '다른 아홉 집단의 활동에 돈을 댑니다.',
     koreaProof:
       'UN programmes, multilateral pots, and KOICA/ODA move money into governance and migration-adjacent projects — funding keeps NGOs and UN field offices in the loop.',
     koreaProofKo:

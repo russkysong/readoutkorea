@@ -45,16 +45,16 @@ describe('initiativeByFamily', () => {
   it('counts the UN family with its earliest dated text', () => {
     const un = initiativeByFamily(corpus).find((r) => r.family === 'UN');
     expect(un).toBeDefined();
-    expect(un!.firstYear).toBe(1951);
-    expect(un!.globalFirst).toBe(59);
-    expect(un!.patternCount).toBe(61);
+    expect(un!.firstYear).toBe(1947);
+    expect(un!.globalFirst).toBe(114);
+    expect(un!.patternCount).toBe(116);
   });
 
   it('separates Korea-first counts from global-first', () => {
     const rows = initiativeByFamily(corpus);
     const gf = rows.reduce((s, r) => s + r.globalFirst, 0);
     const kf = rows.reduce((s, r) => s + r.koreaFirst, 0);
-    expect(gf).toBe(523); // summariseGaps: global-first patterns
+    expect(gf).toBe(517); // summariseGaps: global-first patterns
     expect(kf).toBe(8);   // summariseGaps: Korea-first patterns
   });
 });
@@ -86,9 +86,9 @@ describe('initiatorsByCategory', () => {
 describe('topicInitiators', () => {
   it('maps each topic to the earliest dated origin family', () => {
     const rows = topicInitiators(corpus);
-    expect(rows.length).toBe(574);
+    expect(rows.length).toBe(569);
     const withInitiator = rows.filter((r) => r.initiator !== null);
-    expect(withInitiator.length).toBe(484);
+    expect(withInitiator.length).toBe(487);
     const ai = rows.find((r) => r.topic === 'AI liability proposal → Product Liability Act article 6');
     expect(ai?.initiatorFamily).toBe('EU');
   });
@@ -106,8 +106,8 @@ describe('corpusInitiative', () => {
   it('aggregates every derivation and counts undated patterns', () => {
     const c = corpusInitiative(corpus);
     expect(c.initiators.length).toBe(15);
-    expect(c.byCategory.length).toBe(15);
-    expect(c.topicOrigins.length).toBe(574);
-    expect(c.undated).toBe(12); // temporal pack: 574 - 562 dated
+    expect(c.byCategory.length).toBe(14);
+    expect(c.topicOrigins.length).toBe(569);
+    expect(c.undated).toBe(12); // temporal pack: 569 - 557 dated
   });
 });

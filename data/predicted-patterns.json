@@ -59,9 +59,10 @@
       "https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online/",
       "https://deepmind.google/technologies/synthid/"
     ],
-    "domesticGapText": "Korea's AI Basic Act (인공지능 발전과 신뢰 기반 조성에 관한 기본법, enacted Dec 2024) includes transparency principles but does NOT mandate specific content labeling or watermarking standards. There is no domestic C2PA adoption mandate, no machine-readable watermarking requirement, and no enforcement mechanism for AI-generated content disclosure. The Korea Communications Commission (KCC) has issued guidelines but no binding regulation.",
+    "domesticGapText": "The AI Basic Act (Article 31), in force since January 22, 2026, requires providers to label generative AI output and clearly disclose realistic synthetic media. The decree allows human-readable or machine-readable labels, but the law does not require C2PA.",
     "domesticGapEvidence": [
-      "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성에관한기본법"
+      "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법",
+      "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법시행령"
     ],
     "prediction": {
       "likelihood": "very high",
@@ -244,9 +245,11 @@
     "defactoEvidence": [
       "https://www.oecd.org/en/topics/crypto-asset-reporting-framework.html"
     ],
-    "domesticGapText": "Korea's crypto tax (20% on gains exceeding 2.5M KRW) has been repeatedly delayed — originally scheduled for 2022, then 2023, 2025, now 2027. The current legal framework (Income Tax Act amendment) is not yet in force. There is no domestic CARF implementation legislation, no crypto-specific tax reporting standard for VASPs, and no legal basis for automatic exchange of crypto transaction data with other jurisdictions.",
+    "domesticGapText": "Article 36 of the International Tax Adjustment Act and a notice in force since January 2, 2026 provide for the exchange of crypto transaction data. The separate tax on crypto gains was postponed again, to January 1, 2029 (Act No. 22151).",
     "domesticGapEvidence": [
-      "https://www.law.go.kr/법령/소득세법"
+      "https://www.law.go.kr/법령/국제조세조정에관한법률",
+      "https://www.law.go.kr/행정규칙/정보교환협정에따른암호화자산정보자동교환이행규정",
+      "https://www.law.go.kr/법령/소득세법/(22151,20261222)"
     ],
     "prediction": {
       "likelihood": "very high",
@@ -466,17 +469,16 @@
       "https://www.nist.gov/artificial-intelligence/ai-risk-management-framework",
       "https://artificialintelligenceact.eu/article/55/"
     ],
-    "domesticGapText": "Korea's AI Basic Act (인공지능발전과신뢰기반조성에관한기본법) establishes high-level trust principles but does not mandate specific red-teaming protocols, pre-deployment safety testing, or third-party auditing for high-risk AI systems. The Act delegates detailed safety requirements to subordinate regulations still under development.",
+    "domesticGapText": "The AI Basic Act does not require red-teaming, testing before release or outside audits. Article 32 requires risk assessment and incident monitoring for the most advanced AI systems, trained with at least 10²⁶ operations.",
     "domesticGapEvidence": [
-      "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성에관한기본법"
+      "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법",
+      "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법시행령"
     ],
     "prediction": {
       "likelihood": "very high",
       "rationale": "Korea's AI Basic Act explicitly references 'safety' and 'reliability' as core principles. The EU AI Act's red-teaming requirements will apply to Korean companies exporting AI systems to the EU market, creating immediate compliance pressure. Korean enterprises already conduct red-teaming voluntarily for global customers.",
       "expectedVector": "Enforcement decree (시행령) under the AI Basic Act, likely modeled on NIST AI RMF and EU AI Act Article 55",
       "watchSignals": [
-        "PIPC or MSIT notice on AI safety testing standards",
-        "Korea AI Safety Institute establishment",
         "NAVER/Samsung public red-teaming reports"
       ],
       "estimatedWindow": "2026–2027"
@@ -540,9 +542,9 @@
       "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime",
       "https://www.sif.admin.ch/sif/en/home/financial-market-policy/dlt.html"
     ],
-    "domesticGapText": "Korea's Capital Markets Act (자본시장법) does not recognize blockchain-based securities or provide a legal framework for STOs. The FSC issued STO guidelines in 2023 but these are non-binding. There is no legal basis for tokenized securities issuance, trading, or custody. The Electronic Securities Act (전자증권법) covers dematerialized securities but not blockchain-based tokens.",
+    "domesticGapText": "An amendment to the Electronic Securities Act (Act No. 21318), promulgated on February 3, 2026, allows securities to be registered on a distributed ledger. It takes effect on February 4, 2027.",
     "domesticGapEvidence": [
-      "https://www.law.go.kr/법령/자본시장과금융투자업에관한법률"
+      "https://www.law.go.kr/법령/주식ㆍ사채등의전자등록에관한법률/(21318,20260203)"
     ],
     "prediction": {
       "likelihood": "very high",
@@ -614,9 +616,10 @@
       "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices",
       "https://www.imdrf.org/documents/software-medical-device-possible-framework-risk-categorization-and-corresponding-considerations"
     ],
-    "domesticGapText": "Korea's Medical Devices Act (의료기기법) does not have specific provisions for adaptive/continuously-learning AI medical devices. MFDS guidelines for AI medical devices exist but are not legally binding and do not address change control for model updates. The regulatory pathway for SaMD is adapted from traditional medical device rules, creating uncertainty for AI-specific features like continuous learning.",
+    "domesticGapText": "The Digital Medical Products Act, in force since January 24, 2025, covers software as a medical device. Its rules let makers of AI devices submit a change plan, and updates within an approved plan need no new change approval.",
     "domesticGapEvidence": [
-      "https://www.law.go.kr/법령/의료기기법"
+      "https://www.law.go.kr/법령/디지털의료제품법",
+      "https://www.law.go.kr/법령/디지털의료제품법시행규칙"
     ],
     "prediction": {
       "likelihood": "very high",
@@ -725,9 +728,9 @@
       "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
       "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/Post-Quanten-Kryptografie/post-quanten-kryptografie_node.html"
     ],
-    "domesticGapText": "Korea's NIS (국가정보원) has issued PQC guidelines but these are non-binding recommendations, not mandates. The Electronic Signature Act (전자서명법) and Digital Government Act (전자정부법) do not reference PQC standards. There is no statutory timeline for government agency or critical infrastructure PQC migration. Korea's cryptographic standards (KCMVP) still rely on pre-quantum algorithms.",
+    "domesticGapText": "Article 18-2 of the Quantum Science and Technology Act, in force since November 20, 2026, lets the government require public bodies and critical infrastructure operators to plan and carry out quantum security. It names no algorithm and sets no deadline.",
     "domesticGapEvidence": [
-      "https://www.law.go.kr/법령/전자정부법"
+      "https://www.law.go.kr/법령/양자과학기술및양자산업육성에관한법률"
     ],
     "prediction": {
       "likelihood": "high",

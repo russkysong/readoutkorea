@@ -18,22 +18,21 @@ International norms often travel through "soft law" such as recommendations, gui
 
 ## 2. The agenda it follows
 
-The record holds 574 patterns. The figures on this page are from December 2026.
+The record holds 569 patterns. The figures on this page are from December 2026.
 
 | Subject | Patterns | Subject | Patterns |
 |---|---:|---|---:|
-| Finance | 82 | ESG | 30 |
-| Health | 80 | Labor | 19 |
-| Climate | 67 | Education | 19 |
-| Security | 59 | Digital ID | 14 |
-| Environment | 57 | Immigration | 7 |
-| AI | 51 | Other | 4 |
-| Trade | 47 | Tax | 1 |
-| Rights | 35 | | |
+| Finance | 83 | Rights | 35 |
+| Health | 80 | ESG | 30 |
+| Climate | 67 | Labor | 19 |
+| Security | 57 | Education | 18 |
+| Environment | 57 | Digital ID | 14 |
+| AI | 51 | Immigration | 7 |
+| Trade | 47 | Other | 4 |
 
-**The global side.** The global sources come from more than 100 websites. The most common are the European Union (59 patterns), the OECD (39), the World Health Organization (32), the UN human rights office (19), the UN climate convention (16), the Food and Agriculture Organization (15), the International Maritime Organization (14), and the World Trade Organization (13). The Financial Action Task Force, the Bank for International Settlements, the International Labour Organization, and the International Atomic Energy Agency follow with 12 each.
+**The global side.** The global sources come from more than 100 websites. The most common are the European Union (61 patterns), the OECD (38), the World Health Organization (32), the UN human rights office (19), the UN climate convention (16), the Food and Agriculture Organization (15), the International Maritime Organization (14), the World Trade Organization (13), and the Bank for International Settlements (13). The Financial Action Task Force and the International Labour Organization follow with 12 each, and the International Atomic Energy Agency with 11.
 
-**The Korean side.** Most patterns are about statutes and the rules made under them: 544 of the 574 link to the national law site, [law.go.kr](https://www.law.go.kr/). The agencies named most often include the climate and environment ministry, the Financial Services Commission, the Ministry of Science and ICT, the Ministry of Justice, and the Ministry of Food and Drug Safety. Courts are a small part of the record so far. One pattern is built on a Constitutional Court decision, about immigration detention.
+**The Korean side.** Most patterns are about statutes and the rules made under them: 529 of the 569 link to the national law site, [law.go.kr](https://www.law.go.kr/). The agencies named most often include the climate and environment ministry, the Financial Services Commission, the Ministry of Science and ICT, the Ministry of Justice, and the Ministry of Food and Drug Safety. Courts are a small part of the record so far. One pattern is built on a Constitutional Court decision, about immigration detention.
 
 **The framework.** The home page also arranges the evidence by James P. Kelly III's ten governance networks: advocacy, research, policy, standards-setting, interpretive, explanatory, implementation, assessment, enforcement, and funding.
 
@@ -47,9 +46,9 @@ The [research guide](docs/RESEARCH_PLAYBOOK.md) sets out where to look. It start
 
 ### Step 2. Read the primary sources on both sides
 
-Every pattern links to a global source and a Korean one. The guide asks for both to be opened, for the Korean text to be checked against the official version, and for a clear account of how the idea could have travelled. A pattern can then be marked as having both sources checked. So far, 272 of the 574 carry that mark.
+Every pattern links to a global source and a Korean one. The guide asks for both to be opened, for the Korean text to be checked against the official version, and for a clear account of how the idea could have travelled. A pattern can then be marked as having both sources checked. So far, 275 of the 569 carry that mark.
 
-For 198 of the 272, the same mark is in the draft files or the AI re-check, whose instructions were to open both links first. For the other 74, the records do not show who checked. The mark does not mean that a person read both texts.
+For 196 of the 275, the same mark is in the draft files or the AI re-check, whose instructions were to open both links first. Another six were checked by AI in December 2026. AI also compared the 40 patterns then in grade A with their sources that month; ten of them left grade A, and 16 patterns later moved up from C, two of which were then merged into patterns already in grade A. For the other 73, the records do not show who checked. The mark does not mean that a person read both texts.
 
 ### Step 3. Compare the wording
 
@@ -57,18 +56,18 @@ The terms that match are listed in pairs on the pattern page, English beside Kor
 
 ### Step 4. Compare the timing
 
-The test asks which text came first, by year. If a pattern has only one shared range of years, a range covering more than one year counts as global first. That applies to 46 of the 414 below.
+The test asks which text came first, by year.
 
 | Which came first | Patterns |
 |---|---:|
-| Global text | 414 |
-| Same period | 104 |
-| Unclear | 48 |
-| Korean text | 6 |
+| Global text | 517 |
+| Same period | 33 |
+| Unclear | 11 |
+| Korean text | 8 |
 
 ### Step 5. Look for a documented link
 
-This step asks whether there is a route from one text to the other. The strongest is a Korean source that cites the global text. Short of that, an official Korean source counts as a weaker link if the grading data marks the pattern as verified, and it has at least two matched terms and a recorded match score of 70 or more out of 100. That verified mark is separate from the one in step 2, and the two do not always agree: 32 of the 112 patterns in grade B lack the step 2 mark.
+This step asks whether there is a route from one text to the other. The strongest is a Korean source that names the global text, and a test in the code requires the quoted passage from the Korean side to contain that name. Short of that, an official Korean source counts as a weaker link if the grading data marks the pattern as verified, and it has at least two matched terms and a recorded match score of 70 or more out of 100. That verified mark is separate from the one in step 2, and the two do not always agree: 37 of the 120 patterns in grade B lack the step 2 mark.
 
 ### Step 6. Grade it from A to D
 
@@ -76,9 +75,9 @@ The same rules are applied to every pattern.
 
 | Grade | Name | What it takes | Patterns |
 |---|---|---|---:|
-| **A** | Verified echo | A recorded documentary link, and the global text came first | 39 |
-| **B** | Probable echo | An official Korean source with matching wording, and the global text came first | 112 |
-| **C** | Suggestive similarity | Some matching wording, but no documented link with the global text first | 414 |
+| **A** | Verified echo | A recorded documentary link, and the global text came first | 44 |
+| **B** | Probable echo | An official Korean source with matching wording, and the global text came first | 120 |
+| **C** | Suggestive similarity | Some matching wording, but no documented link with the global text first | 398 |
 | **D** | Weak signal | No matching wording on record | 7 |
 
 Wording alone never raises a pattern above C. The rules are in [`lib/confidence-tier.ts`](lib/confidence-tier.ts), and [a test](lib/grading-page.test.ts) checks them against the published explanation, [How we grade](https://readoutkorea.russkysong.com/methodology).
@@ -88,7 +87,7 @@ Wording alone never raises a pattern above C. The rules are in [`lib/confidence-
 Links break and laws are amended, so sources are checked again after a pattern is added.
 
 - An automatic check rejects a Korean source that is only a ministry or law-site homepage.
-- Each source should have a saved copy in the Wayback Machine. The 104 patterns with a gap are on [this list](data/source-archive-exceptions.json).
+- Each source should have a saved copy in the Wayback Machine. Patterns with a gap (108 of the 569) are on [this list](data/source-archive-exceptions.json).
 - A separate check opens every link. The last full run on record, in October 2026, covered 1,042 links: 929 opened, 105 refused automated visits, and one was missing. The notes give no result for the other seven. [Source notes](docs/SOURCES.md) record the known problems.
 
 We plan to re-check every source every three months. No regular run is set up yet.
@@ -133,9 +132,9 @@ None of these nine changes a grade. The first three use a language model. The ot
 
 **How far the grades depend on AI**
 
-- **Match scores.** Of the 574 scores, 71 come from the AI re-check. Another 351 match the draft files. The drafting instructions told an AI to set those scores, but no record says who filled in each one. Scripts also raised or lowered some draft scores after looking for the terms in the sources. For the other 152, the records do not show who set the score.
+- **Match scores.** Of the 569 scores, 65 come from the AI re-check. Another 343 match the draft files. The drafting instructions told an AI to set those scores, but no record says who filled in each one. Scripts also raised or lowered some draft scores after looking for the terms in the sources. AI set another 18 in December 2026. For the other 143, the records do not show who set the score.
 - **Matched terms.** Many were changed after the first draft, and the records do not show who changed them.
-- **Effect.** All 526 patterns in grades B and C rely on these terms and scores. Without them, each would be a D. Grade A rests instead on a recorded link to the global text and on which text came first. The records do not show who recorded each link.
+- **Effect.** All 518 patterns in grades B and C rely on these terms and scores. Without them, each would be a D. Grade A rests instead on a recorded link to the global text and on which text came first. An AI checked those links against their sources in December 2026.
 
 **What a person checks.** The process leaves the final review to a person, but the records do not show which patterns a person has read in full. Use the two source links on each pattern page to check one yourself.
 
@@ -145,27 +144,26 @@ None of these nine changes a grade. The first three use a language model. The ot
 
 1. **Candidate.** The Convention asks countries to use laws and other measures to put children's rights into effect. The question is whether Korean child welfare law follows it.
 2. **Sources.** The global source is [the Convention](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child), published by the UN human rights office. The Korean source is [the Child Welfare Act (아동복지법)](https://www.law.go.kr/법령/아동복지법) on the national law site.
-3. **Wording.** Three terms are matched, so the wording counts as strong:
+3. **Wording.** Two terms are matched, and the recorded match score is 80, so the wording counts as strong:
 
    | Global | Korean |
    |---|---|
-   | rights of the child | 아동의 권리 |
-   | protection from abuse | 신체적·정서적 학대 금지 |
-   | child abuse punishment | 아동학대범죄 처벌 특례법 |
+   | Convention on the Rights of the Child | 아동의 권리에 관한 협약 |
+   | measures | 시책 |
 
-4. **Timing.** The UN adopted the Convention in 1989. The record uses 1991 for Korea, the year it ratified. The global text came first.
+4. **Timing.** The UN adopted the Convention in 1989. The record uses 2011 for Korea, the year the Act was rewritten. Korea had ratified the Convention in 1991. The global text came first.
 5. **Documented link.** [Article 4(6) of the Act](https://www.law.go.kr/법령/아동복지법/제4조) names the Convention. It tells the state and local governments to carry out policies for "the rights and welfare of children" set out in 「아동의 권리에 관한 협약」, the Convention's Korean title.
 6. **Grade: A.** The Korean law cites the global text, and the global text came first.
 
-**What this shows:** the Act takes the Convention as a reference point, in its own words. **What it does not show:** that every child welfare rule in Korea came from the Convention. The record itself notes that a separate 2014 law on child abuse crimes followed a death in Korea in 2013.
+**What this shows:** the Act takes the Convention as a reference point, in its own words. **What it does not show:** that every child welfare rule in Korea came from the Convention.
 
 ## 6. What the grades can and cannot show
 
 A grade records how strong the evidence is that the Korean text follows the global one. It does not show that anyone coordinated it.
 
 - **Wording.** Matching words can come from a shared technical vocabulary, a common source, or translation habits.
-- **Timing.** The Korean year is often the year of the version now in force, not of first adoption. Of the 405 patterns with both years, 190 have a Korean year of 2026. So this test is easy to pass, and a long gap does not mean Korea took that long.
-- **Links.** An official Korean source shows that the Korean side is official, not that its authors read the global text. Only a citation shows that. In grade A, some patterns rest on a direct citation, like the one above. Others rest on a recorded note of how a Korean law or agency relates to the global text, so read the link itself.
+- **Timing.** The Korean year is often the year of the version now in force, not of first adoption. Of the 557 patterns with both years, 311 have a Korean year of 2026. So this test is easy to pass, and a long gap does not mean Korea took that long.
+- **Links.** An official Korean source shows that the Korean side is official, not that its authors read the global text. Only a citation shows that. Every pattern in grade A rests on a passage from the Korean side that names the global text, like the one above. Some name it as the reason for a law, and others only list it as an example, so read the passage itself.
 - **Coordination.** Similar wording, timing, and documented links do not establish secret coordination. Soft law travels through observable institutions: standards bodies, agencies, courts, and funders.
 
 Treat grades C and D as leads, not findings. Open both primary sources before citing a pattern, and prefer the official text of a law to any summary, ours included.

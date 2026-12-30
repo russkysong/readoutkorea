@@ -2,6 +2,11 @@
  * Editorial check of each forecast against the site's own record and, where the
  * record is silent, against published Korean law (December 2026).
  * Home shows only `passed`. A forecast with no entry here counts as unreviewed.
+ *
+ * passed: the forecast holds up and Korea has not adopted it. Not a success.
+ * adopted: Korea had already passed it into law when checked, so it predicted nothing.
+ * contradicted: its basis was withdrawn, or the record or the law contradicts it.
+ * unsupported: not enough support either way.
  */
 export type ForecastReview = 'passed' | 'contradicted' | 'adopted' | 'unsupported';
 
@@ -13,6 +18,7 @@ export const FORECAST_REVIEW: Record<string, ForecastReview> = {
   'pred-platform-work': 'passed',
   'pred-who-ihr': 'passed',
   'pred-cyber-resilience': 'passed',
+  'pred-ai-safety-redteaming': 'passed',
 
   'pred-digital-id-wallet': 'contradicted',
   'pred-algorithmic-transparency': 'contradicted',
@@ -27,7 +33,6 @@ export const FORECAST_REVIEW: Record<string, ForecastReview> = {
 
   'pred-ai-content-labeling': 'adopted',
   'pred-ai-medical-device': 'adopted',
-  'pred-ai-safety-redteaming': 'adopted',
   'pred-crypto-tax-carf': 'adopted',
   'pred-tokenized-securities': 'adopted',
   'pred-quantum-safe-crypto': 'adopted',
@@ -56,7 +61,6 @@ export const FORECAST_PROMOTION: Record<string, 'corroborated' | 'promoted' | 'p
   'pred-ai-content-labeling': 'corroborated',
   'pred-crypto-tax-carf': 'corroborated',
   'pred-ai-medical-device': 'corroborated',
-  'pred-ai-safety-redteaming': 'promoted',
   'pred-tokenized-securities': 'promoted',
   'pred-quantum-safe-crypto': 'pre-existing',
 };

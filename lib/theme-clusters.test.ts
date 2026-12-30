@@ -22,7 +22,7 @@ describe('themeClusterStats', () => {
   it('records the tier-A census that matches the corpus', () => {
     const tierASum = summary.clusters.reduce((n, c) => n + c.tierA, 0);
     expect(tierASum).toBe(summary.tierAPatterns);
-    expect(tierASum).toBe(39);
+    expect(tierASum).toBe(44);
   });
 
   it('ranks clusters by size desc, then tier-A desc', () => {
@@ -69,6 +69,12 @@ describe('themeClusterStats', () => {
     expect(big.length).toBeGreaterThan(0);
     // Most big clusters date back via the temporal pack; at least one does.
     expect(big.some((c) => c.earliestGlobalYear !== null)).toBe(true);
+  });
+
+  it('gives every group its own plain name', () => {
+    const names = summary.clusters.map((c) => c.name.en);
+    expect(new Set(names).size).toBe(names.length);
+    for (const c of summary.clusters) expect(c.name.en, c.representativeId).not.toBe(c.label);
   });
 
   it('themes.json stays parseable for the build pipeline', () => {

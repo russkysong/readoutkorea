@@ -48,6 +48,8 @@ const KOREAN_PRIMARY_HOSTS = [
   'opinion.lawmaking.go.kr',
   'likms.assembly.go.kr',
   'assembly.go.kr',
+  'mcst.go.kr',
+  'msit.go.kr',
 ];
 
 export function isKoreanPrimaryUrl(url: string): boolean {

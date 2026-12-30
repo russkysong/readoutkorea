@@ -4,8 +4,9 @@
  * so all pages can display matched concepts, confidence, influence mechanism, etc.
  */
 
+import { agencyLabel } from '@/lib/ministry-names';
 import { patterns, type Pattern } from '@/lib/patterns';
-import { echoPatterns, type EchoPattern } from '@/app/lib/echoPatterns';
+import { echoPatterns, type CitationEvidence, type EchoPattern } from '@/app/lib/echoPatterns';
 import { resolveAgendaArcForPattern, type ResolvedAgendaArc } from '@/lib/derive-agenda-arc';
 import { mechanisticEvidenceMap } from '@/app/lib/echo-pattern-evidence';
 import { suggestConcepts, type SuggestedConcept } from '@/lib/concept-suggester';
@@ -24,7 +25,14 @@ import reverifyOverridesRaw from '@/data/reverify-overrides.json';
 // layer, from the content-verification pass. Applied only when echoData is absent.
 const reverifyOverrides = reverifyOverridesRaw as Record<
   string,
-  { confidence: number; verified: boolean; matchedConcepts: { global: string; korean: string }[] }
+  {
+    confidence: number;
+    verified: boolean;
+    matchedConcepts: { global: string; korean: string }[];
+    origin?: string[];
+    koreanAgency?: string[];
+    yearRange?: string;
+  }
 >;
 
 // Upstream concept extraction occasionally leaked URL fragments as concept pairs
@@ -56,6 +64,14 @@ export interface EchoSource {
   archived?: string;
   /** Exact URL capture vs topic-adjacent fallback (see source-archive-match.json). */
   archiveMatch?: ArchiveMatch;
+}
+
+export interface QuotePassage {
+  text: string;
+  ref?: string;
+  url?: string;
+  /** Compared word for word with the source. */
+  exact?: boolean;
 }
 
 export interface EnrichedPattern extends Pattern {
@@ -92,8 +108,8 @@ export interface EnrichedPattern extends Pattern {
   temporalPrecision?: ExplicitTemporal & { firstKoreanMention?: string };
   /** Verbatim bilingual quote bank (optional). */
   quoteBank?: {
-    global: { text: string; ref?: string; url?: string }[];
-    korean: { text: string; ref?: string; url?: string }[];
+    global: QuotePassage[];
+    korean: QuotePassage[];
   };
 }
 
@@ -105,48 +121,6 @@ function normalizeTopic(topic: string): string {
 
 // ── Echo Title Helpers ──────────────────────────────────────
 
-export const AGENCY_EN_MAP: Record<string, string> = {
-  '개인정보보호위원회': 'Personal Information Protection Commission',
-  '고용노동부': 'Ministry of Employment and Labor',
-  '공정거래위원회': 'Fair Trade Commission',
-  '과학기술정보통신부': 'Ministry of Science and ICT',
-  '관세청': 'Korea Customs Service',
-  '교육부': 'Ministry of Education',
-  '국가유산청': 'Korea Heritage Service',
-  '국방부': 'Ministry of National Defense',
-  '국세청': 'National Tax Service',
-  '국토교통부': 'Ministry of Land, Infrastructure and Transport',
-  '국회': 'National Assembly',
-  '금융감독원': 'Financial Supervisory Service',
-  '금융위원회': 'Financial Services Commission',
-  '기획재정부': 'Ministry of Economy and Finance',
-  '기후에너지환경부': 'Ministry of Climate, Energy and Environment',
-  '농림축산식품부': 'Ministry of Agriculture, Food and Rural Affairs',
-  '문화체육관광부': 'Ministry of Culture, Sports and Tourism',
-  '방송통신위원회': 'Korea Communications Commission',
-  '방위사업청': 'Defense Acquisition Program Administration',
-  '법무부': 'Ministry of Justice',
-  '법제처': 'Ministry of Government Legislation',
-  '보건복지부': 'Ministry of Health and Welfare',
-  '산업통상자원부': 'Ministry of Trade, Industry and Energy',
-  '소방청': 'Korea Fire Service',
-  '식품의약품안전처': 'Ministry of Food and Drug Safety',
-  '외교부': 'Ministry of Foreign Affairs',
-  '원자력안전위원회': 'Nuclear Safety and Security Commission',
-  '지자체': 'Local Governments',
-  '한국거래소': 'Korea Exchange',
-  '한국교통연구원': 'Korea Transport Institute',
-  '한국소비자원': 'Korea Consumer Agency',
-  '한국은행': 'Bank of Korea',
-  '한국전력': 'Korea Electric Power Corporation',
-  '한국항공우주청': 'Korea AeroSpace Administration',
-  '해양수산부': 'Ministry of Oceans and Fisheries',
-  '해양환경관리공단': 'Korea Marine Environment Management Corp.',
-  '행정안전부': 'Ministry of the Interior and Safety',
-  '헌법재판소': 'Constitutional Court of Korea',
-  '환경부': 'Ministry of Environment',
-};
-
 function cleanOrigin(raw: string): string {
   if (!raw) return '';
   return raw.replace(/\s*\(.*?\)/g, '').trim();
@@ -157,15 +131,6 @@ function cleanTopic(raw: string): string {
     .replace(/\s*\([^)]*\)/g, '')
     .replace(/\s*\/\s*/g, ' · ')
     .trim();
-}
-
-function cleanAgency(raw: string): string {
-  if (!raw) return '';
-  const stripped = raw.replace(/\s*\([^)]*\)/g, '').trim();
-  if (AGENCY_EN_MAP[stripped]) return AGENCY_EN_MAP[stripped];
-  const prefix = raw.replace(/\s*\(.*$/, '').trim();
-  if (AGENCY_EN_MAP[prefix]) return AGENCY_EN_MAP[prefix];
-  return stripped;
 }
 
 function hostLabel(url: string): string {
@@ -192,7 +157,7 @@ function buildEchoTitle(p: { topic: string; agendaTags: string[]; echoOrigin?: s
     topicClean.startsWith(originName) &&
     (topicClean.length === originName.length || !/[A-Za-z0-9]/.test(topicClean[originName.length]));
   const origin = leadsWithOrigin ? '' : originName;
-  const agency = cleanAgency(agencyRaw);
+  const agency = agencyLabel(agencyRaw.split('/')[0].trim());
   if (origin && agency) return `${origin} ${topicClean} → ${agency}`;
   if (origin) return `${origin} ${topicClean}`;
   if (agency) return `${topicClean} → ${agency}`;
@@ -297,6 +262,11 @@ function inferCategory(pattern: Pattern): string {
   return 'other';
 }
 
+/** True when the Korean passage itself contains the words that name the global text. */
+export function namesGlobalText(c: CitationEvidence): boolean {
+  return c.side === 'korean' && !!c.namesGlobal && (c.quoteKo ?? c.quote).includes(c.namesGlobal);
+}
+
 // ── Enriched Patterns ───────────────────────────────────────
 
 // First pass: basic enrichment + single-pattern methodologies
@@ -304,26 +274,26 @@ const baseEnriched: EnrichedPattern[] = patterns.map(p => {
   const echoData = findEchoPattern(p);
   const globalText = echoData?.original.text ?? p.globalText;
   const koreanText = echoData?.echo.text ?? p.koreanText;
-  const origins = echoData?.origin ?? [];
+  const rv = reverifyOverrides[p.id];
+  const origins = echoData?.origin ?? rv?.origin ?? [];
 
   const diffusion = computeDiffusionScore(globalText, koreanText);
   const suggestions = suggestConcepts(globalText, koreanText, 5);
   const gravity = computeGravityScore(origins);
-  const koreanAgency = echoData?.korean_agency ?? [];
+  const koreanAgency = echoData?.korean_agency ?? rv?.koreanAgency ?? [];
 
   const mechanisticEvidence = mechanisticEvidenceMap[echoData?.id ?? '']
     ?? mechanisticEvidenceMap[p.id]
     ?? echoData?.mechanistic_evidence;
   // Override layer for the no-echoData patterns re-verified via content check.
-  const rv = reverifyOverrides[p.id];
   const effConfidence = rv?.confidence ?? echoData?.confidence ?? 0;
   const effVerified = rv?.verified ?? echoData?.verified ?? p.sourceVerified;
   const effConcepts = (rv?.matchedConcepts ?? echoData?.matched_concepts ?? []).filter(isRealConcept);
 
   const temporalPack = (patternTemporal as Record<string, ExplicitTemporal & { firstKoreanMention?: string }>)[p.id]
     ?? (echoData?.id ? (patternTemporal as Record<string, ExplicitTemporal & { firstKoreanMention?: string }>)[echoData.id] : undefined);
-  const quotePack = (patternQuoteBank as Record<string, { global: { text: string; ref?: string; url?: string }[]; korean: { text: string; ref?: string; url?: string }[] }>)[p.id]
-    ?? (echoData?.id ? (patternQuoteBank as Record<string, { global: { text: string; ref?: string; url?: string }[]; korean: { text: string; ref?: string; url?: string }[] }>)[echoData.id] : undefined);
+  const quotePack = (patternQuoteBank as Record<string, { global: QuotePassage[]; korean: QuotePassage[] }>)[p.id]
+    ?? (echoData?.id ? (patternQuoteBank as Record<string, { global: QuotePassage[]; korean: QuotePassage[] }>)[echoData.id] : undefined);
 
   // echoData.evidence_scorecard is a curated-scorecard escape hatch.
   // 0 of 546 patterns currently set it, so inferScorecardFromFields is the
@@ -340,14 +310,14 @@ const baseEnriched: EnrichedPattern[] = patterns.map(p => {
       ? { globalYear: temporalPack.globalYear, koreanYear: temporalPack.koreanYear }
       : undefined,
     mechanistic: mechanisticEvidence ? {
-      hasCitation: (mechanisticEvidence.citations ?? []).length > 0,
+      hasCitation: (mechanisticEvidence.citations ?? []).some(namesGlobalText),
       hasCommitteeOverlap: (mechanisticEvidence.committeeOverlap ?? []).length > 0,
     } : undefined,
   });
   const confidenceTier = assignConfidenceTier(evidenceScorecard);
   const semanticDiffusion = computeSemanticDiffusionScore(p.id, globalText, koreanText);
 
-  const yearRange = echoData?.year_range ?? p.date;
+  const yearRange = echoData?.year_range ?? rv?.yearRange ?? p.date;
   const echoTimeline = buildEchoTimeline({
     date: p.date,
     yearRange,

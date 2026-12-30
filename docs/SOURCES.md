@@ -16,18 +16,18 @@ primary anchors. See `docs/SOURCE_URL_GATING.md`.
 |------|-----|--------|
 | V for Korea | https://vforkorea.com/ | Third-party editorial timeline — **not** endorsed by the dataset. |
 
-**AI Basic Act (ai-1 & fake-news-1 `koreanSource`):** `https://www.law.go.kr/lsInfoP.do?lsId=014820`
+**AI Basic Act (fake-news-1 `koreanSource`):** `https://www.law.go.kr/lsInfoP.do?lsId=014820`
 
 | id | claim | URL | type | status |
 |---|---|---|---|---|
-| cbdc-1 | Atlantic Council CBDC tracker | https://www.atlanticcouncil.org/cbdctracker/ | globalSource | ✅ auto |
+| cbdc-1 | BIS and Bank of Korea joint report | https://www.bis.org/publ/othp77.htm | globalSource | ✅ opened 2026-12-30 |
 | cbdc-1 | BOK Hangang / CBDC portal | https://www.bok.or.kr/portal/submain/submain/cbdc.do?menuNo=201136 | koreanSource | ✅ auto — BOK menus can change |
 | ai-1 | EU AI Act (consolidated) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689 | globalSource | ✅ auto |
-| ai-1 | Korea AI Basic Act | https://www.law.go.kr/lsInfoP.do?lsId=014820 | koreanSource | ✅ auto |
+| ai-1 | Korea AI Basic Act | https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법 | koreanSource | ✅ opened 2026-12-30 |
 | digitalid-1 | World Bank — DPI topic | https://www.worldbank.org/ext/en/topic/digital-and-ai/digital-public-infrastructure-and-services | globalSource | ✅ auto |
-| digitalid-1 | MOIS | https://www.mois.go.kr/ | koreanSource | ✅ auto — deepen to mobile ID page if needed |
+| digitalid-1 | Electronic Government Act, Article 10-2 | https://www.law.go.kr/법령/전자정부법 | koreanSource | ✅ opened 2026-12-30 |
 | esg-1 | Paris Agreement (UNFCCC) | https://unfccc.int/process-and-meetings/the-paris-agreement | globalSource | ✅ auto |
-| esg-1 | law.go.kr search hub | https://www.law.go.kr/ | koreanSource | ⚠️ homepage — deepen for 탄소중립기본법 when stable |
+| esg-1 | Carbon Neutrality Act, Article 8(4) | https://www.law.go.kr/법령/기후위기대응을위한탄소중립ㆍ녹색성장기본법 | koreanSource | ✅ opened 2026-12-30 |
 | detention-1 | Global Compact on Refugees (UNHCR hub) | https://www.unhcr.org/international/global-compact-refugees | globalSource | ⚠️ **WAF** — may still be **403** in `verify-sources` (same bot policy as PDF); OK in browser |
 | detention-1 | Constitutional Court | https://www.ccourt.go.kr/ | koreanSource | ✅ auto — deepen to a decision URL when pinned |
 | soft-power-1 | MCST (K-content / policy) | https://www.mcst.go.kr/ | globalSource | ✅ auto (replaces OECD tourism; better fit) |

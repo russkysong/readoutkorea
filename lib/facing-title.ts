@@ -1,3 +1,5 @@
+import { agencyLabel } from '@/lib/ministry-names';
+
 /** Split "Global instrument → Korean measure → Korean agency" into the two pages' headings. */
 export function facingTitle(p: {
   echoTitle?: string;
@@ -6,9 +8,11 @@ export function facingTitle(p: {
   koreanSourceLabelKo?: string;
 }): { left: string; right: string; agency: string } {
   const [left, ...rest] = (p.echoTitle || p.topic).split('→').map((s) => s.trim().replace(/\s+·\s+/g, ', ')).filter(Boolean);
-  const right = rest[0] ?? p.koreanSourceLabelKo ?? p.koreanAgency[0] ?? '';
-  // "한국은행 (Bank of Korea)" under a heading that already says Bank of Korea
-  const agency = (rest[1] ?? p.koreanAgency[0] ?? '').replace(/\s*\(([^)]*)\)$/, (all, inner) => (inner === right ? '' : all));
+  const right = rest[0] ?? p.koreanSourceLabelKo ?? agencyLabel(p.koreanAgency[0] ?? '');
+  const recorded = p.koreanAgency[0] ?? '';
+  const named = rest[1] ?? agencyLabel(recorded);
+  // A heading that already gives the English name gets the Korean one beneath it.
+  const agency = named === right ? recorded.replace(/\s*\([^)]*\)$/, '') : named;
   return { left: left ?? p.topic, right: right || 'Korea', agency: agency === right ? '' : agency };
 }
 

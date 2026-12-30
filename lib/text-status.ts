@@ -2,26 +2,26 @@
  * What kind of text a reader is looking at.
  *
  * The two texts stored on a pattern are readoutkorea's own summaries. The quote
- * bank holds source passages, but some of its entries are paraphrases too and
- * nothing in the data says which. The only passages that identify themselves
- * are provisions that open with their own article or paragraph number.
+ * bank holds source passages, but some of its entries are paraphrases too. An
+ * entry marked `exact` was compared with its source; otherwise the only passages
+ * that identify themselves open with their own article or paragraph number.
  */
 export type TextStatus = 'summary' | 'quotation' | 'recorded';
 
 const KOREAN_PROVISION = /^\W*제\s?\d+조(?:의\d+)?\s*(?:제\d+항\s*)?\(|^\s*[①-⑳]/;
 const GLOBAL_PROVISION = /^\W*(?:Article|Section|Principle|Rule|Regulation)\s+\d+|^\s*\(?\d{1,3}[.)]\s+[A-Z]/;
 
-export function passageStatus(text: string): 'quotation' | 'recorded' {
-  return KOREAN_PROVISION.test(text) || GLOBAL_PROVISION.test(text) ? 'quotation' : 'recorded';
+export function passageStatus(text: string, exact = false): 'quotation' | 'recorded' {
+  return exact || KOREAN_PROVISION.test(text) || GLOBAL_PROVISION.test(text) ? 'quotation' : 'recorded';
 }
 
 const squash = (s: string) => s.replace(/[\s"'“”‘’「」.,·ㆍ]/g, '').toLowerCase();
 
 /** A pattern's own text counts as a quotation only if a quoted provision contains it word for word. */
-export function sideTextStatus(text: string, passages: { text: string }[] = []): 'summary' | 'quotation' {
+export function sideTextStatus(text: string, passages: { text: string; exact?: boolean }[] = []): 'summary' | 'quotation' {
   const body = squash(text);
   const found =
-    body.length > 0 && passages.some((p) => passageStatus(p.text) === 'quotation' && squash(p.text).includes(body));
+    body.length > 0 && passages.some((p) => passageStatus(p.text, p.exact) === 'quotation' && squash(p.text).includes(body));
   return found ? 'quotation' : 'summary';
 }
 

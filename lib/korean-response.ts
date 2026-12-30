@@ -1,6 +1,6 @@
 /**
  * lib/korean-response.ts — the Korean side of the ledger: WHO answered each
- * global standard. The corpus already records `koreanAgency` on 473/574
+ * global standard. The corpus already records `koreanAgency` on 476/569
  * patterns, but 112 raw label strings split one institution's counts across
  * several rows. This module collapses them the way origin-normalize.ts does
  * on the global side (paren-strip, compound-lead → canonical agency), derives

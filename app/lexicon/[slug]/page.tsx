@@ -144,7 +144,7 @@ export default async function DictionaryEntryPage({ params }: { params: Promise<
                     {' · '}
                     <Link href={`/pattern/${e.patternId}`} className="text-link">pattern</Link>
                   </p>
-                  <TextStatusLabel status={passageStatus(p.text)} isEnglish className="mt-0.5" />
+                  <TextStatusLabel status={passageStatus(p.text, p.exact)} isEnglish className="mt-0.5" />
                 </>
               }
             />

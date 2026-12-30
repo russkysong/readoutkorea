@@ -5,7 +5,7 @@
   "clusters": [
     {
       "id": 0,
-      "label": "Refugee Convention and Protocol → Korea qualified non-refoulement mapping",
+      "label": "Refugee Convention → Korea’s Refugee Act",
       "representativeId": "unhcr-refugee-convention-1",
       "size": 80,
       "topTerms": [
@@ -105,7 +105,7 @@
       "id": 1,
       "label": "UN Arms Trade Treaty → Korea Foreign Trade Act (strategic items)",
       "representativeId": "arms-trade-treaty-1",
-      "size": 65,
+      "size": 64,
       "topTerms": [
         "space",
         "treaty",
@@ -135,7 +135,6 @@
         "outer-space-treaty-1",
         "upov-plant-variety-1",
         "arms-trade-treaty-1",
-        "chemical-weapons-cwc-1",
         "wipo-digital-copyright-1",
         "itu-5g-standards-1",
         "wto-tbt-agreement-1",
@@ -186,7 +185,7 @@
     },
     {
       "id": 2,
-      "label": "UNFCCC Paris NDC & Korea Carbon Neutrality Act",
+      "label": "Paris Agreement targets → Carbon Neutrality Act",
       "representativeId": "unfccc-ndc-1",
       "size": 65,
       "topTerms": [
@@ -413,7 +412,7 @@
       "id": 5,
       "label": "WCO SAFE Framework → Korea AEO Program",
       "representativeId": "wco-safe-framework-1",
-      "size": 44,
+      "size": 42,
       "topTerms": [
         "wco",
         "customs",
@@ -447,7 +446,6 @@
         "unece-wp29-1",
         "wco-harmonized-system-2",
         "nato-cyber-2",
-        "opcw-national-authority-1",
         "icao-corsia-korea-1",
         "undrr-resilient-infra-2",
         "ramsar-urban-wetlands-2",
@@ -458,7 +456,6 @@
         "wco-data-model-2",
         "itu-radio-regulations-2",
         "nato-hybrid-threats-2",
-        "opcw-cwc-national-authority-2",
         "opcw-cwc-assistance-2",
         "ilo-osh-severe-accident-3",
         "opcw-cwc-1",
@@ -473,7 +470,7 @@
     },
     {
       "id": 6,
-      "label": "OECD Common Reporting Standard → Korea AEOI / AXIS Tax Transparency",
+      "label": "OECD Common Reporting Standard → Exchange of bank account data",
       "representativeId": "oecd-crs-1",
       "size": 44,
       "topTerms": [
@@ -588,7 +585,7 @@
       "id": 8,
       "label": "UNESCO SDG 4 → Korea Framework Act on Education",
       "representativeId": "unesco-sdg4-education-1",
-      "size": 33,
+      "size": 31,
       "topTerms": [
         "education",
         "digital",
@@ -623,14 +620,12 @@
         "unesco-inclusive-education-1",
         "oecd-adult-skills-1",
         "unesco-education-emergencies-1",
-        "oecd-early-childhood-1",
         "itu-digital-inclusion-2",
         "oecd-digital-gov-data-3",
         "oecd-vat-guidelines-1",
         "oecd-tax-admin-3-1",
         "oecd-dac-oda-korea",
         "global-digital-compact-korea",
-        "oecd-beps-pillar2-korea",
         "eudi-mobile-rrn-1",
         "oecd-pillar2-globe-1"
       ]
@@ -730,7 +725,7 @@
     },
     {
       "id": 11,
-      "label": "FAO/WHO Codex Alimentarius & Korea Food Sanitation Act",
+      "label": "Codex food standards → Recommended food limits",
       "representativeId": "codex-food-1",
       "size": 21,
       "topTerms": [
@@ -769,7 +764,7 @@
     },
     {
       "id": 12,
-      "label": "IMDRF Digital Medical Device & SaMD Harmonization",
+      "label": "IMDRF medical software definitions → Digital Medical Products Act",
       "representativeId": "imdrf-medical-1",
       "size": 15,
       "topTerms": [
@@ -802,7 +797,7 @@
     },
     {
       "id": 13,
-      "label": "WADA World Anti-Doping Code → Korea Anti-Doping Act & KADA",
+      "label": "WADA World Anti-Doping Code → Definition of doping in sports law",
       "representativeId": "wada-code-1",
       "size": 11,
       "topTerms": [

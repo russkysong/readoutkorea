@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { PILOT_PATTERN_IDS } from '@/lib/pilot-patterns';
-import { validateAllPilotEvidence, validatePilotEvidence } from '@/lib/pilot-evidence';
+import { MIN_KOREAN_QUOTE, validateAllPilotEvidence, validatePilotEvidence } from '@/lib/pilot-evidence';
 import { buildEchoEvidenceBrief } from '@/lib/echo-evidence-brief';
 import { getEnrichedPattern } from '@/lib/pattern-enrichment';
 
@@ -28,7 +28,7 @@ describe('pilot evidence completeness', () => {
       expect(brief.hasContent, `${id} brief too thin`).toBe(true);
       expect(brief.summaryEn.length).toBeGreaterThan(100);
       expect(brief.globalQuote?.quote.length).toBeGreaterThanOrEqual(100);
-      expect((brief.koreanQuote?.quoteKo ?? brief.koreanQuote?.quote)?.length).toBeGreaterThanOrEqual(100);
+      expect((brief.koreanQuote?.quoteKo ?? brief.koreanQuote?.quote)?.length).toBeGreaterThanOrEqual(MIN_KOREAN_QUOTE);
     }
   });
 

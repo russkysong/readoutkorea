@@ -79,7 +79,7 @@ export default function EchoEvidenceBriefView({
           markClass="mark-global"
         />
         <ComparisonColumn
-          label={isEnglish ? `Korean (${brief.agency}), our summary` : `한국 패턴 (${brief.agency})`}
+          label={isEnglish ? `Korean side, ${brief.agencyEn}, our summary` : `한국 패턴 (${brief.agency})`}
           text={brief.koreanBody}
           concepts={brief.matchedConcepts}
           side="korean"
