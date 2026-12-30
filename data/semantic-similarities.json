@@ -1036,19 +1036,19 @@
     },
     {
       "id": "uncac-anti-corruption-1",
-      "rawCosine": 0.7836,
+      "rawCosine": 0.7863,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 53
+      "score": 54
     },
     {
       "id": "bbnj-high-seas-1",
-      "rawCosine": 0.8506,
+      "rawCosine": 0.8261,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 89
+      "score": 76
     },
     {
       "id": "cbd-biodiversity-1",
@@ -1068,33 +1068,39 @@
     },
     {
       "id": "crpd-disability-1",
-      "rawCosine": 0.8147,
+      "rawCosine": 0.8078,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [
         {
-          "global": "The UN Convention on the Rights of Persons with Disabilities (CRPD), adopted December 13, 2006 and in force from May 3, 2008, is the first comprehensive 21st-century human rights treaty reframing disability through a rights-based social model, obligating states to prohibit discrimination, ensure reasonable accommodation, and guarantee full social participation across employment, education, and public life.",
-          "korean": "한국은 2008년 12월 11일 CRPD를 비준하였으며, 이후 제6차 장애인정책종합계획(2023~2027)을 통해 협약 이행을 지속 추진하고 있다.",
-          "similarity": 0.82
+          "global": "Countries must ban discrimination, provide reasonable accommodation and support full participation in work, education and public life.",
+          "korean": "고용과 교육 등에서 장애인 차별을 금지하고 정당한 편의를 제공하도록 한다.",
+          "similarity": 0.845
         }
       ],
-      "score": 70
+      "score": 66
     },
     {
       "id": "eu-kets-1",
-      "rawCosine": 0.7884,
+      "rawCosine": 0.7718,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 55
+      "score": 46
     },
     {
       "id": "psd2-mydata-1",
-      "rawCosine": 0.7941,
+      "rawCosine": 0.7834,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 58
+      "alignedSentences": [
+        {
+          "global": "Those companies need the customer’s clear consent and may not use the data for other purposes.",
+          "korean": "요구를 받은 회사는 지체 없이 컴퓨터로 처리할 수 있는 형태로 보내야 한다.",
+          "similarity": 0.837
+        }
+      ],
+      "score": 53
     },
     {
       "id": "weee-rohs-1",
@@ -1106,27 +1112,27 @@
     },
     {
       "id": "icrp-radiation-1",
-      "rawCosine": 0.7757,
+      "rawCosine": 0.7683,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 44
     },
     {
       "id": "ilo-osh-1",
-      "rawCosine": 0.7938,
+      "rawCosine": 0.7668,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 58
+      "score": 43
     },
     {
       "id": "imo-ballast-1",
-      "rawCosine": 0.7625,
+      "rawCosine": 0.7503,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 41
+      "score": 34
     },
     {
       "id": "imo-ghg-shipping-1",
@@ -1144,25 +1150,19 @@
     },
     {
       "id": "imo-polar-code-1",
-      "rawCosine": 0.806,
+      "rawCosine": 0.745,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 65
+      "score": 32
     },
     {
       "id": "mifid-fcpa-1",
-      "rawCosine": 0.8009,
+      "rawCosine": 0.7764,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [
-        {
-          "global": "If the product is not appropriate, or if the client does not provide enough information, the firm shall warn the client.",
-          "korean": "그 정보를 고려하여 적합하지 않다고 인정되는 계약 체결을 권유해서는 아니 된다.",
-          "similarity": 0.829
-        }
-      ],
-      "score": 62
+      "alignedSentences": [],
+      "score": 49
     },
     {
       "id": "oecd-anti-bribery-1",
@@ -1174,11 +1174,11 @@
     },
     {
       "id": "oecd-corp-gov-1",
-      "rawCosine": 0.7684,
+      "rawCosine": 0.7746,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 44
+      "score": 48
     },
     {
       "id": "oecd-ltc-1",
@@ -1198,11 +1198,11 @@
     },
     {
       "id": "stockholm-pops-1",
-      "rawCosine": 0.8116,
+      "rawCosine": 0.789,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 68
+      "score": 56
     },
     {
       "id": "un-crc-1",
@@ -1258,7 +1258,7 @@
     },
     {
       "id": "wto-gpa-1",
-      "rawCosine": 0.7985,
+      "rawCosine": 0.7994,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
@@ -1266,11 +1266,11 @@
     },
     {
       "id": "basel-hazardous-waste-1",
-      "rawCosine": 0.7953,
+      "rawCosine": 0.7861,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 59
+      "score": 54
     },
     {
       "id": "budapest-cybercrime-1",
@@ -1288,11 +1288,11 @@
     },
     {
       "id": "cat-opcat-torture-1",
-      "rawCosine": 0.7707,
+      "rawCosine": 0.7437,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 31
     },
     {
       "id": "cedaw-gender-1",
@@ -1304,31 +1304,19 @@
     },
     {
       "id": "cites-wildlife-1",
-      "rawCosine": 0.7863,
+      "rawCosine": 0.7968,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [
-        {
-          "global": "Ministry of Climate, Energy and Environment, Biodiversity Division.",
-          "korean": "12.] [법률 제21126호, 2025.",
-          "similarity": 0.836
-        }
-      ],
-      "score": 54
+      "alignedSentences": [],
+      "score": 60
     },
     {
       "id": "fao-psma-iuu-1",
-      "rawCosine": 0.7973,
+      "rawCosine": 0.775,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [
-        {
-          "global": "Republic of Korea\".",
-          "korean": "「원양산업발전법」(법률 제21462호, 2026.",
-          "similarity": 0.835
-        }
-      ],
-      "score": 60
+      "alignedSentences": [],
+      "score": 48
     },
     {
       "id": "hague-apostille-1",
@@ -1340,11 +1328,11 @@
     },
     {
       "id": "hague-child-abduction-1",
-      "rawCosine": 0.7684,
+      "rawCosine": 0.8093,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 44
+      "score": 67
     },
     {
       "id": "iais-insurance-ics-1",
@@ -1356,11 +1344,11 @@
     },
     {
       "id": "icao-aviation-safety-1",
-      "rawCosine": 0.7925,
+      "rawCosine": 0.781,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 58
+      "score": 51
     },
     {
       "id": "marrakesh-wipo-1",
@@ -1388,27 +1376,27 @@
     },
     {
       "id": "oecd-pillar-two-1",
-      "rawCosine": 0.7681,
+      "rawCosine": 0.7608,
+      "method": "multilingual-embedding",
+      "model": "intfloat/multilingual-e5-small",
+      "alignedSentences": [],
+      "score": 40
+    },
+    {
+      "id": "outer-space-treaty-1",
+      "rawCosine": 0.7686,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
       "score": 44
     },
     {
-      "id": "outer-space-treaty-1",
-      "rawCosine": 0.789,
-      "method": "multilingual-embedding",
-      "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 56
-    },
-    {
       "id": "ramsar-wetlands-1",
-      "rawCosine": 0.7643,
+      "rawCosine": 0.7679,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 42
+      "score": 44
     },
     {
       "id": "sendai-drr-1",
@@ -1420,49 +1408,43 @@
     },
     {
       "id": "uncitral-insolvency-1",
-      "rawCosine": 0.7609,
+      "rawCosine": 0.7644,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 40
+      "score": 42
     },
     {
       "id": "untoc-palermo-1",
-      "rawCosine": 0.7878,
+      "rawCosine": 0.7697,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 55
+      "score": 45
     },
     {
       "id": "upov-plant-variety-1",
-      "rawCosine": 0.8267,
+      "rawCosine": 0.7752,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [
-        {
-          "global": "The Republic of Korea acceded to the 1991 Act on 7 December 2001, with entry into force on 7 January 2002, becoming UPOV's 50th member.",
-          "korean": "대한민국은 2001년 12월 7일 UPOV 1991년 협약에 가입하여 2002년 1월 7일 발효되면서 50번째 회원국이 되었다.",
-          "similarity": 0.859
-        }
-      ],
-      "score": 76
+      "alignedSentences": [],
+      "score": 48
     },
     {
       "id": "arms-trade-treaty-1",
-      "rawCosine": 0.7911,
+      "rawCosine": 0.7571,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 57
+      "score": 38
     },
     {
       "id": "refugee-convention-1",
-      "rawCosine": 0.7831,
+      "rawCosine": 0.7759,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 52
+      "score": 48
     },
     {
       "id": "who-amr-1",
@@ -2575,11 +2557,17 @@
     },
     {
       "id": "wto-tbt-1",
-      "rawCosine": 0.8042,
+      "rawCosine": 0.7998,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
-      "alignedSentences": [],
-      "score": 64
+      "alignedSentences": [
+        {
+          "global": "It says technical regulations, standards and testing procedures must not discriminate or create unnecessary obstacles to trade.",
+          "korean": "이를 반영하지 않고 무역에 큰 영향을 줄 기술규정이나 적합성평가를 도입할 때는 세계무역기구에 통보해야 한다.",
+          "similarity": 0.833
+        }
+      ],
+      "score": 62
     },
     {
       "id": "wto-sps-1",
@@ -3161,11 +3149,11 @@
     },
     {
       "id": "wipo-patent-law-treaty-2",
-      "rawCosine": 0.8215,
+      "rawCosine": 0.7508,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 73
+      "score": 35
     },
     {
       "id": "wipo-budapest-treaty-2",
@@ -3199,11 +3187,11 @@
     },
     {
       "id": "wto-agriculture-2",
-      "rawCosine": 0.8067,
+      "rawCosine": 0.8045,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 65
+      "score": 64
     },
     {
       "id": "wto-antidumping-2",
@@ -3331,19 +3319,19 @@
     },
     {
       "id": "mtcr-transshipment-2",
-      "rawCosine": 0.7752,
+      "rawCosine": 0.7578,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 48
+      "score": 39
     },
     {
       "id": "nato-interoperability-2",
-      "rawCosine": 0.7675,
+      "rawCosine": 0.7792,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 44
+      "score": 50
     },
     {
       "id": "nato-emerging-tech-2",
@@ -3385,11 +3373,11 @@
     },
     {
       "id": "unhcr-resettlement-2",
-      "rawCosine": 0.7904,
+      "rawCosine": 0.764,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 56
+      "score": 42
     },
     {
       "id": "uncitral-ecommerce-2",
@@ -3415,11 +3403,11 @@
     },
     {
       "id": "opcw-cwc-export-control-2",
-      "rawCosine": 0.7898,
+      "rawCosine": 0.7907,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 56
+      "score": 57
     },
     {
       "id": "opcw-cwc-assistance-2",
@@ -3533,11 +3521,11 @@
     },
     {
       "id": "ilo-osh-severe-accident-3",
-      "rawCosine": 0.7382,
+      "rawCosine": 0.7615,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 28
+      "score": 41
     },
     {
       "id": "oecd-digital-gov-data-3",
@@ -3960,11 +3948,11 @@
     },
     {
       "id": "codex-food-safety-enforcement-decree",
-      "rawCosine": 0.7814,
+      "rawCosine": 0.7875,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 51
+      "score": 55
     },
     {
       "id": "korus-ip-enforcement",
@@ -4142,11 +4130,11 @@
     },
     {
       "id": "c40-seoul-climate-action",
-      "rawCosine": 0.7722,
+      "rawCosine": 0.7509,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 46
+      "score": 35
     },
     {
       "id": "gdpr-dpia-pipc-guidance",

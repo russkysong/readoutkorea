@@ -805,4 +805,28 @@ export const mechanisticEvidenceMap: Record<string, MechanisticEvidence> = {
       },
     ],
   },
+  'untoc-palermo-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Criminal Act, reason for the 2013 change",
+        url: 'https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&lsId=001692',
+        quote: "The change carries out the UN Convention against Transnational Organized Crime and its trafficking protocol in Korea.",
+        quoteKo: "「국제연합국제조직범죄방지협약」(United Nations Convention against Transnational Organized Crime) 및 「인신매매방지의정서」의 국내적 이행을 위한 입법으로서, 협약 및 의정서상의 입법의무 사항을 반영하여",
+        namesGlobal: "국제연합국제조직범죄방지협약",
+      },
+    ],
+  },
+  'wto-tbt-1': {
+    citations: [
+      {
+        side: 'korean',
+        source: "National Law Information Center · Framework Act on National Standards, Article 25(2)",
+        url: 'https://www.law.go.kr/법령/국가표준기본법',
+        quote: "Mutual recognition agreements on testing must be in harmony with the WTO Agreement on Technical Barriers to Trade.",
+        quoteKo: "② 산업통상부장관은 제1항에서 규정한 협정이 세계무역기구의 「무역에 대한 기술장벽 협정」과 조화를 이루며 관련 국제기준에 규정된 공정관행(公正慣行) 요건을 충족시키도록 관련 기관에 권고하여야 한다.",
+        namesGlobal: "무역에 대한 기술장벽 협정",
+      },
+    ],
+  },
 };

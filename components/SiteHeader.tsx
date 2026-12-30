@@ -7,6 +7,7 @@ import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { Search } from 'lucide-react';
 import { useLocale } from '@/lib/locale-context';
 import { NAV, currentEntry } from '@/lib/navigation';
+import { LanguageToggle } from './LanguageToggle';
 
 const CommandPalette = dynamic(() => import('./CommandPalette').then((m) => m.CommandPalette), {
   ssr: false,
@@ -22,9 +23,10 @@ function patternsUrl(q: string, category: string | null) {
 
 /** The six entries as one line across the top of the page. */
 function MenuLine() {
+  const { isEnglish } = useLocale();
   const current = currentEntry(usePathname() ?? '/');
   return (
-    <nav aria-label="Main" className="hidden min-w-0 flex-1 justify-center gap-x-6 lg:flex xl:gap-x-7">
+    <nav aria-label="Main" className="hidden min-w-0 flex-1 justify-center gap-x-4 lg:flex xl:gap-x-6">
       {NAV.map((n) => {
         const on = n.href === current?.href;
         return (
@@ -35,10 +37,10 @@ function MenuLine() {
             className={`group border-b-2 pb-1.5 pt-3 leading-tight ${on ? 'border-signal-primary' : 'border-transparent'}`}
           >
             <span className={`block whitespace-nowrap text-ink-100 group-hover:text-signal-primary ${on ? 'font-semibold' : ''}`}>
-              {n.label}
+              {isEnglish ? n.label : n.labelKo}
             </span>
             <span className="hidden min-h-[1.1rem] whitespace-nowrap text-[0.8125rem] leading-[1.1rem] text-ink-500 xl:block">
-              {n.note}
+              {isEnglish ? n.note : n.noteKo}
             </span>
           </Link>
         );
@@ -49,6 +51,7 @@ function MenuLine() {
 
 /** Five entries at the thumb. Strongest evidence is one tap away through PatternsSwitch. */
 export function PhoneNav() {
+  const { isEnglish } = useLocale();
   const current = currentEntry(usePathname() ?? '/');
   const inBar = current?.phone ? current.href : current ? '/tracker' : undefined;
   return (
@@ -67,7 +70,7 @@ export function PhoneNav() {
               on ? 'border-signal-primary font-semibold text-ink-100' : 'border-transparent text-ink-400'
             }`}
           >
-            {n.phone}
+            {isEnglish ? n.phone : n.phoneKo}
           </Link>
         );
       })}
@@ -77,6 +80,7 @@ export function PhoneNav() {
 
 /** On a phone, the two pattern lists share one place in the bar and switch here. */
 export function PatternsSwitch() {
+  const { isEnglish } = useLocale();
   const pathname = usePathname() ?? '';
   if (pathname !== '/tracker' && pathname !== '/ledger') return null;
   return (
@@ -91,7 +95,7 @@ export function PatternsSwitch() {
             pathname === n.href ? 'border-ink-100 font-semibold text-ink-100' : 'border-transparent text-ink-500'
           }`}
         >
-          {n.label}
+          {isEnglish ? n.label : n.labelKo}
         </Link>
       ))}
       </div>
@@ -181,11 +185,11 @@ export function SiteHeader() {
         className={`site-header sticky top-0 border-b border-ink-800 bg-vault-base ${paletteOpen ? 'z-[110]' : 'z-30'}`}
       >
         <div className="page flex h-14 items-center gap-5 lg:h-[4.5rem] xl:gap-6">
-          <Link href="/" className="text-[1.375rem] font-semibold tracking-[0.02em] [font-variant-caps:small-caps] text-ink-100">
+          <Link href="/" className="shrink-0 text-[1.375rem] font-semibold tracking-[0.02em] [font-variant-caps:small-caps] text-ink-100">
             readoutkorea
           </Link>
           <MenuLine />
-          <div className="relative ml-auto min-w-0 max-w-[16rem] flex-1 lg:w-36 lg:flex-none xl:w-40">
+          <div className="relative ml-auto min-w-0 max-w-[16rem] flex-1 lg:w-28 lg:flex-none xl:w-32">
             <Search className="pointer-events-none absolute left-0 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-500" aria-hidden />
             <input
               ref={inputRef}
@@ -207,6 +211,7 @@ export function SiteHeader() {
               autoComplete="off"
             />
           </div>
+          <LanguageToggle />
         </div>
       </header>
     </>

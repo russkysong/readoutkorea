@@ -111,6 +111,13 @@ export function assignConfidenceTier(scorecard: EvidenceScorecard): ConfidenceTi
 export const AGENCY_LINK_MIN_TERMS = 2;
 export const AGENCY_LINK_MIN_SCORE = 70;
 
+/** Other explanations offered for every pattern, with their Korean wording. */
+export const ALTERNATIVE_KO: Record<string, string> = {
+  'Parallel domestic policy development is possible.': '국내 정책이 따로 같은 방향으로 발전했을 수 있습니다.',
+  'Industry or market pressure may have driven similar language.': '업계나 시장의 압력으로 비슷한 표현이 나왔을 수 있습니다.',
+  'A common external shock (e.g., financial crisis, pandemic) could explain parallel adoption.': '금융위기나 감염병 같은 공통의 외부 충격 때문에 비슷한 시기에 도입했을 수 있습니다.',
+};
+
 export function inferScorecardFromFields(params: {
   verified: boolean;
   confidence: number;
@@ -171,11 +178,7 @@ export function inferScorecardFromFields(params: {
   }
 
   // Alternative explanations
-  const alternativeExplanations = [
-    'Parallel domestic policy development is possible.',
-    'Industry or market pressure may have driven similar language.',
-    'A common external shock (e.g., financial crisis, pandemic) could explain parallel adoption.',
-  ];
+  const alternativeExplanations = Object.keys(ALTERNATIVE_KO);
 
   return { semantic, temporal, linkage, alternativeExplanations };
 }

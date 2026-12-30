@@ -6,13 +6,14 @@ export function facingTitle(p: {
   topic: string;
   koreanAgency: string[];
   koreanSourceLabelKo?: string;
-}): { left: string; right: string; agency: string } {
+}, isEnglish = true): { left: string; right: string; agency: string } {
   const [left, ...rest] = (p.echoTitle || p.topic).split('→').map((s) => s.trim().replace(/\s+·\s+/g, ', ')).filter(Boolean);
   const right = rest[0] ?? p.koreanSourceLabelKo ?? agencyLabel(p.koreanAgency[0] ?? '');
   const recorded = p.koreanAgency[0] ?? '';
   const named = rest[1] ?? agencyLabel(recorded);
   // A heading that already gives the English name gets the Korean one beneath it.
-  const agency = named === right ? recorded.replace(/\s*\([^)]*\)$/, '') : named;
+  const korean = recorded.replace(/\s*\([^)]*\)/g, '').trim();
+  const agency = named === right || (!isEnglish && hasHangul(korean)) ? korean : named;
   return { left: left ?? p.topic, right: right || 'Korea', agency: agency === right ? '' : agency };
 }
 

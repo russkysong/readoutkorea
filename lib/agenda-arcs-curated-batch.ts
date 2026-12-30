@@ -4633,38 +4633,6 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     ],
   },
 
-  'unhcr-resettlement-2': {
-    purpose:
-      'Resettle refugees under UNHCR’s global resettlement programme via Korea’s pilot and expanded quota.',
-    purposeKo:
-      'UNHCR 글로벌 재정착 프로그램 아래 한국 파일럿과 확대 쿼터로 난민을 재정착시키려는 목적.',
-    startedWhere: 'UNHCR global resettlement programme',
-    startedWhereKo: 'UNHCR 글로벌 재정착 프로그램',
-    startedHow: 'UNHCR resettlement → Korea pilot 2015 → quota expanded to 100 in 2024.',
-    startedHowKo: 'UNHCR 재정착 → 2015 한국 파일럿 → 2024 쿼터 100명.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: 'UNHCR',
-        title: 'UNHCR resettlement programme',
-        titleKo: 'UNHCR 재정착 프로그램',
-        summary: 'Third-country resettlement as a durable solution.',
-        summaryKo: '영구적 해결로서의 제3국 재정착.',
-        where: 'UNHCR',
-        sourceUrl: 'https://www.unhcr.org/resettlement',
-      },
-      {
-        kind: 'pilot',
-        year: '2015–2024',
-        title: 'Korea resettlement pilot + quota',
-        titleKo: '한국 재정착 파일럿·쿼터',
-        summary: 'Pilot then expanded annual resettlement quota.',
-        summaryKo: '파일럿 후 연간 재정착 쿼터 확대.',
-        where: 'MOJ',
-        sourceUrl: 'https://www.moj.go.kr/',
-      },
-    ],
-  },
 
   'wb-financial-inclusion-1': {
     purpose:
@@ -4901,38 +4869,6 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     ],
   },
 
-  'wto-tbt-1': {
-    purpose:
-      'Prevent unnecessary technical barriers under the WTO TBT Agreement via the Framework Act on National Standards, including CBAM-related STC work.',
-    purposeKo:
-      'WTO TBT 협정 아래 국가표준기본법으로 불필요한 기술장벽을 막고 CBAM 관련 STC 작업을 포함하려는 목적.',
-    startedWhere: 'WTO TBT Agreement',
-    startedWhereKo: 'WTO TBT 협정',
-    startedHow: 'WTO TBT Agreement → Framework Act on National Standards → CBAM STC 2024.',
-    startedHowKo: 'WTO TBT → 국가표준기본법 → 2024 CBAM STC.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: 'WTO TBT',
-        title: 'WTO TBT Agreement',
-        titleKo: 'WTO TBT 협정',
-        summary: 'Rules on technical regulations and standards.',
-        summaryKo: '기술규정·표준에 관한 규칙.',
-        where: 'WTO',
-        sourceUrl: 'https://www.wto.org/english/tratop_e/tbt_e/tbt_e.htm',
-      },
-      {
-        kind: 'legislation',
-        year: '–2024',
-        title: 'Korea National Standards Act / CBAM STC',
-        titleKo: '국가표준기본법·CBAM STC',
-        summary: 'Domestic standards framework and CBAM-related standardisation.',
-        summaryKo: '국내 표준 틀과 CBAM 관련 표준화.',
-        where: 'MOTIE / KATS',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
-  },
 
   'arms-trade-treaty-1': {
     purpose:
@@ -5305,38 +5241,6 @@ export const CURATED_AGENDA_ARCS: Record<string, AgendaArc> = {
     ],
   },
 
-  'untoc-palermo-1': {
-    purpose:
-      'Fight transnational organised crime and trafficking under the Palermo Convention via Korean UNTOC/TIP protocol ratification.',
-    purposeKo:
-      '팔레르모협약 아래 초국가조직범죄·인신매매를 대응하고 한국 UNTOC·TIP 의정서 비준으로 이행하려는 목적.',
-    startedWhere: 'UNTOC Palermo Convention (2000; in force 2003)',
-    startedWhereKo: '유엔초국가조직범죄협약(2000; 2003 발효)',
-    startedHow: 'Palermo 2000/2003 → Korea ratification of UNTOC + TIP protocols 2015.',
-    startedHowKo: '2000/2003 팔레르모 → 2015 한국 UNTOC·TIP 비준.',
-    stages: [
-      {
-        kind: 'soft_law',
-        year: '2000–2003',
-        title: 'UNTOC Palermo Convention',
-        titleKo: 'UNTOC 팔레르모협약',
-        summary: 'Framework against transnational organised crime and protocols.',
-        summaryKo: '초국가조직범죄 대응 틀과 의정서.',
-        where: 'UNODC',
-        sourceUrl: 'https://www.unodc.org/unodc/en/organized-crime/intro/UNTOC.html',
-      },
-      {
-        kind: 'legislation',
-        year: '2015',
-        title: 'Korea UNTOC / TIP ratification path',
-        titleKo: '한국 UNTOC·TIP 비준 경로',
-        summary: 'Domestic ratification of UNTOC and trafficking protocols.',
-        summaryKo: 'UNTOC·인신매매 의정서 국내 비준.',
-        where: 'MOJ',
-        sourceUrl: 'https://www.law.go.kr/',
-      },
-    ],
-  },
 
   'wto-gpa-1': {
     purpose:

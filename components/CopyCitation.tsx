@@ -2,14 +2,16 @@
 
 import { useEffect, useState } from 'react';
 import { patternCitation, siteCitation, type Citation } from '@/lib/citation';
+import { useLocale } from '@/lib/locale-context';
 import { countUse } from '@/lib/usage-counts';
 
 function CopyBlock({ label, text }: { label: string; text: string }) {
+  const { isEnglish } = useLocale();
   const [done, setDone] = useState(false);
   return (
     <div className="mt-3">
       <div className="flex items-baseline justify-between gap-4">
-        <h3 className="text-sm text-ink-500">{label}</h3>
+        <h3 className="text-sm text-ink-500">{label === 'Text' && !isEnglish ? '문장' : label}</h3>
         <button
           type="button"
           className="text-sm text-link"
@@ -24,7 +26,9 @@ function CopyBlock({ label, text }: { label: string; text: string }) {
             }
           }}
         >
-          {done ? 'Copied' : label === 'Text' ? 'Copy text' : `Copy ${label}`}
+          {isEnglish
+            ? done ? 'Copied' : label === 'Text' ? 'Copy text' : `Copy ${label}`
+            : done ? '복사됨' : label === 'Text' ? '문장 복사' : `${label} 복사`}
         </button>
       </div>
       <pre className="mt-1 overflow-x-auto whitespace-pre-wrap border-l border-ink-700 pl-3 font-mono text-xs leading-relaxed text-ink-300">{text}</pre>
@@ -34,6 +38,7 @@ function CopyBlock({ label, text }: { label: string; text: string }) {
 
 /** The accessed date is the reader's, so it is set in the browser, not at build time. */
 export default function CopyCitation(props: { pattern?: { id: string; title: string; dateText?: string }; open?: boolean }) {
+  const { isEnglish } = useLocale();
   const [cite, setCite] = useState<Citation | null>(null);
   const { id, title, dateText } = props.pattern ?? {};
   useEffect(() => {
@@ -50,7 +55,7 @@ export default function CopyCitation(props: { pattern?: { id: string; title: str
   return (
     <details className="group max-w-[40rem]">
       <summary className="cursor-pointer list-none text-link marker:hidden [&::-webkit-details-marker]:hidden">
-        Copy a citation
+        {isEnglish ? 'Copy a citation' : '인용문 복사'}
       </summary>
       {blocks}
     </details>

@@ -11,7 +11,7 @@ import {
   type ReactNode,
 } from 'react';
 
-/** `bilingual` = current KO+EN mix; `english` = UI and chrome in full English (previous-style). */
+/** `bilingual` shows the site in Korean, with global texts in English; `english` is the default. */
 export type AppLocale = 'bilingual' | 'english';
 
 const STORAGE_KEY = 'korea-echo-locale';
@@ -26,15 +26,12 @@ type LocaleContextValue = {
 const LocaleContext = createContext<LocaleContextValue | null>(null);
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
-  // English-only mode: the Korean ('bilingual') UI is hidden for now. To re-enable,
-  // set the default back to 'bilingual', allow 'bilingual' in the effect below, and
-  // re-add <LanguageToggle /> in SiteHeader.
   const [locale, setLocaleState] = useState<AppLocale>('english');
 
   useEffect(() => {
     try {
       const s = localStorage.getItem(STORAGE_KEY);
-      if (s === 'english') {
+      if (s === 'english' || s === 'bilingual') {
         startTransition(() => setLocaleState(s));
       }
     } catch {
@@ -67,9 +64,9 @@ export function useLocale(): LocaleContextValue {
   const ctx = useContext(LocaleContext);
   if (!ctx) {
     return {
-      locale: 'bilingual',
+      locale: 'english',
       setLocale: () => {},
-      isEnglish: false,
+      isEnglish: true,
     };
   }
   return ctx;

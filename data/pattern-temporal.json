@@ -960,11 +960,11 @@
   "untoc-palermo-1": {
     "globalYear": 2000,
     "globalDateLabel": "2000",
-    "koreanYear": 2008,
-    "firstKoreanMention": "제14조",
-    "koreanDateLabel": "2008.06.13",
+    "koreanYear": 2013,
+    "koreanDateLabel": "2013.04.05",
     "koreanYearBasis": "amended",
-    "datesKo": "유엔 국제조직범죄방지협약 2000년 → 정보통신망법 제14조 2008년 6월 13일 전문개정"
+    "firstKoreanMention": "제114조",
+    "datesKo": "유엔 국제조직범죄방지협약 2000년 → 형법 제114조 2013년 4월 5일 개정"
   },
   "upov-plant-variety-1": {
     "globalYear": 1991,
@@ -1754,8 +1754,12 @@
     "koreanYearBasis": "in-force"
   },
   "wto-tbt-1": {
-    "koreanYear": 2024,
-    "globalYear": 1994
+    "globalYear": 1994,
+    "koreanYear": 1999,
+    "koreanDateLabel": "1999.02.08",
+    "koreanYearBasis": "enacted",
+    "firstKoreanMention": "제25조",
+    "datesKo": "WTO 무역기술장벽 협정 1994년 → 국가표준기본법 1999년 2월 8일 제정"
   },
   "wto-sps-1": {
     "koreanYear": 2023,
@@ -2364,11 +2368,11 @@
     "koreanYearBasis": "in-force"
   },
   "unhcr-resettlement-2": {
-    "koreanYear": 2016,
-    "koreanDateLabel": "2016.12.20",
+    "koreanYear": 2012,
+    "koreanDateLabel": "2012.02.10",
     "firstKoreanMention": "제24조",
     "globalYear": 2004,
-    "koreanYearBasis": "in-force"
+    "koreanYearBasis": "enacted"
   },
   "uncitral-ecommerce-2": {
     "globalYear": 1996,

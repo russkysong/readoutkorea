@@ -2408,11 +2408,11 @@ export const patterns: Pattern[] = [
     id: 'uncac-anti-corruption-1',
     topic: 'UN Anti-Corruption Convention (UNCAC) → Korea Conflict-of-Interest Act',
     globalText:
-      'General Assembly resolution 58/4 of 31 October 2003 adopts the United Nations Convention against Corruption and opens it for signature at the High-level Political Signing Conference in Merida, Mexico, from 9 to 11 December 2003. Article 8 requires each State Party to promote integrity, honesty and responsibility among its public officials, in accordance with the fundamental principles of its legal system. Each State Party shall endeavour to apply codes or standards of conduct for the correct, honourable and proper performance of public functions. The quoted sentences do not record entry into force or ratification by the Republic of Korea.',
+      "The UN adopted its Convention against Corruption on 31 October 2003. Article 8 asks countries to promote honesty and integrity among public officials and to apply codes of conduct.",
     globalTextKo:
-      '총회 결의 58/4(2003년 10월 31일)는 유엔 부패방지협약을 채택하고, 2003년 12월 9일부터 11일까지 멕시코 메리다에서 열리는 고위급 서명회의에서 서명을 위해 개방한다. 제8조는 각 당사국이 자국 법체계의 기본원칙에 따라 공직자의 청렴, 정직, 책임을 증진할 것을 요구한다. 각 당사국은 공적 기능의 정확하고 명예로우며 적절한 수행을 위한 행동강령 또는 기준을 적용하도록 노력하여야 한다. 인용한 문장은 발효일이나 대한민국의 비준을 적지 않는다.',
+      "유엔은 2003년 10월 31일 부패방지협약을 채택했다. 제8조는 각국이 공직자의 정직성과 청렴성을 높이고 행동강령을 적용하도록 한다.",
     koreanText:
-      '「공직자의 이해충돌 방지법」의 현재 헤더는 법률 제21490호, 2026년 3월 24일 타법개정, 2026년 10월 2일 시행이다. 부칙은 법률 제18191호, 2021년 5월 18일을 적고, 공포 후 1년이 경과한 날부터 시행한다고 정한다. 제4조는 공직자가 사적 이해관계에 영향을 받지 않고 직무를 공정하고 청렴하게 수행하여야 하고, 직무관련자를 우대하거나 차별하여서는 아니 되며, 공정한 직무수행이 곤란하면 회피 등으로 이해충돌을 방지하여야 한다고 정한다. 제5조는 열거된 직무의 공직자가 직무관련자가 사적이해관계자임을 안 날부터 14일 이내에 신고하고 회피를 신청하여야 한다고 정한다. 직접적 이해관계자는 기피를 신청할 수 있다. 불특정다수 대상 법령의 제정·개정·폐지와 서류 발급에는 적용하지 않고, 다른 법령의 제척·기피·회피 절차를 따르면 신고·회피 의무를 다한 것으로 본다. 이 조문은 유엔 부패방지협약을 언급하지 않는다.',
+      "「공직자의 이해충돌 방지법」은 2021년 5월 18일 제정되었다. 공직자가 사적 이해관계에 영향받지 않고 공정하고 청렴하게 일하도록 한다. 직무관련자가 사적 이해관계자임을 알게 되면 14일 안에 신고하고 회피를 신청해야 한다. 조문에 유엔 협약은 나오지 않는다.",
     agendaTags: ['UN', 'UNCAC', 'OECD'],
     relatedKeywords: [
       'UNCAC', 'UN Convention Against Corruption', '부패방지협약', 'Korea ratification 2008', '이해충돌방지법', '공직자이해충돌방지법',
@@ -2431,11 +2431,11 @@ export const patterns: Pattern[] = [
     id: 'bbnj-high-seas-1',
     topic: 'UN BBNJ High Seas Treaty → Korean Marine Protected Areas',
     globalText:
-      'The UN Agreement on Marine Biological Diversity of Areas Beyond National Jurisdiction (BBNJ Agreement, adopted June 2023, in force January 2026) is the third implementing agreement under UNCLOS and creates the first global legal framework to govern the high seas through marine protected areas, mandatory environmental impact assessments, and benefit-sharing for marine genetic resources. It targets protection of 30% of the ocean by 2030.',
+      "The UN agreement on marine life in the high seas was adopted in June 2023 and took effect in January 2026. It allows protected areas in the high seas, requires environmental impact assessments and shares benefits from marine genetic resources.",
     globalTextKo:
-      '2023년 6월 유엔에서 채택되고 2026년 1월 발효된 BBNJ 협정(국가관할권 이원지역 해양생물다양성 보전 및 지속가능한 이용에 관한 협정)은 유엔해양법협약의 세 번째 이행협정으로, 공해 해양보호구역 설정·해양환경영향평가 의무화·해양유전자원 이익공유 등을 통해 공해를 규율하는 최초의 전지구적 법적 틀을 마련한다.',
+      "공해의 해양생물을 다루는 유엔 협정은 2023년 6월 채택되어 2026년 1월 발효했다. 공해에 보호구역을 둘 수 있게 하고, 환경영향평가를 요구하며, 해양유전자원의 이익을 나누도록 한다.",
     koreanText:
-      '한국은 2023년 10월 31일 BBNJ 협정에 서명하고(83번째 서명국), 2025년 3월 13일 국회 비준 의결 후 3월 19일 유엔에 비준서를 기탁하여 동아시아 최초·전 세계 21번째 비준국이 되었다. 국내 이행 근거법으로는 「해양생태계의 보전 및 관리에 관한 법률」(2006년, 법률 제8045호, 제25조 해양보호구역 지정 근거)과 「해양수산발전 기본법」(2002년, 법률 제6700호, 제21조 국제협력)이 기능하며, 해양수산부는 별도의 「해양보호구역법」 제정 및 BBNJ 전담 이행기관 지정을 추진하고 있다.',
+      "한국은 2023년 10월 31일 협정에 서명하고 2025년 3월 19일 유엔에 비준서를 냈다. 국내에서는 「해양생태계의 보전 및 관리에 관한 법률」이 해양보호구역의 근거를 두고, 「해양수산발전 기본법」이 국제협력을 다룬다.",
     agendaTags: ['UN', 'UNCLOS', 'BBNJ', 'CBD'],
     relatedKeywords: [
       'BBNJ Agreement', 'high seas treaty', 'marine biodiversity', 'areas beyond national jurisdiction', 'marine protected areas', 'environmental impact assessment high seas',
@@ -2497,11 +2497,11 @@ export const patterns: Pattern[] = [
     id: 'crpd-disability-1',
     topic: 'UN CRPD → Korea Disability Anti-Discrimination Act',
     globalText:
-      'The UN Convention on the Rights of Persons with Disabilities (CRPD), adopted December 13, 2006 and in force from May 3, 2008, is the first comprehensive 21st-century human rights treaty reframing disability through a rights-based social model, obligating states to prohibit discrimination, ensure reasonable accommodation, and guarantee full social participation across employment, education, and public life.',
+      "The UN Convention on the Rights of Persons with Disabilities was adopted on 13 December 2006 and took effect on 3 May 2008. Countries must ban discrimination, provide reasonable accommodation and support full participation in work, education and public life.",
     globalTextKo:
-      '2006년 12월 13일 채택되어 2008년 5월 3일 발효된 유엔장애인권리협약(CRPD)은 장애를 의료적 자선 모델이 아닌 권리 기반 사회 모델로 재정의한 21세기 최초의 포괄적 인권조약으로, 고용·교육·공공생활 전 영역에서의 차별 금지, 정당한 편의 제공, 완전한 사회 참여를 당사국에 의무화한다.',
+      "유엔 장애인권리협약은 2006년 12월 13일 채택되어 2008년 5월 3일 발효했다. 각국은 차별을 금지하고, 정당한 편의를 제공하며, 고용·교육·공적 생활에 온전히 참여하도록 지원해야 한다.",
     koreanText:
-      '한국은 2007년 4월 10일 법률 제8341호로 「장애인차별금지 및 권리구제 등에 관한 법률」을 제정(2008년 4월 11일 시행)하여 고용·교육·재화 및 용역·사법·행정절차 및 참정권·모·부성권·가족 및 건강권 등 6개 영역에서 직접차별·간접차별·정당한 편의 미제공·광고를 통한 차별을 금지하고(제4조), 국가인권위원회 장애인차별시정위원회를 통한 진정·직권조사 및 법무부 장관의 시정명령 권한을 부여하였다. 한국은 2008년 12월 11일 CRPD를 비준하였으며, 이후 제6차 장애인정책종합계획(2023~2027)을 통해 협약 이행을 지속 추진하고 있다.',
+      "한국은 2007년 4월 10일 「장애인차별금지 및 권리구제 등에 관한 법률」을 제정했고, 이 법은 2008년 4월 11일 시행되었다. 고용과 교육 등에서 장애인 차별을 금지하고 정당한 편의를 제공하도록 한다. 차별을 당한 사람은 국가인권위원회에 진정할 수 있다. 한국은 2008년 12월 11일 협약을 비준했다.",
     agendaTags: ['UN', 'CRPD', 'ILO'],
     relatedKeywords: [
       'CRPD', 'UN Convention on the Rights of Persons with Disabilities', 'disability discrimination', 'reasonable accommodation', 'social model of disability', '장애인권리협약',
@@ -2531,11 +2531,11 @@ export const patterns: Pattern[] = [
     id: 'eu-kets-1',
     topic: '2003 ETS free-allocation floors → paid allocation as the principle',
     globalText:
-      'Directive 2003/87/EC of 13 October 2003 establishes a scheme for greenhouse gas emission allowance trading within the Community. The page is that 2003 directive. It does not contain a market stability reserve or a linear reduction factor. Article 10 says Member States shall allocate at least 95 percent of allowances free of charge for the three-year period beginning 1 January 2005, and at least 90 percent free of charge for the five-year period beginning 1 January 2008. Article 12 says Member States shall ensure that, by 30 April each year, the operator of each installation surrenders allowances equal to the previous calendar year emissions as verified under Article 15, and that those allowances are then cancelled. Allowances of another Member State must be recognised for that surrender. Article 15 says reports must be verified under Annex V, and an operator whose report is not verified as satisfactory by 31 March cannot make further transfers until it is.',
+      "The EU set up its emissions trading system in a directive of 13 October 2003. In the first years, countries had to give away at least 95% of allowances free, then at least 90%. Companies must hand in allowances each year to match their verified greenhouse gas emissions.",
     globalTextKo:
-      '2003년 10월 13일 지침 2003/87/EC는 공동체 안의 온실가스 배출권 거래 제도를 만든다. 출처 페이지는 그 2003년 지침이다. 시장안정준비금이나 선형 감축계수는 없다. 제10조는 회원국이 2005년 1월 1일부터 3년 동안 배출권의 95퍼센트 이상을, 2008년 1월 1일부터 5년 동안 90퍼센트 이상을 무상으로 할당하여야 한다고 한다. 제12조는 매년 4월 30일까지 각 설비의 운영자가 전년도 배출량과 같은 수의 배출권을 제15조에 따라 검증된 배출량에 맞추어 제출하고, 그 배출권은 이후 취소되도록 하여야 한다고 한다. 다른 회원국이 발행한 배출권도 그 제출에 인정되어야 한다. 제15조는 보고서를 부속서 V의 기준에 따라 검증하여야 하고, 3월 31일까지 만족스럽게 검증되지 않은 운영자는 검증될 때까지 배출권을 추가로 이전할 수 없다고 한다.',
+      "EU는 2003년 10월 13일 지침으로 배출권거래제를 만들었다. 처음에는 배출권의 95% 이상, 그다음에는 90% 이상을 무상으로 나눠 주도록 했다. 기업은 해마다 검증된 온실가스 배출량만큼 배출권을 내야 한다.",
     koreanText:
-      '인용한 페이지는 온실가스 배출권의 할당 및 거래에 관한 법률이며 법률 제21071호, 2026년 4월 29일 시행이다. 제12조는 할당을 유상으로 하는 것을 원칙으로 하되, 대통령령으로 정하는 비율의 한도에서 무상으로 할당할 수 있다고 한다. 무상할당비율은 직전 계획기간의 비율을 초과할 수 없다. 정부는 유상할당 방향과 목표비율을 준수하도록 노력하여야 한다. 무역집약도와 탄소집약도가 대통령령 기준에 해당하는 업종, 또는 대통령령으로 정하는 공익 기관에는 전부를 무상으로 할당할 수 있다. 할당 기준의 제2호는 2025년 10월 28일 삭제로 표시되어 있다. 제23조는 주무관청이 할당위원회 심의를 거쳐 시장 안정화 조치를 할 수 있다고 한다. 그 방법에는 배출권 예비분의 활용, 보유한도, 유상할당 공급량 조정이 포함된다. 제24조는 할당대상업체가 이행연도 종료일부터 3개월 이내에 실제 배출량을 보고하여야 한다고 하고, 검증의 세부 사항은 대통령령과 다른 법률의 준용에 맡긴다. 이 페이지에는 경매 비율, 8,500만 톤, 시장안정준비금이 없다.',
+      "「온실가스 배출권의 할당 및 거래에 관한 법률」 제12조는 배출권을 돈을 받고 할당하는 것을 원칙으로 한다. 정해진 비율까지는 무상으로 줄 수 있고, 그 비율은 이전 기간보다 높일 수 없다. 기업은 실제 배출량을 보고해야 하며, 정부는 시장 안정화 조치를 할 수 있다.",
     agendaTags: ['EU'],
     relatedKeywords: ['EU ETS', 'Directive 2003/87/EC', 'Article 10', '배출권거래법 제12조', '무상할당비율', '시장 안정화'],
     searchAliases: ['EU ETS 2003 free allocation Korea paid allocation', '배출권거래법 제12조 유상할당'],
@@ -2561,11 +2561,11 @@ export const patterns: Pattern[] = [
     id: 'psd2-mydata-1',
     topic: 'PSD2 account access → a right to request transmission of personal credit information',
     globalText:
-      'Directive (EU) 2015/2366 of 25 November 2015 is on payment services in the internal market. Article 66 says a payer has the right to use a payment initiation service, and that right does not apply where the payment account is not accessible online. When the payer gives explicit consent, the account servicing provider shall carry out the listed actions. The initiation provider shall not hold the payer funds, shall not store sensitive payment data, shall not request unnecessary data, shall not use data for another purpose, and shall not modify the amount, the payee, or any other feature of the transaction. The account servicing provider shall give the initiation provider the information on the transaction immediately after receiving the order, and shall not discriminate except for objective reasons. The service shall not depend on a contract between the two providers. Article 67 gives a payment service user the right to use an account information service, again not where the account is not accessible online. The provider acts only with explicit consent, accesses only designated payment accounts and their transactions, does not request sensitive payment data, and does not use data for another purpose. The account servicing provider shall not discriminate except for objective reasons, and the service shall not depend on a contract between the providers.',
+      "The EU’s 2015 payment services directive lets customers use other companies to start payments or view their account information online. Those companies need the customer’s clear consent and may not use the data for other purposes. Banks may not treat them unfairly.",
     globalTextKo:
-      '2015년 11월 25일 지침(EU) 2015/2366은 역내 시장의 지급서비스에 관한 것이다. 제66조는 지급인이 지급개시서비스를 이용할 권리를 가지며, 지급계좌가 온라인으로 접근할 수 없으면 그 권리는 적용되지 않는다고 한다. 지급인이 명시적으로 동의하면 계좌관리 지급서비스제공자는 열거된 조치를 하여야 한다. 지급개시서비스제공자는 지급인의 자금을 보유하여서는 아니 되고, 민감한 지급데이터를 저장하여서는 아니 되며, 불필요한 데이터를 요구하거나 다른 목적으로 이용하여서는 아니 되고, 금액, 수취인 또는 그 밖의 거래 요소를 변경하여서는 아니 된다. 계좌관리 제공자는 지급주문을 받은 즉시 거래 정보를 제공하고, 객관적 이유 없이 차별하여서는 아니 된다. 이 서비스는 두 제공자 사이의 계약에 의존하지 않는다. 제67조는 지급서비스 이용자가 계좌정보서비스를 이용할 권리를 주며, 역시 온라인으로 접근할 수 없는 계좌에는 적용되지 않는다. 제공자는 명시적 동의가 있을 때만 하고, 지정된 지급계좌와 그 거래만 접근하며, 민감한 지급데이터를 요구하거나 다른 목적으로 이용하여서는 아니 된다. 계좌관리 제공자는 객관적 이유 없이 차별하여서는 아니 되고, 서비스는 계약에 의존하지 않는다.',
+      "EU의 2015년 결제서비스 지침은 고객이 다른 회사를 통해 온라인으로 결제하거나 계좌 정보를 볼 수 있게 한다. 그 회사는 고객의 명확한 동의를 받아야 하고 정보를 다른 목적으로 쓸 수 없다. 은행은 이들을 부당하게 차별할 수 없다.",
     koreanText:
-      '인용한 페이지는 신용정보의 이용 및 보호에 관한 법률이며 법률 제21445호, 2026년 9월 11일 시행이다. 제33조의2는 2020년 2월 4일 신설로 표시되어 있다. 개인인 신용정보주체는 본인, 본인신용정보관리회사, 대통령령으로 정하는 신용정보제공·이용자, 개인신용평가회사, 또는 그와 유사한 대통령령으로 정하는 자에게 본인의 개인신용정보를 전송할 것을 요구할 수 있다. 범위는 대통령령으로 정하고, 제공자등이 개인신용정보를 기초로 별도로 생성하거나 가공한 정보는 제외한다. 요구를 받은 자는 지체 없이 컴퓨터로 처리할 수 있는 형태로 전송하여야 한다. 정보주체는 같은 내역을 정기적으로 전송할 것도 요구할 수 있고, 요구를 철회할 수 있다. 본인 여부가 확인되지 않는 등 대통령령으로 정하는 경우에는 거절하거나 정지·중단할 수 있다. 방법과 기한은 대통령령에 맡긴다. 이 조문은 온라인 지급계좌, 지급개시, 자금 보유 금지, 거래 변경 금지, 제공자 사이 계약이 필요 없다는 문장을 두지 않는다.',
+      "「신용정보의 이용 및 보호에 관한 법률」 제33조의2는 2020년 2월 4일 신설되었다. 개인은 자신의 신용정보를 본인이나 본인신용정보관리회사 등에 보내라고 요구할 수 있다. 요구를 받은 회사는 지체 없이 컴퓨터로 처리할 수 있는 형태로 보내야 한다. 조문은 결제 서비스를 다루지 않는다.",
     agendaTags: ['EU', 'FSC'],
     relatedKeywords: ['PSD2', 'Article 66', 'Article 67', '신용정보법 제33조의2', '전송요구', '본인신용정보관리회사'],
     searchAliases: ['PSD2 account information Korea credit information transmission', '신용정보법 제33조의2 전송요구'],
@@ -2609,9 +2609,9 @@ export const patterns: Pattern[] = [
   {
     id: 'icrp-radiation-1',
     topic: 'ICRP Radiation Protection → Korea Nuclear Safety Act Dose Limits',
-    globalText: 'The ICRP Publication 103 page is titled the 2007 Recommendations. The abstract says these revised recommendations formally replace the Commission\'s previous 1990 recommendations. They maintain three fundamental principles of radiological protection: justification, optimisation, and the application of dose limits. They recognise planned, emergency, and existing exposure situations, and they maintain the Commission\'s current individual dose limits for effective dose and equivalent dose from all regulated sources in planned exposure situations. The page does not state 20 mSv or 1 mSv, and it does not use the word ALARA.',
-    globalTextKo: 'ICRP Publication 103 페이지의 제목은 2007년 권고이다. 초록은 이 개정 권고가 1990년 권고를 공식적으로 대체한다고 적는다. 방사선방호의 세 가지 기본원칙인 정당화, 최적화, 선량한도 적용을 유지한다고 적는다. 계획·비상·기존 피폭상황을 인정하고, 계획피폭상황에서 규제 대상 선원으로부터의 유효선량과 등가선량에 대한 현재의 개인 선량한도를 유지한다고 적는다. 이 페이지는 20 mSv나 1 mSv를 적지 않고, ALARA라는 말도 쓰지 않는다.',
-    koreanText: '인용한 본문은 「원자력안전법」 [시행 2026. 5. 19.] [법률 제21679호, 2026. 5. 19., 일부개정]이다. 제91조는 원자력관계사업자에게 방사선장해 방지 조치를 요구하고, 신고사용자는 제1항에서 제외한다. 제2항은 방사성물질의 방출량과 피폭방사선량을 가능한 한 합리적으로 낮게 유지하기 위하여 필요한 조치를 하여야 한다고 한다. 제3항은 방사선작업종사자와 대통령령으로 정하는 수시출입자의 피폭방사선량이 대통령령으로 정하는 선량한도를 넘지 않도록 필요한 조치를 하여야 한다고 한다. 이 조문은 20 mSv, 1 mSv, ICRP, 생활주변방사선 안전관리법을 말하지 않는다.',
+    globalText: "The International Commission on Radiological Protection replaced its 1990 advice in 2007. It keeps three principles: radiation use must be justified, exposure must be kept as low as reasonable, and doses must stay within limits.",
+    globalTextKo: "국제방사선방호위원회는 2007년에 1990년 권고를 새 권고로 바꾸었다. 세 가지 원칙은 그대로다. 방사선 사용은 정당해야 하고, 피폭은 합리적으로 낮게 유지해야 하며, 선량은 한도를 넘지 않아야 한다.",
+    koreanText: "「원자력안전법」 제91조는 원자력 사업자가 방사선 피해를 막는 조치를 하도록 한다. 방사성물질 방출량과 피폭방사선량을 가능한 한 합리적으로 낮게 유지해야 한다. 작업자의 피폭은 정해진 선량한도를 넘지 않아야 한다. 조문에 ICRP는 나오지 않는다.",
     agendaTags: ['ICRP', 'IAEA', 'WHO', 'OECD'],
     relatedKeywords: [
       'ICRP Publication 103', 'ICRP Publication 60', 'dose limits', 'radiation protection', '선량한도', '방사선방호',
@@ -2630,11 +2630,11 @@ export const patterns: Pattern[] = [
     id: 'ilo-osh-1',
     topic: 'ILO OSH Conventions (C155/C187) → Korea Industrial Safety & Serious Accidents Act',
     globalText:
-      'ILO Convention No. 155 (1981) requires member states to establish a national occupational safety and health policy covering duty-of-care obligations through contractor chains, while C187 (2006) requires a national promotional framework with a system, programme, and tripartite consultation mechanism for continuous OSH improvement.',
+      "ILO Convention 155 of 1981 requires countries to have a national policy on occupational safety and health. Convention 187 of 2006 adds a national system and programme, developed with employers and workers.",
     globalTextKo:
-      'ILO 제155호 협약(1981)은 회원국이 도급 관계를 포함한 의무 이행 주체를 명확히 하는 국가 산업안전보건 정책을 수립하도록 요구하며, 제187호 협약(2006)은 노사정 협의를 통한 국가 산업안전보건 증진 체계(시스템·프로그램)를 구축하도록 요구한다.',
+      "국제노동기구 제155호 협약(1981년)은 각국이 산업안전보건에 관한 국가 정책을 두도록 한다. 제187호 협약(2006년)은 노사와 함께 만드는 국가 체계와 계획을 더했다.",
     koreanText:
-      '한국은 2008년 2월 20일 ILO C155 및 C187을 비준하였으며, 이를 이행하기 위한 핵심 입법으로 2019년 1월 15일 산업안전보건법을 전부개정(법률 제16272호, 2020년 1월 16일 시행)하여 도급인의 수급인 근로자에 대한 안전보건조치 의무를 사업장 내 전 장소로 확대(제63조)하였고, 2021년 1월 26일 제정된 중대재해 처벌 등에 관한 법률(법률 제17907호, 2022년 1월 27일 시행)은 경영책임자에게 안전보건확보의무(제4조)를 부과하고 이를 위반하여 중대산업재해를 야기한 경우 1년 이상 징역 또는 10억원 이하 벌금에 처하도록 규정하였다(제6조).',
+      "한국은 2008년 2월 20일 두 협약을 비준했다. 2019년 「산업안전보건법」을 전부 고쳐 도급인의 안전보건조치 의무를 사업장 전체로 넓혔다. 2021년 제정된 「중대재해 처벌 등에 관한 법률」은 2022년 1월 27일 시행되었고, 의무를 어겨 사망 사고를 낸 경영책임자를 처벌한다.",
     agendaTags: ['ILO'],
     relatedKeywords: [
       'ILO C155', 'ILO C187', 'occupational safety health', '산업안전보건법', '중대재해처벌법', '도급인 책임',
@@ -2664,11 +2664,11 @@ export const patterns: Pattern[] = [
     id: 'imo-ballast-1',
     topic: 'IMO Ballast Water Convention → Korea Ballast Water Management Act',
     globalText:
-      'The IMO page says the Ballast Water Management Convention was adopted by consensus at a diplomatic conference in London on 13 February 2004 and entered into force on 8 September 2017. It says the convention requires all ships to implement a Ballast Water Management Plan, carry a Ballast Water Record Book, and carry out ballast water management procedures to a given standard. Ships performing ballast water exchange, which was a transitional option, were required to do so with an efficiency of 95 per cent volumetric exchange. Ultimately ships shall meet a performance standard based on agreed numbers of organisms per unit of volume of discharged ballast water. The page also says appropriate technologies are available to achieve the standard in regulation D-2. It does not use the label D-1.',
+      "The IMO adopted the Ballast Water Management Convention on 13 February 2004. It took effect on 8 September 2017. Ships must have a management plan and a record book, and must treat ballast water to a set standard.",
     globalTextKo:
-      'IMO 페이지는 선박평형수관리협약이 2004년 2월 13일 런던 외교회의에서 합의로 채택되었고 2017년 9월 8일 발효되었다고 적는다. 모든 선박이 선박평형수관리계획서를 시행하고 기록부를 비치하며 정해진 기준에 따라 관리절차를 수행해야 한다고 적는다. 교환은 한시적 선택이었고, 그 효율은 선박평형수 용적 교환의 95퍼센트라고 적는다. 궁극적으로 선박은 배출 평형수 단위 부피당 합의된 생물 수에 따른 성능 기준을 충족해야 한다고 적는다. D-2 기준을 달성할 기술이 있다고 적는다. D-1이라는 표기는 없다.',
+      "국제해사기구는 2004년 2월 13일 선박평형수관리협약을 채택했고, 협약은 2017년 9월 8일 발효했다. 선박은 관리계획서와 기록부를 갖추고 평형수를 정해진 기준에 맞게 처리해야 한다.",
     koreanText:
-      '인용한 본문은 「해양환경관리법」 [시행 2026. 8. 28.] [법률 제21416호, 2026. 2. 27., 일부개정]이다. 제28조제1항은 해양수산부령이 정하는 유조선의 화물창과 연료유탱크에 선박평형수를 적재해서는 안 된다고 적는다. 다만 새로 건조한 선박을 시운전하거나 선박의 안전을 확보하기 위해 필요한 경우로서 해양수산부령이 정하는 경우는 예외다. 이 조문은 선박평형수관리법, D-2 형식승인, 협약 가입을 적지 않는다.',
+      "「해양환경관리법」 제28조는 정해진 유조선의 화물창과 연료유탱크에 선박평형수를 싣지 못하게 한다. 시운전이나 선박 안전에 필요한 때는 예외다. 이 조문은 기름 오염을 막는 규정이며 협약을 언급하지 않는다. 협약을 이행하는 법은 따로 있다.",
     agendaTags: ['IMO', 'UNCLOS'],
     relatedKeywords: [
       'BWM Convention', 'ballast water management', 'D-2 standard', 'ballast water treatment system', 'BWTS type approval', 'invasive aquatic species',
@@ -2710,11 +2710,11 @@ export const patterns: Pattern[] = [
     id: 'imo-polar-code-1',
     topic: 'IMO Polar Code → Korea Polar Activities Promotion Act',
     globalText:
-      'The IMO International Code for Ships Operating in Polar Waters (Polar Code), mandatory under SOLAS and MARPOL, entered into force on 1 January 2017, requiring ships in Arctic and Antarctic waters to hold Polar Ship Certificates (Categories A, B, or C), carry a Polar Water Operational Manual, meet ice-strengthened construction standards, and comply with discharge restrictions including a prohibition on oil discharge into Arctic waters and, from July 2024, a ban on heavy fuel oil use under MARPOL Annex I Regulation 43A.',
+      "The IMO’s Polar Code took effect on 1 January 2017. Ships in Arctic and Antarctic waters need a polar certificate and an operating manual, and must meet rules on construction and pollution.",
     globalTextKo:
-      'IMO 극지운항선박 국제코드(Polar Code)는 SOLAS 및 MARPOL에 따라 의무화되어 2017년 1월 1일 발효되었으며, 극지 해역을 운항하는 선박에 대해 극지운항선박 증서(A·B·C등급) 취득, 극지운항매뉴얼 비치, 내빙 구조 기준 충족, 그리고 북극해 유류 배출 금지 및 2024년 7월부터 MARPOL 부속서 I 제43A조에 따른 중유(HFO) 사용 금지를 요구한다.',
+      "국제해사기구의 극지규칙은 2017년 1월 1일 발효했다. 북극과 남극 해역을 다니는 선박은 극지 증서와 운항 지침서를 갖추고, 구조와 오염 방지 기준을 지켜야 한다.",
     koreanText:
-      '한국은 2021년 4월 13일 제정된 「극지활동진흥법」(법률 제18055호, 시행 2021. 10. 14.)을 통해 해양수산부 장관이 5년 단위 극지활동진흥 기본계획을 수립하도록 의무화하고(제6조), 쇄빙선 등 극지 인프라 확보 및 북극항로 개발을 국가 책무로 규정하였다(제1차 기본계획 2023~2027). 또한 「선박안전법」 시행규칙에 따른 극지운항기준을 통해 IMO 극지코드의 극지운항선박 증서(Polar Ship Certificate) 발급 등 의무사항을 국내 이행하고 있다. 2025년 7월 29일에는 해양수산부·극지연구소 주관으로 한화오션과 IACS PC3급 LNG-MGO 이중연료 전기추진 쇄빙연구선(총톤수 1만 6,560톤, 2029년 12월 인도 예정) 건조 계약을 체결하여 극지코드 기술기준을 직접 적용하고 있다.',
+      "한국은 2021년 4월 13일 「극지활동진흥법」을 제정했다. 해양수산부는 5년마다 극지활동 기본계획을 세워야 한다. 쇄빙선을 확보하고 북극항로를 개발하는 일도 국가의 책무로 둔다. 이 법은 극지활동을 지원하는 법이며, 선박 안전 기준을 정하는 극지규칙과는 목적이 다르다.",
     agendaTags: ['IMO', 'UNCLOS'],
     relatedKeywords: [
       'IMO Polar Code', '극지코드', 'Polar Ship Certificate', '극지운항선박 증서', '극지활동진흥법', 'Polar Activities Promotion Act',
@@ -2734,11 +2734,11 @@ export const patterns: Pattern[] = [
     id: 'mifid-fcpa-1',
     topic: 'MiFID suitability and appropriateness → a ban on an unsuitable recommendation',
     globalText:
-      'Directive 2014/65/EU of 15 May 2014 is on markets in financial instruments. These paragraphs are Article 25. They are not an IOSCO instrument. When giving investment advice or portfolio management, the firm shall obtain the client knowledge and experience, financial situation including the ability to bear losses, and investment objectives including risk tolerance, so that it can recommend what is suitable for that risk tolerance and ability to bear losses. A bundled package must be suitable as a whole. For other investment services, the firm shall ask for knowledge and experience so it can assess appropriateness. If the product is not appropriate, or if the client does not provide enough information, the firm shall warn the client. That warning may be in a standard format. Member States shall allow the firm to skip that appropriateness inquiry for execution, or reception and transmission, of orders only when every condition is met: the instrument is one of the listed non-complex instruments, the service is at the client initiative, the client is clearly told that appropriateness will not be assessed, and the firm complies with Article 23. Shares, bonds, and money-market instruments that embed a derivative, instruments whose structure is hard to understand, and structured UCITS are outside that list.',
+      "The EU’s 2014 directive on financial markets requires investment firms to learn about a client’s knowledge, finances and goals before giving advice. They may only recommend suitable products. For other services, they must warn clients about products that do not fit them.",
     globalTextKo:
-      '2014년 5월 15일 지침 2014/65/EU는 금융상품시장에 관한 것이다. 이 문단은 제25조이며 IOSCO 문서는 아니다. 투자자문이나 포트폴리오 운용을 할 때 회사는 고객의 지식과 경험, 손실 감내 능력을 포함한 재정 상황, 위험 감내도를 포함한 투자 목적을 파악하여 그 위험 감내도와 손실 감내 능력에 맞는 상품을 권유할 수 있어야 한다. 묶음 상품은 전체로서 적합하여야 한다. 그 밖의 투자서비스에서는 지식과 경험을 물어 적정성을 평가하여야 한다. 적정하지 않거나 고객이 정보를 충분히 제공하지 않으면 경고하여야 한다. 그 경고는 표준 양식일 수 있다. 회원국은 주문 집행 또는 접수·전달만 하는 서비스에서 그 조회를 생략하도록 허용하여야 한다. 다만 열거된 비복잡 상품일 것, 고객의 주도로 제공될 것, 적정성을 평가하지 않는다고 분명히 알릴 것, 제23조를 지킬 것의 조건을 모두 갖춘 경우만 해당한다. 파생상품이 내재된 주식·채권·단기금융상품, 구조를 이해하기 어려운 상품, 구조화 UCITS는 그 목록 밖이다.',
+      "EU의 2014년 금융상품시장 지침은 투자회사가 조언하기 전에 고객의 지식, 재산, 목적을 파악하도록 한다. 고객에게 적합한 상품만 권할 수 있다. 다른 서비스에서는 맞지 않는 상품이면 고객에게 경고해야 한다.",
     koreanText:
-      '인용한 페이지는 금융소비자 보호에 관한 법률이며 법률 제21065호, 2026년 1월 2일 시행이다. 제17조는 금융상품판매업자등이 계약 체결이나 자문을 할 때 상대방이 일반금융소비자인지 전문금융소비자인지 확인하여야 한다고 한다. 일반금융소비자에게 계약을 권유하면 상품 유형별로 정한 정보를 파악하고, 서명, 기명날인, 녹취 또는 대통령령으로 정하는 방법으로 확인을 받아 유지하며, 그 내용을 지체 없이 제공하여야 한다. 보장성 상품은 연령, 부채를 포함한 재산상황, 목적이다. 투자성 상품과 수익률이 달라질 수 있는 예금성 상품은 취득·처분 목적, 재산상황, 경험이며, 온라인 소액투자중개 대상 증권 등 대통령령으로 정하는 투자성 상품은 제외한다. 대출성 상품은 재산상황, 신용 및 변제계획이다. 그 정보를 고려하여 적합하지 않다고 인정되는 계약 체결을 권유해서는 아니 된다. 판단 기준과 세부 정보는 대통령령으로 정한다. 전문투자형 사모집합투자기구의 집합투자증권을 판매하는 경우에는 제1항부터 제3항까지를 적용하지 않는다. 다만 대통령령으로 정하는 일반금융소비자가 요청하면 적용하고, 판매업자는 그 요청을 할 수 있음을 미리 알려야 한다. 제19조의 설명의무와 제46조의 청약 철회는 이 인용에 포함하지 않는다.',
+      "「금융소비자 보호에 관한 법률」 제17조는 금융상품을 파는 회사가 일반 소비자의 재산상황, 목적, 경험 등을 파악하고 확인받도록 한다. 그 정보에 비추어 적합하지 않은 계약을 권유해서는 안 된다.",
     agendaTags: ['EU', 'FSC'],
     relatedKeywords: ['MiFID II', 'Article 25', 'suitability', '금융소비자보호법 제17조', '적합성원칙', '일반금융소비자'],
     searchAliases: ['MiFID Article 25 suitability Korea', '금융소비자보호법 제17조 적합성원칙'],
@@ -2784,11 +2784,11 @@ export const patterns: Pattern[] = [
     id: 'oecd-corp-gov-1',
     topic: 'OECD corporate-governance recommendation → Commercial Act independent directors',
     globalText:
-      'The official body of the Recommendation of the Council on Principles of Corporate Governance says the Council recommends that Members and non-Members having adhered to the Recommendation take due account of the Principles set out in its Appendix. Principle V.E.1 says boards should consider assigning a sufficient number of independent board members, capable of exercising independent judgement, to tasks where there is a potential for conflicts of interest. The examples are the integrity of corporate reporting, review of related-party transactions, and nomination and remuneration. It says the board should consider establishing committees for those questions, and that these committees should require a minimum number of independent members or be composed entirely of them. The instrument record dates adoption on 8 July 2015 and the last amendment on 8 June 2023. Those dates are not in the quoted sentences. The body does not set a one-third ratio.',
+      "The OECD’s corporate governance principles, last amended on 8 June 2023, advise boards to use independent members where interests may conflict. Examples are financial reporting, deals with related parties, nominations and pay.",
     globalTextKo:
-      '기업지배구조 원칙에 관한 이사회 권고의 공식 본문은, 권고를 수락한 회원국과 비회원국이 부속서의 원칙을 적절히 고려할 것을 권고한다고 적는다. 원칙 V.E.1은 이사회가 이해상충 가능성이 있는 업무에 독립적 판단을 할 수 있는 독립이사를 충분한 수 배정하는 것을 고려하여야 한다고 말한다. 예는 보고의 신뢰성, 특수관계인 거래의 검토, 이사와 주요 임원의 선임과 보수이다. 그 문제를 다룰 위원회를 설치하는 것을 고려하여야 하고, 그 위원회는 독립이사를 최소 수 두거나 전원 독립이사로 구성하여야 한다고 말한다. 문서 기록상 채택일은 2015년 7월 8일이고 최종 개정일은 2023년 6월 8일이며, 그 날짜는 인용 문장에 인쇄되어 있지 않다. 본문은 3분의 1 비율을 정하지 않는다.',
+      "2023년 6월 8일 마지막으로 개정된 OECD 기업지배구조 원칙은 이해가 충돌할 수 있는 일에 독립적인 이사를 두도록 권고한다. 재무보고, 특수관계자 거래, 후보 추천, 보수가 그 예다.",
     koreanText:
-      '인용한 페이지는 「상법」이며 법률 제21044호, 2026년 9월 10일 시행, 법무부이다. 제542조의8 제1항은 상장회사가 자산 규모 등을 고려하여 대통령령으로 정하는 경우를 제외하고 이사 총수의 3분의 1 이상을 독립이사로 하여야 한다고 한다. 다만 대통령령으로 정하는 상장회사는 독립이사를 3명 이상으로 하되 이사 총수의 과반수가 되도록 하여야 한다. 독립이사는 제382조제3항의 사외이사로서 사내이사, 집행임원 및 업무집행지시자로부터 독립적인 기능을 수행하는 이사를 말한다. 제4항은 그 단서의 상장회사가 독립이사 후보추천위원회를 설치하여야 하고, 그 위원회는 독립이사가 총위원의 과반수가 되도록 구성하여야 한다고 한다. 조문은 권고가 아니라 의무이다. 스튜어드십 코드와 국민연금 지침은 이 페이지에 없다.',
+      "「상법」 제542조의8은 상장회사 이사의 3분의 1 이상을 독립이사로 두도록 한다. 대통령령으로 정하는 큰 상장회사는 3명 이상이면서 이사 총수의 과반수를 독립이사로 두고, 후보추천위원회도 만들어야 한다. OECD 원칙은 권고이고 한국 조문은 의무다.",
     agendaTags: ['OECD', 'G20'],
     relatedKeywords: [
       'OECD corporate governance', 'OECD/LEGAL/0413', 'independent board members', '상법 제542조의8', '독립이사', '사외이사',
@@ -2848,11 +2848,11 @@ export const patterns: Pattern[] = [
     id: 'stockholm-pops-1',
     topic: 'Stockholm / Rotterdam Conventions → Korea Persistent Organic Pollutants Act',
     globalText:
-      'The Stockholm Convention on Persistent Organic Pollutants (2001) requires parties to eliminate or restrict listed POPs including PCBs, dioxins, DDT, and expanding PFAS listings, while the Rotterdam Convention (1998) establishes a Prior Informed Consent procedure for hazardous chemicals in international trade.',
+      "The Stockholm Convention of 2001 requires countries to eliminate or restrict persistent organic pollutants, such as PCBs, dioxins and DDT. The Rotterdam Convention of 1998 requires a country’s consent before certain hazardous chemicals are sent to it.",
     globalTextKo:
-      '2001년 스톡홀름협약은 PCBs, 다이옥신, DDT, PFAS 등 잔류성유기오염물질의 제조·사용 금지 또는 제한을 당사국에 요구하며, 1998년 로테르담협약은 국제 교역 시 유해화학물질에 대한 사전통보승인(PIC) 절차를 규정한다.',
+      "2001년 스톡홀름협약은 PCB, 다이옥신, DDT 같은 잔류성오염물질을 없애거나 제한하도록 한다. 1998년 로테르담협약은 일부 유해 화학물질을 보내기 전에 수입국의 동의를 받도록 한다.",
     koreanText:
-      '한국은 2003년 8월 11일 로테르담협약을 비준하고, 스톡홀름협약을 2007년 1월 25일 비준한 후, 같은 해 「잔류성오염물질 관리법」(법률 제8292호, 2007.1.26. 제정, 2008.1.27. 시행)을 제정하여 협약 부속서 A·B 물질의 제조·수출입·사용 금지·제한, 배출시설별 다이옥신 배출허용기준(시행규칙 별표), 잔류성오염물질 함유 폐기물 관리 기준(PCB 함유 폐기물 50 mg/kg 이상 특별관리 등)을 규정하였다. 법률은 2020년 개명(잔류성유기오염물질→잔류성오염물질)을 거쳐 미나마타협약상 수은까지 관리 범위를 확대하였으며, 2022년 6월 10일 법률 제18911호로 일부개정(2023.6.11. 시행)되어 배출기준 위반사업장에 대한 사용중지명령 근거가 마련되었다. 환경부 고시를 통해 PFHxS 등 PFAS 계열 물질이 취급금지 물질로 추가 지정되었으며, 스톡홀름협약 COP 결정에 따른 신규 POPs 목록 확대가 지속적으로 국내법에 반영되고 있다.',
+      "한국은 2007년 1월 25일 스톡홀름협약을 비준했다. 같은 해 「잔류성오염물질 관리법」을 제정해 해당 물질의 제조, 수출입, 사용을 금지하거나 제한했다. 다이옥신 배출 기준과 폐기물 관리 기준도 두었다. 이후 관리 대상에 수은을 더했다.",
     agendaTags: ['UN'],
     relatedKeywords: [
       'Stockholm Convention', 'Rotterdam Convention', 'persistent organic pollutants', 'POPs', '잔류성오염물질 관리법', '잔류성유기오염물질',
@@ -2987,11 +2987,11 @@ export const patterns: Pattern[] = [
     id: 'wto-gpa-1',
     topic: 'WTO Government Procurement Agreement → Korea National Contracts Act & KONEPS',
     globalText:
-      'The WTO Agreement on Government Procurement (GPA), originally adopted in 1994 and revised in 2012, requires signatory parties to open covered public procurement above specified SDR thresholds to international competition under principles of non-discrimination, national treatment, and transparency.',
+      "The WTO’s Government Procurement Agreement dates from 1994 and was revised in 2012. Members must open government contracts above set values to foreign bidders and treat them fairly.",
     globalTextKo:
-      'WTO 정부조달협정(GPA)은 1994년 최초 채택되고 2012년 개정되어, 서명국이 특정 SDR 기준금액 이상의 공공조달을 비차별·내국민대우·투명성 원칙 아래 국제경쟁에 개방하도록 의무화한다.',
+      "WTO 정부조달협정은 1994년에 만들어져 2012년에 개정되었다. 회원국은 일정 금액이 넘는 정부 계약을 외국 업체에도 열고 공정하게 대해야 한다.",
     koreanText:
-      '한국은 우루과이라운드 정부조달협정 이행을 위해 1995년 1월 5일 「국가를 당사자로 하는 계약에 관한 법률」(국가계약법, 법률 제4868호)을 제정(시행 1995년 7월 6일)하고, 1997년 1월 1일 GPA 1994 발효 이후 국제입찰 의무를 적용하였으며, 2002년 10월 「나라장터(KONEPS)」를 출범시켜 연간 120조 원 이상 규모의 전자조달을 처리하고 있다. 2016년 1월 14일 개정 GPA 2012가 발효됨에 따라 동법 제4조에 근거하여 기획재정부가 2년마다 SDR 기준금액(중앙정부 물품·용역 13만 SDR, 공사 500만 SDR)을 원화로 고시하고 있다.',
+      "한국은 1995년 1월 5일 「국가를 당사자로 하는 계약에 관한 법률」을 제정했다. 개정 협정은 2016년 1월 14일 한국에서 발효했다. 정부는 2년마다 국제입찰 대상이 되는 기준금액을 원화로 고시한다.",
     agendaTags: ['WTO'],
     relatedKeywords: [
       'WTO GPA', 'Government Procurement Agreement', '정부조달협정', '국가계약법', '나라장터', 'KONEPS',
@@ -3010,11 +3010,11 @@ export const patterns: Pattern[] = [
     id: 'basel-hazardous-waste-1',
     topic: 'Basel Convention → Korea Transboundary Hazardous Waste Act',
     globalText:
-      'The Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal was adopted on 22 March 1989 in Basel, Switzerland, under UNEP auspices and entered into force on 5 May 1992. It is the principal global treaty regulating cross-border movements of hazardous and other wastes, built on prior-informed-consent (Articles 6 and 7), notification and movement-document requirements, a duty to minimize transboundary movements, and restrictions on exports to states that have prohibited import or cannot manage the waste in an environmentally sound manner. The 1995 Ban Amendment further prohibits hazardous-waste exports from OECD/EU/Liechtenstein states to other parties. The Republic of Korea acceded to the Convention on 28 February 1994 (it has not ratified the Ban Amendment).',
+      "The Basel Convention was adopted on 22 March 1989 and took effect on 5 May 1992. It controls the movement of hazardous wastes between countries. The receiving country must agree first, and waste must be handled safely.",
     globalTextKo:
-      '유해폐기물의 국가 간 이동 및 그 처리의 통제에 관한 바젤협약은 1989년 3월 22일 스위스 바젤에서 UNEP 주관으로 채택되어 1992년 5월 5일 발효되었다. 이 협약은 유해폐기물 및 기타 폐기물의 국가 간 이동을 규율하는 핵심 국제조약으로, 사전통보승인(제6조·제7조), 통보 및 이동서류 요건, 국가 간 이동의 최소화 의무, 수입을 금지한 국가나 환경적으로 건전하게 처리할 수 없는 국가로의 수출 제한 등을 규정한다. 1995년 채택된 금지개정(Ban Amendment)은 OECD·EU·리히텐슈타인 국가에서 다른 당사국으로의 유해폐기물 수출을 추가로 금지한다. 대한민국은 1994년 2월 28일 이 협약에 가입하였다(금지개정은 비준하지 않음).',
+      "바젤협약은 1989년 3월 22일 채택되어 1992년 5월 5일 발효했다. 유해폐기물의 국가 간 이동을 통제한다. 받는 국가가 먼저 동의해야 하고, 폐기물은 안전하게 처리해야 한다.",
     koreanText:
-      '대한민국은 1994년 2월 28일 바젤협약에 가입하였고, 이를 국내적으로 이행하기 위해 「폐기물의 국가 간 이동 및 그 처리에 관한 법률」을 제정하였다(제정 법률 제4534호, 1992년 12월 8일 공포, 1994년 5월 29일 시행). 제1조(목적)는 이 법이 「유해폐기물의 국가 간 이동 및 그 처리의 통제에 관한 바젤협약」 및 그에 따른 양자간·다자간·지역적 협정을 시행하고 폐기물의 수출·수입·국내 경유를 규제함을 명시한다. 법은 폐기물 수출·수입 허가(환경부장관), 사전통보·이동서류, 수출입 금지 등을 규정하며, 소관부처는 환경부이다. 현행 법률은 이후 여러 차례 개정되었다(예: 법률 제14784호, 2017년 4월 18일 일부개정, 2017년 10월 19일 시행).',
+      "한국은 1994년 2월 28일 바젤협약에 가입했다. 「폐기물의 국가 간 이동 및 그 처리에 관한 법률」 제1조는 바젤협약을 시행하는 것이 목적이라고 밝힌다. 폐기물을 수출하거나 수입하려면 허가를 받아야 하고, 이동 서류를 갖추어야 한다. 법은 이후 여러 차례 개정되었다.",
     agendaTags: ['UN'],
     relatedKeywords: [
       'Basel Convention', '바젤협약', 'transboundary movement of hazardous waste', '유해폐기물 국가 간 이동', '폐기물 수출입 규제', 'prior informed consent',
@@ -3057,11 +3057,11 @@ export const patterns: Pattern[] = [
     id: 'cat-opcat-torture-1',
     topic: 'UN Convention Against Torture (CAT/OPCAT) → Korea',
     globalText:
-      'The OHCHR page is the ratification status for CAT-OP, the Optional Protocol of the Convention against Torture. Country 140 is the Republic of Korea. On the page that row repeats the protocol name and then moves to country 141 with no signature, ratification, or entry-into-force date, while the Republic of Moldova row immediately after it does carry dates. This page does not give the 1984 adoption or 1987 entry into force of the Convention against Torture, and it does not set out articles 2 or 4 or a national preventive mechanism.',
+      "The UN Convention against Torture was adopted in 1984. Its Optional Protocol of 2002 allows visits to places of detention. The UN page linked here lists countries’ status and shows no date for Korea under the protocol.",
     globalTextKo:
-      'OHCHR 페이지는 고문방지협약 선택의정서(CAT-OP)의 비준 현황이다. 140번 국가는 대한민국이다. 가져온 본문에서 그 행은 의정서 이름을 반복한 뒤 날짜 없이 141번으로 넘어가고, 바로 다음 몰도바 행에는 날짜가 있다. 이 페이지에는 고문방지협약의 1984년 채택과 1987년 발효, 제2조·제4조, 국가예방기구가 없다.',
+      "유엔 고문방지협약은 1984년에 채택되었다. 2002년 선택의정서는 구금시설 방문을 허용한다. 연결된 유엔 페이지는 국가별 현황표이며, 의정서 항목에 한국의 날짜는 없다.",
     koreanText:
-      '인용한 본문은 「형의 집행 및 수용자의 처우에 관한 법률」 [시행 2026. 10. 2.] [법률 제22010호, 2026. 9. 29., 일부개정]이다. 제4조는 이 법을 집행할 때 수용자의 인권을 최대한 존중해야 한다고 한다. 제99조는 교도관이 보호장비를 필요한 최소한의 범위에서 사용하고, 사유가 없어지면 지체 없이 중단하며, 보호장비를 징벌의 수단으로 사용하지 못하도록 한다. 부칙 <법률 제8728호, 2007. 12. 21.> 제1조는 이 법을 공포 후 1년이 지난 날부터 시행한다고 한다. 헌법 제12조, 형법 제125조, 1995년 가입, 국가예방기구, 국가인권위원회는 이 법과 이 현황 페이지에 없다.',
+      "「형의 집행 및 수용자의 처우에 관한 법률」은 2007년 12월 21일 전부 개정되었다. 제4조는 수용자의 인권을 최대한 존중하도록 한다. 제99조는 보호장비를 필요한 만큼만 쓰고 징벌 수단으로 쓰지 못하게 한다. 조문에 협약은 나오지 않는다.",
     agendaTags: ['UN'],
     relatedKeywords: [
       'Convention against Torture', 'CAT', 'OPCAT', 'Optional Protocol', 'national preventive mechanism', 'places of detention',
@@ -3103,11 +3103,11 @@ export const patterns: Pattern[] = [
     id: 'cites-wildlife-1',
     topic: 'CITES → Korea Wildlife Protection & Management Act',
     globalText:
-      'The CITES page is the Republic of Korea country profile. Its party-status table lists the columns Type, Party status, Date of joining, and Entry into force, and the row is Party, Accession, 09 July 1993, 07 October 1993. Management authorities names 1. Ministry of Climate, Energy and Environment, Biodiversity Division. The profile does not state the 3 March 1973 conclusion, the 1 July 1975 entry into force for the first parties, or the Appendix I export-permit conditions.',
+      "CITES, signed in 1973, controls international trade in endangered species. Its page on Korea says the country joined on 9 July 1993 and that the convention took effect there on 7 October 1993.",
     globalTextKo:
-      'CITES 페이지는 대한민국 국가 프로필이다. 당사국 지위 표의 열은 유형, 당사국 지위, 가입일, 발효일이고, 행은 Party, Accession, 1993년 7월 9일, 1993년 10월 7일이다. 관리당국으로 기후에너지환경부 생물다양성과를 적는다. 이 프로필은 1973년 3월 3일 채택, 최초 당사국에 대한 1975년 7월 1일 발효, 부속서 I 수출허가 요건을 적지 않는다.',
+      "1973년 서명된 CITES는 멸종위기종의 국제거래를 통제한다. 한국을 소개하는 페이지에는 1993년 7월 9일 가입, 1993년 10월 7일 발효로 나온다.",
     koreanText:
-      '인용한 본문은 「야생생물 보호 및 관리에 관한 법률」 [시행 2026. 5. 12.] [법률 제21126호, 2025. 11. 11., 일부개정]이다. 제16조는 국제적 멸종위기종과 그 가공품을 수출·수입·반출 또는 반입하려는 자에게 기후에너지환경부장관의 허가를 받도록 하고, 허가기준을 멸종위기종국제거래협약 부속서 Ⅰ·Ⅱ·Ⅲ의 거래규제와 그 종의 생존에 위협을 주지 않을 것에 둔다. 약사법에 따라 수출·수입 또는 반입 허가를 받은 의약품과 대통령령으로 정하는 종은 제외한다. 허가받아 수입하거나 반입한 종은 그 목적 외의 용도로 사용할 수 없고, 용도변경이 불가피하면 승인을 받아야 한다. 제68조와 제69조의 벌칙 범위는 이 조문에 없다.',
+      "「야생생물 보호 및 관리에 관한 법률」 제16조는 국제적 멸종위기종과 그 가공품을 수출하거나 수입할 때 허가를 받도록 한다. 허가기준은 멸종위기종국제거래협약 부속서의 거래규제를 따른다. 들여온 종은 정해진 목적으로만 쓸 수 있다.",
     agendaTags: ['UN', 'CBD'],
     relatedKeywords: [
       'CITES', 'endangered species trade', 'wildlife trafficking', 'Appendix I II III', 'import export permit', 'Washington Convention',
@@ -3126,11 +3126,11 @@ export const patterns: Pattern[] = [
     id: 'fao-psma-iuu-1',
     topic: 'FAO Port State Measures (IUU fishing) → Korea Distant Water Fisheries Act',
     globalText:
-      'FAO\'s parties page says the Agreement on Port State Measures to Prevent, Deter and Eliminate Illegal, Unreported and Unregulated Fishing was approved by the FAO Conference at its thirty-sixth session in Rome, 18–23 November 2009, under paragraph 1 of Article XIV of the FAO Constitution, through Resolution 12/2009 of 22 November 2009, and entered into force on 5 June 2016. The same page\'s current party list includes "59. Republic of Korea". That page does not call the agreement the first binding IUU treaty, and it does not set out duties to deny entry or refuse landing.',
+      "The FAO approved the Agreement on Port State Measures on 22 November 2009. It took effect on 5 June 2016 and aims to stop illegal, unreported and unregulated fishing through controls in port. Korea is a party.",
     globalTextKo:
-      'FAO 당사국 페이지는 「불법·비보고·비규제 어업 예방·억제·근절을 위한 항만국조치협정」이 2009년 11월 18–23일 로마 제36차 FAO 총회에서 FAO 헌장 제14조 1항에 따라 2009년 11월 22일 결의 12/2009로 승인되었고 2016년 6월 5일 발효하였다고 적는다. 같은 페이지의 현재 당사국 목록에는 "59. Republic of Korea"가 있다. 그 페이지는 이 협정을 IUU 어업을 겨냥한 최초의 구속력 있는 조약이라고 하지 않으며, 입항 거부나 양륙 거부의 의무 조항을 싣지 않는다.',
+      "유엔식량농업기구는 2009년 11월 22일 항만국조치협정을 승인했다. 협정은 2016년 6월 5일 발효했고, 항만 통제로 불법·비보고·비규제 어업을 막으려 한다. 한국도 당사국이다.",
     koreanText:
-      '「원양산업발전법」(법률 제21462호, 2026. 3. 17. 타법개정, 시행 2026. 9. 18.) 제14조는 해외에서 어획물을 실은 선박이 국내항에 입항하려면 입항 24시간 전에 어획물 명칭·수량·어획증명서 등을 제출하여 신고하도록 한다. 신고 선박이 불법·비보고·비규제 어업을 하였거나 지원하였다는 충분한 증거가 있으면 해양수산부장관은 입항을 금지할 수 있다. 같은 조에서 정한 경우에 항만국 검색을 할 수 있고, 검색 결과 그 어업과 관련성이 확인되면 입항·출항과 항만 이용을 금지하거나 어획물의 양륙·전재 등 항만서비스 이용을 제한할 수 있다. 제14조 제1항은 해외에서 어획물을 실은 선박에 적용된다. EU 황색카드와 2015년 해제, 법률 제16645호, 어획물 적재와 무관한 모든 입항 선박으로의 검색 확대는 이 조문과 FAO 당사국 페이지에 없다.',
+      "「원양산업발전법」 제14조는 해외에서 어획물을 싣고 오는 선박이 입항 24시간 전에 신고하도록 한다. 불법·비보고·비규제 어업을 한 충분한 증거가 있으면 해양수산부장관이 입항을 금지할 수 있다. 검색에서 관련성이 확인되면 항만 이용도 제한할 수 있다.",
     agendaTags: ['FAO', 'EU', 'US', 'UNCLOS'],
     relatedKeywords: [
       'FAO Port State Measures Agreement', 'PSMA', 'IUU fishing', 'illegal unreported unregulated fishing', 'EU yellow card Korea', 'port State control fisheries',
@@ -3185,11 +3185,11 @@ export const patterns: Pattern[] = [
     id: 'hague-child-abduction-1',
     topic: 'Hague Child Abduction Convention → Korea Implementation Act',
     globalText:
-      'The HCCH status table titles Convention 28 as the Convention of 25 October 1980 on the Civil Aspects of International Child Abduction and gives entry into force as 1-XII-1983. It counts 103 Contracting Parties and says that expression also covers a party for which the Convention has not yet entered into force. The Republic of Korea row is "13-XII-2012 A* 1-III-2013 1 D,Res 24,26,42". The legend puts that first date in the ratification, accession or succession column, defines A* as accession giving rise to an acceptance procedure, and labels the next date entry into force. This page does not set out return or Central Authority duties.',
+      "The Hague Convention on international child abduction dates from 25 October 1980 and took effect on 1 December 1983. For Korea it took effect on 1 March 2013.",
     globalTextKo:
-      'HCCH 현황표는 제28호 협약을 1980년 10월 25일 「국제적 아동탈취의 민사적 측면에 관한 협약」으로 적고, 발효를 1-XII-1983으로 적는다. 체약국은 103개이며, 그 표현에는 아직 발효하지 않은 당사자도 포함된다고 한다. 대한민국 행은 "13-XII-2012 A* 1-III-2013 1 D,Res 24,26,42"이다. 범례상 앞 날짜는 비준·가입·승계 열이고, A*는 수락 절차를 수반하는 가입이며, 다음 날짜는 발효일이다. 이 페이지는 반환 의무나 중앙당국 의무 조문을 싣지 않는다.',
+      "국제적 아동탈취의 민사적 측면에 관한 헤이그협약은 1980년 10월 25일 만들어져 1983년 12월 1일 발효했다. 한국에서는 2013년 3월 1일 발효했다.",
     koreanText:
-      '「헤이그 국제아동탈취협약 이행에 관한 법률」(법률 제11529호, 2012. 12. 11. 제정, 시행 2013. 3. 1.) 제1조는 정부가 「국제적 아동탈취의 민사적 측면에 관한 협약」을 이행하는 데 필요한 사항을 정하고, 탈취된 아동의 신속한 반환 등을 통하여 아동의 권익 보호에 이바지함을 목적으로 한다. 제4조는 대한민국의 중앙당국을 법무부장관으로 한다. 제11조는 협약에 따른 아동반환사건을 서울가정법원의 전속관할로 한다. 부칙 제1조는 이 법을 협약이 대한민국에서 발효되는 날부터 시행한다고 한다. 중앙당국이 아동 소재를 파악하거나 반환을 촉진해야 한다는 의무, 시행규칙, 대법원규칙의 내용은 이 조문과 현황표에 없다.',
+      "한국은 2012년 12월 11일 「헤이그 국제아동탈취협약 이행에 관한 법률」을 제정했다. 협약을 이행해 탈취된 아동을 신속히 돌려보내는 것이 목적이다. 법무부장관이 중앙당국을 맡고, 반환 사건은 서울가정법원이 맡는다.",
     agendaTags: ['UN', 'CRC'],
     relatedKeywords: [
       'Hague Child Abduction Convention', 'Civil Aspects of International Child Abduction', '1980 Hague Convention', 'Hague Conference Private International Law', 'HCCH Convention 28', 'Central Authority',
@@ -3232,11 +3232,11 @@ export const patterns: Pattern[] = [
     id: 'icao-aviation-safety-1',
     topic: 'ICAO SARPs (Chicago Convention) → Korea Aviation Safety Act',
     globalText:
-      'The ICAO safety-management page says that on 25 February 2013 the Council unanimously adopted the first edition of Annex 19, applicable on 14 November 2013, as a consolidation of existing safety-management provisions. It says the strategy rests on a State safety programme that addresses safety risks, together with safety management systems by service providers. Amendment 1 was adopted on 2 March 2016, became effective on 11 July 2016, and became applicable on 7 November 2019. The page does not say Annex 19 was the first new Annex since 1981.',
+      "The ICAO Council adopted Annex 19 on safety management on 25 February 2013. It asks each country to run a state safety programme and asks airlines and other providers to run safety management systems.",
     globalTextKo:
-      'ICAO 안전관리 페이지는 이사회가 2013년 2월 25일 부속서 19 초판을 만장일치로 채택했고 2013년 11월 14일부터 적용된다고 적는다. 국가안전프로그램과 서비스 제공자의 안전관리체계를 기초로 한다고 적는다. 개정 1은 2016년 3월 2일 채택, 2016년 7월 11일 효력, 2019년 11월 7일 적용이다. 1981년 이후 첫 신규 부속서라는 말은 없다.',
+      "국제민간항공기구 이사회는 2013년 2월 25일 안전관리에 관한 부속서 19를 채택했다. 각국은 국가 항공안전프로그램을, 항공사 등은 안전관리시스템을 운영해야 한다.",
     koreanText:
-      '인용한 본문은 「항공안전법」 [시행 2026. 9. 17.] [법률 제21822호, 2026. 6. 16., 일부개정]이다. 제1조는 국제민간항공협약과 그 부속서의 표준과 권고되는 방식에 따라 항공 안전을 위한 방법과 의무를 정한다고 한다. 제58조제1항은 국토교통부장관이 항공안전프로그램을 마련하여 고시하도록 한다. 제2항은 열거된 자가 제작·교육·운항 또는 사업을 시작하기 전에 항공안전관리시스템을 마련하고 장관의 승인을 받아 운용하도록 한다. 이 조문들은 부속서 19의 번호를 적지 않는다.',
+      "「항공안전법」 제1조는 국제민간항공협약과 부속서의 표준에 따라 항공 안전을 위한 방법을 정한다고 밝힌다. 제58조는 정부가 항공안전프로그램을 고시하고, 항공사 등이 항공안전관리시스템을 승인받아 운용하도록 한다.",
     agendaTags: ['ICAO', 'UN'],
     relatedKeywords: [
       'ICAO', 'Chicago Convention', 'Annex 19', 'Safety Management', 'SARPs', 'Standards and Recommended Practices',
@@ -3333,11 +3333,11 @@ export const patterns: Pattern[] = [
     id: 'oecd-pillar-two-1',
     topic: 'OECD GloBE model-rules page → international tax adjustment act',
     globalText:
-      'The archived OECD page labels the GloBE Model Rules as published on 20 December 2021. It says the GloBE Rules provide for a co-ordinated system of taxation that imposes a top-up tax on profits arising in a jurisdiction whenever the effective tax rate, determined on a jurisdictional basis, is below the minimum rate. The publication delineates the scope and sets out the operative provisions and definitions. The rules are intended to be implemented as part of a common approach and to be brought into domestic legislation as from 2022. The quoted sentences do not set the rate at 15 percent and do not set a revenue threshold of 750 million euro.',
+      "The OECD published model rules for a global minimum tax on 20 December 2021. If a large group pays less than the minimum rate in a country, a top-up tax makes up the difference. Countries were meant to put the rules into law from 2022.",
     globalTextKo:
-      '보관된 OECD 페이지는 GloBE 모델규정의 발행일을 2021년 12월 20일로 적는다. GloBE 규칙은 관할권별로 계산한 실효세율이 최저한세율보다 낮을 때 그 관할권에서 발생한 이익에 추가세를 부과하는 조율된 과세 체계를 둔다고 적는다. 이 간행물은 적용 범위와 운용 규정 및 정의를 정한다. 규칙은 공통접근의 일부로 이행되고 2022년부터 국내 입법에 도입되도록 의도된 것이라고 적는다. 인용 문장은 세율을 15퍼센트로 정하지 않고, 매출액 7억5천만유로의 기준도 정하지 않는다.',
+      "OECD는 2021년 12월 20일 글로벌최저한세 모델규칙을 공개했다. 큰 기업집단이 어느 국가에서 최저세율보다 적게 내면 추가 세금으로 차이를 채운다. 각국은 2022년부터 이 규칙을 법에 담기로 했다.",
     koreanText:
-      '인용한 페이지는 「국제조세조정에 관한 법률」이며 법률 제21215호, 2026년 1월 2일 시행, 재정경제부이다. 제60조는 국제적으로 합의한 글로벌최저한세 규칙을 적용하여 다국적기업그룹이 소득에 대하여 적정한 수준의 조세를 부담하도록 하는 것을 이 장의 목적으로 한다. 제61조 제17호는 실효세율이 최저한세율보다 낮은 국가에 소재하는 구성기업을 저율과세구성기업으로 정의하고, 최저한세율은 100분의 15라고 한다. 제62조 제1항은 직전 4개 사업연도 중 2개 이상 사업연도의 연결매출액이 각각 7억5천만유로 이상인 다국적기업그룹의 구성기업에 이 장을 적용한다고 한다. 사업연도가 12개월이 아니면 12개월로 환산한다. 제2항은 합병·분할과 유로 환산 환율을 대통령령에 맡긴다. 소득산입보완규칙과 내국추가세의 시행 시점은 인용한 문장에 없다.',
+      "「국제조세조정에 관한 법률」 제60조는 국제적으로 합의한 글로벌최저한세 규칙을 적용하는 것이 목적이라고 밝힌다. 최저한세율은 15%다. 직전 4개 사업연도 가운데 2개 이상에서 연결매출액이 7억 5천만 유로 이상인 다국적기업그룹에 적용한다.",
     agendaTags: ['OECD', 'G20'],
     relatedKeywords: [
       'Pillar Two', 'GloBE', 'global minimum tax', '글로벌최저한세', '최저한세율', '7억5천만유로', '국제조세조정법 제60조', '제62조',
@@ -3365,11 +3365,11 @@ export const patterns: Pattern[] = [
     id: 'outer-space-treaty-1',
     topic: 'Outer Space Treaty / UN COPUOS → Korea Space Development Act & KASA',
     globalText:
-      'The UN outer-space treaty corpus governs the peaceful use of outer space. The Outer Space Treaty (Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space) opened for signature 27 January 1967 and entered into force 10 October 1967, establishing that launching states bear international responsibility and liability for national space activities (Arts. VI–VII). It is elaborated by the 1972 Convention on International Liability for Damage Caused by Space Objects (absolute liability of the launching state for surface damage) and the 1975 Convention on Registration of Objects Launched into Outer Space (mandatory national registry plus furnishing of registration data to the UN Secretary-General). These instruments are administered through UN COPUOS and UNOOSA. The Republic of Korea signed and ratified the Outer Space Treaty (deposited 13 October 1967), signed the Liability Convention, and is a party to the Registration Convention (effective for Korea 14 October 1981).',
+      "The Outer Space Treaty opened for signature on 27 January 1967. It calls for the peaceful use of outer space and makes countries responsible for their space activities. Later treaties cover damage caused by space objects and their registration.",
     globalTextKo:
-      'UN 우주조약 체계는 우주공간의 평화적 이용을 규율한다. 우주조약(달과 기타 천체를 포함한 외기권의 탐사·이용에 관한 국가활동을 규율하는 원칙에 관한 조약)은 1967년 1월 27일 서명을 위해 개방되어 1967년 10월 10일 발효되었으며, 발사국이 자국의 우주활동에 대한 국제적 책임과 손해배상책임을 진다는 원칙(제6조·제7조)을 확립하였다. 이는 1972년 우주물체에 의하여 발생한 손해에 대한 국제책임에 관한 협약(지상 손해에 대한 발사국의 절대책임)과 1975년 외기권에 발사된 물체의 등록에 관한 협약(국내 등록부 운영 및 UN 사무총장에 대한 등록정보 제출 의무)으로 구체화되었다. 이들 조약은 UN COPUOS와 UNOOSA를 통해 운영된다. 대한민국은 우주조약에 서명·비준하였고(1967년 10월 13일 기탁), 책임협약에 서명하였으며, 등록협약의 당사국이다(대한민국에 대하여 1981년 10월 14일 발효).',
+      "우주조약은 1967년 1월 27일 서명을 위해 개방되었다. 우주를 평화적으로 이용하도록 하고, 각국이 자국의 우주 활동에 책임을 지게 한다. 이후의 조약들은 우주물체가 일으킨 손해와 우주물체의 등록을 다룬다.",
     koreanText:
-      '대한민국은 「우주개발 진흥법」(법률 제7538호, 2005년 5월 31일 공포, 2005년 12월 1일 시행)으로 UN 우주조약 체계 의무를 국내법화하였다. 동법은 인공우주물체의 국내 등록(제8조)과 UN(국제) 등록(제9조 — 「우주물체 등록협약」 이행) 및 과학기술정보통신부장관의 우주발사체 발사허가 제도를 규정하며, 우주사고로 인한 손해배상은 별도의 「우주손해배상법」(법률 제8714호, 2007년 12월 21일 제정·공포, 2008년 6월 22일 시행)으로 위임하여 발사자의 무과실책임·책임집중·배상범위 및 책임한도(사고당 2천억 원)를 정함으로써 「책임협약」을 이행한다. 최근 제도적 메아리로 「우주항공청의 설치 및 운영에 관한 특별법」(법률 제20144호, 2024년 1월 26일 공포, 2024년 5월 27일 시행)에 따라 과학기술정보통신부장관 소속 중앙행정기관인 우주항공청(KASA)을 설치하고, 우주개발·우주위험 대비 및 우주항공산업 진흥 사무를 일원화하였다. 소관 부처는 과학기술정보통신부 및 우주항공청이다.',
+      "한국은 2005년 5월 31일 「우주개발 진흥법」을 제정했다. 인공우주물체를 등록하고 우주발사체 발사허가를 받도록 한다. 우주사고의 손해배상은 2007년 제정된 「우주손해배상법」이 다룬다. 우주항공청은 2024년 5월 27일 문을 열었다.",
     agendaTags: ['UN'],
     relatedKeywords: [
       'Outer Space Treaty', 'UN COPUOS', 'UNOOSA', 'Registration Convention', 'Liability Convention', 'peaceful uses of outer space',
@@ -3389,11 +3389,11 @@ export const patterns: Pattern[] = [
     id: 'ramsar-wetlands-1',
     topic: 'Ramsar Convention → Korea Wetlands Conservation Act',
     globalText:
-      'The Ramsar country profile for the Republic of Korea records entry into force on 28 July 1997, 26 Ramsar sites, and a surface area given as 20.265 ha. The profile does not state the 1971 adoption, a global entry-into-force date, or that Korea was the 101st party.',
+      "The Ramsar Convention of 1971 protects wetlands of international importance. Its page on Korea says it took effect there on 28 July 1997 and lists 26 protected sites.",
     globalTextKo:
-      '람사르 협약 사무국의 대한민국 국가 프로필은 1997년 7월 28일 발효, 람사르 습지 26곳, 그리고 페이지에 20.265 ha로 적힌 면적을 적는다. 이 프로필은 1971년 채택, 협약의 세계적 발효일, 한국이 101번째 당사국이었다는 점을 적지 않는다.',
+      "1971년 람사르협약은 국제적으로 중요한 습지를 보호한다. 한국을 소개하는 페이지에는 1997년 7월 28일 발효했고 등록 습지가 26곳이라고 나온다.",
     koreanText:
-      '「습지보전법」은 법률 제21065호로 2025년 10월 1일 다른 법률에 의해 개정되어 같은 날 시행된다. 소관은 기후에너지환경부와 해양수산부다. 제1조는 습지와 그 생물다양성을 보전하고 습지에 관한 국제협약의 취지를 반영하여 국제협력에 이바지하는 것을 목적으로 한다. 협약 이름은 적지 않는다. 제8조는 기후에너지환경부장관, 해양수산부장관 또는 시·도지사가 원시성, 생물다양성, 희귀·멸종위기 동식물, 특이한 경관·지형·지질 가치를 이유로 특별히 보전할 가치가 있는 지역을 습지보호지역으로 지정하고, 그 주변지역을 습지주변관리지역으로 지정할 수 있다고 정한다. 훼손되었거나 보전 상태가 불량한 지역은 습지개선지역으로 지정할 수 있다. 장관이 지정할 때에는 시·도지사와 지역주민의 의견을 듣고 관계 중앙행정기관의 장과 협의하여야 한다. 시·도지사가 지정할 때에는 시장·군수·구청장과 지역주민의 의견을 듣고 관계 행정기관의 장과 협의하여야 한다. 하천구역을 지정하려는 경우에는 미리 하천관리청과 협의하거나 승인을 받아야 한다. 지정한 때에는 명칭, 위치, 면적과 공동부령으로 정하는 사항을 고시하여야 한다. 지정에 필요한 사항은 대통령령으로 정한다. 이 조문은 26곳이나 1997년 7월 28일을 적지 않는다.',
+      "「습지보전법」 제1조는 습지에 관한 국제협약의 취지를 반영해 국제협력에 이바지하는 것을 목적의 하나로 든다. 정부와 시·도지사는 보전 가치가 큰 습지를 습지보호지역으로 지정할 수 있다. 지정 전에 주민 의견을 들어야 한다.",
     agendaTags: ['UN', 'UNESCO', 'CBD', 'FAO'],
     relatedKeywords: [
       'Ramsar Convention', 'Convention on Wetlands', '람사르협약', '습지보전법', 'Wetlands Conservation Act', 'Wetland Protection Area',
@@ -3436,11 +3436,11 @@ export const patterns: Pattern[] = [
     id: 'uncitral-insolvency-1',
     topic: 'UNCITRAL Cross-Border Insolvency Model Law → Korea Debtor Rehabilitation Act',
     globalText:
-      'The UNCITRAL status page titles the Model Law on Cross-Border Insolvency "(1997)" and lists "Republic of Korea 2006" among enactments made known to the Secretariat. The page says a model law is a suggested pattern, that enacting States may depart from its text, that the list is only indicative, and that the stated year is the year the legislation was passed as indicated to the Secretariat, not the date of entry into force. That page does not give 30 May 1997, General Assembly resolution 52/158, a four-pillar text, or an automatic stay.',
+      "The UN trade law commission’s Model Law on Cross-Border Insolvency dates from 1997. It is a pattern that countries may adapt. The commission lists Korea among the countries with a law based on it, dated 2006.",
     globalTextKo:
-      'UNCITRAL 현황 페이지는 국제도산 모델법을 "(1997)"로 표시하고, 사무국에 알려진 제정 목록에 "Republic of Korea 2006"을 둔다. 같은 페이지는 모델법이 입법자가 고려할 제안 문안이고, 제정국이 문안에서 벗어날 수 있으며, 목록은 참고용이고, 적힌 해는 사무국에 통보된 법률 통과 해이지 시행일이 아니라고 밝힌다. 그 페이지에는 1997년 5월 30일, 총회 결의 52/158, 네 가지 축의 조문, 자동중지가 없다.',
+      "유엔 국제상거래법위원회의 국제도산 모델법은 1997년에 나왔다. 각국이 고쳐 쓸 수 있는 본보기다. 위원회는 이 모델법을 바탕으로 법을 만든 국가에 한국을 2006년으로 올려 두었다.",
     koreanText:
-      '「채무자 회생 및 파산에 관한 법률」(법률 제21490호, 2026. 3. 24. 타법개정, 시행 2026. 10. 2.) 제5편은 국제도산이다. 제630조는 외국도산절차의 승인 및 지원 사건을 서울회생법원 합의부의 전속관할로 하고, 필요한 때에는 다른 관할법원으로 이송할 수 있게 한다. 제632조는 승인 여부를 신청일부터 1월 이내에 결정하고, 비용 미납, 서면 미비, 또는 선량한 풍속 그 밖에 사회질서에 반하면 기각하도록 한다. 제636조 제1항의 소송 중지, 강제집행 금지, 변제·처분 금지는 법원이 할 수 있는 지원결정이다. 제641조 제1항은 외국법원 및 외국도산절차의 대표자와 의견교환, 관리·감독, 절차 조정에 관하여 공조하도록 한다. 법률 제7428호의 2005년 3월 31일 공포와 2006년 4월 1일 시행, 속지주의 폐기, 수정된 보편주의, 주절차 승인 시 자동중지는 이 조문과 현황 페이지에 없다.',
+      "「채무자 회생 및 파산에 관한 법률」 제5편은 국제도산을 다룬다. 외국도산절차를 승인하는 사건은 서울회생법원이 맡고, 신청일부터 1개월 안에 결정한다. 법원은 소송을 멈추거나 강제집행을 막을 수 있으며, 외국법원과 협력해야 한다.",
     agendaTags: ['UNCITRAL', 'UN'],
     relatedKeywords: [
       'UNCITRAL Model Law on Cross-Border Insolvency', 'cross-border insolvency', '국제도산', '채무자 회생 및 파산에 관한 법률', '통합도산법', '외국도산절차 승인',
@@ -3458,37 +3458,32 @@ export const patterns: Pattern[] = [
   },
   {
     id: 'untoc-palermo-1',
-    topic: 'UNTOC page → Network Act article 14',
+    topic: "UN convention against organized crime → Korean Criminal Act article 114",
     globalText:
-      'The UNODC page says the United Nations Convention against Transnational Organized Crime is the main international legal instrument to prevent and combat transnational organized crime. It says the Convention, adopted by the General Assembly in 2000, established a common framework for criminalization, international cooperation, law enforcement collaboration, and technical assistance among States. The quoted sentences do not state Resolution 55/25, a 15 November 2000 date, a Palermo signature, a 29 September 2003 entry into force, three protocols, or Articles 6, 7, and 12.',
+      "The UN adopted its Convention against Transnational Organized Crime in 2000. It is the main international treaty against organized crime. It gives countries a common framework for making such acts crimes and for working together.",
     globalTextKo:
-      'UNODC 페이지는 유엔 국제조직범죄방지협약이 국제조직범죄를 예방하고 퇴치하기 위한 주된 국제조약이라고 적는다. 2000년 총회에서 채택된 협약이 범죄화, 국제협력, 법 집행 협력, 기술지원의 공통 틀을 세웠다고 적는다. 인용문은 결의 55/25, 2000년 11월 15일, 팔레르모 서명, 2003년 9월 29일 발효, 세 의정서, 제6조·제7조·제12조를 말하지 않는다.',
+      "유엔은 2000년 국제조직범죄방지협약을 채택했다. 조직범죄에 맞서는 주된 국제조약이다. 각국이 이런 행위를 범죄로 정하고 서로 협력하는 공통 틀을 제시한다.",
     koreanText:
-      '출처 페이지는 인신매매방지법이 아니라 정보통신망법이다. 법률 제21988호, 2026년 9월 29일 일부개정, 2026년 10월 2일 시행, 제14조는 정부가 인터넷 이용이 확산될 수 있도록 공공·민간 이용시설의 효율적 활용을 유도하고, 인터넷 교육과 홍보 등 이용기반을 확충하며, 지역·성별·연령별 이용격차를 해소하기 위한 시책을 마련하고 추진하여야 한다고 정한다. 조문 자체의 개정 표시는 2008년 6월 13일 전문개정이다. 조문은 UNTOC나 조직범죄를 언급하지 않는다.',
+      "「형법」 제114조는 사형, 무기 또는 장기 4년 이상의 징역에 해당하는 범죄를 목적으로 단체나 집단을 만들거나 가입하거나 활동한 사람을 처벌한다. 2013년 4월 5일 개정되었다. 개정이유는 국제연합국제조직범죄방지협약을 국내에서 이행하기 위한 것이라고 밝힌다.",
     agendaTags: ['UN', 'UNODC', 'FATF'],
-    relatedKeywords: [
-      'UNTOC', 'Palermo Convention', 'Trafficking in Persons Protocol', 'transnational organized crime', 'human trafficking', 'money laundering',
-      'criminal proceeds confiscation', '국제조직범죄방지협약', '팔레르모 협약', '인신매매방지법', '인신매매등방지 및 피해자보호 등에 관한 법률', '범죄수익은닉규제법',
-      '여성가족부', '자금세탁', '범죄수익 몰수', '피해자 식별지표', '법률 제18100호', '법률 제6517호',
-      'UNODC', '인신매매의정서',
-    ],
-    searchAliases: ['UN Convention against Transnational Organized Crime Korea statute', 'Palermo Convention trafficking protocol Korea law', 'Korea anti-human-trafficking act 2021 2023', 'Korea criminal proceeds concealment money laundering act', '팔레르모 협약 인신매매방지법 범죄수익은닉규제법'],
+    relatedKeywords: ['UNTOC', 'Palermo Convention', 'transnational organized crime', 'criminal organization', 'human trafficking', '국제조직범죄방지협약', '팔레르모 협약', '범죄단체', '형법', '형법 제114조', '인신매매방지의정서', 'UNODC'],
+    searchAliases: ['UN Convention against Transnational Organized Crime Korea statute', 'Palermo Convention Korea Criminal Act', '범죄단체조직죄 국제조직범죄방지협약'],
     globalSource: 'https://www.unodc.org/unodc/en/organized-crime/intro/UNTOC.html',
-    koreanSource: 'https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률',
-    koreanSourceLabelKo: '정보통신망 이용촉진 및 정보보호 등에 관한 법률 (국가법령정보센터)',
-    date: "UN convention against organized crime 2000 → Network Act article 14 rewritten 13 June 2008",
-    similarityHint: 'UNTOC page → Network Act article 14 | adopted in 2000 and established a framework → 인터넷 이용격차를 해소하기 위한 시책을 추진하여야 한다',
+    koreanSource: "https://www.law.go.kr/법령/형법",
+    koreanSourceLabelKo: "형법 (국가법령정보센터)",
+    date: "UN convention against organized crime 2000 → Criminal Act article 114 amended 5 April 2013",
+    similarityHint: "UN convention against organized crime → Criminal Act article 114, changed to carry out the convention",
     sourceVerified: false,
   },
   {
     id: 'upov-plant-variety-1',
     topic: 'UPOV Convention → Korea Plant Variety Protection Act',
     globalText:
-      'The International Convention for the Protection of New Varieties of Plants (UPOV Convention), administered by the Union for the Protection of New Varieties of Plants (UPOV) in Geneva, establishes an intellectual-property regime granting breeders of new plant varieties an exclusive "breeder\'s right." A protected variety must be new, distinct, uniform and stable (the DUS criteria). The Convention was adopted in 1961 and revised in 1972, 1978 and most comprehensively by the 1991 Act, which broadened the scope of the breeder\'s right to harvested material and essentially derived varieties. The Republic of Korea acceded to the 1991 Act on 7 December 2001, with entry into force on 7 January 2002, becoming UPOV\'s 50th member.',
+      "The UPOV Convention gives breeders exclusive rights over new varieties of plants. A variety must be new, distinct, uniform and stable. The 1991 Act widened these rights. Korea joined in 2002 as the 50th member.",
     globalTextKo:
-      '식물신품종보호국제협약(UPOV 협약)은 제네바 소재 국제식물신품종보호연맹(UPOV)이 관장하며, 식물 신품종 육성자에게 배타적 권리인 "육성자의 권리(품종보호권)"를 부여하는 지식재산권 제도를 규정한다. 보호 대상 품종은 신규성·구별성·균일성·안정성(DUS) 요건을 갖추어야 한다. 협약은 1961년 채택되어 1972년·1978년 및 가장 포괄적으로 1991년 개정(1991년 협약)을 거쳤으며, 1991년 협약은 육성자 권리의 효력 범위를 수확물 및 본질적으로 유래된 품종으로까지 확대하였다. 대한민국은 2001년 12월 7일 1991년 협약에 가입하여 2002년 1월 7일 발효되었고, UPOV의 50번째 회원국이 되었다.',
+      "식물신품종보호협약(UPOV)은 새 식물 품종을 만든 육성자에게 독점적 권리를 준다. 품종은 새롭고, 구별되고, 균일하고, 안정적이어야 한다. 1991년 개정으로 권리가 넓어졌다. 한국은 2002년 50번째 회원국이 되었다.",
     koreanText:
-      '대한민국은 2001년 12월 7일 UPOV 1991년 협약에 가입하여 2002년 1월 7일 발효되면서 50번째 회원국이 되었다. UPOV 의무 이행을 위한 품종보호 제도는 처음에 「종자산업법」(법률 제5024호, 1995. 12. 6. 공포, 1997. 12. 31. 시행)에 편입되었다가, 절차·실체 규정이 단일법에 혼재된 문제를 해소하기 위해 품종보호 관련 규정을 분리하여 「식물신품종 보호법」(법률 제11457호, 2012. 6. 1. 공포, 2013. 6. 1. 시행)으로 별도 제정되었다. 동법 제1조는 "식물의 신품종에 대한 육성자의 권리 보호"를 목적으로 명시하며, 제16조부터 제20조까지 UPOV 1991년 협약의 핵심 요건인 신규성(제17조)·구별성(제18조)·균일성(제19조)·안정성(제20조)(DUS)을 규정하고, 제56조는 품종보호권자에게 보호품종을 업으로서 실시할 배타적 권리(품종보호권)를 부여한다. 주무 기관은 농림축산식품부장관(수산 관련 품종은 해양수산부장관)이며, 출원·심사·등록 업무는 국립종자원이 수행한다. 현행 법률은 법률 제21065호(2025. 10. 1.)까지 개정되었다.',
+      "한국은 처음에 「종자산업법」에 품종보호 제도를 두었다. 2012년에는 이 부분을 떼어 「식물신품종 보호법」을 제정했고, 2013년 6월 1일 시행했다. 신규성, 구별성, 균일성, 안정성을 갖춘 품종의 육성자는 독점적 권리를 받는다.",
     agendaTags: ['WIPO', 'WTO'],
     relatedKeywords: [
       'UPOV Convention', 'plant breeders rights', 'plant variety protection', 'breeders right', 'DUS criteria novelty distinctness uniformity stability', '식물신품종 보호법',
@@ -3507,11 +3502,11 @@ export const patterns: Pattern[] = [
     id: 'arms-trade-treaty-1',
     topic: 'UN Arms Trade Treaty → Korea Foreign Trade Act (strategic items)',
     globalText:
-      'The UN registration page lists the Arms Trade Treaty, concluded at New York on 02/04/2013, with entry into force on 24 December 2014 in accordance with article 22. The participant columns are Action, Date of Notification/Deposit, and Date of Effect. The Republic of Korea rows read Signature 03/06/2013 and Ratification 28/11/2016, with 26/02/2017 in the Date of Effect cell. The page does not include resolution 67/234B or the text of articles 6 and 7.',
+      "The Arms Trade Treaty was concluded on 2 April 2013 and took effect on 24 December 2014. It sets common standards for trade in conventional arms. Korea ratified it on 28 November 2016.",
     globalTextKo:
-      '유엔 등록 페이지는 무기거래조약의 체결지와 체결일을 New York 02/04/2013으로 적고, 발효 정보를 2014년 12월 24일, 제22조에 따른다고 적는다. 대한민국 행은 서명 03/06/2013, 비준 28/11/2016이고, 발효일 칸은 26/02/2017이다. 총회 결의 67/234B와 제6조·제7조 본문은 없다.',
+      "무기거래조약은 2013년 4월 2일 체결되어 2014년 12월 24일 발효했다. 재래식 무기 거래의 공통 기준을 정한다. 한국은 2016년 11월 28일 비준했다.",
     koreanText:
-      '인용한 본문은 「대외무역법」 [시행 2026. 1. 2.] [법률 제21065호, 2025. 10. 1., 타법개정]이다. 제19조는 산업통상부장관이 관계 행정기관의 장과 협의하여, 국제평화·안전유지와 국가안보를 위해 필요하다고 인정하는 경우, 대통령령으로 정하는 국제수출통제체제 또는 이에 준하는 다자간 공조에 따라 수출허가 등 제한이 필요한 물품등을 지정·고시하여야 한다고 적는다. 제19조의2는 전략물자를 수출하거나 수출신고하려는 자에게 산업통상부장관이나 관계 행정기관의 장의 허가를 받도록 한다. 방위사업법 제57조제2항에 따라 이미 허가를 받은 방위산업물자와 국방과학기술은 예외다. 제53조제1항은 전략물자등의 국제적 확산을 꾀할 목적으로 그 수출허가를 받지 않고 수출하거나 수출신고한 사람을 7년 이하 징역 또는 가격의 5배 이하 벌금에 처한다. 이 조문들은 무기거래조약을 적지 않는다.',
+      "「대외무역법」 제19조는 국제평화와 안보를 위해 수출을 제한할 전략물자를 정해 고시하도록 한다. 제19조의2는 전략물자를 수출하려면 허가를 받도록 한다. 허가 없이 수출하면 처벌받을 수 있다. 조문에 무기거래조약은 나오지 않는다.",
     agendaTags: ['UN'],
     relatedKeywords: [
       'Arms Trade Treaty', 'ATT', '무기거래조약', 'conventional arms transfer', '재래식 무기', '전략물자',
@@ -3531,11 +3526,11 @@ export const patterns: Pattern[] = [
     id: 'refugee-convention-1',
     topic: '1951 Refugee Convention → Korea Refugee Act (난민법)',
     globalText:
-      'The UN treaty collection, status as at 09-10-2026, titles this instrument the Convention relating to the Status of Refugees, Geneva, 28 July 1951, with entry into force on 22 April 1954 in accordance with article 43. It records 19 signatories and 146 parties, and says the convention was adopted by the Conference of Plenipotentiaries held at Geneva from 2 to 25 July 1951. The table marks accession with "a". The Republic of Korea row is "3 Dec 1992 a". This page does not set out the refugee definition or article 33, and it is the 1951 convention status, not the 1967 protocol.',
+      "The 1951 Convention relating to the Status of Refugees was adopted in Geneva on 28 July 1951 and took effect on 22 April 1954. Korea joined on 3 December 1992.",
     globalTextKo:
-      '유엔 조약집 현황(2026-10-09 기준)은 이 문서를 1951년 7월 28일 제네바의 난민의 지위에 관한 협약으로 적고, 제43조에 따라 1954년 4월 22일 발효했다고 적는다. 서명국 19, 당사국 146이며, 1951년 7월 2일부터 25일까지 제네바에서 열린 전권대표회의가 채택했다고 한다. 표에서 a는 가입이다. 대한민국 행은 "3 Dec 1992 a"이다. 이 페이지는 난민 정의와 제33조 본문을 싣지 않으며, 1951년 협약 현황이지 1967년 의정서 현황이 아니다.',
+      "난민의 지위에 관한 협약은 1951년 7월 28일 제네바에서 채택되어 1954년 4월 22일 발효했다. 한국은 1992년 12월 3일 가입했다.",
     koreanText:
-      '현재 본문 머리말은 「난민법」 [시행 2016. 12. 20.] [법률 제14408호, 2016. 12. 20., 일부개정]이다. 제1조는 「난민의 지위에 관한 1951년 협약」과 「난민의 지위에 관한 1967년 의정서」 등에 따라 난민의 지위와 처우를 정함을 목적으로 한다. 제2조 제1호는 난민을, 인종·종교·국적·특정 사회집단의 구성원인 신분 또는 정치적 견해를 이유로 박해를 받을 수 있다고 인정할 충분한 근거가 있는 공포 때문에 국적국의 보호를 받을 수 없거나 원하지 않는 외국인, 또는 상주국으로 돌아갈 수 없거나 원하지 않는 무국적자인 외국인으로 정의한다. 제3조는 난민인정자, 인도적체류자 및 난민신청자를 난민협약 제33조와 고문방지협약 제3조에 따라 본인의 의사에 반하여 강제송환하지 않는다고 한다. 같은 페이지의 부칙 <법률 제11298호, 2012. 2. 10.> 제1조는 그 법을 2013년 7월 1일부터 시행한다고 한다. 아시아 최초라는 점과 1967년 의정서 가입일은 이 두 출처에 없다.',
+      "「난민법」은 2012년 2월 10일 제정되어 2013년 7월 1일 시행되었다. 제1조는 1951년 난민협약과 1967년 의정서 등에 따라 난민의 지위와 처우를 정한다고 밝힌다. 제3조는 난민을 본인 의사에 반해 강제로 돌려보내지 못하게 한다.",
     agendaTags: ['UN', 'UNHCR'],
     relatedKeywords: [
       '난민법', '난민협약', '난민의 지위에 관한 협약', '1967년 의정서', '비호', '농르풀망',
@@ -5515,17 +5510,17 @@ export const patterns: Pattern[] = [
   },
   {
     id: 'wto-tbt-1',
-    topic: 'WTO TBT Agreement → 국가표준기본법 TBT 협정 이행',
-    globalText: 'The WTO Agreement on Technical Barriers to Trade (TBT) aims to ensure that technical regulations, standards, and conformity assessment procedures are non-discriminatory and do not create unnecessary obstacles to trade. The TBT Agreement encourages members to base their measures on international standards. The WTO TBT Committee reviews specific trade concerns (STCs) raised by members regarding each other\'s measures.',
-    globalTextKo: "WTO 무역기술장벽 협정은 기술규정, 표준, 적합성평가 절차가 차별 없이 운영되고 무역에 불필요한 장애가 되지 않도록 한다. 회원국이 국제표준을 바탕으로 조치를 만들도록 권한다. 무역기술장벽 위원회는 회원국이 서로의 조치에 대해 제기한 특정무역현안을 검토한다.",
-    koreanText: '대한민국은 WTO TBT 협정 이행을 위해 「국가표준기본법」 및 「적합성평가 관리 등에 관한 법률」을 제정·운영하고 있다. 국가기술표준원은 WTO TBT 통보문을 통해 기술규정 제·개정 사항을 WTO에 통보하며, 2023년에는 전기차 배터리 인증제도, AI 제품 안전기준 등 신규 기술규정에 대한 TBT 통보를 실시하였다. 한국은 2024년 WTO TBT 위원회에서 EU 탄소국경조정제도(CBAM) 관련 특정무역현안(STC)을 제기하여 국제표준과의 정합성 문제를 제기하였다.',
+    topic: "WTO agreement on technical barriers to trade → Korean Framework Act on National Standards",
+    globalText: "The WTO Agreement on Technical Barriers to Trade dates from 1994. It says technical regulations, standards and testing procedures must not discriminate or create unnecessary obstacles to trade. It encourages countries to use international standards.",
+    globalTextKo: "WTO 무역기술장벽 협정은 1994년에 만들어졌다. 기술규정, 표준, 적합성평가 절차가 차별하거나 무역에 불필요한 장애가 되어서는 안 된다고 정한다. 각국이 국제표준을 쓰도록 권한다.",
+    koreanText: "「국가표준기본법」은 1999년 2월 8일 제정되었다. 제20조는 국가표준에 국제표준을 되도록 반영하게 한다. 이를 반영하지 않고 무역에 큰 영향을 줄 기술규정이나 적합성평가를 도입할 때는 세계무역기구에 통보해야 한다. 제25조는 적합성평가 상호인정협정이 세계무역기구의 「무역에 대한 기술장벽 협정」과 조화를 이루도록 한다.",
     agendaTags: ['WTO'],
-    relatedKeywords: ['WTO TBT Agreement', '국가표준기본법 TBT 협정 이행', 'international standards harmonization', '국가기술표준원 TBT 통보', 'Specific Trade Concerns (STCs)', 'CBAM 관련 특정무역현안 제기', 'conformity assessment procedures', '적합성평가 관리 체계'],
+    relatedKeywords: ['WTO TBT Agreement', 'technical barriers to trade', 'international standards', 'technical regulations', 'conformity assessment', '무역기술장벽', '국가표준기본법', '국제표준', '기술규정', '적합성평가', '세계무역기구 통보', '국가기술표준원'],
     globalSource: 'https://www.wto.org/english/tratop_e/tbt_e/tbt_e.htm',
-    koreanSource: 'https://www.law.go.kr/법령/국가표준기본법',
-    koreanSourceLabelKo: '',
-    date: 'WTO TBT Agreement (국가표준기본법) → 2024 CBAM STC',
-    similarityHint: 'WTO TBT Agreement → 국가표준기본법 TBT 협정 이행 | WTO TBT Agreement → 국가표준기본법 TBT 협정 이행',
+    koreanSource: "https://www.law.go.kr/법령/국가표준기본법",
+    koreanSourceLabelKo: "국가표준기본법 (국가법령정보센터)",
+    date: "WTO agreement on technical barriers to trade 1994 → Framework Act on National Standards passed 8 February 1999",
+    similarityHint: "WTO agreement on technical barriers to trade → Framework Act on National Standards articles 20 and 25",
     sourceVerified: true,
   },
   {
@@ -6608,9 +6603,9 @@ export const patterns: Pattern[] = [
   {
     id: 'wipo-patent-law-treaty-2',
     topic: 'WIPO Patent Law Treaty → 특허법 (특허절차 간소화)',
-    globalText: "The PLT harmonizes formal patent procedures. Article 2 permits more favorable requirements except for Article 5 and leaves substantive patent law to parties. Article 5 specifies qualified filing-date elements and correction procedures. Article 12 requires reinstatement after missed procedural time limits subject to timely request/compliance, stated reasons and a due-care or optional unintentionality finding; regulatory exceptions, fees, evidence and an opportunity to respond remain. These rules do not establish Korea’s treaty membership.",
-    globalTextKo: "PLT는 특허의 형식적 절차를 조화한다. 제2조는 제5조를 제외한 더 유리한 요건을 허용하고 실체 특허법의 자유를 남긴다. 제5조는 조건부 출원일 요건과 보완 절차를 정한다. 제12조는 기한 도과에 따른 권리 회복에 적시 신청·절차 이행, 사유 제시, 상당한 주의 또는 체약국이 선택한 비고의 판단을 요구하며 규칙상 예외·수수료·증거·의견 제출 기회도 정한다. 이 규정만으로 한국의 조약 가입이 입증되지는 않는다.",
-    koreanText: "2013년 3월 22일 공포되어 7월 1일 시행된 법률 제11654호의 개정이유는 특허법조약의 취지를 반영하여 특허출원의 회복 기회를 확대한다고 명시한다. 신설 제67조의3은 당시 책임질 수 없는 사유로 심사청구·재심사청구 기간을 놓친 출원인의 회복을 다뤘다. 현재 조문은 정당한 사유가 소멸한 날부터 2개월 이내에 청구할 수 있도록 하되 원래 기간 만료일부터 1년이 지나면 허용하지 않으며 적격 청구 시 취하·거절 확정 간주를 해소한다. 이는 구체적인 PLT 취지 참고의 문서상 증거이다. WIPO 당사국·서명국 표에 대한민국은 없으므로 가입 의무와 자발적 절차 참고를 구별한다. 기존의 2015년 일괄 수용 또는 특허로 전자출원이 PLT 때문에 도입되었다는 주장은 이 자료로 입증되지 않는다.",
+    globalText: "The Patent Law Treaty of 2000 makes patent procedures simpler and more alike across countries. It sets out what is needed to get a filing date and lets applicants recover rights after missing some deadlines. Each country keeps its own rules on what can be patented.",
+    globalTextKo: "2000년 특허법조약은 각국의 특허 절차를 더 간단하고 비슷하게 만든다. 출원일을 인정받는 데 필요한 요건을 정하고, 일부 기한을 놓친 출원인이 권리를 되찾을 수 있게 한다. 무엇을 특허로 인정할지는 각국이 정한다.",
+    koreanText: "2013년 개정된 「특허법」의 개정이유는 특허법조약의 취지를 반영해 특허출원의 회복 기회를 넓힌다고 밝힌다. 정당한 사유로 기한을 놓친 출원인은 사유가 없어진 날부터 2개월 안에 회복을 신청할 수 있다. 한국은 이 조약에 가입하지 않았다.",
     agendaTags: ['WIPO'],
     relatedKeywords: ['WIPO', 'Patent Law Treaty', 'PLT', '특허법조약', '특허법', '특허출원', '출원일', '전자출원', '특허로', 'patent', '특허', '절차간소화', '국제조화', 'filing date'],
     globalSource: "https://www.wipo.int/wipolex/en/text/597000",
@@ -6668,9 +6663,9 @@ export const patterns: Pattern[] = [
   {
     id: 'wto-agriculture-2',
     topic: 'WTO Agreement on Agriculture → Korea Agricultural Tariff & Subsidy Reform',
-    globalText: "The WTO Agreement on Agriculture provides scheduled market-access commitments, tariffication and tariff quotas, with product-specific special-safeguard reservations. Domestic-support rules distinguish qualified Green Box exemptions from trade-distorting support subject to reduction commitments and exceptions. The 2015 Nairobi export-competition decision sets elimination timetables and product/development-status exceptions; it did not instantly abolish every agricultural export subsidy. Article 9.4 flexibility for listed least-developed and net food-importing developing countries continues through 2030.",
-    globalTextKo: "WTO 농업협정은 양허표에 따른 시장접근 약속, 관세화와 관세할당 및 품목별 특별긴급관세 유보를 규정한다. 국내보조 규율은 요건을 갖춘 Green Box 감축 면제와 예외가 있는 무역왜곡 보조의 감축 약속을 구별한다. 2015년 나이로비 수출경쟁 결정에는 단계적 철폐 일정과 품목·개발지위별 예외가 있으며 모든 농업 수출보조금을 즉시 폐지한 것은 아니다. 지정된 최빈개도국·식량순수입개도국의 농업협정 제9.4조 유연성은 2030년 말까지 지속된다.",
-    koreanText: "세계무역기구협정의 이행에 관한 특별법은 법률 제4858호로 1995년 1월 3일 공포·시행되었다. 현행 제6·7조는 협정·관계 법령에 따른 특별긴급관세와 관세·수입이익금의 용도를, 제10·11조는 수입기관 지정 및 협정에서 허용하는 생산통제 직접지불·영세농·환경보전·재해·비생산연계 소득지원 조치의 강구를 규정한다. 농식품부 설명에 따르면 쌀 관세화 유예에 따른 MMA 물량은 1995~2014년 단계적으로 증가했고 2015년 관세화 이후 연 408,700톤에 저율관세, 그 외 물량에 513%를 적용한다. 이 일반법 자체가 TRQ를 최초 도입하거나 특정 직불사업을 시행했다는 주장은 확인되지 않았으며 개별 사업의 WTO 면제 요건 충족 여부는 별도 문제이다.",
+    globalText: "The WTO Agreement on Agriculture, in force since 1995, turned import limits on farm goods into tariffs and quotas. It limits support that distorts trade and exempts some other support. A 2015 decision set timetables for ending export subsidies.",
+    globalTextKo: "1995년 발효한 WTO 농업협정은 농산물 수입 제한을 관세와 할당으로 바꾸었다. 무역을 왜곡하는 보조를 제한하고 일부 지원은 예외로 둔다. 2015년 결정은 수출보조금을 없애는 일정을 정했다.",
+    koreanText: "한국은 1995년 1월 3일 「세계무역기구협정의 이행에 관한 특별법」을 시행했다. 쌀은 2015년에야 관세로 바꾸었다. 해마다 408,700톤에는 낮은 관세를, 그 이상에는 513%를 매긴다. 특별법은 협정이 허용하는 농가 지원의 근거도 둔다.",
     agendaTags: ['WTO'],
     relatedKeywords: ['WTO agriculture', 'tariffication', 'Amber Box', 'domestic support', 'TRQ', '관세화', '농업협정', '시장접근물량', '직접지불제', '농업소득보전', 'UR협상', '쌀관세화', '농산물수입', '관세할당', '농업보조금'],
     globalSource: 'https://www.wto.org/english/tratop_e/agric_e/agric_e.htm',
@@ -6899,9 +6894,9 @@ export const patterns: Pattern[] = [
   {
     id: 'mtcr-transshipment-2',
     topic: 'MTCR Transshipment & Brokering Controls → Korea Customs Strategic Trade Enforcement',
-    globalText: 'At the 2017 Dublin Plenary, MTCR partners discussed intangible technology transfers, catch-all controls for non-listed items, and brokering, transit and transhipment issues used to evade export controls. They highlighted information sharing and updates to national export-control systems and enforcement.',
-    globalTextKo: '2017년 더블린 총회에서 MTCR 파트너국들은 무형기술이전, 비목록 품목의 포괄통제, 중개·경유·환적을 이용한 수출통제 회피 문제를 논의하고 정보공유 및 각국 수출통제·집행체계 갱신의 중요성을 강조했다.',
-    koreanText: '「대외무역법」 제19조의4·제19조의5는 전략물자등의 경유·환적 및 제3국 간 중개에 산업통상부장관 또는 관계 행정기관의 장의 허가를 요구하며, 방위사업법에 따른 허가를 받은 물자·기술에는 중개허가 예외를 둔다. 제23조제2항은 관세청장의 통관절차 고시 업무를, 제26조는 조사·지원 요청 및 무허가수출등 인지 시 통보 등 협력 업무를 규정한다. 2014년 1월 31일 시행된 법률 제11958호 및 그 시행령 개정은 정보통신망·구두나 행위·기록매체를 통한 기술이전의 수출허가 범위를 구체화했다.',
+    globalText: "Members of the Missile Technology Control Regime met in Dublin in 2017. They discussed how brokering, transit and transshipment are used to get around export controls, and agreed to share information and improve enforcement.",
+    globalTextKo: "미사일기술통제체제 회원국은 2017년 더블린에서 만났다. 중개, 경유, 환적이 수출통제를 피하는 데 쓰이는 문제를 논의하고, 정보를 나누고 집행을 강화하기로 했다.",
+    koreanText: "「대외무역법」 제19조의4와 제19조의5는 전략물자를 한국을 거쳐 옮기거나 제3국 사이에서 중개할 때 허가를 받도록 한다. 관세청은 통관 절차를 맡고, 허가 없는 수출을 알게 되면 통보한다. 조문에 미사일기술통제체제는 나오지 않는다.",
     agendaTags: ['MTCR'],
     relatedKeywords: ['transshipment', 'brokering', 'catch-all', 'ITT', 'intangible technology transfer', '환적', '중개', '무형기술이전', '전략물자', '관세청', '포괄통제'],
     globalSource: 'https://www.mtcr.info',
@@ -6914,9 +6909,9 @@ export const patterns: Pattern[] = [
   {
     id: 'nato-interoperability-2',
     topic: 'NATO Interoperability Standards → Korea Defense Standardization',
-    globalText: 'A NATO Standardization Agreement (STANAG) records member countries’ agreement to implement a standard. NATO standards cover technical specifications and common practices, including compatible communications systems, interchangeable ammunition, air-to-air refuelling, and information-sharing formats.',
-    globalTextKo: 'NATO 표준화 협정(STANAG)은 회원국들의 표준 이행 합의를 명시하는 문서다. NATO 표준은 통신체계 호환성, 탄약 호환성, 공중급유 및 정보공유 형식 등 기술 명세와 공통 관행을 다룬다.',
-    koreanText: 'NATO는 한국이 인적 교류·교육·합동훈련과 표준화·군수 협력을 통해 상호이해와 상호운용성을 개선하는 데 관심을 두고 있다고 설명한다. 협력은 2012년 IPCP에서 2023년 7월 합의한 ITPP로 발전했다. 「국방정보화 기반조성 및 국방정보자원관리에 관한 법률」 제16조·제17조는 국방정보통신망·정보시스템의 상호운용성 시책과 표준화정책 및 관리절차를 규정한다. 이 법률 제9995호는 2010년 2월 4일 공포되어 2011년 1월 1일 시행됐다. CCDCOE의 2022년 공식 발표는 한국을 센터 회원국으로 확인한다.',
+    globalText: "NATO countries agree on shared military standards so that their forces can work together. The standards cover communications, ammunition, air refuelling and information sharing. NATO’s standards agency was set up in 1951.",
+    globalTextKo: "NATO 회원국은 군대가 함께 움직일 수 있도록 공통 군사 표준에 합의한다. 통신, 탄약, 공중급유, 정보 공유가 대상이다. NATO의 표준화 기구는 1951년에 만들어졌다.",
+    koreanText: "「국방정보화 기반조성 및 국방정보자원관리에 관한 법률」은 2010년 2월 4일 제정되었다. 군 정보시스템의 상호운용성을 높이는 시책과 표준화 절차를 정한다. 한국과 NATO는 2012년 협력 프로그램을 시작했고 2023년 새 프로그램에 합의했다.",
     agendaTags: ['NATO'],
     relatedKeywords: ['STANAG', 'interoperability', 'standardization', 'IPCP', '국방정보화법', '상호운용성', '국방표준화', 'NATO', 'CCDOE', '연합작전', '방위사업청'],
     globalSource: 'https://www.nato.int',
@@ -6994,13 +6989,13 @@ export const patterns: Pattern[] = [
     globalTextKo:
       '출처 페이지는 비호신청자에 관한 것이다. 비호신청자는 국제적 보호를 구하는 사람이라고 한다. UNHCR에서 우리는 누구나 비호를 구할 권리가 있고 그들을 보호하기 위해 최선을 다한다고 믿는다고 한다. 그다음 사모스에서 두 아들과 사는 콜루드를 이름하고, 시리아에서 교사였으며 전쟁을 피하려 떠났다고 한다. 아이들이 전쟁을 잊기를 바란다고 하고, 아이들이 아버지와 어린 시절을 잃었다고 한다. 유럽에서 안전을 찾기를 바란다고 한다. 뒤의 문장은 난민 지위 요청이 아직 처리되지 않았거나, 아직 비호를 요청하지 않았을 수 있다고 한다. 전쟁과 박해가 사람들을 떠나게 한다고 한다. 폭력을 피하려 많은 사람이 짧은 통지 만에 떠나야 한다고 한다. 안전을 구하려 국경을 넘는 사람은 종종 난민으로 인정받으려 신청해야 한다고 한다. need to는 need to다. 비호를 구하는 동안 그들은 비호신청자로 불리며 보호되어야 한다고 한다. 모든 비호신청자가 난민으로 인정되지는 않을 것이라고 한다. 재정착 프로그램이나 연례 협의는 없다.',
     koreanText:
-      '「난민법」 제24조는 법무부장관이 재정착희망난민의 수용 여부, 규모, 출신지역 등 주요 사항에 관하여 외국인정책위원회의 심의를 거쳐 국내 정착을 허가할 수 있다고 한다. 이 경우 정착허가는 제18조 제1항에 따른 난민인정으로 본다. 본다는 의제다. 요건과 절차는 대통령령으로 정한다. 법률 제14408호, 2016년 12월 20일 일부개정, 같은 날 시행. 제38조는 재정착 조문이 아니다. 아시아 최초, 22명, 200명, 100명 쿼터는 이 인용에 없다.',
+      "「난민법」은 2012년 2월 10일 제정되었다. 제24조에 따라 법무부장관은 재정착을 희망하는 난민의 국내 정착을 허가할 수 있다. 수용 여부와 규모, 출신지역은 외국인정책위원회의 심의를 거친다. 조문에 유엔난민기구(UNHCR)는 나오지 않는다.",
     agendaTags: ['UNHCR'],
     relatedKeywords: ['resettlement', 'ATCR', 'third country', 'permanent residence', '재정착', '난민법', 'UNHCR', '미얀마난민', '법무부', '쿼터', '영주권'],
     globalSource: 'https://www.unhcr.org/asylum-seekers',
     koreanSource: 'https://www.law.go.kr/법령/난민법',
     koreanSourceLabelKo: '난민법',
-    date: '비호신청자 페이지 → 법률 제14408호, 2016-12-20 시행',
+    date: "UNHCR page on asylum-seekers → Refugee Act passed 10 February 2012",
     similarityHint: 'UNHCR Resettlement Program → Korea Refugee Resettlement Pilot | asylum-seeker definition → 재정착희망난민의 국내 정착을 허가할 수 있다',
     sourceVerified: false,
   },
@@ -7037,9 +7032,9 @@ export const patterns: Pattern[] = [
   {
     id: 'opcw-cwc-export-control-2',
     topic: 'OPCW CWC Export Control Regime → Korea Strategic Export Controls on Chemicals',
-    globalText: 'CWC Verification Annex Part VII limits Schedule 2 transfers to States Parties, with that limit taking effect three years after entry into force and an end-use certificate required during the interim. Part VIII requires measures so Schedule 3 chemicals transferred to States not Party are used only for purposes not prohibited by the Convention. Australia Group participants harmonise export licensing so certain chemical and biological exports do not contribute to chemical and biological weapons. A Schedule 1 annex transfer paragraph was not accepted in this note.',
-    globalTextKo: 'CWC 검증부속서 제7부는 2종 화학물질의 이전을 당사국 사이로 한정하고, 그 의무는 발효 3년 뒤에 적용되며 그 전에는 최종용도증명서를 요구한다. 제8부는 비당사국으로 이전하는 3종 화학물질이 협약이 금지하지 않는 목적에만 쓰이도록 조치를 요구한다. 호주그룹은 화학·생물 수출허가를 조화한다. 1종 부속서 이전 조항은 이 인용에 포함하지 않았다.',
-    koreanText: '전략물자 수출입고시(고시 제2026-101호, 2026.9.1 시행) 제18조제5항은 화학무기금지협약 통제품목의 수출허가 지침을 둔다. 1종은 회원국에 연구·의료·제약·보호 목적과 재수출 금지를 조건으로만 허가할 수 있다. 2종은 회원국 이외의 지역으로 허가할 수 없다. 3종은 비회원국에 재수출 금지와 수입국 정부 확인서를 조건으로 허가할 수 있다. 별표의 혼합물 문턱(일부 1% 이하 비통제)과 체제 중복은 통제목록을 봐야 하며, 이 조항만으로 품목 전체가 확정되지 않는다. 대외무역법 제25조는 무역안보관리원의 지원·전문판정 업무를 둔다. 외교부 자료의 회원국 목록은 한국(1996년 10월 가입)으로 적는다. 제19조·제19조의2의 일반 수출허가 의무만으로 CWC 목록 편입이 증명되지는 않는다.',
+    globalText: "The Chemical Weapons Convention of 1993 limits trade in listed chemicals. Schedule 2 chemicals may go only to member countries. Schedule 3 chemicals sent to other countries must be used only for permitted purposes.",
+    globalTextKo: "1993년 화학무기금지협약은 목록에 오른 화학물질의 거래를 제한한다. 2종 화학물질은 회원국에만 보낼 수 있다. 3종 화학물질을 비회원국에 보낼 때는 허용된 목적으로만 쓰이도록 해야 한다.",
+    koreanText: "전략물자 수출입고시 제18조는 화학무기금지협약 통제품목의 수출허가 지침을 둔다. 2종은 회원국이 아닌 곳으로 보낼 수 없다. 3종을 비회원국에 보내려면 다시 수출하지 않는다는 조건과 수입국 정부의 확인서가 필요하다. 이 고시는 「대외무역법」에 따른 것이다.",
     agendaTags: ['OPCW'],
     relatedKeywords: ['CWC Schedules', 'Australia Group', 'export licensing', 'chemical precursors', 'Schedule 1', '전략물자', '수출허가', 'KOSTI', '화학무기', '호주그룹', '대외무역법'],
     globalSource: 'https://www.opcw.org/our-work/national-implementation',
@@ -7247,9 +7242,9 @@ export const patterns: Pattern[] = [
   {
     id: 'ilo-osh-severe-accident-3',
     topic: 'ILO OSH Convention → Korea Serious Accidents Punishment Act',
-    globalText: 'The ILO safety-and-health page says it has launched a ratification campaign for the Occupational Safety and Health Convention, 1981 (No. 155) and the Promotional Framework for Occupational Safety and Health Convention, 2006 (No. 187), now recognized as fundamental Conventions. It also says that, as recognized by the ILO in 2022, a safe and healthy working environment is a fundamental principle and right at work. The page does not call that recognition a declaration, does not number it as a fifth principle, and does not set out national-policy, employer-duty, or worker-consultation articles.',
-    globalTextKo: 'ILO 산업안전보건 페이지는 1981년 산업안전보건협약(제155호)과 2006년 산업안전보건 증진체계협약(제187호)에 대한 비준 캠페인을 시작했고, 두 협약이 현재 기본협약으로 인정된다고 적는다. 또 2022년 ILO가 인정한 대로 안전하고 건강한 작업환경이 근로의 기본원칙이자 권리라고 적는다. 그 페이지는 이를 선언이라고 부르거나 제5의 원칙으로 세지 않으며, 국가 정책·사용자 의무·근로자 협의 조문을 싣지 않는다.',
-    koreanText: '「중대재해 처벌 등에 관한 법률」(법률 제17907호, 2021. 1. 26. 제정, 시행 2022. 1. 27.) 제4조 제1항은 사업주 또는 경영책임자등이 종사자의 안전·보건상 유해 또는 위험을 방지하기 위하여 안전보건관리체계의 구축 및 이행을 포함한 조치를 하도록 한다. 제5조는 도급·용역·위탁을 한 경우, 시설·장비·장소를 실질적으로 지배·운영·관리하는 때에 한하여 제3자의 종사자에게 중대산업재해가 발생하지 않도록 제4조의 조치를 하도록 한다. 제6조 제1항은 제4조 또는 제5조를 위반하여 제2조 제2호 가목의 중대산업재해에 이르게 한 경우 1년 이상의 징역 또는 10억원 이하의 벌금에 처하고, 병과할 수 있다. 같은 조 제2항의 다른 중대산업재해는 7년 이하의 징역 또는 1억원 이하의 벌금이다. 제3조는 상시 근로자 5명 미만 사업의 개인사업주 또는 경영책임자등에게 이 장을 적용하지 않는다. 부칙은 공포 후 1년이 지난 날부터 시행하되, 상시 근로자 50명 미만 사업장 등에는 공포 후 3년이 지난 날부터 시행한다고 한다. 이 조문들은 ILO 협약의 국내 수용을 말하지 않는다.',
+    globalText: "ILO Conventions 155 of 1981 and 187 of 2006 cover safety and health at work. In 2022 the ILO recognized a safe and healthy working environment as a fundamental right at work.",
+    globalTextKo: "국제노동기구 제155호(1981년)와 제187호(2006년) 협약은 일터의 안전과 보건을 다룬다. 2022년 국제노동기구는 안전하고 건강한 근로환경을 일터의 기본 권리로 인정했다.",
+    koreanText: "「중대재해 처벌 등에 관한 법률」 제4조는 경영책임자가 안전보건관리체계를 갖추도록 한다. 의무를 어겨 노동자가 숨지면 1년 이상의 징역이나 10억 원 이하의 벌금을 받을 수 있다. 5명 미만 사업장에는 적용하지 않는다.",
     agendaTags: ['ILO'],
     relatedKeywords: ['OSH', 'C155', 'serious accident', 'workplace safety', '중대재해', '산업안전', '사업주처벌', '안전보건관리체계', 'ILO', '근로기본권', '산재'],
     globalSource: 'https://www.ilo.org/topics/safety-and-health-work',
@@ -8013,11 +8008,11 @@ export const patterns: Pattern[] = [
     id: 'codex-food-safety-enforcement-decree',
     topic: 'Codex food-hygiene code HACCP principles → Food Sanitation Act article 48',
     globalText:
-      'The archived code is CAC/RCP 1-1969. It says: Adopted 1969. Amendment 1999. Revisions 1997 and 2003. It does not include a 2020 revision. Principles 1 to 6 say: conduct a hazard analysis; determine the critical control points; establish critical limits; establish a system to monitor control of the CCP; establish the corrective action to be taken when monitoring indicates that a particular CCP is not under control; and establish procedures for verification to confirm that the HACCP system is working effectively. Principle 7 says: establish documentation concerning all procedures and records appropriate to these principles and their application. The application guideline says a sector should have prerequisite programs, such as good hygienic practices, before HACCP is applied.',
+      "The Codex food hygiene code was adopted in 1969 and revised in 1997 and 2003. It sets out seven steps for finding and controlling food safety hazards, known as HACCP.",
     globalTextKo:
-      '보관된 문서는 CAC/RCP 1-1969이다. 1969년 채택, 1999년 수정, 1997년과 2003년 개정이라고 적는다. 2020년 개정은 적지 않는다. 원칙 1부터 6은 위해분석, 중요관리점 결정, 한계기준 설정, 중요관리점 관리의 모니터링 체계, 모니터링 결과 관리가 되지 않을 때의 개선조치, 체계가 효과적인지 확인하는 검증 절차를 말한다. 원칙 7은 이 원칙과 그 적용에 적절한 절차와 기록의 문서를 갖출 것을 말한다. 적용 지침은 HACCP를 적용하기 전에 해당 부문이 우수위생관리 같은 선행요건 프로그램을 갖추어야 한다고 말한다.',
+      "코덱스 식품위생 규범은 1969년에 채택되어 1997년과 2003년에 개정되었다. 식품의 위해요소를 찾아 관리하는 7단계, 곧 HACCP을 제시한다.",
     koreanText:
-      '인용한 페이지는 「식품위생법」이며 법률 제21525호, 2026년 10월 8일 시행, 식품의약품안전처이다. 제48조 제1항은 식품의약품안전처장이 원료관리와 제조·가공·조리·소분·유통의 각 과정에서 위해요소를 확인·평가하여 중점적으로 관리하는 기준을 식품별로 정하여 고시할 수 있다고 한다. 제2항은 총리령으로 정하는 식품을 제조·가공·조리·소분·유통하는 영업자가 그 고시된 기준을 지켜야 한다고 한다. 제3항은 적용업소 인증을 할 수 있다는 허가이고, 제5항은 인증업소의 영업자와 종업원이 총리령으로 정하는 교육훈련을 받아야 한다고 한다. 제6항의 기술·경제 지원은 할 수 있다는 허가이다. 조문은 7원칙, 한계기준, 모니터링, 개선조치, 검증, 기록유지를 나열하지 않는다. 시행령 제33조는 위탁 예외 안에서 중요관리점을 정의할 뿐이며 이 페이지가 아니다.',
+      "「식품위생법」 제48조는 식품의 위해요소를 확인하고 평가해 중점적으로 관리하는 기준을 정부가 고시할 수 있게 한다. 정해진 식품을 만드는 영업자는 이 기준을 지키고 교육을 받아야 한다. 조문은 코덱스나 7단계를 언급하지 않는다.",
     agendaTags: ['CODEX', 'WHO', 'FAO'],
     relatedKeywords: [
       'Codex', 'HACCP', 'CAC/RCP 1-1969', '식품위생법 제48조', '식품안전관리인증기준', '중요관리점', 'MFDS', '식약처',
@@ -8312,9 +8307,9 @@ export const patterns: Pattern[] = [
   {
     id: 'c40-seoul-climate-action',
     topic: 'C40 Cities Climate Action Planning → 서울특별시 기후변화대응 종합계획',
-    globalText: 'The page says cities have always shaped ideas, trade, and culture, and that today they shape climate action too. It says this year London Climate Action Week will be the biggest yet and marks a pivotal moment for city-led climate action. The heading that names 2026 has no period, so it is not used. For 20 years, C40 has championed cities as the catalysts for climate action. Our mayors set the pace. They deliver results on the ground and drive change on the world stage. The sentences do not require a 1.5 degree plan, a Paris pathway, or annual reporting.',
-    globalTextKo: '출처 페이지는 도시가 늘 사상, 무역, 문화를 만들어 왔고 오늘날 기후행동도 만든다고 한다. 올해 런던 기후행동주간이 지금까지 가장 크고 도시 주도 기후행동의 전환점이라고 한다. 20년 동안 C40가 도시를 기후행동의 촉매로 지지해 왔다고 한다. 우리의 시장들이 속도를 정한다고 한다. 우리는 앞 문장의 C40다. 그들은 현장에서 결과를 내고 세계 무대에서 변화를 이끈다고 한다. 1.5도 계획, 파리 경로, 연례 보고를 요구하지는 않는다.',
-    koreanText: '출처 주소는 「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」이다. 서울시 조례가 아니다. 제20조의2는 위원회가 필요한 경우 전문조사기관에 의뢰하여 기후변화 및 기후위기 대응에 관한 국민의식조사를 할 수 있다고 한다. 관계 중앙행정기관의 장은 그 결과를 정책 수립에 반영할 수 있다. 본조신설 표시는 2026년 4월 7일이다. 법률 제21527호, 2026년 4월 7일 일부개정, 2026년 10월 8일 시행. 서울시 종합계획, 2050 탄소중립, 1.5도 계획을 밝히지는 않는다.',
+    globalText: "C40, founded in 2005, is a network of cities that act on climate change. Its page says cities can lead the way on climate action.",
+    globalTextKo: "2005년에 만들어진 C40은 기후변화에 대응하는 도시들의 네트워크다. 페이지는 도시가 기후행동을 이끌 수 있다고 설명한다.",
+    koreanText: "「기후위기 대응을 위한 탄소중립·녹색성장 기본법」 제20조의2는 위원회가 기후위기에 관한 국민의식조사를 하고, 관계 기관이 그 결과를 정책에 반영할 수 있게 한다. 이 조문은 서울시의 기후계획을 다루지 않는다.",
     agendaTags: ['C40', 'UNFCCC', 'Paris Agreement'],
     relatedKeywords: ['climate action plan', '1.5°C', 'carbon neutrality', 'inclusive climate action', '서울시', '기후변화대응', '탄소중립', 'C40'],
     globalSource: 'https://www.c40.org/',

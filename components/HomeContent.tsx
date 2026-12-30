@@ -240,10 +240,10 @@ export function HomeContent({ data }: { data: HomeData }) {
             </p>
             <p className="mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[1.125rem] font-semibold">
               <Link href="/tracker" className="border-b border-ink-100 pb-1 hover:border-signal-primary hover:text-signal-primary">
-                All {data.total} patterns
+                {isEnglish ? `All ${data.total} patterns` : `전체 패턴 ${data.total}건`}
               </Link>
               <Link href="/forecast" className="border-b border-ink-100 pb-1 hover:border-signal-primary hover:text-signal-primary">
-                What Korea may adopt next
+                {isEnglish ? 'What Korea may adopt next' : '한국이 다음에 받아들일 수 있는 것'}
               </Link>
             </p>
           </>
@@ -690,13 +690,13 @@ export function HomeContent({ data }: { data: HomeData }) {
           left={
             <>
               <h2 id="other-title" className="facing-head pt-4 lg:text-[1.5rem]">{isEnglish ? 'The main pages' : '주요 페이지'}</h2>
-              <PageList pages={NAV.slice(1).map((n) => ({ href: n.href, label: n.label, note: n.note ?? '' }))} />
+              <PageList pages={NAV.slice(1).map((n) => ({ href: n.href, label: isEnglish ? n.label : n.labelKo, note: (isEnglish ? n.note : n.noteKo) ?? '' }))} />
             </>
           }
           right={
             <>
               <PartHead>{isEnglish ? 'Other ways to read the record' : '기록을 보는 다른 방법'}</PartHead>
-              <PageList pages={[...OTHER_PAGES]} />
+              <PageList pages={OTHER_PAGES.map((n) => ({ href: n.href, label: isEnglish ? n.label : n.labelKo, note: isEnglish ? n.note : n.noteKo }))} />
             </>
           }
         />

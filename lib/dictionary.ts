@@ -103,6 +103,7 @@ export type Example = {
   source: { en: string; ko: string };
   verdict: Verdict;
   note: string;
+  noteKo: string;
 };
 
 export type DictionaryWord = {
@@ -112,6 +113,7 @@ export type DictionaryWord = {
   pattern: RegExp;
   alternatives: { word: string; gloss: string; pattern: RegExp }[];
   standfirst: string;
+  standfirstKo: string;
   examples: Example[];
 };
 
@@ -129,6 +131,7 @@ export const DICTIONARY: DictionaryWord[] = [
       { word: '세계', gloss: 'world', pattern: SEGYE },
     ],
     standfirst: 'A borrowed English word. Plain Korean has two: 국제 ("international", between countries) and 세계 ("world").',
+    standfirstKo: '영어에서 온 말입니다. 우리말에는 나라 사이를 뜻하는 ‘국제’와 온 세상을 뜻하는 ‘세계’가 있습니다.',
     examples: [
       {
         patternId: 'fatf-dnfbp-aml-1',
@@ -137,6 +140,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Financial Services Commission, work plan of the Financial Intelligence Unit, 2026', ko: '금융위원회 금융정보분석원 업무계획, 2026' },
         verdict: 'choice',
         note: 'We think 국제 would fit here.',
+        noteKo: '이 자리에는 ‘국제’도 어울린다고 봅니다.',
       },
       {
         patternId: 'icao-ltag-1',
@@ -145,6 +149,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Industry and Transport ministries, aviation fuel roadmap, 2025', ko: '산업통상자원부·국토교통부 SAF 로드맵, 2025' },
         verdict: 'choice',
         note: 'We think 세계 would fit, though 글로벌 is common in business writing.',
+        noteKo: '‘세계’도 어울린다고 봅니다. 다만 경제 분야 글에서는 ‘글로벌’이 흔합니다.',
       },
       {
         patternId: 'oecd-pillar-two-1',
@@ -153,6 +158,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Adjustment of International Taxes Act, article 60, added 2022', ko: '국제조세조정에 관한 법률 제60조, 2022 신설' },
         verdict: 'name',
         note: 'It translates the name of the rules. The same sentence also uses 국제.',
+        noteKo: '규칙의 이름을 옮긴 말입니다. 같은 문장에 ‘국제’도 나옵니다.',
       },
       {
         patternId: 'unesco-higher-education-1',
@@ -161,6 +167,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Treaty no. 2612, promulgated 2025', ko: '조약 제2612호, 2025 공포' },
         verdict: 'name',
         note: 'It translates the treaty’s title.',
+        noteKo: '조약의 제목을 옮긴 말입니다.',
       },
       {
         patternId: 'unesco-global-citizenship-1',
@@ -169,6 +176,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Ministry of Education, press release, 2016', ko: '교육부 보도자료, 2016' },
         verdict: 'plain',
         note: 'The English "global" became 세계 here.',
+        noteKo: '영어 global을 여기서는 ‘세계’로 옮겼습니다.',
       },
     ],
   },
@@ -179,6 +187,7 @@ export const DICTIONARY: DictionaryWord[] = [
     pattern: /인프라/,
     alternatives: [{ word: '기반시설', gloss: 'infrastructure, literally "base facilities"', pattern: /기반 ?시설/ }],
     standfirst: 'A shortened borrowing of "infrastructure". The plain Korean is 기반시설, or 기반 alone.',
+    standfirstKo: '영어 infrastructure를 줄인 말입니다. 우리말로는 ‘기반시설’ 또는 ‘기반’입니다.',
     examples: [
       {
         patternId: 'unesco-education-emergencies-1',
@@ -187,6 +196,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Framework Act on Digital Remote Education, article 7, in force 2026', ko: '디지털 기반의 원격교육 활성화 기본법 제7조, 2026 시행' },
         verdict: 'choice',
         note: 'The article title uses the same word. We think 기반시설 would fit.',
+        noteKo: '조문 제목에도 같은 말을 씁니다. ‘기반시설’도 어울린다고 봅니다.',
       },
       {
         patternId: 'oecd-ltc-1',
@@ -195,6 +205,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Ministry of Health and Welfare, community care plan, 2018', ko: '보건복지부 커뮤니티케어 기본계획, 2018' },
         verdict: 'both',
         note: 'The plain word first, the borrowed one in brackets.',
+        noteKo: '우리말을 먼저 쓰고 외래어를 괄호에 넣었습니다.',
       },
       {
         patternId: 'cbdc-1',
@@ -203,6 +214,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Bank of Korea, CBDC page, Project Hangang', ko: '한국은행 CBDC 안내, 프로젝트 한강' },
         verdict: 'choice',
         note: 'We think 기반 would fit.',
+        noteKo: '‘기반’도 어울린다고 봅니다.',
       },
     ],
   },
@@ -216,6 +228,7 @@ export const DICTIONARY: DictionaryWord[] = [
       { word: '감시', gloss: 'surveillance, watching', pattern: /감시/ },
     ],
     standfirst: 'A borrowing of "monitoring", sometimes shortened to 모니터. Plain Korean has 점검 ("checking") and 감시 ("watching").',
+    standfirstKo: '영어 monitoring에서 온 말이며 ‘모니터’로 줄여 쓰기도 합니다. 우리말에는 ‘점검’과 ‘감시’가 있습니다.',
     examples: [
       {
         patternId: 'imdrf-medical-device-1',
@@ -224,6 +237,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Medical Devices Act, article 25-4, added 2021', ko: '의료기기법 제25조의4, 2021 신설' },
         verdict: 'choice',
         note: 'An article title. Laws usually say 점검 or 감시.',
+        noteKo: '조문 제목입니다. 법률은 보통 ‘점검’이나 ‘감시’를 씁니다.',
       },
       {
         patternId: 'oecd-ltc-1',
@@ -232,6 +246,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Ministry of Health and Welfare, community care plan, 2018', ko: '보건복지부 커뮤니티케어 기본계획, 2018' },
         verdict: 'choice',
         note: 'We think 점검 would fit.',
+        noteKo: '‘점검’도 어울린다고 봅니다.',
       },
       {
         patternId: 'wada-compliance-1',
@@ -240,6 +255,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Korea Anti-Doping Agency, translation of a WADA standard, 2024', ko: '한국도핑방지위원회, WADA 국제표준 번역본, 2024' },
         verdict: 'choice',
         note: 'A translation of the English "monitor", kept close to the original.',
+        noteKo: '영어 monitor를 원문에 가깝게 옮긴 말입니다.',
       },
     ],
   },
@@ -253,6 +269,7 @@ export const DICTIONARY: DictionaryWord[] = [
       { word: '자문', gloss: 'advice', pattern: /자문/ },
     ],
     standfirst: 'A borrowing of "consulting". Plain Korean has 상담 ("consultation") and 자문 ("advice").',
+    standfirstKo: '영어 consulting에서 온 말입니다. 우리말에는 ‘상담’과 ‘자문’이 있습니다.',
     examples: [
       {
         patternId: 'ilo-working-hours-1',
@@ -261,6 +278,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Ministry of Employment and Labor, press release, 2021', ko: '고용노동부 보도자료, 2021' },
         verdict: 'choice',
         note: 'We think 상담 would fit.',
+        noteKo: '‘상담’도 어울린다고 봅니다.',
       },
       {
         patternId: 'wco-data-model-2',
@@ -269,6 +287,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Korea Customs Service, press release, 2025', ko: '관세청 보도자료, 2025' },
         verdict: 'choice',
         note: 'We think 자문 would fit.',
+        noteKo: '‘자문’도 어울린다고 봅니다.',
       },
       {
         patternId: 'unfccc-just-transition-1',
@@ -277,6 +296,7 @@ export const DICTIONARY: DictionaryWord[] = [
         source: { en: 'Framework Act on Carbon Neutrality, article 53', ko: '기후위기 대응을 위한 탄소중립·녹색성장 기본법 제53조' },
         verdict: 'choice',
         note: 'The one use in a law that we quote.',
+        noteKo: '인용한 법률 가운데 유일한 사례입니다.',
       },
     ],
   },
@@ -287,9 +307,9 @@ export function passageFor(example: Example): OfficialPassage | undefined {
   return officialPassages.find((p) => p.patternIds.includes(example.patternId) && p.text.includes(squash(example.excerpt)));
 }
 
-export const VERDICT_LABEL: Record<Verdict, string> = {
-  choice: 'A choice',
-  name: 'A fixed name',
-  plain: 'Plain word used',
-  both: 'Both words',
+export const VERDICT_LABEL: Record<Verdict, { en: string; ko: string }> = {
+  choice: { en: 'A choice', ko: '선택' },
+  name: { en: 'A fixed name', ko: '정해진 이름' },
+  plain: { en: 'Plain word used', ko: '우리말 사용' },
+  both: { en: 'Both words', ko: '둘 다 사용' },
 };

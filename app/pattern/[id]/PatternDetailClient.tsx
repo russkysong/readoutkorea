@@ -15,7 +15,7 @@ import DiffusionArrow from '@/components/DiffusionArrow';
 import CopyCitation from '@/components/CopyCitation';
 import AgendaArcView from '@/components/AgendaArcView';
 import { gapLabel, langOf, Spread, TextStatusLabel } from '@/components/Facing';
-import { EVIDENCE_LABELS } from '@/lib/confidence-tier';
+import { ALTERNATIVE_KO, EVIDENCE_LABELS } from '@/lib/confidence-tier';
 import { YEAR_BASIS_LABELS } from '@/lib/echo-timeline';
 import { facingTitle } from '@/lib/facing-title';
 import { highlightPaired, pairLetter } from '@/lib/highlight-paired';
@@ -284,7 +284,7 @@ export default function PatternDetailClient({
   const globalPassages = pattern.quoteBank?.global ?? [];
   const koreanPassages = pattern.quoteBank?.korean ?? [];
 
-  const title = facingTitle(pattern);
+  const title = facingTitle(pattern, isEnglish);
   const citeAs = { id, title: pattern.echoTitle || pattern.topic, dateText: pattern.yearRange || pattern.date };
   const timeline = pattern.echoTimeline;
   const basis = timeline?.korean?.basis && YEAR_BASIS_LABELS[timeline.korean.basis][isEnglish ? 'en' : 'ko'];
@@ -518,7 +518,7 @@ export default function PatternDetailClient({
               <h2 className="facing-title !text-[2rem] lg:pt-6 lg:!text-[2.375rem]">{isEnglish ? 'Against it' : '다른 가능성'}</h2>
               {card.alternativeExplanations.length > 0 ? (
                 <ul className="mt-5 space-y-3 text-ink-300">
-                  {card.alternativeExplanations.map((explanation, i) => <li key={i}>{explanation}</li>)}
+                  {card.alternativeExplanations.map((explanation, i) => <li key={i}>{isEnglish ? explanation : ALTERNATIVE_KO[explanation] ?? explanation}</li>)}
                 </ul>
               ) : (
                 <p className="mt-5 text-ink-500">{isEnglish ? 'No other explanation is recorded.' : '기록된 다른 설명이 없습니다.'}</p>

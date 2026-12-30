@@ -1956,32 +1956,38 @@
       ]
     },
     "bbnj-high-seas-1": {
-      "purpose": "Carry UN rules into domestic effect: align Korean Marine Protected Areas under UN BBNJ High Seas Treaty.",
-      "purposeKo": "2023년 6월 유엔에서 채택되고 2026년 1월 발효된 BBNJ 협정(국가관할권 이원지역 해양생물다양성 보전 및 지속가능한 이용에 관한 협정)은 유엔해양법협약의 세 번째 이행협정으로, 공해 해양보호구역 설정·해양환경영향평가 의무화·해양유전자원 이익공유 등을 통해 공해를 규율하는 최초의 전지구적 법적 틀을 마련한다.",
-      "koreanPurpose": "외교부 · 한국 정부 BBNJ 비준서 기탁 보도자료 (2025.3.) — 한국은 2023년 10월 31일 BBNJ 협정에 서명하고(83번째 서명국), 2025년 3월 13일 국회 비준 의결 후 3월 19일 유엔에 비준서를 기탁하여 동아시아 최초·전 세계 21번째 비준국이 되었다. 국내 이행 근거법으로는 「해양생태계의 보전 및 관리에 관한 법률」(2006년, 법률 제8045호, 제25조 해양보호구역 지정 근거)과 「해양수산발전 기본법」(2002년, 법률 제6700호, 제21조 국제협력)이 기능하며, 해양수산부는 별도의 「해양보호구역법」 제정 및 BBNJ 전담 이행기관 지정을 추진하고 있다.",
-      "koreanPurposeKo": "한국은 2023년 10월 31일 BBNJ 협정에 서명하고(83번째 서명국), 2025년 3월 13일 국회 비준 의결 후 3월 19일 유엔에 비준서를 기탁하여 동아시아 최초·전 세계 21번째 비준국이 되었다. 국내 이행 근거법으로는 「해양생태계의 보전 및 관리에 관한 법률」(2006년, 법률 제8045호, 제25조 해양보호구역 지정 근거)과 「해양수산발전 기본법」(2002년, 법률 제6700호, 제21조 국제협력)이 기능하며, 해양수산부는 별도의 「해양보호구역법」 제정 및 BBNJ 전담 이행기관 지정을 추진하고 있다.",
-      "reasoningEcho": "Observed framing link: treaty ratification with domestic implementation framework. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty ratification with domestic implementation framework. 공모 주장이 아님.",
-      "startedWhere": "UN · UNCLOS · BBNJ · CBD",
-      "startedHow": "2023 global instrument → 2025 Korean ratification",
+      "purpose": "The UN agreement on marine life in the high seas was adopted in June 2023 and took effect in January 2026. It allows protected areas in the high seas, requires environmental impact assessments and shares benefits from marine genetic resources.",
+      "purposeKo": "공해의 해양생물을 다루는 유엔 협정은 2023년 6월 채택되어 2026년 1월 발효했다. 공해에 보호구역을 둘 수 있게 하고, 환경영향평가를 요구하며, 해양유전자원의 이익을 나누도록 한다.",
+      "koreanPurpose": "Korea signed the agreement on 31 October 2023 and ratified it on 19 March 2025. At home, a marine ecosystem law provides for protected areas, and a framework act covers international cooperation.",
+      "koreanPurposeKo": "한국은 2023년 10월 31일 협정에 서명하고 2025년 3월 19일 유엔에 비준서를 냈다. 국내에서는 「해양생태계의 보전 및 관리에 관한 법률」이 해양보호구역의 근거를 두고, 「해양수산발전 기본법」이 국제협력을 다룬다.",
+      "reasoningEcho": "Korea joined the agreement itself.",
+      "reasoningEchoKo": "한국이 이 협정에 직접 가입했다.",
+      "startedWhere": "United Nations",
+      "startedWhereKo": "유엔",
+      "startedHow": "The UN agreement on marine life in the high seas was adopted in June 2023 and took effect in January 2026.",
+      "startedHowKo": "공해의 해양생물을 다루는 유엔 협정은 2023년 6월 채택되어 2026년 1월 발효했다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "2023",
-          "title": "global instrument",
-          "summary": "2023 global instrument",
-          "where": "UN",
-          "side": "global",
-          "sourceUrl": "https://www.un.org/bbnjagreement/en"
+          "title": "High seas agreement adopted",
+          "titleKo": "공해 협정 채택",
+          "summary": "The UN agreement on marine life in the high seas was adopted in June 2023 and took effect in January 2026.",
+          "summaryKo": "공해의 해양생물을 다루는 유엔 협정은 2023년 6월 채택되어 2026년 1월 발효했다.",
+          "where": "United Nations",
+          "sourceUrl": "https://www.un.org/bbnjagreement/en",
+          "side": "global"
         },
         {
           "kind": "legislation",
           "year": "2025",
-          "title": "Korean ratification",
-          "summary": "2025 Korean ratification",
+          "title": "Korea ratifies the agreement",
+          "titleKo": "한국 비준",
+          "summary": "Korea signed the agreement on 31 October 2023 and ratified it on 19 March 2025.",
+          "summaryKo": "한국은 2023년 10월 31일 협정에 서명하고 2025년 3월 19일 유엔에 비준서를 냈다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=375950&page=1&pitem=10"
+          "sourceUrl": "https://www.law.go.kr/법령/해양환경관리법",
+          "side": "korean"
         }
       ]
     },
@@ -2057,32 +2063,38 @@
       ]
     },
     "psd2-mydata-1": {
-      "purpose": "Carry EU rules into domestic effect: align Korea MyData & Open Banking under EU PSD2 Open Banking.",
-      "purposeKo": "2015년 11월 25일 채택된 EU 지침 2015/2366(PSD2)은 은행이 허가된 제3자 제공업체에게 계좌정보 통합(AISP) 및 결제개시(PISP)를 위한 개방형 API 접근을 허용하도록 의무화하여 EU 전역에서 오픈뱅킹의 법적 토대를 마련하였습니다.",
-      "koreanPurpose": "국가법령정보센터 · 신용정보의 이용 및 보호에 관한 법률 (법률 제16957호) — 한국은 2019년 10월 시범 출시 후 2019년 12월 18일 금융결제원 주관의 오픈뱅킹 서비스를 전면 시행하였으며, 이어 2020년 2월 4일 공포된 법률 제16957호 「신용정보의 이용 및 보호에 관한 법률」 개정(2020년 8월 5일 시행)을 통해 본인신용정보관리업(마이데이터) 제도를 도입하였습니다. 동 개정법은 제2조(정의)에 본인신용정보관리업자 개념을 신설하고, 제4조(허가)에 금융위원회의 허가 요건을 규정하며, 제33조의2(개인신용정보의 전송요구권)를 신설하여 정보주체가 금융회사 등에 대해 자신의 개인신용정보를 본인신용정보관리업자에게 전송할 것을 요구할 수 있는 법적 권리를 부여함으로써, EU PSD2의 AISP(계좌정보서…",
-      "koreanPurposeKo": "한국은 2019년 10월 시범 출시 후 2019년 12월 18일 금융결제원 주관의 오픈뱅킹 서비스를 전면 시행하였으며, 이어 2020년 2월 4일 공포된 법률 제16957호 「신용정보의 이용 및 보호에 관한 법률」 개정(2020년 8월 5일 시행)을 통해 본인신용정보관리업(마이데이터) 제도를 도입하였습니다. 동 개정법은 제2조(정의)에 본인신용정보관리업자 개념을 신설하고, 제4조(허가)에 금융위원회의 허가 요건을 규정하며, 제33조의2(개인신용정보의 전송요구권)를 신설하여 정보주체가 금융회사 등에 대해 자신의 개인신용정보를 본인신용정보관리업자에게 전송할 것을 요구할 수 있는 법적 권리를 부여함으로써, EU PSD2의 AISP(계좌정보서…",
-      "reasoningEcho": "Global agenda “EU PSD2 Open Banking” vs Korean path “Korea MyData & Open Banking” — compare stated rationales; not proof of intent.",
-      "reasoningEchoKo": "글로벌 의제 “EU PSD2 Open Banking”와 한국 경로 “Korea MyData & Open Banking” — 표명된 이유 비교이며 의도의 증거가 아님.",
-      "startedWhere": "EU · OECD · FSB · G20 · BIS",
-      "startedHow": "2015 global instrument → 2019–2020 Korean enactment/action",
+      "purpose": "The EU’s 2015 payment services directive lets customers use other companies to start payments or view their account information online. Those companies need the customer’s clear consent and may not use the data for other purposes. Banks may not treat them unfairly.",
+      "purposeKo": "EU의 2015년 결제서비스 지침은 고객이 다른 회사를 통해 온라인으로 결제하거나 계좌 정보를 볼 수 있게 한다. 그 회사는 고객의 명확한 동의를 받아야 하고 정보를 다른 목적으로 쓸 수 없다. 은행은 이들을 부당하게 차별할 수 없다.",
+      "koreanPurpose": "Article 33-2 of the Credit Information Act was added on 4 February 2020. People can ask companies to send their credit information to themselves or to a data service. The article does not cover payment services.",
+      "koreanPurposeKo": "「신용정보의 이용 및 보호에 관한 법률」 제33조의2는 2020년 2월 4일 신설되었다. 개인은 자신의 신용정보를 본인이나 본인신용정보관리회사 등에 보내라고 요구할 수 있다. 요구를 받은 회사는 지체 없이 컴퓨터로 처리할 수 있는 형태로 보내야 한다. 조문은 결제 서비스를 다루지 않는다.",
+      "reasoningEcho": "Both let people move their own financial data. The Korean article does not name the EU directive.",
+      "reasoningEchoKo": "둘 다 개인이 자신의 금융정보를 옮길 수 있게 한다. 한국 조문에 EU 지침은 나오지 않는다.",
+      "startedWhere": "European Union",
+      "startedWhereKo": "유럽연합",
+      "startedHow": "The EU’s 2015 payment services directive lets customers use other companies to start payments or view their account information online.",
+      "startedHowKo": "EU의 2015년 결제서비스 지침은 고객이 다른 회사를 통해 온라인으로 결제하거나 계좌 정보를 볼 수 있게 한다.",
       "stages": [
         {
-          "kind": "soft_law",
+          "kind": "legislation",
           "year": "2015",
-          "title": "global instrument",
-          "summary": "2015 global instrument",
-          "where": "EU",
-          "side": "global",
-          "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366"
+          "title": "EU payment services directive",
+          "titleKo": "EU 결제서비스 지침",
+          "summary": "The EU’s 2015 payment services directive lets customers use other companies to start payments or view their account information online.",
+          "summaryKo": "EU의 2015년 결제서비스 지침은 고객이 다른 회사를 통해 온라인으로 결제하거나 계좌 정보를 볼 수 있게 한다.",
+          "where": "European Union",
+          "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2019–2020",
-          "title": "Korean enactment/action",
-          "summary": "2019–2020 Korean enactment/action",
+          "year": "2020",
+          "title": "Right to move credit information added",
+          "titleKo": "개인신용정보 전송요구권 신설",
+          "summary": "Article 33-2 of the Credit Information Act was added on 4 February 2020.",
+          "summaryKo": "「신용정보의 이용 및 보호에 관한 법률」 제33조의2는 2020년 2월 4일 신설되었다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%8B%A0%EC%9A%A9%EC%A0%95%EB%B3%B4%EC%9D%98%20%EC%9D%B4%EC%9A%A9%20%EB%B0%8F%20%EB%B3%B4%ED%98%B8%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0"
+          "sourceUrl": "https://www.law.go.kr/법령/%EC%8B%A0%EC%9A%A9%EC%A0%95%EB%B3%B4%EC%9D%98%20%EC%9D%B4%EC%9A%A9%20%EB%B0%8F%20%EB%B3%B4%ED%98%B8%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "side": "korean"
         }
       ]
     },
@@ -2117,62 +2129,74 @@
       ]
     },
     "icrp-radiation-1": {
-      "purpose": "Carry ICRP rules into domestic effect: align Korea Nuclear Safety Act Dose Limits under ICRP Radiation Protection.",
-      "purposeKo": "국제방사선방호위원회(ICRP) 간행물 60(1990)과 103(2007)은 정당화·최적화(ALARA)·선량한도라는 세 가지 원칙에 기반한 국제 방사선방호 체계를 수립하며, 방사선작업종사자 연간 20mSv(5년 평균), 일반인 연간 1mSv의 선량한도를 설정한다.",
-      "koreanPurpose": "국가법령정보센터 · 원자력안전법 — 한국은 2011년 7월 25일 원자력안전법(법률 제10911호, 시행 2011.10.26.)을 제정하여 동법 시행령 별표 1에 ICRP 권고치와 동일한 선량한도(방사선작업종사자 5년간 100mSv 범위 내 연간 20mSv, 일반인 연간 1mSv)를 규정하였다. 같은 날 공포된 생활주변방사선 안전관리법(법률 제10908호, 시행 2012.7.26.)은 라돈 등 자연방사성물질과 소비자제품 및 스크랩금속 방사선 안전관리를 별도로 규율하여 ICRP 방호체계를 핵시설 외 영역으로 확장하였다.",
-      "koreanPurposeKo": "한국은 2011년 7월 25일 원자력안전법(법률 제10911호, 시행 2011.10.26.)을 제정하여 동법 시행령 별표 1에 ICRP 권고치와 동일한 선량한도(방사선작업종사자 5년간 100mSv 범위 내 연간 20mSv, 일반인 연간 1mSv)를 규정하였다. 같은 날 공포된 생활주변방사선 안전관리법(법률 제10908호, 시행 2012.7.26.)은 라돈 등 자연방사성물질과 소비자제품 및 스크랩금속 방사선 안전관리를 별도로 규율하여 ICRP 방호체계를 핵시설 외 영역으로 확장하였다.",
-      "reasoningEcho": "Observed framing link: regulatory transposition of international dose limits. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: regulatory transposition of international dose limits. 공모 주장이 아님.",
-      "startedWhere": "ICRP · IAEA · WHO · OECD",
-      "startedHow": "1990/2007 ICRP Pub. 60/103 → 2011 원자력안전법·생활주변방사선 안전관리법 제정",
+      "purpose": "The International Commission on Radiological Protection replaced its 1990 advice in 2007. It keeps three principles: radiation use must be justified, exposure must be kept as low as reasonable, and doses must stay within limits.",
+      "purposeKo": "국제방사선방호위원회는 2007년에 1990년 권고를 새 권고로 바꾸었다. 세 가지 원칙은 그대로다. 방사선 사용은 정당해야 하고, 피폭은 합리적으로 낮게 유지해야 하며, 선량은 한도를 넘지 않아야 한다.",
+      "koreanPurpose": "Article 91 of the Nuclear Safety Act makes nuclear operators keep releases and radiation doses as low as reasonably possible. Workers’ doses must stay within set limits. The article does not name the ICRP.",
+      "koreanPurposeKo": "「원자력안전법」 제91조는 원자력 사업자가 방사선 피해를 막는 조치를 하도록 한다. 방사성물질 방출량과 피폭방사선량을 가능한 한 합리적으로 낮게 유지해야 한다. 작업자의 피폭은 정해진 선량한도를 넘지 않아야 한다. 조문에 ICRP는 나오지 않는다.",
+      "reasoningEcho": "Both keep doses low and within limits. The Korean article does not name the ICRP.",
+      "reasoningEchoKo": "둘 다 피폭을 낮추고 한도 안에서 관리한다. 한국 조문에 ICRP는 나오지 않는다.",
+      "startedWhere": "International Commission on Radiological Protection",
+      "startedWhereKo": "국제방사선방호위원회",
+      "startedHow": "The International Commission on Radiological Protection replaced its 1990 advice in 2007.",
+      "startedHowKo": "국제방사선방호위원회는 2007년에 1990년 권고를 새 권고로 바꾸었다.",
       "stages": [
         {
           "kind": "soft_law",
-          "year": "1990",
-          "title": "ICRP Pub. 60/103",
-          "summary": "1990/2007 ICRP Pub. 60/103",
-          "where": "ICRP",
-          "side": "global",
-          "sourceUrl": "https://www.icrp.org/publication.asp?id=ICRP+Publication+103"
+          "year": "2007",
+          "title": "ICRP advice replaces the 1990 version",
+          "titleKo": "ICRP, 1990년 권고를 새 권고로 대체",
+          "summary": "The International Commission on Radiological Protection replaced its 1990 advice in 2007.",
+          "summaryKo": "국제방사선방호위원회는 2007년에 1990년 권고를 새 권고로 바꾸었다.",
+          "where": "International Commission on Radiological Protection",
+          "sourceUrl": "https://www.icrp.org/publication.asp?id=ICRP+Publication+103",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2011",
-          "title": "원자력안전법·생활주변방사선 안전관리법 제정",
-          "summary": "2011 원자력안전법·생활주변방사선 안전관리법 제정",
+          "year": "2026",
+          "title": "Nuclear Safety Act, version quoted here",
+          "titleKo": "인용한 「원자력안전법」 시행",
+          "summary": "Article 91 of the Nuclear Safety Act makes nuclear operators keep releases and radiation doses as low as reasonably possible.",
+          "summaryKo": "「원자력안전법」 제91조는 원자력 사업자가 방사선 피해를 막는 조치를 하도록 한다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9B%90%EC%9E%90%EB%A0%A5%EC%95%88%EC%A0%84%EB%B2%95"
+          "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9B%90%EC%9E%90%EB%A0%A5%EC%95%88%EC%A0%84%EB%B2%95",
+          "side": "korean"
         }
       ]
     },
     "ilo-osh-1": {
-      "purpose": "Carry ILO rules into domestic effect: align Korea Industrial Safety & Serious Accidents Act under ILO OSH Conventions (C155/C187).",
-      "purposeKo": "ILO 제155호 협약(1981)은 회원국이 도급 관계를 포함한 의무 이행 주체를 명확히 하는 국가 산업안전보건 정책을 수립하도록 요구하며, 제187호 협약(2006)은 노사정 협의를 통한 국가 산업안전보건 증진 체계(시스템·프로그램)를 구축하도록 요구한다.",
-      "koreanPurpose": "국가법령정보센터 · 산업안전보건법 — 한국은 2008년 2월 20일 ILO C155 및 C187을 비준하였으며, 이를 이행하기 위한 핵심 입법으로 2019년 1월 15일 산업안전보건법을 전부개정(법률 제16272호, 2020년 1월 16일 시행)하여 도급인의 수급인 근로자에 대한 안전보건조치 의무를 사업장 내 전 장소로 확대(제63조)하였고, 2021년 1월 26일 제정된 중대재해 처벌 등에 관한 법률(법률 제17907호, 2022년 1월 27일 시행)은 경영책임자에게 안전보건확보의무(제4조)를 부과하고 이를 위반하여 중대산업재해를 야기한 경우 1년 이상 징역 또는 10억원 이하 벌금에 처하도록 규정하였다(제6조).",
-      "koreanPurposeKo": "한국은 2008년 2월 20일 ILO C155 및 C187을 비준하였으며, 이를 이행하기 위한 핵심 입법으로 2019년 1월 15일 산업안전보건법을 전부개정(법률 제16272호, 2020년 1월 16일 시행)하여 도급인의 수급인 근로자에 대한 안전보건조치 의무를 사업장 내 전 장소로 확대(제63조)하였고, 2021년 1월 26일 제정된 중대재해 처벌 등에 관한 법률(법률 제17907호, 2022년 1월 27일 시행)은 경영책임자에게 안전보건확보의무(제4조)를 부과하고 이를 위반하여 중대산업재해를 야기한 경우 1년 이상 징역 또는 10억원 이하 벌금에 처하도록 규정하였다(제6조).",
-      "reasoningEcho": "Observed framing link: treaty ratification → domestic legislative cascade. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty ratification → domestic legislative cascade. 공모 주장이 아님.",
-      "startedWhere": "ILO",
-      "startedHow": "1981 (C155) / 2006 (C187) → 2008 비준, 2020 산업안전보건법 전부개정, 2022 중대재해처벌법 시행",
+      "purpose": "ILO Convention 155 of 1981 requires countries to have a national policy on occupational safety and health. Convention 187 of 2006 adds a national system and programme, developed with employers and workers.",
+      "purposeKo": "국제노동기구 제155호 협약(1981년)은 각국이 산업안전보건에 관한 국가 정책을 두도록 한다. 제187호 협약(2006년)은 노사와 함께 만드는 국가 체계와 계획을 더했다.",
+      "koreanPurpose": "Korea ratified both conventions on 20 February 2008. A 2019 rewrite of its safety law widened the duties of contractors. An act on serious accidents, in force since 27 January 2022, punishes responsible managers.",
+      "koreanPurposeKo": "한국은 2008년 2월 20일 두 협약을 비준했다. 2019년 「산업안전보건법」을 전부 고쳐 도급인의 안전보건조치 의무를 사업장 전체로 넓혔다. 2021년 제정된 「중대재해 처벌 등에 관한 법률」은 2022년 1월 27일 시행되었고, 의무를 어겨 사망 사고를 낸 경영책임자를 처벌한다.",
+      "reasoningEcho": "Korea ratified the two conventions before changing its laws.",
+      "reasoningEchoKo": "한국은 두 협약을 비준한 뒤 관련 법을 고쳤다.",
+      "startedWhere": "International Labour Organization",
+      "startedWhereKo": "국제노동기구",
+      "startedHow": "ILO Convention 155 of 1981 requires countries to have a national policy on occupational safety and health.",
+      "startedHowKo": "국제노동기구 제155호 협약(1981년)은 각국이 산업안전보건에 관한 국가 정책을 두도록 한다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "1981",
-          "title": "C155) / 2006 (C187)",
-          "summary": "1981 (C155) / 2006 (C187)",
-          "where": "ILO",
-          "side": "global",
-          "sourceUrl": "https://www.ilo.org/resource/other/occupational-safety-and-health-convention-no-155-fundamental-convention"
+          "title": "ILO Convention 155",
+          "titleKo": "국제노동기구 제155호 협약",
+          "summary": "ILO Convention 155 of 1981 requires countries to have a national policy on occupational safety and health.",
+          "summaryKo": "국제노동기구 제155호 협약(1981년)은 각국이 산업안전보건에 관한 국가 정책을 두도록 한다.",
+          "where": "International Labour Organization",
+          "sourceUrl": "https://www.ilo.org/resource/other/occupational-safety-and-health-convention-no-155-fundamental-convention",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2008",
-          "title": "비준, 2020 산업안전보건법 전부개정, 2022 중대재해처벌법 시행",
-          "summary": "2008 비준, 2020 산업안전보건법 전부개정, 2022 중대재해처벌법 시행",
+          "year": "2022",
+          "title": "Serious accidents act takes effect",
+          "titleKo": "중대재해처벌법 시행",
+          "summary": "Korea ratified both conventions on 20 February 2008.",
+          "summaryKo": "한국은 2008년 2월 20일 두 협약을 비준했다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95"
+          "sourceUrl": "https://www.law.go.kr/법령/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95",
+          "side": "korean"
         }
       ]
     },
@@ -2207,32 +2231,38 @@
       ]
     },
     "imo-polar-code-1": {
-      "purpose": "Carry IMO rules into domestic effect: align Korea Polar Activities Promotion Act under IMO Polar Code.",
-      "purposeKo": "IMO 극지운항선박 국제코드(Polar Code)는 SOLAS 및 MARPOL에 따라 의무화되어 2017년 1월 1일 발효되었으며, 극지 해역을 운항하는 선박에 대해 극지운항선박 증서(A·B·C등급) 취득, 극지운항매뉴얼 비치, 내빙 구조 기준 충족, 그리고 북극해 유류 배출 금지 및 2024년 7월부터 MARPOL 부속서 I 제43A조에 따른 중유(HFO) 사용 금지를 요구한다.",
-      "koreanPurpose": "한국법제연구원 영문법령 · 극지활동진흥법 — 한국은 2021년 4월 13일 제정된 「극지활동진흥법」(법률 제18055호, 시행 2021. 10.",
-      "koreanPurposeKo": "한국은 2021년 4월 13일 제정된 「극지활동진흥법」(법률 제18055호, 시행 2021. 10.",
-      "reasoningEcho": "Observed framing link: treaty implementation with domestic framework law. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty implementation with domestic framework law. 공모 주장이 아님.",
-      "startedWhere": "IMO · UNCLOS",
-      "startedHow": "2017 global instrument → 2021 Korean enactment",
+      "purpose": "The IMO’s Polar Code took effect on 1 January 2017. Ships in Arctic and Antarctic waters need a polar certificate and an operating manual, and must meet rules on construction and pollution.",
+      "purposeKo": "국제해사기구의 극지규칙은 2017년 1월 1일 발효했다. 북극과 남극 해역을 다니는 선박은 극지 증서와 운항 지침서를 갖추고, 구조와 오염 방지 기준을 지켜야 한다.",
+      "koreanPurpose": "Korea passed a law to promote polar activity on 13 April 2021. The ocean ministry must make a plan every five years. The law supports polar work, while the Polar Code sets rules for ships.",
+      "koreanPurposeKo": "한국은 2021년 4월 13일 「극지활동진흥법」을 제정했다. 해양수산부는 5년마다 극지활동 기본계획을 세워야 한다. 쇄빙선을 확보하고 북극항로를 개발하는 일도 국가의 책무로 둔다. 이 법은 극지활동을 지원하는 법이며, 선박 안전 기준을 정하는 극지규칙과는 목적이 다르다.",
+      "reasoningEcho": "Both concern polar waters, but the Korean law has a different purpose.",
+      "reasoningEchoKo": "둘 다 극지를 다루지만 한국 법의 목적은 다르다.",
+      "startedWhere": "International Maritime Organization",
+      "startedWhereKo": "국제해사기구",
+      "startedHow": "The IMO’s Polar Code took effect on 1 January 2017.",
+      "startedHowKo": "국제해사기구의 극지규칙은 2017년 1월 1일 발효했다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "2017",
-          "title": "global instrument",
-          "summary": "2017 global instrument",
-          "where": "IMO",
-          "side": "global",
-          "sourceUrl": "https://www.imo.org/en/ourwork/safety/pages/polar-code.aspx"
+          "title": "Polar Code takes effect",
+          "titleKo": "극지규칙 발효",
+          "summary": "The IMO’s Polar Code took effect on 1 January 2017.",
+          "summaryKo": "국제해사기구의 극지규칙은 2017년 1월 1일 발효했다.",
+          "where": "International Maritime Organization",
+          "sourceUrl": "https://www.imo.org/en/ourwork/safety/pages/polar-code.aspx",
+          "side": "global"
         },
         {
           "kind": "legislation",
           "year": "2021",
-          "title": "Korean enactment",
-          "summary": "2021 Korean enactment",
+          "title": "Polar activities law passed",
+          "titleKo": "극지활동진흥법 제정",
+          "summary": "Korea passed a law to promote polar activity on 13 April 2021.",
+          "summaryKo": "한국은 2021년 4월 13일 「극지활동진흥법」을 제정했다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=59943&type=part&key=39"
+          "sourceUrl": "https://www.law.go.kr/법령/극지활동진흥법",
+          "side": "korean"
         }
       ]
     },
@@ -2268,32 +2298,38 @@
       ]
     },
     "oecd-corp-gov-1": {
-      "purpose": "Carry OECD rules into domestic effect: align Korea Commercial Act & Stewardship Code under G20/OECD Corporate Governance Principles.",
-      "purposeKo": "2023년 G20/OECD 기업지배구조 원칙(2015년판을 개정하여 2023년 9월 G20 정상들이 승인)은 이사회 독립성, 주주 권리, 기관투자자 스튜어드십, 지속가능성 공시에 관한 국제 기준을 제시하며, 전 세계 시가총액의 95%를 차지하는 53개 가입국에 적용된다.",
-      "koreanPurpose": "국가법령정보센터 · 상법 (법률 제20991호, 2025. 7. 22. 개정) — 한국은 상법(商法) 제542조의8(독립이사), 제542조의12(감사위원회 의결권 제한), 제382조의3(이사의 충실의무)을 개정한 법률 제20991호(2025. 7.",
-      "koreanPurposeKo": "한국은 상법(商法) 제542조의8(독립이사), 제542조의12(감사위원회 의결권 제한), 제382조의3(이사의 충실의무)을 개정한 법률 제20991호(2025. 7.",
-      "reasoningEcho": "Observed framing link: regulatory emulation with domestic legislative codification. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: regulatory emulation with domestic legislative codification. 공모 주장이 아님.",
-      "startedWhere": "OECD · G20 · IOSCO · FSB",
-      "startedHow": "2023 G20/OECD Principles (revised) → 2016 Korea Stewardship Code / 2025–2026 상법 개정",
+      "purpose": "The OECD’s corporate governance principles, last amended on 8 June 2023, advise boards to use independent members where interests may conflict. Examples are financial reporting, deals with related parties, nominations and pay.",
+      "purposeKo": "2023년 6월 8일 마지막으로 개정된 OECD 기업지배구조 원칙은 이해가 충돌할 수 있는 일에 독립적인 이사를 두도록 권고한다. 재무보고, 특수관계자 거래, 후보 추천, 보수가 그 예다.",
+      "koreanPurpose": "Article 542-8 of the Commercial Act requires listed companies to have at least one third independent directors. Large listed companies need a majority and a nomination committee.",
+      "koreanPurposeKo": "「상법」 제542조의8은 상장회사 이사의 3분의 1 이상을 독립이사로 두도록 한다. 대통령령으로 정하는 큰 상장회사는 3명 이상이면서 이사 총수의 과반수를 독립이사로 두고, 후보추천위원회도 만들어야 한다. OECD 원칙은 권고이고 한국 조문은 의무다.",
+      "reasoningEcho": "Both ask for independent directors. The OECD text is advice, and the Korean article is a duty.",
+      "reasoningEchoKo": "둘 다 독립적인 이사를 두도록 한다. OECD 원칙은 권고이고 한국 조문은 의무다.",
+      "startedWhere": "OECD",
+      "startedWhereKo": "OECD",
+      "startedHow": "The OECD’s corporate governance principles, last amended on 8 June 2023, advise boards to use independent members where interests may conflict.",
+      "startedHowKo": "2023년 6월 8일 마지막으로 개정된 OECD 기업지배구조 원칙은 이해가 충돌할 수 있는 일에 독립적인 이사를 두도록 권고한다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "2023",
-          "title": "G20/OECD Principles (revised)",
-          "summary": "2023 G20/OECD Principles (revised)",
+          "title": "OECD principles amended",
+          "titleKo": "OECD 원칙 개정",
+          "summary": "The OECD’s corporate governance principles, last amended on 8 June 2023, advise boards to use independent members where interests may conflict.",
+          "summaryKo": "2023년 6월 8일 마지막으로 개정된 OECD 기업지배구조 원칙은 이해가 충돌할 수 있는 일에 독립적인 이사를 두도록 권고한다.",
           "where": "OECD",
-          "side": "global",
-          "sourceUrl": "https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en.html"
+          "sourceUrl": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0413",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2016",
-          "title": "Korea Stewardship Code / 2025–2026 상법 개정",
-          "summary": "2016 Korea Stewardship Code / 2025–2026 상법 개정",
+          "year": "2026",
+          "title": "Commercial Act, version quoted here",
+          "titleKo": "인용한 「상법」 시행",
+          "summary": "Article 542-8 of the Commercial Act requires listed companies to have at least one third independent directors.",
+          "summaryKo": "「상법」 제542조의8은 상장회사 이사의 3분의 1 이상을 독립이사로 두도록 한다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%83%81%EB%B2%95"
+          "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%83%81%EB%B2%95",
+          "side": "korean"
         }
       ]
     },
@@ -2559,32 +2595,38 @@
       ]
     },
     "cat-opcat-torture-1": {
-      "purpose": "Carry UN rules into domestic effect: align Korea under UN Convention Against Torture (CAT/OPCAT).",
-      "purposeKo": "유엔 고문 및 그 밖의 잔혹한·비인도적인 또는 굴욕적인 대우나 처벌의 방지에 관한 협약(CAT)은 1984년 12월 10일 유엔 총회에서 채택되어 1987년 6월 26일 발효되었다.",
-      "koreanPurpose": "국가법령정보센터 · 형의 집행 및 수용자의 처우에 관한 법률 (형법 제125조·헌법 제12조 제2항) — 대한민국은 고문방지협약(CAT)에 1994.12.15 국회 비준동의를 거쳐 1995.1.9 가입서를 기탁, 1995.2.8 발효(조약 제1272호)함으로써 당사국이 되었다. 국내 이행은 별도의 단일 고문처벌법이 아니라 ① 헌법 제12조 제2항(\"모든 국민은 고문을 받지 아니하며…\"), ② 형법 제125조(폭행·가혹행위) — 재판·검찰·경찰 등 인신구속 직무수행자 또는 보조자가 형사피의자 등에 대해 폭행·가혹행위를 한 경우 5년 이하의 징역과 10년 이하의 자격정지(실무 죄명 '독직폭행죄'·'독직가혹행위죄'; 특정범죄가중처벌법으로 상해·사망 시 가중), ③ 형의 집행 및 수용자의 처우에 관한 법률(법률 제8728호, 2007.12.21…",
-      "koreanPurposeKo": "대한민국은 고문방지협약(CAT)에 1994.12.15 국회 비준동의를 거쳐 1995.1.9 가입서를 기탁, 1995.2.8 발효(조약 제1272호)함으로써 당사국이 되었다. 국내 이행은 별도의 단일 고문처벌법이 아니라 ① 헌법 제12조 제2항(\"모든 국민은 고문을 받지 아니하며…\"), ② 형법 제125조(폭행·가혹행위) — 재판·검찰·경찰 등 인신구속 직무수행자 또는 보조자가 형사피의자 등에 대해 폭행·가혹행위를 한 경우 5년 이하의 징역과 10년 이하의 자격정지(실무 죄명 '독직폭행죄'·'독직가혹행위죄'; 특정범죄가중처벌법으로 상해·사망 시 가중), ③ 형의 집행 및 수용자의 처우에 관한 법률(법률 제8728호, 2007.12.21…",
-      "reasoningEcho": "Observed framing link: treaty accession → dispersed statutory/constitutional criminalization (no OPCAT NPM transposition). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty accession → dispersed statutory/constitutional criminalization (no OPCAT NPM transposition). 공모 주장이 아님.",
-      "startedWhere": "UN",
-      "startedHow": "1984 CAT adopted / 1987 in force → 1995 Korean accession to CAT (조약 제1272호); 형법 제125조 retained, 형집행법 법률 제8728호 (2007/2008). OPCAT (2002) NOT ratified by Korea as of 2026.",
+      "purpose": "The UN Convention against Torture was adopted in 1984. Its Optional Protocol of 2002 allows visits to places of detention. The UN page linked here lists countries’ status and shows no date for Korea under the protocol.",
+      "purposeKo": "유엔 고문방지협약은 1984년에 채택되었다. 2002년 선택의정서는 구금시설 방문을 허용한다. 연결된 유엔 페이지는 국가별 현황표이며, 의정서 항목에 한국의 날짜는 없다.",
+      "koreanPurpose": "Korea rewrote its law on prisoners on 21 December 2007. It must respect prisoners’ human rights, and restraints may not be used as punishment. The articles do not name the convention.",
+      "koreanPurposeKo": "「형의 집행 및 수용자의 처우에 관한 법률」은 2007년 12월 21일 전부 개정되었다. 제4조는 수용자의 인권을 최대한 존중하도록 한다. 제99조는 보호장비를 필요한 만큼만 쓰고 징벌 수단으로 쓰지 못하게 한다. 조문에 협약은 나오지 않는다.",
+      "reasoningEcho": "Both cover the same subject. The Korean article does not name the global text.",
+      "reasoningEchoKo": "둘 다 같은 주제를 다룬다. 한국 조문에 글로벌 문서는 나오지 않는다.",
+      "startedWhere": "United Nations",
+      "startedWhereKo": "유엔",
+      "startedHow": "The UN Convention against Torture was adopted in 1984.",
+      "startedHowKo": "유엔 고문방지협약은 1984년에 채택되었다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "1984",
-          "title": "CAT adopted / 1987 in force",
-          "summary": "1984 CAT adopted / 1987 in force",
-          "where": "UN",
-          "side": "global",
-          "sourceUrl": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?Treaty=CAT-OP&Lang=en"
+          "title": "UN Convention against Torture",
+          "titleKo": "유엔 고문방지협약",
+          "summary": "The UN Convention against Torture was adopted in 1984.",
+          "summaryKo": "유엔 고문방지협약은 1984년에 채택되었다.",
+          "where": "United Nations",
+          "sourceUrl": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?Treaty=CAT-OP&Lang=en",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "1995",
-          "title": "Korean accession to CAT (조약 제1272호); 형법 제125조 retained, 형집행법 법률 제8728호 (2007/2008). OPCAT (2002) NOT ratified by Korea as of 2026.",
-          "summary": "1995 Korean accession to CAT (조약 제1272호); 형법 제125조 retained, 형집행법 법률 제8728호 (2007/2008). OPCAT (2002) NOT ratified by Korea as of 2026.",
+          "year": "2007",
+          "title": "Law on prisoners rewritten",
+          "titleKo": "수용자 처우에 관한 법률 전부개정",
+          "summary": "Korea rewrote its law on prisoners on 21 December 2007.",
+          "summaryKo": "「형의 집행 및 수용자의 처우에 관한 법률」은 2007년 12월 21일 전부 개정되었다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%ED%98%95%EC%9D%98%20%EC%A7%91%ED%96%89%20%EB%B0%8F%20%EC%88%98%EC%9A%A9%EC%9E%90%EC%9D%98%20%EC%B2%98%EC%9A%B0%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0"
+          "sourceUrl": "https://www.law.go.kr/법령/%ED%98%95%EC%9D%98%20%EC%A7%91%ED%96%89%20%EB%B0%8F%20%EC%88%98%EC%9A%A9%EC%9E%90%EC%9D%98%20%EC%B2%98%EC%9A%B0%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "side": "korean"
         }
       ]
     },
@@ -2623,140 +2665,110 @@
       ]
     },
     "cites-wildlife-1": {
-      "purpose": "Carry UN rules into domestic effect: align Korea Wildlife Protection & Management Act under CITES.",
-      "purposeKo": "「멸종위기에 처한 야생동식물종의 국제거래에 관한 협약」(CITES)은 1973년 3월 3일 미국 워싱턴 D.C.에서 채택되어 1975년 7월 1일 발효되었다.",
-      "koreanPurpose": "국가법령정보센터 · 야생생물 보호 및 관리에 관한 법률 (법률 제21126호) — 대한민국은 1993년 7월 9일 CITES에 가입(1993.10.7. 발효)하였고, 2004년 「야생동·식물보호법」(법률 제7167호)으로 제정된 후 2011년 전부개정을 거쳐 현행 「야생생물 보호 및 관리에 관한 법률」(법률 제21126호, 2026.5.12.",
-      "koreanPurposeKo": "대한민국은 1993년 7월 9일 CITES에 가입(1993.10.7. 발효)하였고, 2004년 「야생동·식물보호법」(법률 제7167호)으로 제정된 후 2011년 전부개정을 거쳐 현행 「야생생물 보호 및 관리에 관한 법률」(법률 제21126호, 2026.5.12.",
-      "reasoningEcho": "Observed framing link: treaty accession → statutory transposition (permit regime). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty accession → statutory transposition (permit regime). 공모 주장이 아님.",
-      "startedWhere": "UN · CBD",
-      "startedHow": "1973 CITES adoption / 1975 entry into force → 1993 Korean accession → 2004 야생생물법 제정 / 2026.5.12 현행",
+      "purpose": "CITES, signed in 1973, controls international trade in endangered species. Its page on Korea says the country joined on 9 July 1993 and that the convention took effect there on 7 October 1993.",
+      "purposeKo": "1973년 서명된 CITES는 멸종위기종의 국제거래를 통제한다. 한국을 소개하는 페이지에는 1993년 7월 9일 가입, 1993년 10월 7일 발효로 나온다.",
+      "koreanPurpose": "Article 16 of the Wildlife Act requires a permit to import or export internationally endangered species. The permit rules follow the CITES lists.",
+      "koreanPurposeKo": "「야생생물 보호 및 관리에 관한 법률」 제16조는 국제적 멸종위기종과 그 가공품을 수출하거나 수입할 때 허가를 받도록 한다. 허가기준은 멸종위기종국제거래협약 부속서의 거래규제를 따른다. 들여온 종은 정해진 목적으로만 쓸 수 있다.",
+      "reasoningEcho": "The Korean law names the international text.",
+      "reasoningEchoKo": "한국 법이 국제 문서의 이름을 직접 든다.",
+      "startedWhere": "CITES",
+      "startedWhereKo": "CITES",
+      "startedHow": "CITES, signed in 1973, controls international trade in endangered species.",
+      "startedHowKo": "1973년 서명된 CITES는 멸종위기종의 국제거래를 통제한다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "1973",
-          "title": "CITES adoption / 1975 entry into force",
-          "summary": "1973 CITES adoption / 1975 entry into force",
-          "where": "UN",
-          "side": "global",
-          "sourceUrl": "https://cites.org/eng/parties/country-profiles/kr"
-        },
-        {
-          "kind": "other",
-          "year": "1993",
-          "title": "Korean accession",
-          "summary": "1993 Korean accession",
-          "where": "Korea",
-          "side": "korean"
+          "title": "CITES signed",
+          "titleKo": "CITES 서명",
+          "summary": "CITES, signed in 1973, controls international trade in endangered species.",
+          "summaryKo": "1973년 서명된 CITES는 멸종위기종의 국제거래를 통제한다.",
+          "where": "CITES",
+          "sourceUrl": "https://cites.org/eng/parties/country-profiles/kr",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2004",
-          "title": "야생생물법 제정 / 2026.5.12 현행",
-          "summary": "2004 야생생물법 제정 / 2026.5.12 현행",
+          "year": "2026",
+          "title": "Wildlife Act, version quoted here",
+          "titleKo": "인용한 야생생물법 시행",
+          "summary": "Article 16 of the Wildlife Act requires a permit to import or export internationally endangered species.",
+          "summaryKo": "「야생생물 보호 및 관리에 관한 법률」 제16조는 국제적 멸종위기종과 그 가공품을 수출하거나 수입할 때 허가를 받도록 한다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%95%BC%EC%83%9D%EC%83%9D%EB%AC%BC%20%EB%B3%B4%ED%98%B8%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0"
+          "sourceUrl": "https://www.law.go.kr/법령/%EC%95%BC%EC%83%9D%EC%83%9D%EB%AC%BC%20%EB%B3%B4%ED%98%B8%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+          "side": "korean"
         }
       ]
     },
     "fao-psma-iuu-1": {
-      "purpose": "Carry FAO rules into domestic effect: align Korea Distant Water Fisheries Act under FAO Port State Measures (IUU fishing).",
-      "purposeKo": "유엔식량농업기구(FAO)의 「불법·비보고·비규제(IUU) 어업을 방지·억제·근절하기 위한 항만국조치협정(PSMA)」은 2009년 11월 22일 로마에서 열린 제36차 FAO 총회에서 채택(결의 12/2009)되어 2016년 6월 5일 발효되었으며, IUU 어업을 직접 겨냥한 세계 최초의 구속력 있는 국제협정이다.",
-      "koreanPurpose": "국가법령정보센터 · 원양산업발전법 (법률 제16645호, 2019.11.26. 공포 / 2020.11.27. 시행) — 대한민국은 「원양산업발전법」(소관: 해양수산부)을 통해 PSMA의 항만국조치 의무를 국내에 이행한다. 2013년 11월 26일 EU가 한국을 IUU 어업 비협조 가능 제3국(예비 IUU 어업국, '황색경고')으로 지정하고 미국도 IUU 어업국으로 지정하자, 한국은 동 법을 대폭 개정하여 모니터링·통제·감시(MCS) 역량, 항만 검색·양륙 제한, 옵서버, 위반 제재를 강화했고 이를 근거로 2015년 4월 EU 지정에서 해제('녹색카드')되었다.",
-      "koreanPurposeKo": "대한민국은 「원양산업발전법」(소관: 해양수산부)을 통해 PSMA의 항만국조치 의무를 국내에 이행한다. 2013년 11월 26일 EU가 한국을 IUU 어업 비협조 가능 제3국(예비 IUU 어업국, '황색경고')으로 지정하고 미국도 IUU 어업국으로 지정하자, 한국은 동 법을 대폭 개정하여 모니터링·통제·감시(MCS) 역량, 항만 검색·양륙 제한, 옵서버, 위반 제재를 강화했고 이를 근거로 2015년 4월 EU 지정에서 해제('녹색카드')되었다.",
-      "reasoningEcho": "Observed framing link: treaty ratification → statutory transposition (port-state measures + MCS/penalty regime). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty ratification → statutory transposition (port-state measures + MCS/penalty regime). 공모 주장이 아님.",
-      "startedWhere": "FAO · EU · US · UNCLOS",
-      "startedHow": "2009 FAO PSMA adoption → 2016 entry into force; Korea: 2013 EU yellow-card → 2014 원양산업발전법 reform → 2015 EU delisting → 2019 과징금 amendment (법률 제16645호, 시행 2020)",
+      "purpose": "The FAO approved the Agreement on Port State Measures on 22 November 2009. It took effect on 5 June 2016 and aims to stop illegal, unreported and unregulated fishing through controls in port. Korea is a party.",
+      "purposeKo": "유엔식량농업기구는 2009년 11월 22일 항만국조치협정을 승인했다. 협정은 2016년 6월 5일 발효했고, 항만 통제로 불법·비보고·비규제 어업을 막으려 한다. 한국도 당사국이다.",
+      "koreanPurpose": "Article 14 of the Distant Water Fisheries Act makes ships carrying foreign catches report 24 hours before entering port. Entry can be refused when there is enough evidence of illegal fishing.",
+      "koreanPurposeKo": "「원양산업발전법」 제14조는 해외에서 어획물을 싣고 오는 선박이 입항 24시간 전에 신고하도록 한다. 불법·비보고·비규제 어업을 한 충분한 증거가 있으면 해양수산부장관이 입항을 금지할 수 있다. 검색에서 관련성이 확인되면 항만 이용도 제한할 수 있다.",
+      "reasoningEcho": "Both use port controls against illegal fishing.",
+      "reasoningEchoKo": "둘 다 항만 통제로 불법 어업을 막는다.",
+      "startedWhere": "UN Food and Agriculture Organization",
+      "startedWhereKo": "유엔식량농업기구",
+      "startedHow": "The FAO approved the Agreement on Port State Measures on 22 November 2009.",
+      "startedHowKo": "유엔식량농업기구는 2009년 11월 22일 항만국조치협정을 승인했다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "2009",
-          "title": "FAO PSMA adoption",
-          "summary": "2009 FAO PSMA adoption",
-          "where": "FAO",
-          "side": "global",
-          "sourceUrl": "https://www.fao.org/port-state-measures/background/parties-psma/en/"
-        },
-        {
-          "kind": "other",
-          "year": "2016",
-          "title": "entry into force; Korea: 2013 EU yellow-card",
-          "summary": "2016 entry into force; Korea: 2013 EU yellow-card",
-          "where": "Korea",
-          "side": "korean"
-        },
-        {
-          "kind": "other",
-          "year": "2014",
-          "title": "원양산업발전법 reform",
-          "summary": "2014 원양산업발전법 reform",
-          "where": "Korea",
-          "side": "korean"
-        },
-        {
-          "kind": "other",
-          "year": "2015",
-          "title": "EU delisting",
-          "summary": "2015 EU delisting",
-          "where": "FAO",
+          "title": "Port state agreement approved",
+          "titleKo": "항만국조치협정 승인",
+          "summary": "The FAO approved the Agreement on Port State Measures on 22 November 2009.",
+          "summaryKo": "유엔식량농업기구는 2009년 11월 22일 항만국조치협정을 승인했다.",
+          "where": "UN Food and Agriculture Organization",
+          "sourceUrl": "https://www.fao.org/port-state-measures/background/parties-psma/en/",
           "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2019",
-          "title": "과징금 amendment (법률 제16645호, 시행 2020)",
-          "summary": "2019 과징금 amendment (법률 제16645호, 시행 2020)",
+          "year": "2013",
+          "title": "Distant Water Fisheries Act amended",
+          "titleKo": "원양산업발전법 개정",
+          "summary": "Article 14 of the Distant Water Fisheries Act makes ships carrying foreign catches report 24 hours before entering port.",
+          "summaryKo": "「원양산업발전법」 제14조는 해외에서 어획물을 싣고 오는 선박이 입항 24시간 전에 신고하도록 한다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%9B%90%EC%96%91%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95"
+          "sourceUrl": "https://www.law.go.kr/법령/%EC%9B%90%EC%96%91%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95",
+          "side": "korean"
         }
       ]
     },
     "icao-aviation-safety-1": {
-      "purpose": "Carry ICAO rules into domestic effect: align Korea Aviation Safety Act under ICAO SARPs (Chicago Convention).",
-      "purposeKo": "국제민간항공기구(ICAO)는 1944년 시카고협약(국제민간항공협약)의 기술 부속서(Annex)에 구속력 있는 표준과 권고되는 방식(SARPs)을 규정하여, 항공종사자 자격, 감항성, 항공기 운항, 비행장, 항공기 사고조사 등 항공안전 분야를 규율한다.",
-      "koreanPurpose": "국가법령정보센터 · 항공안전법 (법률 제14116호) — 대한민국은 「국제민간항공협약」 및 부속서의 SARPs를 국내법으로 수용하기 위해 기존 「항공법」을 분법하여 「항공안전법」(법률 제14116호, 2016. 3.",
-      "koreanPurposeKo": "대한민국은 「국제민간항공협약」 및 부속서의 SARPs를 국내법으로 수용하기 위해 기존 「항공법」을 분법하여 「항공안전법」(법률 제14116호, 2016. 3.",
-      "reasoningEcho": "Observed framing link: treaty SARPs adoption → statutory transposition (SSP/SMS implementation). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty SARPs adoption → statutory transposition (SSP/SMS implementation). 공모 주장이 아님.",
-      "startedWhere": "ICAO · UN",
-      "startedHow": "2013 ICAO Annex 19 (Safety Management) adopted → 2016 Annex 19 Amendment 1 / Korea 항공안전법 enacted (법률 제14116호) → 2017-03-30 항공안전법 effective → 2019 Annex 19 Amendment 1 applicable",
+      "purpose": "The ICAO Council adopted Annex 19 on safety management on 25 February 2013. It asks each country to run a state safety programme and asks airlines and other providers to run safety management systems.",
+      "purposeKo": "국제민간항공기구 이사회는 2013년 2월 25일 안전관리에 관한 부속서 19를 채택했다. 각국은 국가 항공안전프로그램을, 항공사 등은 안전관리시스템을 운영해야 한다.",
+      "koreanPurpose": "Article 1 of the Aviation Safety Act says it follows the international aviation convention and its annexes. Article 58 requires a national safety programme and safety management systems.",
+      "koreanPurposeKo": "「항공안전법」 제1조는 국제민간항공협약과 부속서의 표준에 따라 항공 안전을 위한 방법을 정한다고 밝힌다. 제58조는 정부가 항공안전프로그램을 고시하고, 항공사 등이 항공안전관리시스템을 승인받아 운용하도록 한다.",
+      "reasoningEcho": "The Korean law names the international text.",
+      "reasoningEchoKo": "한국 법이 국제 문서의 이름을 직접 든다.",
+      "startedWhere": "International Civil Aviation Organization",
+      "startedWhereKo": "국제민간항공기구",
+      "startedHow": "The ICAO Council adopted Annex 19 on safety management on 25 February 2013.",
+      "startedHowKo": "국제민간항공기구 이사회는 2013년 2월 25일 안전관리에 관한 부속서 19를 채택했다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "2013",
-          "title": "ICAO Annex 19 (Safety Management) adopted",
-          "summary": "2013 ICAO Annex 19 (Safety Management) adopted",
-          "where": "ICAO",
-          "side": "global",
-          "sourceUrl": "https://www.icao.int/safety-management/standards-and-recommended-practices-sarps"
+          "title": "Annex 19 on safety management adopted",
+          "titleKo": "안전관리 부속서 19 채택",
+          "summary": "The ICAO Council adopted Annex 19 on safety management on 25 February 2013.",
+          "summaryKo": "국제민간항공기구 이사회는 2013년 2월 25일 안전관리에 관한 부속서 19를 채택했다.",
+          "where": "International Civil Aviation Organization",
+          "sourceUrl": "https://www.icao.int/safety-management/standards-and-recommended-practices-sarps",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2016",
-          "title": "Annex 19 Amendment 1 / Korea 항공안전법 enacted (법률 제14116호)",
-          "summary": "2016 Annex 19 Amendment 1 / Korea 항공안전법 enacted (법률 제14116호)",
+          "year": "2026",
+          "title": "Aviation Safety Act, version quoted here",
+          "titleKo": "인용한 「항공안전법」 시행",
+          "summary": "Article 1 of the Aviation Safety Act says it follows the international aviation convention and its annexes.",
+          "summaryKo": "「항공안전법」 제1조는 국제민간항공협약과 부속서의 표준에 따라 항공 안전을 위한 방법을 정한다고 밝힌다.",
           "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%95%AD%EA%B3%B5%EC%95%88%EC%A0%84%EB%B2%95",
           "side": "korean"
-        },
-        {
-          "kind": "other",
-          "year": "2017-03",
-          "title": "항공안전법 effective",
-          "summary": "2017-03-30 항공안전법 effective",
-          "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%ED%95%AD%EA%B3%B5%EC%95%88%EC%A0%84%EB%B2%95"
-        },
-        {
-          "kind": "soft_law",
-          "year": "2019",
-          "title": "Annex 19 Amendment 1 applicable",
-          "summary": "2019 Annex 19 Amendment 1 applicable",
-          "where": "ICAO",
-          "side": "global"
         }
       ]
     },
@@ -2839,86 +2851,74 @@
       ]
     },
     "outer-space-treaty-1": {
-      "purpose": "Carry UN rules into domestic effect: align Korea Space Development Act & KASA under Outer Space Treaty / UN COPUOS.",
-      "purposeKo": "UN 우주조약 체계는 우주공간의 평화적 이용을 규율한다.",
-      "koreanPurpose": "국가법령정보센터 · 우주개발 진흥법 (법률 제7538호) / 우주항공청의 설치 및 운영에 관한 특별법 (법률 제20144호) — 대한민국은 「우주개발 진흥법」(법률 제7538호, 2005년 5월 31일 공포, 2005년 12월 1일 시행)으로 UN 우주조약 체계 의무를 국내법화하였다. 동법은 인공우주물체의 국내 등록(제8조)과 UN(국제) 등록(제9조 — 「우주물체 등록협약」 이행) 및 과학기술정보통신부장관의 우주발사체 발사허가 제도를 규정하며, 우주사고로 인한 손해배상은 별도의 「우주손해배상법」(법률 제8714호, 2007년 12월 21일 제정·공포, 2008년 6월 22일 시행)으로 위임하여 발사자의 무과실책임·책임집중·배상범위 및 책임한도(사고당 2천억 원)를 정함으로써 「책임협약」을 이행한다.",
-      "koreanPurposeKo": "대한민국은 「우주개발 진흥법」(법률 제7538호, 2005년 5월 31일 공포, 2005년 12월 1일 시행)으로 UN 우주조약 체계 의무를 국내법화하였다. 동법은 인공우주물체의 국내 등록(제8조)과 UN(국제) 등록(제9조 — 「우주물체 등록협약」 이행) 및 과학기술정보통신부장관의 우주발사체 발사허가 제도를 규정하며, 우주사고로 인한 손해배상은 별도의 「우주손해배상법」(법률 제8714호, 2007년 12월 21일 제정·공포, 2008년 6월 22일 시행)으로 위임하여 발사자의 무과실책임·책임집중·배상범위 및 책임한도(사고당 2천억 원)를 정함으로써 「책임협약」을 이행한다.",
-      "reasoningEcho": "Observed framing link: treaty ratification → statutory transposition + institutional establishment. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty ratification → statutory transposition + institutional establishment. 공모 주장이 아님.",
-      "startedWhere": "UN",
-      "startedHow": "1967 Outer Space Treaty (ROK ratified 1967) + 1972 Liability / 1975 Registration Conventions (ROK party 1981) → 2005 우주개발 진흥법 (법률 제7538호) + 2007 우주손해배상법 → 2024 KASA / 우주항공청 (법률 제20144호)",
+      "purpose": "The Outer Space Treaty opened for signature on 27 January 1967. It calls for the peaceful use of outer space and makes countries responsible for their space activities. Later treaties cover damage caused by space objects and their registration.",
+      "purposeKo": "우주조약은 1967년 1월 27일 서명을 위해 개방되었다. 우주를 평화적으로 이용하도록 하고, 각국이 자국의 우주 활동에 책임을 지게 한다. 이후의 조약들은 우주물체가 일으킨 손해와 우주물체의 등록을 다룬다.",
+      "koreanPurpose": "Korea passed the Space Development Promotion Act on 31 May 2005. Space objects must be registered and launches need a permit. A 2007 law covers damage from space accidents. The space agency opened on 27 May 2024.",
+      "koreanPurposeKo": "한국은 2005년 5월 31일 「우주개발 진흥법」을 제정했다. 인공우주물체를 등록하고 우주발사체 발사허가를 받도록 한다. 우주사고의 손해배상은 2007년 제정된 「우주손해배상법」이 다룬다. 우주항공청은 2024년 5월 27일 문을 열었다.",
+      "reasoningEcho": "Both cover registration, launches and damage from space activity.",
+      "reasoningEchoKo": "둘 다 우주물체의 등록과 우주 활동의 손해를 다룬다.",
+      "startedWhere": "United Nations",
+      "startedWhereKo": "유엔",
+      "startedHow": "The Outer Space Treaty opened for signature on 27 January 1967.",
+      "startedHowKo": "우주조약은 1967년 1월 27일 서명을 위해 개방되었다.",
       "stages": [
         {
-          "kind": "legislation",
+          "kind": "soft_law",
           "year": "1967",
-          "title": "Outer Space Treaty (ROK ratified 1967) + 1972 Liability / 1975 Registration Conventions (ROK party 1981)",
-          "summary": "1967 Outer Space Treaty (ROK ratified 1967) + 1972 Liability / 1975 Registration Conventions (ROK party 1981)",
-          "where": "UN",
-          "side": "global",
-          "sourceUrl": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html"
+          "title": "Outer Space Treaty",
+          "titleKo": "우주조약",
+          "summary": "The Outer Space Treaty opened for signature on 27 January 1967.",
+          "summaryKo": "우주조약은 1967년 1월 27일 서명을 위해 개방되었다.",
+          "where": "United Nations",
+          "sourceUrl": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+          "side": "global"
         },
         {
           "kind": "legislation",
           "year": "2005",
-          "title": "우주개발 진흥법 (법률 제7538호) + 2007 우주손해배상법",
-          "summary": "2005 우주개발 진흥법 (법률 제7538호) + 2007 우주손해배상법",
+          "title": "Space Development Promotion Act passed",
+          "titleKo": "우주개발 진흥법 제정",
+          "summary": "Korea passed the Space Development Promotion Act on 31 May 2005.",
+          "summaryKo": "한국은 2005년 5월 31일 「우주개발 진흥법」을 제정했다.",
           "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/우주개발진흥법",
           "side": "korean"
-        },
-        {
-          "kind": "legislation",
-          "year": "2024",
-          "title": "KASA / 우주항공청 (법률 제20144호)",
-          "summary": "2024 KASA / 우주항공청 (법률 제20144호)",
-          "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=259383"
         }
       ]
     },
     "ramsar-wetlands-1": {
-      "purpose": "Carry UN rules into domestic effect: align Korea Wetlands Conservation Act under Ramsar Convention.",
-      "purposeKo": "물새 서식처로서 특히 국제적으로 중요한 습지에 관한 협약(람사르협약)은 1971년 2월 이란 람사르에서 채택되어 1975년 12월 21일 전 세계적으로 발효되었습니다.",
-      "koreanPurpose": "국가법령정보센터 · 습지보전법 (법률 제17844호) — 대한민국은 1997년 7월 28일 람사르협약 발효(세계 101번째 가입국)에 이어, 1999년 2월 8일 「습지보전법」(법률 제5866호)을 제정하였습니다. 동법 제1조(목적)는 습지와 그 생물다양성의 보전을 도모하고 습지에 관한 국제협약의 취지를 반영함으로써 국제협력의 증진에 이바지함을 명시하여 람사르협약 이행을 명문화하였습니다.",
-      "koreanPurposeKo": "대한민국은 1997년 7월 28일 람사르협약 발효(세계 101번째 가입국)에 이어, 1999년 2월 8일 「습지보전법」(법률 제5866호)을 제정하였습니다. 동법 제1조(목적)는 습지와 그 생물다양성의 보전을 도모하고 습지에 관한 국제협약의 취지를 반영함으로써 국제협력의 증진에 이바지함을 명시하여 람사르협약 이행을 명문화하였습니다.",
-      "reasoningEcho": "Observed framing link: treaty ratification → statutory transposition. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty ratification → statutory transposition. 공모 주장이 아님.",
-      "startedWhere": "UN · UNESCO · CBD · FAO",
-      "startedHow": "1971 Ramsar Convention adopted (in force 1975) → 1997 Korea accession (in force 28 Jul 1997) → 1999 습지보전법 enacted (Law No. 5866, 8 Feb 1999) → 2021 amended (Law No. 17844)",
+      "purpose": "The Ramsar Convention of 1971 protects wetlands of international importance. Its page on Korea says it took effect there on 28 July 1997 and lists 26 protected sites.",
+      "purposeKo": "1971년 람사르협약은 국제적으로 중요한 습지를 보호한다. 한국을 소개하는 페이지에는 1997년 7월 28일 발효했고 등록 습지가 26곳이라고 나온다.",
+      "koreanPurpose": "Article 1 of the Wetlands Conservation Act says the law reflects international wetland conventions, without naming one. Governments can protect valuable wetlands after hearing from residents.",
+      "koreanPurposeKo": "「습지보전법」 제1조는 습지에 관한 국제협약의 취지를 반영해 국제협력에 이바지하는 것을 목적의 하나로 든다. 정부와 시·도지사는 보전 가치가 큰 습지를 습지보호지역으로 지정할 수 있다. 지정 전에 주민 의견을 들어야 한다.",
+      "reasoningEcho": "The Korean law refers to wetland conventions in general but does not name Ramsar.",
+      "reasoningEchoKo": "한국 법은 습지에 관한 국제협약을 언급하지만 람사르협약의 이름은 들지 않는다.",
+      "startedWhere": "Ramsar Convention",
+      "startedWhereKo": "람사르협약",
+      "startedHow": "The Ramsar Convention of 1971 protects wetlands of international importance.",
+      "startedHowKo": "1971년 람사르협약은 국제적으로 중요한 습지를 보호한다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "1971",
-          "title": "Ramsar Convention adopted (in force 1975)",
-          "summary": "1971 Ramsar Convention adopted (in force 1975)",
-          "where": "UN",
-          "side": "global",
-          "sourceUrl": "https://www.ramsar.org/country-profile/republic-korea"
-        },
-        {
-          "kind": "other",
-          "year": "1997",
-          "title": "Korea accession (in force 28 Jul 1997)",
-          "summary": "1997 Korea accession (in force 28 Jul 1997)",
-          "where": "Korea",
-          "side": "korean"
-        },
-        {
-          "kind": "legislation",
-          "year": "1999",
-          "title": "습지보전법 enacted (Law No. 5866, 8 Feb 1999)",
-          "summary": "1999 습지보전법 enacted (Law No. 5866, 8 Feb 1999)",
-          "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/%EC%8A%B5%EC%A7%80%EB%B3%B4%EC%A0%84%EB%B2%95"
-        },
-        {
-          "kind": "legislation",
-          "year": "2021",
-          "title": "amended (Law No. 17844)",
-          "summary": "2021 amended (Law No. 17844)",
-          "where": "UN",
+          "title": "Ramsar Convention",
+          "titleKo": "람사르협약",
+          "summary": "The Ramsar Convention of 1971 protects wetlands of international importance.",
+          "summaryKo": "1971년 람사르협약은 국제적으로 중요한 습지를 보호한다.",
+          "where": "Ramsar Convention",
+          "sourceUrl": "https://www.ramsar.org/country-profile/republic-korea",
           "side": "global"
+        },
+        {
+          "kind": "legislation",
+          "year": "2025",
+          "title": "Wetlands Conservation Act, version quoted here",
+          "titleKo": "인용한 「습지보전법」 시행",
+          "summary": "Article 1 of the Wetlands Conservation Act says the law reflects international wetland conventions, without naming one.",
+          "summaryKo": "「습지보전법」 제1조는 습지에 관한 국제협약의 취지를 반영해 국제협력에 이바지하는 것을 목적의 하나로 든다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/%EC%8A%B5%EC%A7%80%EB%B3%B4%EC%A0%84%EB%B2%95",
+          "side": "korean"
         }
       ]
     },
@@ -2934,62 +2934,74 @@
       "stages": []
     },
     "uncitral-insolvency-1": {
-      "purpose": "Carry UNCITRAL rules into domestic effect: align Korea Debtor Rehabilitation Act under UNCITRAL Cross-Border Insolvency Model Law.",
-      "purposeKo": "국제도산에 관한 UNCITRAL 모델법(Model Law on Cross-Border Insolvency)은 1997년 5월 30일 유엔 국제거래법위원회(UNCITRAL)가 채택하였고, 1997년 12월 15일 유엔총회 결의 제52/158호로 승인되었다.",
-      "koreanPurpose": "국가법령정보센터 · 채무자 회생 및 파산에 관한 법률 (제5편 국제도산, 제628조~제642조) — 대한민국은 「채무자 회생 및 파산에 관한 법률」(법률 제7428호, 2005년 3월 31일 제정·공포, 2006년 4월 1일 시행)의 제5편 「국제도산」(제628조~제642조)을 통해 UNCITRAL 국제도산 모델법을 국내법으로 수용하였다. 동 법은 종래 회사정리법·화의법·파산법·개인채무자회생법을 통합한 통합도산법으로, 제5편은 외국도산절차의 승인(제632조), 승인 전 명령 및 지원처분, 국내·국제 병행절차의 조정, 외국법원·외국도산절차 대표자와의 공조 등을 규정하여 기존의 속지주의를 폐기하고 수정된 보편주의를 채택하였다.",
-      "koreanPurposeKo": "대한민국은 「채무자 회생 및 파산에 관한 법률」(법률 제7428호, 2005년 3월 31일 제정·공포, 2006년 4월 1일 시행)의 제5편 「국제도산」(제628조~제642조)을 통해 UNCITRAL 국제도산 모델법을 국내법으로 수용하였다. 동 법은 종래 회사정리법·화의법·파산법·개인채무자회생법을 통합한 통합도산법으로, 제5편은 외국도산절차의 승인(제632조), 승인 전 명령 및 지원처분, 국내·국제 병행절차의 조정, 외국법원·외국도산절차 대표자와의 공조 등을 규정하여 기존의 속지주의를 폐기하고 수정된 보편주의를 채택하였다.",
-      "reasoningEcho": "Observed framing link: model-law transposition into a domestic statutory chapter. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: model-law transposition into a domestic statutory chapter. 공모 주장이 아님.",
-      "startedWhere": "UNCITRAL · UN",
-      "startedHow": "1997 UNCITRAL Model Law (GA Res. 52/158) → 2005 Korean enactment (법률 제7428호) / 2006 effective (제5편 국제도산)",
+      "purpose": "The UN trade law commission’s Model Law on Cross-Border Insolvency dates from 1997. It is a pattern that countries may adapt. The commission lists Korea among the countries with a law based on it, dated 2006.",
+      "purposeKo": "유엔 국제상거래법위원회의 국제도산 모델법은 1997년에 나왔다. 각국이 고쳐 쓸 수 있는 본보기다. 위원회는 이 모델법을 바탕으로 법을 만든 국가에 한국을 2006년으로 올려 두었다.",
+      "koreanPurpose": "Part 5 of Korea’s insolvency act covers cross-border cases. The Seoul Bankruptcy Court decides within one month whether to recognize foreign proceedings, and it must cooperate with foreign courts.",
+      "koreanPurposeKo": "「채무자 회생 및 파산에 관한 법률」 제5편은 국제도산을 다룬다. 외국도산절차를 승인하는 사건은 서울회생법원이 맡고, 신청일부터 1개월 안에 결정한다. 법원은 소송을 멈추거나 강제집행을 막을 수 있으며, 외국법원과 협력해야 한다.",
+      "reasoningEcho": "The UN commission lists Korea among countries with a law based on its model.",
+      "reasoningEchoKo": "유엔 위원회는 모델법을 바탕으로 법을 만든 나라에 한국을 올려 두었다.",
+      "startedWhere": "UN Commission on International Trade Law",
+      "startedWhereKo": "유엔 국제상거래법위원회",
+      "startedHow": "The UN trade law commission’s Model Law on Cross-Border Insolvency dates from 1997.",
+      "startedHowKo": "유엔 국제상거래법위원회의 국제도산 모델법은 1997년에 나왔다.",
       "stages": [
         {
-          "kind": "legislation",
+          "kind": "soft_law",
           "year": "1997",
-          "title": "UNCITRAL Model Law (GA Res. 52/158)",
-          "summary": "1997 UNCITRAL Model Law (GA Res. 52/158)",
-          "where": "UNCITRAL",
-          "side": "global",
-          "sourceUrl": "https://uncitral.un.org/en/texts/insolvency/modellaw/cross-border_insolvency/status"
+          "title": "Model Law on Cross-Border Insolvency",
+          "titleKo": "국제도산 모델법",
+          "summary": "The UN trade law commission’s Model Law on Cross-Border Insolvency dates from 1997.",
+          "summaryKo": "유엔 국제상거래법위원회의 국제도산 모델법은 1997년에 나왔다.",
+          "where": "UN Commission on International Trade Law",
+          "sourceUrl": "https://uncitral.un.org/en/texts/insolvency/modellaw/cross-border_insolvency/status",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2005",
-          "title": "Korean enactment (법률 제7428호) / 2006 effective (제5편 국제도산)",
-          "summary": "2005 Korean enactment (법률 제7428호) / 2006 effective (제5편 국제도산)",
+          "year": "2026",
+          "title": "Insolvency act, version quoted here",
+          "titleKo": "인용한 채무자회생법 시행",
+          "summary": "Part 5 of Korea’s insolvency act covers cross-border cases.",
+          "summaryKo": "「채무자 회생 및 파산에 관한 법률」 제5편은 국제도산을 다룬다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/채무자회생및파산에관한법률"
+          "sourceUrl": "https://www.law.go.kr/법령/채무자회생및파산에관한법률",
+          "side": "korean"
         }
       ]
     },
     "refugee-convention-1": {
-      "purpose": "The 1951 Convention relating to the Status of Refugees (adopted in Geneva on 28 July 1951, entered into force 22 April 1954) and its 1967 Protocol form the cornerstone of international refugee law.",
-      "purposeKo": "1951년 7월 28일 제네바에서 채택되어 1954년 4월 22일 발효된 「난민의 지위에 관한 협약」과 1967년 의정서는 국제 난민법의 초석을 이룬다.",
-      "koreanPurpose": "국가법령정보센터 · 난민법 — 대한민국은 1992년 12월 「난민의 지위에 관한 협약」 및 동 의정서에 가입하였고, 그 이전까지 난민 인정은 「출입국관리법」에서만 다루어졌다. 이후 절차의 신속성·투명성·공정성을 제고하고 난민의 처우를 국제 기준에 맞추기 위해 「난민법」(법률 제11298호)이 2012년 2월 10일 제정되어 2013년 7월 1일부터 시행되었다(소관 부처: 법무부).",
-      "koreanPurposeKo": "대한민국은 1992년 12월 「난민의 지위에 관한 협약」 및 동 의정서에 가입하였고, 그 이전까지 난민 인정은 「출입국관리법」에서만 다루어졌다. 이후 절차의 신속성·투명성·공정성을 제고하고 난민의 처우를 국제 기준에 맞추기 위해 「난민법」(법률 제11298호)이 2012년 2월 10일 제정되어 2013년 7월 1일부터 시행되었다(소관 부처: 법무부).",
-      "reasoningEcho": "Observed framing link: treaty accession codified into standalone domestic statute. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: treaty accession codified into standalone domestic statute. 공모 주장이 아님.",
-      "startedWhere": "UN · UNHCR",
-      "startedHow": "1951 Convention / 1967 Protocol → 2012 enactment / 2013 in force",
+      "purpose": "The 1951 Convention relating to the Status of Refugees was adopted in Geneva on 28 July 1951 and took effect on 22 April 1954. Korea joined on 3 December 1992.",
+      "purposeKo": "난민의 지위에 관한 협약은 1951년 7월 28일 제네바에서 채택되어 1954년 4월 22일 발효했다. 한국은 1992년 12월 3일 가입했다.",
+      "koreanPurpose": "Korea passed the Refugee Act on 10 February 2012, in force from 1 July 2013. Article 1 names the 1951 Convention and its 1967 Protocol. Article 3 bans forced return.",
+      "koreanPurposeKo": "「난민법」은 2012년 2월 10일 제정되어 2013년 7월 1일 시행되었다. 제1조는 1951년 난민협약과 1967년 의정서 등에 따라 난민의 지위와 처우를 정한다고 밝힌다. 제3조는 난민을 본인 의사에 반해 강제로 돌려보내지 못하게 한다.",
+      "reasoningEcho": "The Korean law names the international text.",
+      "reasoningEchoKo": "한국 법이 국제 문서의 이름을 직접 든다.",
+      "startedWhere": "United Nations",
+      "startedWhereKo": "유엔",
+      "startedHow": "The 1951 Convention relating to the Status of Refugees was adopted in Geneva on 28 July 1951 and took effect on 22 April 1954.",
+      "startedHowKo": "난민의 지위에 관한 협약은 1951년 7월 28일 제네바에서 채택되어 1954년 4월 22일 발효했다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "1951",
-          "title": "Convention / 1967 Protocol",
-          "summary": "1951 Convention / 1967 Protocol",
-          "where": "UN",
-          "side": "global",
-          "sourceUrl": "https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-2&chapter=5&Temp=mtdsg2&clang=_en"
+          "title": "Refugee Convention adopted",
+          "titleKo": "난민협약 채택",
+          "summary": "The 1951 Convention relating to the Status of Refugees was adopted in Geneva on 28 July 1951 and took effect on 22 April 1954.",
+          "summaryKo": "난민의 지위에 관한 협약은 1951년 7월 28일 제네바에서 채택되어 1954년 4월 22일 발효했다.",
+          "where": "United Nations",
+          "sourceUrl": "https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-2&chapter=5&Temp=mtdsg2&clang=_en",
+          "side": "global"
         },
         {
           "kind": "legislation",
           "year": "2012",
-          "title": "enactment / 2013 in force",
-          "summary": "2012 enactment / 2013 in force",
-          "where": "UN",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/lsSideInfoP.do?ancNo=11298&ancYd=20120210&chrClsCd=010202&lsNm=%EB%82%9C%EB%AF%BC%EB%B2%95&urlMode=lsRvsDocInfoR"
+          "title": "Refugee Act passed",
+          "titleKo": "난민법 제정",
+          "summary": "Korea passed the Refugee Act on 10 February 2012, in force from 1 July 2013.",
+          "summaryKo": "「난민법」은 2012년 2월 10일 제정되어 2013년 7월 1일 시행되었다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/난민법",
+          "side": "korean"
         }
       ]
     },
@@ -6885,40 +6897,38 @@
       ]
     },
     "wipo-patent-law-treaty-2": {
-      "purpose": "The PLT harmonizes formal patent procedures. Article 2 permits more favorable requirements except for Article 5 and leaves substantive patent law to parties. Article 5 specifies qualified filing-date elements and correction procedures. Article 12 requires reinstatement after missed procedural time limits subject to timely request/compliance, stated reasons and a due-care or optional unintentionality finding; regulatory exceptions, fees, evidence and an opportunity to respond remain. These rules do not establish Korea’s treaty membership.",
-      "purposeKo": "PLT는 특허의 형식적 절차를 조화한다. 제2조는 제5조를 제외한 더 유리한 요건을 허용하고 실체 특허법의 자유를 남긴다. 제5조는 조건부 출원일 요건과 보완 절차를 정한다. 제12조는 기한 도과에 따른 권리 회복에 적시 신청·절차 이행, 사유 제시, 상당한 주의 또는 체약국이 선택한 비고의 판단을 요구하며 규칙상 예외·수수료·증거·의견 제출 기회도 정한다. 이 규정만으로 한국의 조약 가입이 입증되지는 않는다.",
-      "koreanPurpose": "2013년 3월 22일 공포되어 7월 1일 시행된 법률 제11654호의 개정이유는 특허법조약의 취지를 반영하여 특허출원의 회복 기회를 확대한다고 명시한다. 신설 제67조의3은 당시 책임질 수 없는 사유로 심사청구·재심사청구 기간을 놓친 출원인의 회복을 다뤘다. 현재 조문은 정당한 사유가 소멸한 날부터 2개월 이내에 청구할 수 있도록 하되 원래 기간 만료일부터 1년이 지나면 허용하지 않으며 적격 청구 시 취하·거절 확정 간주를 해소한다. 이는 구체적인 PLT 취지 참고의 문서상 증거이다. WIPO 당사국·서명국 표에 대한민국은 없으므로 가입 의무와 자발적 절차 참고를 구별한다. 기존의 2015년 일괄 수용 또는 특허로 전자출원이 PLT 때문에 도입되었다는 주장은 이 자료로 입증되지 않는다.",
-      "koreanPurposeKo": "2013년 3월 22일 공포되어 7월 1일 시행된 법률 제11654호의 개정이유는 특허법조약의 취지를 반영하여 특허출원의 회복 기회를 확대한다고 명시한다. 신설 제67조의3은 당시 책임질 수 없는 사유로 심사청구·재심사청구 기간을 놓친 출원인의 회복을 다뤘다. 현재 조문은 정당한 사유가 소멸한 날부터 2개월 이내에 청구할 수 있도록 하되 원래 기간 만료일부터 1년이 지나면 허용하지 않으며 적격 청구 시 취하·거절 확정 간주를 해소한다. 이는 구체적인 PLT 취지 참고의 문서상 증거이다. WIPO 당사국·서명국 표에 대한민국은 없으므로 가입 의무와 자발적 절차 참고를 구별한다. 기존의 2015년 일괄 수용 또는 특허로 전자출원이 PLT 때문에 도입되었다는 주장은 이 자료로 입증되지 않는다.",
-      "reasoningEcho": "Explicit 2013 PLT-inspired restoration reform; not treaty membership or certified electronic-filing origin.",
-      "reasoningEchoKo": "2013년 회복 절차의 명시적 PLT 취지 참고이며 조약 가입·전자출원 기원의 입증이 아니다.",
-      "startedWhere": "WIPO (World Intellectual Property Organization)",
-      "startedHow": "2000 PLT → 2013-07-01 PLT-inspired restoration reform → current qualified Article 67-3",
+      "purpose": "The Patent Law Treaty of 2000 makes patent procedures simpler and more alike across countries. It sets out what is needed to get a filing date and lets applicants recover rights after missing some deadlines. Each country keeps its own rules on what can be patented.",
+      "purposeKo": "2000년 특허법조약은 각국의 특허 절차를 더 간단하고 비슷하게 만든다. 출원일을 인정받는 데 필요한 요건을 정하고, 일부 기한을 놓친 출원인이 권리를 되찾을 수 있게 한다. 무엇을 특허로 인정할지는 각국이 정한다.",
+      "koreanPurpose": "The stated reason for the 2013 change to the Patent Act says it follows the aims of the Patent Law Treaty. Applicants who miss a deadline for good reason have two months to ask for their application back. Korea has not joined the treaty.",
+      "koreanPurposeKo": "2013년 개정된 「특허법」의 개정이유는 특허법조약의 취지를 반영해 특허출원의 회복 기회를 넓힌다고 밝힌다. 정당한 사유로 기한을 놓친 출원인은 사유가 없어진 날부터 2개월 안에 회복을 신청할 수 있다. 한국은 이 조약에 가입하지 않았다.",
+      "reasoningEcho": "The Korean law names the international text.",
+      "reasoningEchoKo": "한국 법이 국제 문서의 이름을 직접 든다.",
+      "startedWhere": "World Intellectual Property Organization",
+      "startedWhereKo": "세계지식재산기구",
+      "startedHow": "The Patent Law Treaty of 2000 makes patent procedures simpler and more alike across countries.",
+      "startedHowKo": "2000년 특허법조약은 각국의 특허 절차를 더 간단하고 비슷하게 만든다.",
       "stages": [
         {
-          "kind": "other",
+          "kind": "soft_law",
           "year": "2000",
-          "title": "PLT adopted",
-          "summary": "Qualified filing and reinstatement procedures",
-          "where": "WIPO",
-          "side": "global",
-          "sourceUrl": "https://www.wipo.int/wipolex/en/text/597000"
+          "title": "Patent Law Treaty",
+          "titleKo": "특허법조약",
+          "summary": "The Patent Law Treaty of 2000 makes patent procedures simpler and more alike across countries.",
+          "summaryKo": "2000년 특허법조약은 각국의 특허 절차를 더 간단하고 비슷하게 만든다.",
+          "where": "World Intellectual Property Organization",
+          "sourceUrl": "https://www.wipo.int/wipolex/en/text/597000",
+          "side": "global"
         },
         {
           "kind": "legislation",
           "year": "2013",
-          "title": "PLT-inspired restoration reform",
-          "summary": "Act 11654 explicitly refers to PLT purpose",
+          "title": "Patent Act amended",
+          "titleKo": "특허법 개정",
+          "summary": "The stated reason for the 2013 change to the Patent Act says it follows the aims of the Patent Law Treaty.",
+          "summaryKo": "2013년 개정된 「특허법」의 개정이유는 특허법조약의 취지를 반영해 특허출원의 회복 기회를 넓힌다고 밝힌다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010202&lsId=001455&lsRvsGubun=all"
-        },
-        {
-          "kind": "legislation",
-          "title": "Current Article 67-3",
-          "summary": "Justified reason, two months after cessation, one-year outer limit",
-          "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=279827&chrClsCd=010202&efYd=20251111"
+          "sourceUrl": "https://www.law.go.kr/법령/특허법",
+          "side": "korean"
         }
       ]
     },
@@ -7047,50 +7057,38 @@
       ]
     },
     "wto-agriculture-2": {
-      "purpose": "The WTO Agreement on Agriculture provides scheduled market-access commitments, tariffication and tariff quotas, with product-specific special-safeguard reservations. Domestic-support rules distinguish qualified Green Box exemptions from trade-distorting support subject to reduction commitments and exceptions. The 2015 Nairobi export-competition decision sets elimination timetables and product/development-status exceptions; it did not instantly abolish every agricultural export subsidy. Article 9.4 flexibility for listed least-developed and net food-importing developing countries continues through 2030.",
-      "purposeKo": "WTO 농업협정은 양허표에 따른 시장접근 약속, 관세화와 관세할당 및 품목별 특별긴급관세 유보를 규정한다. 국내보조 규율은 요건을 갖춘 Green Box 감축 면제와 예외가 있는 무역왜곡 보조의 감축 약속을 구별한다. 2015년 나이로비 수출경쟁 결정에는 단계적 철폐 일정과 품목·개발지위별 예외가 있으며 모든 농업 수출보조금을 즉시 폐지한 것은 아니다. 지정된 최빈개도국·식량순수입개도국의 농업협정 제9.4조 유연성은 2030년 말까지 지속된다.",
-      "koreanPurpose": "세계무역기구협정의 이행에 관한 특별법은 법률 제4858호로 1995년 1월 3일 공포·시행되었다. 현행 제6·7조는 협정·관계 법령에 따른 특별긴급관세와 관세·수입이익금의 용도를, 제10·11조는 수입기관 지정 및 협정에서 허용하는 생산통제 직접지불·영세농·환경보전·재해·비생산연계 소득지원 조치의 강구를 규정한다. 농식품부 설명에 따르면 쌀 관세화 유예에 따른 MMA 물량은 1995~2014년 단계적으로 증가했고 2015년 관세화 이후 연 408,700톤에 저율관세, 그 외 물량에 513%를 적용한다. 이 일반법 자체가 TRQ를 최초 도입하거나 특정 직불사업을 시행했다는 주장은 확인되지 않았으며 개별 사업의 WTO 면제 요건 충족 여부는 별도 문제이다.",
-      "koreanPurposeKo": "세계무역기구협정의 이행에 관한 특별법은 법률 제4858호로 1995년 1월 3일 공포·시행되었다. 현행 제6·7조는 협정·관계 법령에 따른 특별긴급관세와 관세·수입이익금의 용도를, 제10·11조는 수입기관 지정 및 협정에서 허용하는 생산통제 직접지불·영세농·환경보전·재해·비생산연계 소득지원 조치의 강구를 규정한다. 농식품부 설명에 따르면 쌀 관세화 유예에 따른 MMA 물량은 1995~2014년 단계적으로 증가했고 2015년 관세화 이후 연 408,700톤에 저율관세, 그 외 물량에 513%를 적용한다. 이 일반법 자체가 TRQ를 최초 도입하거나 특정 직불사업을 시행했다는 주장은 확인되지 않았으며 개별 사업의 WTO 면제 요건 충족 여부는 별도 문제이다.",
-      "reasoningEcho": "Compare scheduled tariff and qualified support rules with the Korean implementation law and ministry-documented rice arrangements. The special law alone does not prove TRQ creation or a particular payment programme’s WTO eligibility.",
-      "reasoningEchoKo": "양허 관세·요건부 보조 규율을 한국 이행특별법과 농식품부가 설명한 쌀 제도와 비교한다. 특별법만으로 TRQ 최초 도입이나 특정 직불사업의 WTO 요건 충족을 입증하지 않는다.",
-      "startedWhere": "WTO (World Trade Organization)",
-      "startedHow": "1995 agriculture agreement and Korean special law(3 January); rice deferral ended 2014/tariffication 2015; Nairobi phased elimination with exceptions.",
+      "purpose": "The WTO Agreement on Agriculture, in force since 1995, turned import limits on farm goods into tariffs and quotas. It limits support that distorts trade and exempts some other support. A 2015 decision set timetables for ending export subsidies.",
+      "purposeKo": "1995년 발효한 WTO 농업협정은 농산물 수입 제한을 관세와 할당으로 바꾸었다. 무역을 왜곡하는 보조를 제한하고 일부 지원은 예외로 둔다. 2015년 결정은 수출보조금을 없애는 일정을 정했다.",
+      "koreanPurpose": "Korea put a special law on the WTO agreement into force on 3 January 1995. Rice moved to tariffs only in 2015: 408,700 tonnes a year at a low rate and 513% above that.",
+      "koreanPurposeKo": "한국은 1995년 1월 3일 「세계무역기구협정의 이행에 관한 특별법」을 시행했다. 쌀은 2015년에야 관세로 바꾸었다. 해마다 408,700톤에는 낮은 관세를, 그 이상에는 513%를 매긴다. 특별법은 협정이 허용하는 농가 지원의 근거도 둔다.",
+      "reasoningEcho": "The Korean law names the international text.",
+      "reasoningEchoKo": "한국 법이 국제 문서의 이름을 직접 든다.",
+      "startedWhere": "World Trade Organization",
+      "startedWhereKo": "세계무역기구",
+      "startedHow": "The WTO Agreement on Agriculture, in force since 1995, turned import limits on farm goods into tariffs and quotas.",
+      "startedHowKo": "1995년 발효한 WTO 농업협정은 농산물 수입 제한을 관세와 할당으로 바꾸었다.",
       "stages": [
         {
-          "kind": "other",
+          "kind": "soft_law",
           "year": "1995",
-          "title": "WTO Agriculture Agreement",
-          "summary": "Scheduled tariffs, qualified support disciplines and reserved special safeguards",
-          "where": "WTO",
-          "side": "global",
-          "sourceUrl": "https://www.wto.org/english/tratop_e/agric_e/agric_e.htm"
+          "title": "Agreement on Agriculture takes effect",
+          "titleKo": "농업협정 발효",
+          "summary": "The WTO Agreement on Agriculture, in force since 1995, turned import limits on farm goods into tariffs and quotas.",
+          "summaryKo": "1995년 발효한 WTO 농업협정은 농산물 수입 제한을 관세와 할당으로 바꾸었다.",
+          "where": "World Trade Organization",
+          "sourceUrl": "https://www.wto.org/english/tratop_e/agric_e/agric_e.htm",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "1995-01-03",
-          "title": "Korean WTO implementation special law",
-          "summary": "Actual enactment date and current qualified 6–7/10–11 duties",
-          "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=81706&chrClsCd=010202&efYd=20071214"
-        },
-        {
-          "kind": "other",
           "year": "2015",
-          "title": "Rice tariffication following 2014 deferral expiry",
-          "summary": "Ministry explanation: 408,700 tonnes low tariff; 513% outside quantity",
+          "title": "Rice moves to tariffs",
+          "titleKo": "쌀 관세화",
+          "summary": "Korea put a special law on the WTO agreement into force on 3 January 1995.",
+          "summaryKo": "한국은 1995년 1월 3일 「세계무역기구협정의 이행에 관한 특별법」을 시행했다.",
           "where": "Korea",
-          "side": "korean",
-          "sourceUrl": "https://www.mafra.go.kr/bbs/home/793/572865/artclView.do"
-        },
-        {
-          "kind": "other",
-          "year": "2015–2030",
-          "title": "Nairobi export-competition decision",
-          "summary": "Phased elimination with product/development-status exceptions and Article 9.4 flexibilities",
-          "where": "WTO",
-          "side": "global",
-          "sourceUrl": "https://www.wto.org/english/thewto_e/minist_e/mc10_e/l980_e.htm"
+          "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=81706&chrClsCd=010202&efYd=20071214",
+          "side": "korean"
         }
       ]
     },
@@ -7293,87 +7291,74 @@
       ]
     },
     "mtcr-transshipment-2": {
-      "purpose": "Carry MTCR rules into domestic effect: align Korea Customs Strategic Trade Enforcement under MTCR Transshipment & Brokering Controls.",
-      "purposeKo": "MTCR 파트너국들은 수출통제 회피를 방지하기 위해 미사일 관련 품목의 환적, 경유, 중개에 대한 통제를 강화했다.",
-      "koreanPurpose": "관세법 — 대한민국 관세청은 「관세법」과 「대외무역법」에 따라 MTCR 통제품목의 환적·경유 화물에 대한 전략물자 통관심사를 실시한다. 2014년 '전략물자 수출입고시' 개정으로 무형기술이전(ITT) 통제를 도입했으며, 2020년부터 AI 기반 위험관리시스템으로 환적화물의 전략물자 불법유통을 탐지한다.",
-      "koreanPurposeKo": "대한민국 관세청은 「관세법」과 「대외무역법」에 따라 MTCR 통제품목의 환적·경유 화물에 대한 전략물자 통관심사를 실시한다. 2014년 '전략물자 수출입고시' 개정으로 무형기술이전(ITT) 통제를 도입했으며, 2020년부터 AI 기반 위험관리시스템으로 환적화물의 전략물자 불법유통을 탐지한다.",
-      "reasoningEcho": "Observed framing link: MTCR Transshipment & Brokering Controls → Korea Customs Strategic Trade Enforcement | transshipment and transit controls → 환적·경유 통제. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: MTCR Transshipment & Brokering Controls → Korea Customs Strategic Trade Enforcement | transshipment and transit controls → 환적·경유 통제. 공모 주장이 아님.",
-      "startedWhere": "MTCR (Missile Technology Control Regime)",
-      "startedHow": "2018 MTCR Dublin Plenary → 2014 ITT 통제 도입 → 2020 AI 위험관리시스템",
+      "purpose": "Members of the Missile Technology Control Regime met in Dublin in 2017. They discussed how brokering, transit and transshipment are used to get around export controls, and agreed to share information and improve enforcement.",
+      "purposeKo": "미사일기술통제체제 회원국은 2017년 더블린에서 만났다. 중개, 경유, 환적이 수출통제를 피하는 데 쓰이는 문제를 논의하고, 정보를 나누고 집행을 강화하기로 했다.",
+      "koreanPurpose": "Articles 19-4 and 19-5 of the Foreign Trade Act require a permit to move strategic goods through Korea or to broker them between other countries. They do not name the regime.",
+      "koreanPurposeKo": "「대외무역법」 제19조의4와 제19조의5는 전략물자를 한국을 거쳐 옮기거나 제3국 사이에서 중개할 때 허가를 받도록 한다. 관세청은 통관 절차를 맡고, 허가 없는 수출을 알게 되면 통보한다. 조문에 미사일기술통제체제는 나오지 않는다.",
+      "reasoningEcho": "Both cover the same subject. The Korean article does not name the global text.",
+      "reasoningEchoKo": "둘 다 같은 주제를 다룬다. 한국 조문에 글로벌 문서는 나오지 않는다.",
+      "startedWhere": "Missile Technology Control Regime",
+      "startedWhereKo": "미사일기술통제체제",
+      "startedHow": "Members of the Missile Technology Control Regime met in Dublin in 2017.",
+      "startedHowKo": "미사일기술통제체제 회원국은 2017년 더블린에서 만났다.",
       "stages": [
         {
-          "kind": "capability",
-          "side": "global",
-          "title": "AI / generative media capability",
-          "titleKo": "AI·생성 미디어 역량",
-          "summary": "Pattern text references AI or generative-media capability that later regulation addresses.",
-          "summaryKo": "패턴 본문이 이후 규제가 다루는 AI·생성 미디어 역량을 언급.",
-          "where": "MTCR (Missile Technology Control Regime)",
-          "sourceUrl": "https://www.mtcr.info"
-        },
-        {
           "kind": "soft_law",
-          "year": "2018",
-          "title": "MTCR Dublin Plenary",
-          "summary": "2018 MTCR Dublin Plenary",
-          "where": "MTCR (Missile Technology Control Regime)",
-          "side": "global",
-          "sourceUrl": "https://www.mtcr.info"
-        },
-        {
-          "kind": "other",
-          "year": "2014",
-          "title": "ITT 통제 도입",
-          "summary": "2014 ITT 통제 도입",
-          "where": "관세청 (Korea Customs Service)",
-          "side": "korean"
+          "year": "2017",
+          "title": "Members meet in Dublin",
+          "titleKo": "더블린 회의",
+          "summary": "Members of the Missile Technology Control Regime met in Dublin in 2017.",
+          "summaryKo": "미사일기술통제체제 회원국은 2017년 더블린에서 만났다.",
+          "where": "Missile Technology Control Regime",
+          "sourceUrl": "https://www.mtcr.info",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2020",
-          "title": "AI 위험관리시스템",
-          "summary": "2020 AI 위험관리시스템",
-          "where": "관세청 (Korea Customs Service)",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/관세법"
+          "year": "2024",
+          "title": "Permit articles added",
+          "titleKo": "허가 조문 신설",
+          "summary": "Articles 19-4 and 19-5 of the Foreign Trade Act require a permit to move strategic goods through Korea or to broker them between other countries.",
+          "summaryKo": "「대외무역법」 제19조의4와 제19조의5는 전략물자를 한국을 거쳐 옮기거나 제3국 사이에서 중개할 때 허가를 받도록 한다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/대외무역법",
+          "side": "korean"
         }
       ]
     },
     "nato-interoperability-2": {
-      "purpose": "Carry NATO rules into domestic effect: align Korea Defense Standardization under NATO Interoperability Standards.",
-      "purposeKo": "NATO 표준화 협정(STANAG)은 연합군 전반에 걸쳐 공통의 작전·절차·기술 표준을 수립한다.",
-      "koreanPurpose": "국방정보화법 — 대한민국은 NATO와의 개별 파트너십 협력(IPCP)을 통해 STANAG 기반 상호운용성 표준을 국방 분야에 도입하고 있다. 「국방정보화법」(2020년 제정)은 국방 정보체계의 표준화와 NATO 연합작전과의 상호운용성 확보를 규정한다.",
-      "koreanPurposeKo": "대한민국은 NATO와의 개별 파트너십 협력(IPCP)을 통해 STANAG 기반 상호운용성 표준을 국방 분야에 도입하고 있다. 「국방정보화법」(2020년 제정)은 국방 정보체계의 표준화와 NATO 연합작전과의 상호운용성 확보를 규정한다.",
-      "reasoningEcho": "Observed framing link: NATO Interoperability Standards → Korea Defense Standardization | standardization agreements (STANAG) → 표준화 협정 (STANAG). Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: NATO Interoperability Standards → Korea Defense Standardization | standardization agreements (STANAG) → 표준화 협정 (STANAG). 공모 주장이 아님.",
-      "startedWhere": "NATO (North Atlantic Treaty Organization)",
-      "startedHow": "NATO STANAG 체계 → 2020 국방정보화법 제정 → 2023 NATO CCDCOE 가입",
+      "purpose": "NATO countries agree on shared military standards so that their forces can work together. The standards cover communications, ammunition, air refuelling and information sharing. NATO’s standards agency was set up in 1951.",
+      "purposeKo": "NATO 회원국은 군대가 함께 움직일 수 있도록 공통 군사 표준에 합의한다. 통신, 탄약, 공중급유, 정보 공유가 대상이다. NATO의 표준화 기구는 1951년에 만들어졌다.",
+      "koreanPurpose": "A 2010 law on defence information systems asks for shared standards so that systems work together. Korea and NATO began a cooperation programme in 2012 and agreed a new one in 2023.",
+      "koreanPurposeKo": "「국방정보화 기반조성 및 국방정보자원관리에 관한 법률」은 2010년 2월 4일 제정되었다. 군 정보시스템의 상호운용성을 높이는 시책과 표준화 절차를 정한다. 한국과 NATO는 2012년 협력 프로그램을 시작했고 2023년 새 프로그램에 합의했다.",
+      "reasoningEcho": "Both seek systems that work together. The Korean articles are about its own forces.",
+      "reasoningEchoKo": "둘 다 체계가 함께 작동하도록 한다. 한국 조문은 자국 군을 다룬다.",
+      "startedWhere": "NATO",
+      "startedWhereKo": "NATO",
+      "startedHow": "NATO countries agree on shared military standards so that their forces can work together.",
+      "startedHowKo": "NATO 회원국은 군대가 함께 움직일 수 있도록 공통 군사 표준에 합의한다.",
       "stages": [
         {
           "kind": "soft_law",
-          "title": "NATO STANAG 체계",
-          "summary": "NATO STANAG 체계",
-          "where": "국방부 (Ministry of National Defense)",
-          "side": "korean",
-          "sourceUrl": "https://www.nato.int"
-        },
-        {
-          "kind": "other",
-          "year": "2020",
-          "title": "국방정보화법 제정",
-          "summary": "2020 국방정보화법 제정",
-          "where": "국방부 (Ministry of National Defense)",
-          "side": "korean"
+          "year": "1951",
+          "title": "NATO standards agency set up",
+          "titleKo": "NATO 표준화 기구 설립",
+          "summary": "NATO countries agree on shared military standards so that their forces can work together.",
+          "summaryKo": "NATO 회원국은 군대가 함께 움직일 수 있도록 공통 군사 표준에 합의한다.",
+          "where": "NATO",
+          "sourceUrl": "https://www.nato.int",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2023",
-          "title": "NATO CCDCOE 가입",
-          "summary": "2023 NATO CCDCOE 가입",
-          "where": "국방부 (Ministry of National Defense)",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/국방정보화법"
+          "year": "2010",
+          "title": "Defence information law passed",
+          "titleKo": "국방정보화법 제정",
+          "summary": "A 2010 law on defence information systems asks for shared standards so that systems work together.",
+          "summaryKo": "「국방정보화 기반조성 및 국방정보자원관리에 관한 법률」은 2010년 2월 4일 제정되었다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=268033&chrClsCd=010202&efYd=20250107",
+          "side": "korean"
         }
       ]
     },
@@ -8599,48 +8584,38 @@
       ]
     },
     "codex-food-safety-enforcement-decree": {
-      "purpose": "Codex Alimentarius General Principles of Food Hygiene (CXC 1-1969, Rev.",
-      "purposeKo": "Codex 식품위생 일반원칙(CXC 1-1969, 2020 개정)은 위해분석, 중요관리점(CCP) 결정, 한계기준 설정, 모니터링, 개선조치, 검증, 기록유지의 7원칙으로 구성된 HACCP 시스템을 수립한다.",
-      "koreanPurpose": "식품위생법 시행령 (국가법령정보센터) — 식품위생법 시행령은 Codex HACCP 7원칙을 국내법에 구체화하여, HACCP 의무적용 대상 식품군(어육가공품·냉동수산물·빙과류·비가열음료·즉석섭취식품 등 8개군) 및 단계적 확대일정, HACCP 인증기준 및 인증유효기간(3년), HACCP 교육훈련기관 지정요건, 식품안전관리인증기준(HACCP) 적용업소에 대한 우대조치(출입·검사 면제 등)를 규정한다.",
-      "koreanPurposeKo": "식품위생법 시행령은 Codex HACCP 7원칙을 국내법에 구체화하여, HACCP 의무적용 대상 식품군(어육가공품·냉동수산물·빙과류·비가열음료·즉석섭취식품 등 8개군) 및 단계적 확대일정, HACCP 인증기준 및 인증유효기간(3년), HACCP 교육훈련기관 지정요건, 식품안전관리인증기준(HACCP) 적용업소에 대한 우대조치(출입·검사 면제 등)를 규정한다.",
-      "reasoningEcho": "Observed framing link: Codex HACCP Principles → 식품위생법 시행령 (Food Sanitation Enforcement Decree) | https //www → https //www. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: Codex HACCP Principles → 식품위생법 시행령 (Food Sanitation Enforcement Decree) | https //www → https //www. 공모 주장이 아님.",
+      "purpose": "The Codex food hygiene code was adopted in 1969 and revised in 1997 and 2003. It sets out seven steps for finding and controlling food safety hazards, known as HACCP.",
+      "purposeKo": "코덱스 식품위생 규범은 1969년에 채택되어 1997년과 2003년에 개정되었다. 식품의 위해요소를 찾아 관리하는 7단계, 곧 HACCP을 제시한다.",
+      "koreanPurpose": "Article 48 of the Food Sanitation Act lets the government set standards for finding and controlling food hazards. Producers of listed foods must follow them. The article does not name Codex or its seven steps.",
+      "koreanPurposeKo": "「식품위생법」 제48조는 식품의 위해요소를 확인하고 평가해 중점적으로 관리하는 기준을 정부가 고시할 수 있게 한다. 정해진 식품을 만드는 영업자는 이 기준을 지키고 교육을 받아야 한다. 조문은 코덱스나 7단계를 언급하지 않는다.",
+      "reasoningEcho": "Both cover the same subject. The Korean article does not name the global text.",
+      "reasoningEchoKo": "둘 다 같은 주제를 다룬다. 한국 조문에 글로벌 문서는 나오지 않는다.",
       "startedWhere": "Codex Alimentarius",
-      "startedHow": "Codex HACCP 1969/1997 → Korea Food Sanitation Act 2005 → Enforcement Decree 2008 → HACCP mandatory expansion 2014–2020",
+      "startedWhereKo": "코덱스",
+      "startedHow": "The Codex food hygiene code was adopted in 1969 and revised in 1997 and 2003.",
+      "startedHowKo": "코덱스 식품위생 규범은 1969년에 채택되어 1997년과 2003년에 개정되었다.",
       "stages": [
         {
           "kind": "soft_law",
           "year": "1969",
-          "title": "Codex HACCP 1969/1997",
-          "summary": "Codex HACCP 1969/1997",
+          "title": "Codex food hygiene code adopted",
+          "titleKo": "코덱스 식품위생 규범 채택",
+          "summary": "The Codex food hygiene code was adopted in 1969 and revised in 1997 and 2003.",
+          "summaryKo": "코덱스 식품위생 규범은 1969년에 채택되어 1997년과 2003년에 개정되었다.",
           "where": "Codex Alimentarius",
-          "side": "global",
-          "sourceUrl": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/codes-of-practice/en/"
+          "sourceUrl": "https://www.fao.org/input/download/standards/23/CXP_001e.pdf",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "year": "2005",
-          "title": "Korea Food Sanitation Act 2005",
-          "summary": "Korea Food Sanitation Act 2005",
-          "where": "식품의약품안전처 (Ministry of Food and Drug Safety)",
-          "side": "korean",
-          "sourceUrl": "https://www.law.go.kr/법령/식품위생법시행령"
-        },
-        {
-          "kind": "enforcement",
-          "year": "2008",
-          "title": "Enforcement Decree 2008",
-          "summary": "Enforcement Decree 2008",
-          "where": "Codex Alimentarius",
-          "side": "global"
-        },
-        {
-          "kind": "soft_law",
-          "year": "2014–2020",
-          "title": "HACCP mandatory expansion 2014–2020",
-          "summary": "HACCP mandatory expansion 2014–2020",
-          "where": "Codex Alimentarius",
-          "side": "global"
+          "year": "2009",
+          "title": "Food hazard standards in Korean law",
+          "titleKo": "한국 법의 식품 위해요소 기준",
+          "summary": "Article 48 of the Food Sanitation Act lets the government set standards for finding and controlling food hazards.",
+          "summaryKo": "「식품위생법」 제48조는 식품의 위해요소를 확인하고 평가해 중점적으로 관리하는 기준을 정부가 고시할 수 있게 한다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/식품위생법",
+          "side": "korean"
         }
       ]
     },
@@ -9288,31 +9263,38 @@
       ]
     },
     "c40-seoul-climate-action": {
-      "purpose": "C40's Climate Action Planning framework requires member cities to develop 1.5°C-compatible climate action plans that align with the Paris Agreement, covering both mitigation and adaptation, with inclusive climate action that addresses equity and environmental justice.",
-      "purposeKo": "C40 기후행동계획 프레임워크는 회원 도시들이 파리협정에 부합하는 1.5°C 호환 기후행동계획을 수립하도록 요구하며, 감축과 적응을 모두 포괄하고 형평성과 환경정의를 다루는 포용적 기후행동을 포함한다.",
-      "koreanPurpose": "서울특별시 기후변화대응 조례 — 서울특별시는 2022년 '서울시 기후변화대응 종합계획(2022-2026)'을 수립하여 2050 탄소중립 목표를 설정하고, C40의 1.5°C 기후행동계획 프레임워크에 부합하는 감축·적응·포용적 기후행동을 제도화하였다.",
-      "koreanPurposeKo": "서울특별시는 2022년 '서울시 기후변화대응 종합계획(2022-2026)'을 수립하여 2050 탄소중립 목표를 설정하고, C40의 1.5°C 기후행동계획 프레임워크에 부합하는 감축·적응·포용적 기후행동을 제도화하였다.",
-      "reasoningEcho": "Observed framing link: C40 Cities Climate Action Planning → 서울특별시 기후변화대응 종합계획 | https //www → 404 found. Not a claim of coordination.",
-      "reasoningEchoKo": "관찰된 프레이밍 연결: C40 Cities Climate Action Planning → 서울특별시 기후변화대응 종합계획 | https //www → 404 found. 공모 주장이 아님.",
-      "startedWhere": "C40 Cities Climate Leadership Group",
-      "startedHow": "via policy learning",
+      "purpose": "C40, founded in 2005, is a network of cities that act on climate change. Its page says cities can lead the way on climate action.",
+      "purposeKo": "2005년에 만들어진 C40은 기후변화에 대응하는 도시들의 네트워크다. 페이지는 도시가 기후행동을 이끌 수 있다고 설명한다.",
+      "koreanPurpose": "Article 20-2 of the climate act allows public opinion surveys on the climate crisis, and ministries may use the results. It is not about Seoul’s climate plan.",
+      "koreanPurposeKo": "「기후위기 대응을 위한 탄소중립·녹색성장 기본법」 제20조의2는 위원회가 기후위기에 관한 국민의식조사를 하고, 관계 기관이 그 결과를 정책에 반영할 수 있게 한다. 이 조문은 서울시의 기후계획을 다루지 않는다.",
+      "reasoningEcho": "Both concern climate change. The Korean article does not name C40 or Seoul.",
+      "reasoningEchoKo": "둘 다 기후변화를 다룬다. 한국 조문에 C40이나 서울시는 나오지 않는다.",
+      "startedWhere": "C40 Cities",
+      "startedWhereKo": "C40",
+      "startedHow": "C40, founded in 2005, is a network of cities that act on climate change.",
+      "startedHowKo": "2005년에 만들어진 C40은 기후변화에 대응하는 도시들의 네트워크다.",
       "stages": [
         {
           "kind": "soft_law",
-          "side": "global",
-          "title": "Global instrument",
-          "summary": "C40's Climate Action Planning framework requires member cities to develop 1.5°C-compatible climate action plans that align with the Paris Agreement, covering both mitigation and adaptation, with inclusive climate action that addresses equity and environmental justice.",
-          "where": "C40 Cities Climate Leadership Group",
-          "sourceUrl": "https://www.c40.org/"
+          "year": "2005",
+          "title": "C40 founded",
+          "titleKo": "C40 설립",
+          "summary": "C40, founded in 2005, is a network of cities that act on climate change.",
+          "summaryKo": "2005년에 만들어진 C40은 기후변화에 대응하는 도시들의 네트워크다.",
+          "where": "C40 Cities",
+          "sourceUrl": "https://www.c40.org/",
+          "side": "global"
         },
         {
           "kind": "legislation",
-          "side": "korean",
-          "title": "서울특별시 기후변화대응 조례",
-          "summary": "서울특별시는 2022년 '서울시 기후변화대응 종합계획(2022-2026)'을 수립하여 2050 탄소중립 목표를 설정하고, C40의 1.5°C 기후행동계획 프레임워크에 부합하는 감축·적응·포용적 기후행동을 제도화하였다.",
-          "summaryKo": "서울특별시는 2022년 '서울시 기후변화대응 종합계획(2022-2026)'을 수립하여 2050 탄소중립 목표를 설정하고, C40의 1.5°C 기후행동계획 프레임워크에 부합하는 감축·적응·포용적 기후행동을 제도화하였다.",
-          "where": "서울특별시",
-          "sourceUrl": "https://www.law.go.kr/자치법규/서울특별시기후변화대응에관한조례"
+          "year": "2026",
+          "title": "Survey article added",
+          "titleKo": "국민의식조사 조문 신설",
+          "summary": "Article 20-2 of the climate act allows public opinion surveys on the climate crisis, and ministries may use the results.",
+          "summaryKo": "「기후위기 대응을 위한 탄소중립·녹색성장 기본법」 제20조의2는 위원회가 기후위기에 관한 국민의식조사를 하고, 관계 기관이 그 결과를 정책에 반영할 수 있게 한다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/기후위기대응을위한탄소중립녹색성장기본법",
+          "side": "korean"
         }
       ]
     },
@@ -12668,6 +12650,114 @@
           "where": "IMF",
           "sourceUrl": "https://www.imf.org/en/Countries/KOR",
           "side": "global"
+        }
+      ]
+    },
+    "untoc-palermo-1": {
+      "purpose": "The UN adopted its Convention against Transnational Organized Crime in 2000. It is the main international treaty against organized crime. It gives countries a common framework for making such acts crimes and for working together.",
+      "purposeKo": "유엔은 2000년 국제조직범죄방지협약을 채택했다. 조직범죄에 맞서는 주된 국제조약이다. 각국이 이런 행위를 범죄로 정하고 서로 협력하는 공통 틀을 제시한다.",
+      "koreanPurpose": "Article 114 of the Criminal Act punishes people who form, join or act in a group set up to commit serious crimes. It was amended on 5 April 2013. The stated reason is to carry out the UN convention in Korea.",
+      "koreanPurposeKo": "「형법」 제114조는 사형, 무기 또는 장기 4년 이상의 징역에 해당하는 범죄를 목적으로 단체나 집단을 만들거나 가입하거나 활동한 사람을 처벌한다. 2013년 4월 5일 개정되었다. 개정이유는 국제연합국제조직범죄방지협약을 국내에서 이행하기 위한 것이라고 밝힌다.",
+      "reasoningEcho": "The Korean law names the international text.",
+      "reasoningEchoKo": "한국 법이 국제 문서의 이름을 직접 든다.",
+      "startedWhere": "United Nations",
+      "startedWhereKo": "유엔",
+      "startedHow": "The UN adopted its Convention against Transnational Organized Crime in 2000.",
+      "startedHowKo": "유엔은 2000년 국제조직범죄방지협약을 채택했다.",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "2000",
+          "title": "Convention against organized crime adopted",
+          "titleKo": "국제조직범죄방지협약 채택",
+          "summary": "The UN adopted its Convention against Transnational Organized Crime in 2000.",
+          "summaryKo": "유엔은 2000년 국제조직범죄방지협약을 채택했다.",
+          "where": "United Nations",
+          "sourceUrl": "https://www.unodc.org/unodc/en/organized-crime/intro/UNTOC.html",
+          "side": "global"
+        },
+        {
+          "kind": "legislation",
+          "year": "2013",
+          "title": "Criminal Act amended",
+          "titleKo": "형법 개정",
+          "summary": "Article 114 of the Criminal Act punishes people who form, join or act in a group set up to commit serious crimes.",
+          "summaryKo": "「형법」 제114조는 사형, 무기 또는 장기 4년 이상의 징역에 해당하는 범죄를 목적으로 단체나 집단을 만들거나 가입하거나 활동한 사람을 처벌한다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/형법",
+          "side": "korean"
+        }
+      ]
+    },
+    "wto-tbt-1": {
+      "purpose": "The WTO Agreement on Technical Barriers to Trade dates from 1994. It says technical regulations, standards and testing procedures must not discriminate or create unnecessary obstacles to trade. It encourages countries to use international standards.",
+      "purposeKo": "WTO 무역기술장벽 협정은 1994년에 만들어졌다. 기술규정, 표준, 적합성평가 절차가 차별하거나 무역에 불필요한 장애가 되어서는 안 된다고 정한다. 각국이 국제표준을 쓰도록 권한다.",
+      "koreanPurpose": "Korea passed the Framework Act on National Standards on 8 February 1999. Standards should follow international ones. Korea must tell the WTO before adopting different technical rules that could greatly affect trade. Article 25 names the WTO agreement.",
+      "koreanPurposeKo": "「국가표준기본법」은 1999년 2월 8일 제정되었다. 제20조는 국가표준에 국제표준을 되도록 반영하게 한다. 이를 반영하지 않고 무역에 큰 영향을 줄 기술규정이나 적합성평가를 도입할 때는 세계무역기구에 통보해야 한다. 제25조는 적합성평가 상호인정협정이 세계무역기구의 「무역에 대한 기술장벽 협정」과 조화를 이루도록 한다.",
+      "reasoningEcho": "The Korean law names the international text.",
+      "reasoningEchoKo": "한국 법이 국제 문서의 이름을 직접 든다.",
+      "startedWhere": "World Trade Organization",
+      "startedWhereKo": "세계무역기구",
+      "startedHow": "The WTO Agreement on Technical Barriers to Trade dates from 1994.",
+      "startedHowKo": "WTO 무역기술장벽 협정은 1994년에 만들어졌다.",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "1994",
+          "title": "Agreement on Technical Barriers to Trade",
+          "titleKo": "무역기술장벽 협정",
+          "summary": "The WTO Agreement on Technical Barriers to Trade dates from 1994.",
+          "summaryKo": "WTO 무역기술장벽 협정은 1994년에 만들어졌다.",
+          "where": "World Trade Organization",
+          "sourceUrl": "https://www.wto.org/english/tratop_e/tbt_e/tbt_e.htm",
+          "side": "global"
+        },
+        {
+          "kind": "legislation",
+          "year": "1999",
+          "title": "Framework Act on National Standards passed",
+          "titleKo": "국가표준기본법 제정",
+          "summary": "Korea passed the Framework Act on National Standards on 8 February 1999.",
+          "summaryKo": "「국가표준기본법」은 1999년 2월 8일 제정되었다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/국가표준기본법",
+          "side": "korean"
+        }
+      ]
+    },
+    "unhcr-resettlement-2": {
+      "purpose": "UNHCR refers refugees who cannot return home to other countries that agree to take them.",
+      "purposeKo": "UNHCR은 돌아갈 수 없는 난민을 받아들이기로 한 다른 나라에 추천한다.",
+      "koreanPurpose": "The Refugee Act was passed on 10 February 2012. Article 24 lets the justice minister allow refugees from abroad to settle in Korea. A government committee reviews how many come and from where. The article does not name UNHCR.",
+      "koreanPurposeKo": "「난민법」은 2012년 2월 10일 제정되었다. 제24조에 따라 법무부장관은 재정착을 희망하는 난민의 국내 정착을 허가할 수 있다. 조문에 유엔난민기구는 나오지 않는다.",
+      "reasoningEcho": "Both concern moving refugees to a new country. The Korean article does not name UNHCR.",
+      "reasoningEchoKo": "둘 다 난민을 새로운 나라로 옮기는 일을 다룬다. 한국 조문에 유엔난민기구는 나오지 않는다.",
+      "startedWhere": "UN refugee agency (UNHCR)",
+      "startedWhereKo": "유엔난민기구(UNHCR)",
+      "startedHow": "UNHCR refers refugees who cannot return home to other countries that agree to take them.",
+      "startedHowKo": "UNHCR은 돌아갈 수 없는 난민을 받아들이기로 한 다른 나라에 추천한다.",
+      "stages": [
+        {
+          "kind": "soft_law",
+          "year": "UNHCR",
+          "title": "UNHCR resettlement",
+          "titleKo": "UNHCR 재정착",
+          "summary": "UNHCR refers refugees who cannot return home to other countries that agree to take them.",
+          "summaryKo": "UNHCR은 돌아갈 수 없는 난민을 받아들이기로 한 다른 나라에 추천한다.",
+          "where": "UNHCR",
+          "sourceUrl": "https://www.unhcr.org/asylum-seekers",
+          "side": "global"
+        },
+        {
+          "kind": "legislation",
+          "year": "2012",
+          "title": "Refugee Act passed",
+          "titleKo": "난민법 제정",
+          "summary": "The Refugee Act was passed on 10 February 2012.",
+          "summaryKo": "「난민법」은 2012년 2월 10일 제정되었다.",
+          "where": "Korea",
+          "sourceUrl": "https://www.law.go.kr/법령/난민법",
+          "side": "korean"
         }
       ]
     }

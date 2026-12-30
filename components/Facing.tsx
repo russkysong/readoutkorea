@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { TEXT_STATUS_LABEL, type TextStatus } from '@/lib/text-status';
+import { T } from '@/components/T';
 import { hasHangul } from '@/lib/facing-title';
 import { pairLetter } from '@/lib/highlight-paired';
 
@@ -30,12 +31,12 @@ export function Spread({
   return (
     <div id={id} className={`spread ${rule ? 'spread-rule' : ''} ${className}`}>
       <div className="leaf-l">
-        {named && <p className="side-name">Global side</p>}
+        {named && <p className="side-name"><T en="Global side" ko="글로벌" /></p>}
         {left}
       </div>
       <div className="leaf-c">{centre}</div>
       <div className={`leaf-r ${sides === 'loose' ? '' : 'leaf-ko'}`}>
-        {named && <p className="side-name">Korean side</p>}
+        {named && <p className="side-name"><T en="Korean side" ko="한국" /></p>}
         {right}
       </div>
     </div>

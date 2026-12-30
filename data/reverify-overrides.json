@@ -391,16 +391,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "corruption",
-        "korean": "이해충돌"
-      },
-      {
         "global": "public officials",
         "korean": "공직자"
       },
       {
-        "global": "prevention",
-        "korean": "방지"
+        "global": "integrity",
+        "korean": "청렴"
       }
     ]
   },
@@ -409,16 +405,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "BBNJ",
-        "korean": "비준"
+        "global": "protected areas",
+        "korean": "해양보호구역"
       },
       {
-        "global": "marine biological diversity",
-        "korean": "해양생물"
-      },
-      {
-        "global": "beyond national jurisdiction",
-        "korean": "외교부"
+        "global": "marine life",
+        "korean": "해양생태계"
       }
     ]
   },
@@ -456,16 +448,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "persons with disabilities",
-        "korean": "장애인"
-      },
-      {
-        "global": "discrimination",
-        "korean": "차별"
+        "global": "ban discrimination",
+        "korean": "차별을 금지"
       },
       {
         "global": "reasonable accommodation",
-        "korean": "편의"
+        "korean": "정당한 편의"
+      },
+      {
+        "global": "Persons with Disabilities",
+        "korean": "장애인"
       }
     ]
   },
@@ -474,12 +466,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Emissions Trading System",
-        "korean": "배출권"
+        "global": "emissions trading",
+        "korean": "배출권의 할당 및 거래"
       },
       {
-        "global": "cap",
-        "korean": "할당"
+        "global": "allowances free",
+        "korean": "무상"
       },
       {
         "global": "greenhouse gas",
@@ -492,16 +484,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "payment initiation",
-        "korean": "신용정보"
-      },
-      {
         "global": "account information",
-        "korean": "본인신용정보"
-      },
-      {
-        "global": "third-party providers",
-        "korean": "마이데이터"
+        "korean": "신용정보"
       }
     ]
   },
@@ -510,12 +494,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "dose limitation",
-        "korean": "선량"
+        "global": "as low as reasonable",
+        "korean": "합리적으로 낮게"
       },
       {
-        "global": "radiological protection",
-        "korean": "원자력안전"
+        "global": "doses must stay within limits",
+        "korean": "선량한도"
+      },
+      {
+        "global": "exposure",
+        "korean": "피폭"
       }
     ]
   },
@@ -526,10 +514,6 @@
       {
         "global": "occupational safety and health",
         "korean": "산업안전보건"
-      },
-      {
-        "global": "national policy",
-        "korean": "안전보건조치"
       }
     ]
   },
@@ -539,15 +523,7 @@
     "matchedConcepts": [
       {
         "global": "Ballast Water",
-        "korean": "평형수"
-      },
-      {
-        "global": "ships",
-        "korean": "선박"
-      },
-      {
-        "global": "management",
-        "korean": "관리"
+        "korean": "선박평형수"
       }
     ]
   },
@@ -556,16 +532,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Polar Code",
-        "korean": "극지"
-      },
-      {
-        "global": "polar waters",
-        "korean": "극지활동"
-      },
-      {
-        "global": "ships operating",
-        "korean": "쇄빙선"
+        "global": "Arctic",
+        "korean": "북극항로"
       }
     ]
   },
@@ -574,16 +542,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "suitability",
-        "korean": "적합성"
+        "global": "suitable products",
+        "korean": "적합"
       },
       {
-        "global": "investment firms",
-        "korean": "금융소비자"
+        "global": "finances",
+        "korean": "재산상황"
       },
       {
-        "global": "disclosure",
-        "korean": "설명"
+        "global": "goals",
+        "korean": "목적"
       }
     ]
   },
@@ -613,16 +581,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "corporate governance",
-        "korean": "상법"
-      },
-      {
-        "global": "board independence",
+        "global": "independent members",
         "korean": "독립이사"
       },
       {
-        "global": "shareholder rights",
-        "korean": "주주"
+        "global": "nominations",
+        "korean": "후보추천위원회"
       }
     ]
   },
@@ -663,16 +627,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Persistent Organic Pollutants",
+        "global": "persistent organic pollutants",
         "korean": "잔류성오염물질"
       },
       {
-        "global": "Stockholm Convention",
-        "korean": "관리법"
+        "global": "eliminate or restrict",
+        "korean": "금지하거나 제한"
       },
       {
-        "global": "eliminate",
-        "korean": "금지"
+        "global": "dioxins",
+        "korean": "다이옥신"
       }
     ]
   },
@@ -735,16 +699,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Government Procurement",
-        "korean": "계약"
+        "global": "Government Procurement Agreement",
+        "korean": "개정 협정"
       },
       {
-        "global": "international tendering",
-        "korean": "입찰"
+        "global": "government contracts",
+        "korean": "국가를 당사자로 하는 계약"
       },
       {
-        "global": "Agreement",
-        "korean": "국가를 당사자로 하는"
+        "global": "above set values",
+        "korean": "기준금액"
       }
     ]
   },
@@ -757,28 +721,8 @@
         "korean": "바젤협약"
       },
       {
-        "global": "transboundary movements",
-        "korean": "국가 간 이동"
-      },
-      {
-        "global": "hazardous wastes",
-        "korean": "유해폐기물"
-      },
-      {
-        "global": "Basel Convention / transboundary movements of hazardous wastes",
-        "korean": "바젤협약 / 폐기물의 국가간 이동"
-      },
-      {
-        "global": "prior informed consent (PIC) procedure",
-        "korean": "사전통보승인(PIC) / 수출입 허가"
-      },
-      {
-        "global": "environmentally sound management (ESM)",
-        "korean": "환경적으로 건전한 관리 / 운송·처리 기준"
-      },
-      {
-        "global": "Ban Amendment / prohibition of hazardous waste exports",
-        "korean": "금지수정안 / 유해폐기물 수출 금지"
+        "global": "movement of hazardous wastes between countries",
+        "korean": "폐기물의 국가 간 이동"
       }
     ]
   },
@@ -805,28 +749,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "torture",
-        "korean": "고문"
-      },
-      {
-        "global": "cruel, inhuman or degrading treatment",
-        "korean": "가혹행위"
-      },
-      {
-        "global": "Convention against Torture",
-        "korean": "형의 집행"
-      },
-      {
-        "global": "convention against torture",
-        "korean": "고문방지협약"
-      },
-      {
-        "global": "criminalize torture",
-        "korean": "고문죄"
-      },
-      {
-        "global": "CAT",
-        "korean": "CAT"
+        "global": "places of detention",
+        "korean": "수용자"
       }
     ]
   },
@@ -835,16 +759,16 @@
     "verified": true,
     "matchedConcepts": [
       {
+        "global": "CITES",
+        "korean": "멸종위기종국제거래협약"
+      },
+      {
         "global": "endangered species",
-        "korean": "야생생물"
+        "korean": "국제적 멸종위기종"
       },
       {
         "global": "international trade",
-        "korean": "국제적"
-      },
-      {
-        "global": "CITES",
-        "korean": "멸종위기종"
+        "korean": "수출하거나 수입"
       }
     ]
   },
@@ -853,16 +777,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Port State Measures",
-        "korean": "원양산업"
-      },
-      {
         "global": "illegal, unreported and unregulated fishing",
-        "korean": "어업"
+        "korean": "불법·비보고·비규제 어업"
       },
       {
-        "global": "port",
-        "korean": "항만"
+        "global": "controls in port",
+        "korean": "항만 이용도 제한"
       }
     ]
   },
@@ -889,16 +809,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Child Abduction",
-        "korean": "아동탈취"
-      },
-      {
-        "global": "return of the child",
-        "korean": "반환"
-      },
-      {
         "global": "Hague Convention",
         "korean": "헤이그"
+      },
+      {
+        "global": "child abduction",
+        "korean": "아동탈취"
       }
     ]
   },
@@ -907,16 +823,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Standards and Recommended Practices",
-        "korean": "국제민간항공"
+        "global": "state safety programme",
+        "korean": "항공안전프로그램"
       },
       {
-        "global": "aviation safety",
-        "korean": "항공안전"
-      },
-      {
-        "global": "Chicago Convention",
-        "korean": "협약"
+        "global": "safety management systems",
+        "korean": "항공안전관리시스템"
       }
     ]
   },
@@ -958,16 +870,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Global Anti-Base Erosion",
+        "global": "global minimum tax",
         "korean": "글로벌최저한세"
       },
       {
-        "global": "Pillar Two",
-        "korean": "국제조세조정"
+        "global": "minimum rate",
+        "korean": "최저한세율"
       },
       {
-        "global": "minimum tax",
-        "korean": "과세"
+        "global": "large group",
+        "korean": "다국적기업그룹"
       }
     ]
   },
@@ -976,28 +888,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Outer Space Treaty",
-        "korean": "우주개발"
-      },
-      {
-        "global": "peaceful use",
-        "korean": "인공우주물체"
+        "global": "damage caused by space objects",
+        "korean": "우주사고의 손해배상"
       },
       {
         "global": "registration",
-        "korean": "등록"
-      },
-      {
-        "global": "Outer Space Treaty (1967)",
-        "korean": "우주개발 진흥법 (2005년 제정)"
-      },
-      {
-        "global": "state responsibility for space activities",
-        "korean": "우주항공청(KASA) 설립"
-      },
-      {
-        "global": "peaceful use of outer space",
-        "korean": "민간 우주산업 육성 체계"
+        "korean": "우주물체를 등록"
       }
     ]
   },
@@ -1006,16 +902,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Ramsar Convention",
+        "global": "wetlands",
         "korean": "습지"
       },
       {
-        "global": "wetlands",
-        "korean": "습지보전"
-      },
-      {
-        "global": "international importance",
-        "korean": "국제협약"
+        "global": "protected sites",
+        "korean": "습지보호지역"
       }
     ]
   },
@@ -1044,30 +936,6 @@
       {
         "global": "Cross-Border Insolvency",
         "korean": "국제도산"
-      },
-      {
-        "global": "Model Law",
-        "korean": "제628조"
-      },
-      {
-        "global": "foreign proceedings",
-        "korean": "외국도산"
-      },
-      {
-        "global": "recognition of foreign insolvency proceedings",
-        "korean": "외국도산절차의 승인"
-      },
-      {
-        "global": "access of foreign representatives",
-        "korean": "외국관재인의 법적 지위"
-      },
-      {
-        "global": "coordination of concurrent proceedings",
-        "korean": "국내·외 도산절차의 병행 조정"
-      },
-      {
-        "global": "protection of creditors' interests",
-        "korean": "채권자 이익 보호"
       }
     ]
   },
@@ -1076,16 +944,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Transnational Organized Crime",
-        "korean": "인신매매"
+        "global": "Convention against Transnational Organized Crime",
+        "korean": "국제연합국제조직범죄방지협약"
       },
       {
-        "global": "Palermo",
-        "korean": "방지"
-      },
-      {
-        "global": "trafficking",
-        "korean": "피해자보호"
+        "global": "organized crime",
+        "korean": "범죄를 목적으로 단체나 집단"
       }
     ]
   },
@@ -1098,12 +962,12 @@
         "korean": "식물신품종"
       },
       {
-        "global": "UPOV",
-        "korean": "품종"
+        "global": "new, distinct, uniform and stable",
+        "korean": "신규성, 구별성, 균일성, 안정성"
       },
       {
-        "global": "breeder's rights",
-        "korean": "보호"
+        "global": "exclusive rights",
+        "korean": "독점적 권리"
       }
     ]
   },
@@ -1112,16 +976,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Arms Trade Treaty",
-        "korean": "대외무역법"
-      },
-      {
-        "global": "conventional arms",
+        "global": "trade in conventional arms",
         "korean": "전략물자"
-      },
-      {
-        "global": "export",
-        "korean": "수출허가"
       }
     ]
   },
@@ -1130,32 +986,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "refugees",
-        "korean": "난민"
-      },
-      {
         "global": "1951 Convention",
-        "korean": "협약"
+        "korean": "1951년 난민협약"
       },
       {
-        "global": "status",
-        "korean": "인정"
-      },
-      {
-        "global": "1951 Refugee Convention",
-        "korean": "난민법 난민협약 이행"
-      },
-      {
-        "global": "non-refoulement principle",
-        "korean": "강제송환금지 원칙 법제화"
-      },
-      {
-        "global": "Global Compact on Refugees (2018)",
-        "korean": "글로벌 난민 컴팩트 국가行动计划"
-      },
-      {
-        "global": "refugee status determination",
-        "korean": "난민 인정 절차"
+        "global": "Status of Refugees",
+        "korean": "난민의 지위"
       }
     ]
   },
@@ -1558,16 +1394,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "HACCP seven principles",
-        "korean": "HACCP 7원칙"
+        "global": "food safety hazards",
+        "korean": "식품의 위해요소"
       },
       {
-        "global": "hazard analysis / CCP",
-        "korean": "HACCP 의무적용 대상 식품군"
-      },
-      {
-        "global": "verification and record-keeping",
-        "korean": "인증기준 및 유효기간"
+        "global": "finding and controlling",
+        "korean": "중점적으로 관리하는 기준"
       }
     ]
   },
@@ -1644,12 +1476,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "1.5°C climate action plan",
-        "korean": "C40 1.5°C 기후행동계획 부합"
-      },
-      {
-        "global": "mitigation and adaptation",
-        "korean": "2050 탄소중립 목표"
+        "global": "climate change",
+        "korean": "기후위기"
       }
     ]
   },

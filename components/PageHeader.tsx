@@ -12,10 +12,10 @@ export default function PageHeader({
   lang,
   children,
 }: {
-  crumb: string;
+  crumb: ReactNode;
   /** A level between Home and this page. */
-  parent?: { href: string; label: string };
-  title: string;
+  parent?: { href: string; label: ReactNode };
+  title: ReactNode;
   lang?: string;
   children?: ReactNode;
 }) {

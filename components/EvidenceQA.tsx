@@ -5,7 +5,7 @@ import { useState } from 'react';
 import { useLocale } from '@/lib/locale-context';
 import type { EnrichedPattern } from '@/lib/pattern-enrichment';
 import { archiveMatchQuality } from '@/lib/echo-categories';
-import { EVIDENCE_LABELS } from '@/lib/confidence-tier';
+import { ALTERNATIVE_KO, EVIDENCE_LABELS } from '@/lib/confidence-tier';
 import { YEAR_BASIS_LABELS } from '@/lib/echo-timeline';
 import TierBadge from '@/components/TierBadge';
 
@@ -258,7 +258,7 @@ export default function EvidenceQA({ pattern, verificationNotes, globalArchived,
             <div>
               <p className="text-ink-500 mb-1">{isEnglish ? 'Could also be' : '다른 가능성'}</p>
               <ul className="space-y-1 text-ink-400 list-disc list-inside">
-                {sc.alternativeExplanations.map((alt, i) => <li key={i}>{alt}</li>)}
+                {sc.alternativeExplanations.map((alt, i) => <li key={i}>{isEnglish ? alt : ALTERNATIVE_KO[alt] ?? alt}</li>)}
               </ul>
             </div>
           )}

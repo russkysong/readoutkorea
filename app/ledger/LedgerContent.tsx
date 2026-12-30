@@ -275,7 +275,7 @@ export default function LedgerContent({
             <li key={i} className="h-16 border-b border-ink-800" aria-hidden />
           ))}
           {topEchoes.map((p, i) => {
-            const { left, right, agency } = facingTitle(p);
+            const { left, right, agency } = facingTitle(p, isEnglish);
             return (
               <li key={p.id} className="border-b border-ink-800">
                 <Link href={`/pattern/${p.id}`} className="group grid grid-cols-[2rem_minmax(0,1fr)] gap-x-2 gap-y-0.5 py-4 lg:grid-cols-[2rem_minmax(0,1fr)_minmax(0,1fr)_8rem]">
@@ -382,7 +382,7 @@ export default function LedgerContent({
                 <tr className="border-b border-ink-700 text-left text-ink-500">
                   <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Group and an example' : '묶음과 예시'}</th>
                   <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
-                  <th scope="col" className="px-2 py-2 text-right font-normal">Tier A</th>
+                  <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Tier A' : 'A등급'}</th>
                   <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Mostly from' : '주요 출처'}</th>
                   <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'Earliest text' : '최초 문구'}</th>
                 </tr>
@@ -485,7 +485,7 @@ export default function LedgerContent({
                   <tr className="border-b border-ink-700 text-left text-ink-500">
                     <th scope="col" className="py-2 pr-4 font-normal">{isEnglish ? 'Global body' : '국제기구'}</th>
                     <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Patterns' : '패턴'}</th>
-                    <th scope="col" className="px-2 py-2 text-right font-normal">Tier A</th>
+                    <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Tier A' : 'A등급'}</th>
                     <th scope="col" className="px-2 py-2 text-right font-normal">{isEnglish ? 'Earliest' : '최초'}</th>
                     <th scope="col" className="px-2 py-2 font-normal">{isEnglish ? 'International programs' : '국제 프로그램'}</th>
                     <th scope="col" className="py-2 pl-2 font-normal">{isEnglish ? 'Korean go-betweens' : '중간에서 이어 준 한국 기관'}</th>

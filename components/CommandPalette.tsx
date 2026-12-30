@@ -36,7 +36,7 @@ type ResultItem = {
 };
 
 // Every page stays reachable from search, including those outside the six-entry menu.
-const PAGE_ROUTES = [...NAV, { href: '/#matrix', label: 'Ten networks' }, ...OTHER_PAGES, ...DICTIONARY_PAGES];
+const PAGE_ROUTES = [...NAV, { href: '/#matrix', label: 'Ten networks', labelKo: '10개 네트워크' }, ...OTHER_PAGES, ...DICTIONARY_PAGES];
 
 function buildIndex(isEnglish: boolean, patternList: PatternListItem[]): ResultItem[] {
   const results: ResultItem[] = [];
@@ -69,11 +69,11 @@ function buildIndex(isEnglish: boolean, patternList: PatternListItem[]): ResultI
     results.push({
       id: `page-${pg.href}`,
       type: 'page',
-      title: pg.label,
-      subtitle: 'note' in pg ? pg.note : undefined,
+      title: isEnglish ? pg.label : pg.labelKo,
+      subtitle: 'note' in pg ? (isEnglish ? pg.note : pg.noteKo) : undefined,
       href: pg.href,
       icon: <ArrowRight className="w-4 h-4" />,
-      keywords: `${pg.label} ${'note' in pg ? pg.note : ''} ${pg.href}`.toLowerCase(),
+      keywords: `${pg.label} ${pg.labelKo} ${'note' in pg ? `${pg.note} ${pg.noteKo}` : ''} ${pg.href}`.toLowerCase(),
     });
   }
 
