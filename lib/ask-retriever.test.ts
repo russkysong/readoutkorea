@@ -27,12 +27,12 @@ const RETRIEVAL_EVALS: [string, string[]][] = [
   ['What is the networked global governance matrix pattern?', ['matrix-1']],
   ['Why is the semiconductor supply chain sovereignty pattern linked to Korea?', ['nk-semiconductor-1']],
   ['Why is the NGFS climate stress testing pattern linked to the Bank of Korea?', ['climate-002', 'climate-001']],
-  ['Why are ILO core conventions linked to Korean labor law?', ['ilo-labor-1']],
+  ['Why are ILO core conventions linked to Korean labor law?', ['ilo-labor-1', 'ilo-core-conventions-1']],
   ['Why is the OECD PISA pattern linked to Korean education reform?', ['pisa-education-1']],
   ['Why is the EU deforestation regulation pattern linked to Korea?', ['eudr-deforestation-1']],
   ['Why is the semiconductor supply chain sovereignty pattern linked to Korea?', ['nk-semiconductor-1']],
   ['What is weak in the WTO dispute settlement pattern?', ['wto-dispute-settlement-1']],
-  ['Why is the OPCW chemical weapons convention pattern linked to Korea?', ['opcw-cwc-1', 'opcw-cwc-industry-1']],
+  ['Why is the OPCW chemical weapons convention pattern linked to Korea?', ['opcw-cwc-1', 'opcw-cwc-industry-1', 'opcw-cwc-assistance-2']],
   ['What is weak or unverifiable in the NATO partnership pattern?', ['nato-partnership-1']],
 ];
 

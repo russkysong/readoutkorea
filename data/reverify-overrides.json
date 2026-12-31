@@ -4,8 +4,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "COVID-19",
-        "korean": "질병관리청"
+        "global": "emergency",
+        "korean": "위기상황"
       }
     ]
   },
@@ -14,12 +14,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "tabletop exercise",
-        "korean": "질병관리청"
-      },
-      {
-        "global": "100 Days Mission",
-        "korean": "질병관리청"
+        "global": "pandemic",
+        "korean": "감염병"
       }
     ]
   },
@@ -28,12 +24,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "ISSB",
-        "korean": "ESG"
-      },
-      {
-        "global": "TCFD",
-        "korean": "ESG"
+        "global": "report on sustainability",
+        "korean": "공시"
       }
     ]
   },
@@ -42,64 +34,46 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "universal health coverage",
-        "korean": "국민건강보험공단"
+        "global": "health care",
+        "korean": "보험급여"
       }
     ]
   },
   "state-planning-1": {
     "confidence": 45,
     "verified": true,
-    "matchedConcepts": [
-      {
-        "global": "industrial policy",
-        "korean": "기획재정부"
-      },
-      {
-        "global": "role of the state",
-        "korean": "한국개발연구원"
-      }
-    ]
+    "matchedConcepts": []
   },
   "nk-semiconductor-1": {
     "confidence": 34,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "export controls",
-        "korean": "수출 통제"
+        "global": "license is needed",
+        "korean": "수출허가"
       },
       {
-        "global": "Semiconductors",
-        "korean": "반도체"
+        "global": "export",
+        "korean": "수출"
       }
     ]
   },
   "matrix-1": {
     "confidence": 58,
     "verified": true,
-    "matchedConcepts": [
-      {
-        "global": "human rights governance networks",
-        "korean": "NHRCK"
-      }
-    ]
+    "matchedConcepts": []
   },
   "ai-framework-1": {
     "confidence": 86,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "AI Basic Act",
-        "korean": "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법"
+        "global": "mark the results",
+        "korean": "표시"
       },
       {
-        "global": "takes effect January 2026",
-        "korean": "2026.01.22 시행"
-      },
-      {
-        "global": "risk-based classification",
-        "korean": "고영향 AI"
+        "global": "AI",
+        "korean": "인공지능"
       }
     ]
   },
@@ -139,12 +113,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Carbon Border Adjustment Mechanism",
-        "korean": "기후에너지환경부"
-      },
-      {
-        "global": "definitive period 1 January 2026",
-        "korean": "CBAM 대응"
+        "global": "carbon",
+        "korean": "탄소"
       }
     ]
   },
@@ -153,8 +123,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "ISSB",
-        "korean": "금융위원회"
+        "global": "company reports",
+        "korean": "공시"
       }
     ]
   },
@@ -163,12 +133,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "deep fake",
-        "korean": "인공지능기본법"
-      },
-      {
-        "global": "disclose artificially generated",
-        "korean": "라벨링 의무"
+        "global": "deepfakes",
+        "korean": "딥페이크"
       }
     ]
   },
@@ -177,8 +143,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "digital identification (DPI)",
-        "korean": "KOMSCO Mobile ID (K-DID)"
+        "global": "digital",
+        "korean": "모바일"
+      },
+      {
+        "global": "secure",
+        "korean": "암호화"
       }
     ]
   },
@@ -187,11 +157,7 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "greenwashing",
-        "korean": "기후에너지환경부"
-      },
-      {
-        "global": "environmentally sustainable",
+        "global": "green",
         "korean": "녹색"
       }
     ]
@@ -201,16 +167,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "artificial intelligence",
-        "korean": "인공지능"
+        "global": "images",
+        "korean": "이미지"
       },
       {
-        "global": "high-risk",
-        "korean": "고영향"
-      },
-      {
-        "global": "generative",
-        "korean": "생성형"
+        "global": "marked",
+        "korean": "표시"
       }
     ]
   },
@@ -240,12 +202,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "gatekeeper",
-        "korean": "공정거래위원회"
-      },
-      {
-        "global": "data portability",
-        "korean": "플랫폼"
+        "global": "gatekeepers",
+        "korean": "시장지배적사업자"
       }
     ]
   },
@@ -268,12 +226,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "core conventions",
-        "korean": "고용노동부"
+        "global": "International Labour Organization",
+        "korean": "국제노동기구"
       },
       {
-        "global": "collective bargaining",
-        "korean": "노동"
+        "global": "conventions",
+        "korean": "협약"
+      },
+      {
+        "global": "ratify",
+        "korean": "비준"
       }
     ]
   },
@@ -282,12 +244,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Framework Convention on Tobacco Control",
-        "korean": "보건복지부"
-      },
-      {
-        "global": "tobacco control",
-        "korean": "금연"
+        "global": "tobacco",
+        "korean": "담배"
       }
     ]
   },
@@ -310,12 +268,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "CHIPS",
-        "korean": "반도체"
-      },
-      {
         "global": "semiconductor",
-        "korean": "산업통상자원부"
+        "korean": "반도체"
       }
     ]
   },
@@ -374,15 +328,11 @@
     "matchedConcepts": [
       {
         "global": "REACH",
-        "korean": "화학물질"
-      },
-      {
-        "global": "registration",
-        "korean": "등록"
+        "korean": "REACH"
       },
       {
         "global": "chemical substances",
-        "korean": "유해성"
+        "korean": "화학물질"
       }
     ]
   },
@@ -522,8 +472,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Ballast Water",
+        "global": "ballast water",
         "korean": "선박평형수"
+      },
+      {
+        "global": "convention",
+        "korean": "협약"
       }
     ]
   },
@@ -599,10 +553,6 @@
         "korean": "장기요양"
       },
       {
-        "global": "quality",
-        "korean": "등급"
-      },
-      {
         "global": "older people",
         "korean": "노인"
       }
@@ -614,11 +564,7 @@
     "matchedConcepts": [
       {
         "global": "Multinational Enterprises",
-        "korean": "NCP"
-      },
-      {
-        "global": "responsible business conduct",
-        "korean": "국내연락사무소"
+        "korean": "다국적기업"
       }
     ]
   },
@@ -682,15 +628,15 @@
     "matchedConcepts": [
       {
         "global": "palliative care",
-        "korean": "호스피스"
-      },
-      {
-        "global": "hospice",
         "korean": "완화의료"
       },
       {
-        "global": "end of life",
-        "korean": "임종"
+        "global": "physical, psychosocial and spiritual",
+        "korean": "신체적, 심리사회적, 영적"
+      },
+      {
+        "global": "pain",
+        "korean": "통증"
       }
     ]
   },
@@ -791,16 +737,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Apostille Convention",
+        "global": "Apostille",
         "korean": "아포스티유"
       },
       {
-        "global": "legalisation",
-        "korean": "공문서"
-      },
-      {
         "global": "public documents",
-        "korean": "본부영사확인서"
+        "korean": "공문서"
       }
     ]
   },
@@ -916,16 +858,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "disaster risk reduction",
+        "global": "disasters",
         "korean": "재난"
       },
       {
-        "global": "Sendai Framework",
-        "korean": "안전관리"
-      },
-      {
-        "global": "resilience",
-        "korean": "기본계획"
+        "global": "national targets",
+        "korean": "국가안전관리기본계획"
       }
     ]
   },
@@ -976,8 +914,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "trade in conventional arms",
-        "korean": "전략물자"
+        "global": "Arms Trade Treaty",
+        "korean": "무기거래조약"
       }
     ]
   },
@@ -1000,16 +938,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Amount A of Pillar One",
-        "korean": "Pillar One"
-      },
-      {
-        "global": "reallocation of taxing rights",
-        "korean": "과세권"
-      },
-      {
-        "global": "digital service taxes",
-        "korean": "디지털세"
+        "global": "tax",
+        "korean": "세금"
       }
     ]
   },
@@ -1039,16 +969,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Programme for International Student Assessment (PISA)",
-        "korean": "PISA"
-      },
-      {
-        "global": "reading, mathematics and science",
-        "korean": "교육개혁"
-      },
-      {
-        "global": "student assessment",
-        "korean": "학교혁신"
+        "global": "students",
+        "korean": "교육"
       }
     ]
   },
@@ -1057,16 +979,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Protection and Promotion of the Diversity of Cultural Expressions",
-        "korean": "K-콘텐츠"
-      },
-      {
-        "global": "Cinema/Audiovisual",
-        "korean": "문화 수출"
-      },
-      {
         "global": "cultural diversity",
-        "korean": "한류"
+        "korean": "문화다양성"
+      },
+      {
+        "global": "UNESCO",
+        "korean": "유네스코"
+      },
+      {
+        "global": "protect and promote",
+        "korean": "보호하고 증진"
       }
     ]
   },
@@ -1075,16 +997,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "improving working conditions in platform work",
-        "korean": "플랫폼 종사자"
-      },
-      {
         "global": "platform work",
-        "korean": "특수고용"
-      },
-      {
-        "global": "presumption of employment",
-        "korean": "근로자성"
+        "korean": "온라인 플랫폼을 통해 일"
       }
     ]
   },
@@ -1094,15 +1008,7 @@
     "matchedConcepts": [
       {
         "global": "press freedom",
-        "korean": "언론 자유"
-      },
-      {
-        "global": "media",
-        "korean": "방송"
-      },
-      {
-        "global": "licensing",
-        "korean": "방송 허가"
+        "korean": "자유와 독립"
       }
     ]
   },
@@ -1111,16 +1017,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "rule of law",
-        "korean": "검찰청"
+        "global": "independent",
+        "korean": "독립"
       },
       {
-        "global": "judicial independence",
-        "korean": "검찰"
-      },
-      {
-        "global": "prosecution",
-        "korean": "검찰권"
+        "global": "court",
+        "korean": "재판"
       }
     ]
   },
@@ -1129,20 +1031,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "CORSIA / carbon offsetting and reduction for international aviation",
-        "korean": "CORSIA / 국제항공 탄소상쇄·감축제도"
+        "global": "offset",
+        "korean": "상쇄"
       },
       {
-        "global": "monitoring, reporting, verification (MRV) of emissions",
-        "korean": "온실가스 배출량 모니터링·보고·검증(MRV)"
-      },
-      {
-        "global": "offset CO2 growth above 2019 levels",
-        "korean": "2019년 수준 이상 CO2 배출 증가분 상쇄"
-      },
-      {
-        "global": "eligible emission units / market-based measure",
-        "korean": "적격 배출권 / 배출권 거래·상쇄 의무"
+        "global": "emissions",
+        "korean": "배출량"
       }
     ]
   },
@@ -1169,20 +1063,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "arsenic guideline 10 μg/L",
-        "korean": "비소 최대허용농도 0.01 mg/L (10 μg/L)"
+        "global": "standards",
+        "korean": "기준"
       },
       {
-        "global": "lead guideline 10 μg/L",
-        "korean": "납 최대허용농도 0.01 mg/L (10 μg/L)"
-      },
-      {
-        "global": "E. coli not detectable in 100 mL",
-        "korean": "총대장균군 불검출 (100 mL 기준)"
-      },
-      {
-        "global": "Water Safety Plan framework",
-        "korean": "물안전계획(WSP) 도입 및 운영지침"
+        "global": "drinking water",
+        "korean": "수돗물"
       }
     ]
   },
@@ -1242,12 +1128,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "independent energy regulator",
-        "korean": "전기위원회 / KOREC"
+        "global": "regulator",
+        "korean": "전기위원회"
       },
       {
-        "global": "electricity, gas and hydrogen markets",
-        "korean": "전력시장 규제(전기사업법)"
+        "global": "electricity",
+        "korean": "전기"
       }
     ]
   },
@@ -1256,12 +1142,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "public acceptance of energy projects",
-        "korean": "주민 수용성 확보"
-      },
-      {
-        "global": "national strategy",
-        "korean": "탄소중립 기본계획(공정한 전환)"
+        "global": "local communities",
+        "korean": "주민"
       }
     ]
   },
@@ -1270,44 +1152,23 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "strategic spatial planning",
-        "korean": "국토종합계획"
-      },
-      {
-        "global": "energy infrastructure siting",
-        "korean": "계획입지 제도"
+        "global": "land",
+        "korean": "국토계획"
       }
     ]
   },
   "iea-oil-stockpiling-1": {
     "confidence": 65,
     "verified": true,
-    "matchedConcepts": [
-      {
-        "global": "emergency oil reserves (90 days)",
-        "korean": "석유비축 의무"
-      },
-      {
-        "global": "stockpiling obligation",
-        "korean": "석유및석유대체연료사업법"
-      }
-    ]
+    "matchedConcepts": []
   },
   "iea-energy-efficiency-1": {
     "confidence": 60,
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "energy efficiency standards",
-        "korean": "에너지 효율 목표제"
-      },
-      {
-        "global": "buildings energy efficiency",
-        "korean": "건축물 에너지 효율 등급제"
-      },
-      {
-        "global": "high-efficiency equipment",
-        "korean": "고효율 기자재 인증"
+        "global": "Energy",
+        "korean": "에너지"
       }
     ]
   },
@@ -1316,12 +1177,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "dispute settlement (DSU)",
-        "korean": "WTO 협정 이행 특별법"
-      },
-      {
-        "global": "trade dispute response",
-        "korean": "WTO 분쟁 대응(DS495)"
+        "global": "World Trade Organization",
+        "korean": "세계무역기구"
       }
     ]
   },
@@ -1362,12 +1219,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "conventional arms trade control",
-        "korean": "방산물자 수출통제"
-      },
-      {
-        "global": "export control standards",
-        "korean": "방위사업법·대외무역법"
+        "global": "Arms Trade Treaty",
+        "korean": "무기거래조약"
       }
     ]
   },
@@ -1376,16 +1229,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "plant genetic resources",
-        "korean": "식물유전자원 보존·관리"
-      },
-      {
-        "global": "access and benefit-sharing (ABS)",
-        "korean": "접근 및 이익공유(ABS)"
-      },
-      {
-        "global": "multilateral system (ITPGRFA)",
-        "korean": "종자산업법 / 농수산생명자원법"
+        "global": "food crops",
+        "korean": "농업생명자원"
       }
     ]
   },
@@ -1408,16 +1253,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "UDI-DI / UDI-PI",
-        "korean": "UDI 코드 구성체계"
+        "global": "medical device",
+        "korean": "의료기기"
       },
       {
-        "global": "labeling (HRI / AIDC)",
-        "korean": "표시방법(HRI·AIDC)"
-      },
-      {
-        "global": "GUDID registration",
-        "korean": "IMDIS 등록 의무"
+        "global": "code",
+        "korean": "코드"
       }
     ]
   },
@@ -1426,12 +1267,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "environmental management system",
-        "korean": "환경경영시스템"
+        "global": "ISO 14001",
+        "korean": "ISO 14000"
       },
       {
-        "global": "ISO 14001:2015 requirements",
-        "korean": "KS I 14001:2016 국내표준 채택"
+        "global": "manages its effect on the environment",
+        "korean": "환경경영체제"
       }
     ]
   },
@@ -1440,16 +1281,16 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "regulatory impact analysis (RIA)",
-        "korean": "규제영향분석(RIA)"
+        "global": "regulation",
+        "korean": "규제"
       },
       {
-        "global": "ex-post evaluation",
-        "korean": "규제일몰제"
+        "global": "benefits",
+        "korean": "편익"
       },
       {
-        "global": "stakeholder engagement",
-        "korean": "규제개혁신문고"
+        "global": "costs",
+        "korean": "비용"
       }
     ]
   },
@@ -1458,16 +1299,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "four pillars of food security",
-        "korean": "FAO 4대 축(식량안보 기본법 반영)"
+        "global": "food",
+        "korean": "식품"
       },
       {
-        "global": "national food security policy",
-        "korean": "식량안보 기본계획"
-      },
-      {
-        "global": "food self-sufficiency",
-        "korean": "식량자급률 목표 설정"
+        "global": "everyone",
+        "korean": "모든 국민"
       }
     ]
   },
@@ -1476,8 +1313,8 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "climate change",
-        "korean": "기후위기"
+        "global": "big cities",
+        "korean": "특별시와 광역시"
       }
     ]
   },
@@ -1486,16 +1323,12 @@
     "verified": true,
     "matchedConcepts": [
       {
-        "global": "Carbon Intensity Indicator (CII)",
-        "korean": "선박운항탄소집약도지수(CII)"
+        "global": "International Maritime Organization",
+        "korean": "국제해사기구"
       },
       {
-        "global": "Energy Efficiency Existing Ship Index (EEXI)",
-        "korean": "선박에너지효율지수(EEXI)"
-      },
-      {
-        "global": "MARPOL Annex VI",
-        "korean": "해양환경관리법(MARPOL 부속서 VI 수용)"
+        "global": "shipping",
+        "korean": "선박"
       }
     ]
   },
@@ -1625,5 +1458,180 @@
       "해양수산부"
     ],
     "yearRange": "2009–2026"
+  },
+  "nk-provocation-1": {
+    "confidence": 45,
+    "verified": false,
+    "matchedConcepts": []
+  },
+  "nuclear-oscillation-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "nuclear science and technology",
+        "korean": "원자력"
+      }
+    ]
+  },
+  "gender-policy-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "gender equality",
+        "korean": "양성평등"
+      }
+    ]
+  },
+  "cybersecurity-1": {
+    "confidence": 45,
+    "verified": false,
+    "matchedConcepts": [
+      {
+        "global": "networks",
+        "korean": "정보통신망"
+      }
+    ]
+  },
+  "cbdc-stablecoin-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "digital money",
+        "korean": "전자적 화폐"
+      },
+      {
+        "global": "central banks",
+        "korean": "한국은행"
+      }
+    ]
+  },
+  "defense-rdp-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "defence",
+        "korean": "방위"
+      }
+    ]
+  },
+  "agriculture-gmo-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "Cartagena Protocol",
+        "korean": "카르타헤나 의정서"
+      },
+      {
+        "global": "living modified organisms",
+        "korean": "유전자변형생물체"
+      }
+    ]
+  },
+  "defense-nato-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "defence",
+        "korean": "방위"
+      }
+    ]
+  },
+  "agriculture-sps-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "food safety",
+        "korean": "수입식품의 안전"
+      }
+    ]
+  },
+  "aviation-icao-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "International Civil Aviation",
+        "korean": "국제민간항공"
+      },
+      {
+        "global": "safety plans",
+        "korean": "항공안전정책기본계획"
+      }
+    ]
+  },
+  "space-kasa-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "space",
+        "korean": "우주"
+      }
+    ]
+  },
+  "health-alcohol-1": {
+    "confidence": 45,
+    "verified": false,
+    "matchedConcepts": [
+      {
+        "global": "health warnings",
+        "korean": "경고"
+      }
+    ]
+  },
+  "energy-hydrogen-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "hydrogen",
+        "korean": "수소"
+      },
+      {
+        "global": "plan",
+        "korean": "기본계획"
+      }
+    ]
+  },
+  "consumer-safety-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "recall",
+        "korean": "거두어들이"
+      },
+      {
+        "global": "products",
+        "korean": "제품"
+      }
+    ]
+  },
+  "pharma-digital-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "medical devices",
+        "korean": "의료기기"
+      }
+    ]
+  },
+  "labor-ei-1": {
+    "confidence": 45,
+    "verified": true,
+    "matchedConcepts": [
+      {
+        "global": "out of work",
+        "korean": "일자리를 잃은"
+      }
+    ]
   }
 }

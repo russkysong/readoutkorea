@@ -22,7 +22,7 @@ describe('themeClusterStats', () => {
   it('records the tier-A census that matches the corpus', () => {
     const tierASum = summary.clusters.reduce((n, c) => n + c.tierA, 0);
     expect(tierASum).toBe(summary.tierAPatterns);
-    expect(tierASum).toBe(52);
+    expect(tierASum).toBe(130);
   });
 
   it('ranks clusters by size desc, then tier-A desc', () => {

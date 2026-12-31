@@ -6,6 +6,13 @@
   <description>Pattern and site changes for readoutkorea</description>
   <language>en</language>
   <item>
+    <title>Pattern pages rewritten and grades recalculated</title>
+    <link>https://readoutkorea.russkysong.com/changelog#2026-12-31</link>
+    <guid isPermaLink="false">readoutkorea-changelog-2026-12-31</guid>
+    <pubDate>2026-12-31T00:00:00+09:00</pubDate>
+    <description>&lt;ul&gt;&lt;li&gt;Most pattern pages now have short, plain summaries in English and Korean, written from the two sources&lt;/li&gt;&lt;li&gt;Quotes from Korean laws that name a global text raised grade A from 52 to 130 patterns&lt;/li&gt;&lt;li&gt;Patterns with no matched term now get grade D whatever their score, which moved D from 7 to 25&lt;/li&gt;&lt;li&gt;Korean years now show when the quoted article was first adopted or the law was last fully rewritten, so 141 patterns have the Korean text first&lt;/li&gt;&lt;li&gt;Saved copies were found for more sources; 72 patterns still lack one&lt;/li&gt;&lt;/ul&gt;</description>
+  </item>
+  <item>
     <title>Gallery lenses + trust pages</title>
     <link>https://readoutkorea.russkysong.com/changelog#2026-09-09</link>
     <guid isPermaLink="false">policyecho-changelog-2026-09-09-Gallery lenses + trust pages</guid>

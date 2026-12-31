@@ -46,16 +46,16 @@ describe('initiativeByFamily', () => {
     const un = initiativeByFamily(corpus).find((r) => r.family === 'UN');
     expect(un).toBeDefined();
     expect(un!.firstYear).toBe(1947);
-    expect(un!.globalFirst).toBe(108);
-    expect(un!.patternCount).toBe(116);
+    expect(un!.globalFirst).toBe(82);
+    expect(un!.patternCount).toBe(118);
   });
 
   it('separates Korea-first counts from global-first', () => {
     const rows = initiativeByFamily(corpus);
     const gf = rows.reduce((s, r) => s + r.globalFirst, 0);
     const kf = rows.reduce((s, r) => s + r.koreaFirst, 0);
-    expect(gf).toBe(476); // summariseGaps: global-first patterns
-    expect(kf).toBe(40);  // summariseGaps: Korea-first patterns
+    expect(gf).toBe(388); // summariseGaps: global-first patterns
+    expect(kf).toBe(141);  // summariseGaps: Korea-first patterns
   });
 });
 
@@ -88,15 +88,15 @@ describe('topicInitiators', () => {
     const rows = topicInitiators(corpus);
     expect(rows.length).toBe(569);
     const withInitiator = rows.filter((r) => r.initiator !== null);
-    expect(withInitiator.length).toBe(477);
-    const ai = rows.find((r) => r.topic === 'AI liability proposal → Product Liability Act article 6');
+    expect(withInitiator.length).toBe(465);
+    const ai = rows.find((r) => r.topic === 'EU proposal on AI liability → Presumed defects in the Korean product liability law');
     expect(ai?.initiatorFamily).toBe('EU');
   });
 
   it('reports korea-first topics and sorts by topic', () => {
     const rows = topicInitiators(corpus);
     const kf = rows.filter((r) => r.koreaFirst > 0);
-    expect(kf.length).toBe(40);
+    expect(kf.length).toBe(141);
     const topics = rows.map((r) => r.topic);
     expect(topics).toEqual([...topics].sort((a, b) => a.localeCompare(b)));
   });
@@ -105,9 +105,9 @@ describe('topicInitiators', () => {
 describe('corpusInitiative', () => {
   it('aggregates every derivation and counts undated patterns', () => {
     const c = corpusInitiative(corpus);
-    expect(c.initiators.length).toBe(15);
+    expect(c.initiators.length).toBe(14);
     expect(c.byCategory.length).toBe(14);
     expect(c.topicOrigins.length).toBe(569);
-    expect(c.undated).toBe(26); // temporal pack: 569 - 543 dated
+    expect(c.undated).toBe(20); // temporal pack: 569 - 549 dated
   });
 });

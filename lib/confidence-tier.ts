@@ -136,9 +136,9 @@ export function inferScorecardFromFields(params: {
 
   // Semantic
   let semantic: SemanticEvidence = 'none';
-  if (matchedConcepts.length >= 3 || confidence >= 80) semantic = 'strong';
-  else if (matchedConcepts.length >= 1 || confidence >= 50) semantic = 'moderate';
-  else if (confidence > 0) semantic = 'weak';
+  if (matchedConcepts.length === 0) semantic = 'none';
+  else if (matchedConcepts.length >= 3 || confidence >= 80) semantic = 'strong';
+  else semantic = 'moderate';
 
   // Temporal precedence. Prefer curated pack years; else parse date texts.
   // When both sides share one year_range, fall back to the span of years:

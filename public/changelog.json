@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Pattern pages rewritten and grades recalculated",
+    "items": [
+      "Most pattern pages now have short, plain summaries in English and Korean, written from the two sources",
+      "Quotes from Korean laws that name a global text raised grade A from 52 to 130 patterns",
+      "Patterns with no matched term now get grade D whatever their score, which moved D from 7 to 25",
+      "Korean years now show when the quoted article was first adopted or the law was last fully rewritten, so 141 patterns have the Korean text first",
+      "Saved copies were found for more sources; 72 patterns still lack one"
+    ]
+  },
+  {
     "date": "2026-09-09",
     "title": "Gallery lenses + trust pages",
     "items": [

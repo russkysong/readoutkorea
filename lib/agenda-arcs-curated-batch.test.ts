@@ -5,7 +5,7 @@ import { resolveAgendaArc } from '@/lib/derive-agenda-arc';
 describe('CURATED_AGENDA_ARCS batch', () => {
   it('covers the high-confidence promotion set', () => {
     expect(Object.keys(CURATED_AGENDA_ARCS).length).toBeGreaterThanOrEqual(20);
-    expect(CURATED_AGENDA_ARCS['fsb-crypto-1']?.stages.some((s) => s.kind === 'capability')).toBe(
+    expect(CURATED_AGENDA_ARCS['wada-abp-1']?.stages.some((s) => s.kind === 'capability')).toBe(
       true,
     );
   });

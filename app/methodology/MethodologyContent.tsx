@@ -76,7 +76,7 @@ export default function MethodologyContent({ stats }: { stats: GradeStats }) {
         <Test
           n={1}
           name={<T en="The wording" ko="표현" />}
-          checks={<T en="Do the two texts use matching terms? Three or more matched terms, or a high match score, count as strong; one or two count as moderate. The matched terms are listed on every pattern page, paired by letter. Patterns are found and drafted with AI, and AI helped to set these terms and scores." ko="두 문서가 일치하는 용어를 쓰는지 봅니다. 일치하는 용어가 3개 이상이거나 일치 점수가 높으면 강함, 1~2개면 중간입니다. 일치 용어는 패턴 페이지마다 같은 글자로 짝지어 보여 줍니다. 패턴은 AI로 찾고 초안을 썼으며, 이 용어와 점수를 정하는 데도 AI가 관여했습니다." />}
+          checks={<T en="Do the two texts use matching terms? Three or more matched terms count as strong, and so does a high match score with at least one matched term; otherwise one or two count as moderate. With no matched term, the pattern gets tier D. The matched terms are listed on every pattern page, paired by letter. Patterns are found and drafted with AI, and AI helped to set these terms and scores." ko="두 문서가 일치하는 용어를 쓰는지 봅니다. 일치하는 용어가 3개 이상이거나, 하나라도 있고 일치 점수가 높으면 강함입니다. 그 밖에 1~2개면 중간이고, 하나도 없으면 D등급입니다. 일치 용어는 패턴 페이지마다 같은 글자로 짝지어 보여 줍니다. 패턴은 AI로 찾고 초안을 썼으며, 이 용어와 점수를 정하는 데도 AI가 관여했습니다." />}
           limit={<T en="Matching words can come from a shared technical vocabulary, a common source, or translation habits. Wording alone never raises a pattern above tier C." ko="같은 말은 공통 전문 용어, 같은 출처, 번역 습관에서 나올 수도 있습니다. 표현만으로는 C등급을 넘지 못합니다." />}
         />
         <Test
@@ -87,11 +87,11 @@ export default function MethodologyContent({ stats }: { stats: GradeStats }) {
             <>
               <T
                 en={<>
-              The Korean year is often the year of the version now in force, not of first adoption: {stats.koreanYear2026} of the {stats.dated} patterns with both years have a Korean year of 2026. Each pattern page says which year it shows. So passing this test is easy, and a long gap does not mean Korea took that long. See the{' '}
+              The Korean year is usually the year the quoted article was first adopted, or the year the whole law was last rewritten. Each pattern page says which year it shows. An older Korean article may have been changed later to follow the global text, so Korea being earlier does not rule out influence. A long gap does not mean Korea took that long. See the{' '}
               <Link href="/tracker?view=timeline" className="text-link">timeline</Link>.
                 </>}
                 ko={<>
-                  한국 연도는 처음 도입한 해가 아니라 현재 시행 중인 버전의 해인 경우가 많습니다. 두 연도가 모두 있는 {stats.dated}건 가운데 {stats.koreanYear2026}건의 한국 연도가 2026년입니다. 어떤 연도인지는 패턴 페이지마다 적혀 있습니다. 그래서 이 검사는 통과하기 쉽고, 간격이 길다고 한국이 그만큼 오래 걸렸다는 뜻은 아닙니다. <Link href="/tracker?view=timeline" className="text-link">연표</Link>에서 볼 수 있습니다.
+                  한국 연도는 대개 인용한 조문이 처음 생긴 해이거나 법률 전체가 마지막으로 새로 쓰인 해입니다. 어떤 연도인지는 패턴 페이지마다 적혀 있습니다. 오래된 한국 조문이 나중에 글로벌 문서에 맞추어 바뀌었을 수 있으므로, 한국이 먼저라고 해서 영향이 없었다는 뜻은 아닙니다. 간격이 길다고 한국이 그만큼 오래 걸렸다는 뜻도 아닙니다. <Link href="/tracker?view=timeline" className="text-link">연표</Link>에서 볼 수 있습니다.
                 </>}
               />
             </>

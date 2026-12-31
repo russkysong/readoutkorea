@@ -37,7 +37,7 @@ describe('dictionary of borrowed words', () => {
   });
 
   it('keeps the figures the entries were written from', () => {
-    expect(countWord(/글로벌/)).toMatchObject({ law: 3, agency: 3 });
+    expect(countWord(/글로벌/)).toMatchObject({ law: 4, agency: 3 });
     const intl = countWord(/국제/);
     expect(intl.law + intl.agency).toBeGreaterThan(250);
   });

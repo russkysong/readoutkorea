@@ -100,8 +100,8 @@ export default async function DictionaryEntryPage({ params }: { params: Promise<
           </div>
           <p className="mt-4 max-w-[44rem] text-sm text-ink-500">
             <T
-              en={`Counted in ${size.law} passages from ${size.lawDocuments} laws and other legal texts, and ${size.agency} passages from ${size.agencyDocuments} agency documents, that readoutkorea quotes. They were chosen because they match a global text, so they are not a sample of all Korean policy writing. Our own summaries are not counted.`}
-              ko={`readoutkorea가 인용한 법령 ${size.lawDocuments}건의 구절 ${size.law}개와 기관 문서 ${size.agencyDocuments}건의 구절 ${size.agency}개에서 셌습니다. 글로벌 문서와 맞닿아 고른 구절이므로 한국 정책 문서 전체를 대표하지는 않습니다. 자체 요약은 세지 않았습니다.`}
+              en={`Counted in ${size.law} passages from ${size.lawDocuments} laws and other legal texts, and ${size.agency} passages from ${size.agencyDocuments} agency documents, that readoutkorea quotes or has quoted. They were chosen because they match a global text, so they are not a sample of all Korean policy writing. Our own summaries are not counted.`}
+              ko={`readoutkorea가 지금까지 인용한 법령 ${size.lawDocuments}건의 구절 ${size.law}개와 기관 문서 ${size.agencyDocuments}건의 구절 ${size.agency}개에서 셌습니다. 글로벌 문서와 맞닿아 고른 구절이므로 한국 정책 문서 전체를 대표하지는 않습니다. 자체 요약은 세지 않았습니다.`}
             />
           </p>
         </div>
@@ -144,8 +144,12 @@ export default async function DictionaryEntryPage({ params }: { params: Promise<
                   </p>
                   <p className="mt-1 text-sm text-ink-500">
                     <a href={p.url} target="_blank" rel="noopener noreferrer" className="text-link"><T {...e.source} /></a>
-                    {' · '}
-                    <Link href={`/pattern/${e.patternId}`} className="text-link"><T en="pattern" ko="패턴" /></Link>
+                    {p.patternIds.includes(e.patternId) && (
+                      <>
+                        {' · '}
+                        <Link href={`/pattern/${e.patternId}`} className="text-link"><T en="pattern" ko="패턴" /></Link>
+                      </>
+                    )}
                   </p>
                   <p data-text-status={status} className={`mt-0.5 text-sm text-ink-500 ${status === 'quotation' ? '' : 'italic'}`}>
                     <T {...TEXT_STATUS_LABEL[status]} />

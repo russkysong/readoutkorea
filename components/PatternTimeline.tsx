@@ -209,8 +209,8 @@ export function PatternTimeline() {
         </p>
         <p>
           {isEnglish
-            ? 'The gap runs between the two texts on record. The Korean year is often that of the version now in force, so a long gap does not mean Korea took that long to act.'
-            : '간격은 기록된 두 문서 사이의 햇수입니다. 한국 연도는 현행 버전의 연도인 경우가 많아, 간격이 길다고 도입에 그만큼 걸렸다는 뜻은 아닙니다.'}
+            ? 'The gap runs between the two texts on record. The Korean year is usually when the quoted article was first adopted or the whole law was last rewritten, so a long gap does not mean Korea took that long to act.'
+            : '간격은 기록된 두 문서 사이의 햇수입니다. 한국 연도는 대개 인용한 조문이 처음 생긴 해이거나 법률 전체가 마지막으로 새로 쓰인 해라서, 간격이 길다고 도입에 그만큼 걸렸다는 뜻은 아닙니다.'}
         </p>
         <p>
           {isEnglish

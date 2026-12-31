@@ -1,10 +1,12 @@
 /**
  * Borrowed English words in Korean policy writing, counted in the Korean
  * passages of the quote bank. Only passages taken from official sources are
- * counted; summaries in our own words are left out, because counting them would
+ * counted, including passages a pattern page used to quote
+ * (data/dictionary-passages.json); summaries in our own words are left out, because counting them would
  * measure readoutkorea's writing rather than the government's.
  */
 import quoteBankJson from '@/data/pattern-quote-bank.json';
+import earlierPassagesJson from '@/data/dictionary-passages.json';
 
 type Passage = { text: string; ref?: string; url: string; exact?: boolean };
 const quoteBank = quoteBankJson as unknown as Record<string, { global: Passage[]; korean: Passage[] }>;
@@ -52,6 +54,11 @@ function documentOf(url: string): string {
 
 export const officialPassages: OfficialPassage[] = (() => {
   const byText = new Map<string, OfficialPassage>();
+  const earlier = earlierPassagesJson as Passage[];
+  for (const p of earlier) {
+    const kind = sourceKind(p);
+    if (kind) byText.set(p.text, { ...p, kind, patternIds: [], document: documentOf(p.url) });
+  }
   for (const [id, entry] of Object.entries(quoteBank)) {
     for (const p of entry.korean) {
       const text = p.text.replace(/\s+/g, ' ').trim();
@@ -143,7 +150,7 @@ export const DICTIONARY: DictionaryWord[] = [
         noteKo: '이 자리에는 ‘국제’도 어울린다고 봅니다.',
       },
       {
-        patternId: 'icao-ltag-1',
+        patternId: 'icao-saf-1',
         excerpt: '국내 생산능력 , 해외 의무 수준 , 글로벌 시장 상황 등을 종합 고려하여',
         english: 'considering domestic capacity, overseas mandates and global market conditions',
         source: { en: 'Industry and Transport ministries, aviation fuel roadmap, 2025', ko: '산업통상자원부·국토교통부 SAF 로드맵, 2025' },
@@ -304,7 +311,8 @@ export const DICTIONARY: DictionaryWord[] = [
 
 export function passageFor(example: Example): OfficialPassage | undefined {
   const squash = (s: string) => s.replace(/\s+/g, ' ');
-  return officialPassages.find((p) => p.patternIds.includes(example.patternId) && p.text.includes(squash(example.excerpt)));
+  const found = officialPassages.filter((p) => p.text.includes(squash(example.excerpt)));
+  return found.find((p) => p.patternIds.includes(example.patternId)) ?? found.find((p) => p.patternIds.length === 0);
 }
 
 export const VERDICT_LABEL: Record<Verdict, { en: string; ko: string }> = {
