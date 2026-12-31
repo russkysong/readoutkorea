@@ -155,12 +155,12 @@
           "score": 0.9253
         },
         {
-          "id": "unhcr-resettlement-2",
-          "score": 0.9062
-        },
-        {
           "id": "unhcr-refugee-convention-1",
           "score": 0.8983
+        },
+        {
+          "id": "unhcr-resettlement-2",
+          "score": 0.8972
         },
         {
           "id": "unhcr-asylum-2",
@@ -4365,7 +4365,7 @@
         },
         {
           "id": "unhcr-resettlement-2",
-          "score": 0.9016
+          "score": 0.8989
         },
         {
           "id": "detention-1",
@@ -6859,7 +6859,7 @@
         },
         {
           "id": "unhcr-resettlement-2",
-          "score": 0.9105
+          "score": 0.9039
         },
         {
           "id": "detention-1",
@@ -10629,7 +10629,7 @@
         },
         {
           "id": "unhcr-resettlement-2",
-          "score": 0.907
+          "score": 0.8978
         },
         {
           "id": "detention-1",
@@ -10650,27 +10650,27 @@
       "neighbors": [
         {
           "id": "unhcr-refugee-convention-1",
-          "score": 0.9105
-        },
-        {
-          "id": "unhcr-asylum-2",
-          "score": 0.907
-        },
-        {
-          "id": "detention-1",
-          "score": 0.9062
+          "score": 0.9039
         },
         {
           "id": "refugee-convention-1",
-          "score": 0.9016
+          "score": 0.8989
+        },
+        {
+          "id": "unhcr-asylum-2",
+          "score": 0.8978
+        },
+        {
+          "id": "detention-1",
+          "score": 0.8972
         },
         {
           "id": "global-compact-migration-1",
-          "score": 0.8939
+          "score": 0.8971
         },
         {
-          "id": "crpd-legal-capacity-1",
-          "score": 0.8764
+          "id": "matrix-1",
+          "score": 0.8711
         }
       ]
     },
@@ -16102,7 +16102,7 @@
       "neighbors": [
         {
           "id": "unhcr-resettlement-2",
-          "score": 0.8939
+          "score": 0.8971
         },
         {
           "id": "detention-1",

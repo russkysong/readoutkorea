@@ -46,9 +46,9 @@ The [research guide](docs/RESEARCH_PLAYBOOK.md) sets out where to look. It start
 
 ### Step 2. Read the primary sources on both sides
 
-Every pattern links to a global source and a Korean one. The guide asks for both to be opened, for the Korean text to be checked against the official version, and for a clear account of how the idea could have travelled. A pattern can then be marked as having both sources checked. So far, 513 of the 569 carry that mark.
+Every pattern links to a global source and a Korean one. The guide asks for both to be opened, for the Korean text to be checked against the official version, and for a clear account of how the idea could have travelled. A pattern can then be marked as having both sources checked. So far, 514 of the 569 carry that mark.
 
-For 396 of the 513, the same mark is in the draft files or the AI re-check, whose instructions were to open both links first. For another 81, AI rewrote the page from its sources in December 2026. For most of the other 36, the records do not show who checked. The mark does not mean that a person read both texts.
+For 397 of the 514, the same mark is in the draft files or the AI re-check, whose instructions were to open both links first. For another 81, AI rewrote the page from its sources in December 2026. For most of the other 36, the records do not show who checked. The mark does not mean that a person read both texts.
 
 ### Step 3. Compare the wording
 
@@ -67,7 +67,7 @@ The test asks which text came first, by year.
 
 ### Step 5. Look for a documented link
 
-This step asks whether there is a route from one text to the other. The strongest is a Korean source that names the global text, and a test in the code requires the quoted passage from the Korean side to contain that name. Short of that, an official Korean source counts as a weaker link if the grading data marks the pattern as verified, and it has at least two matched terms and a recorded match score of 70 or more out of 100. That verified mark is separate from the one in step 2, and the two do not always agree: 10 of the 70 patterns in grade B lack the step 2 mark.
+This step asks whether there is a route from one text to the other. The strongest is a Korean source that names the global text, and a test in the code requires the quoted passage from the Korean side to contain that name. Short of that, an official Korean source counts as a weaker link if the grading data marks the pattern as verified, and it has at least two matched terms and a recorded match score of 70 or more out of 100. That verified mark is separate from the one in step 2, and the two do not always agree: 10 of the 71 patterns in grade B lack the step 2 mark.
 
 ### Step 6. Grade it from A to D
 
@@ -76,8 +76,8 @@ The same rules are applied to every pattern.
 | Grade | Name | What it takes | Patterns |
 |---|---|---|---:|
 | **A** | Verified echo | A recorded documentary link, and the global text came first | 130 |
-| **B** | Probable echo | An official Korean source with matching wording, and the global text came first | 70 |
-| **C** | Suggestive similarity | Some matching wording, but no documented link with the global text first | 344 |
+| **B** | Probable echo | An official Korean source with matching wording, and the global text came first | 71 |
+| **C** | Suggestive similarity | Some matching wording, but no documented link with the global text first | 343 |
 | **D** | Weak signal | No matching wording on record | 25 |
 
 Wording alone never raises a pattern above C. The rules are in [`lib/confidence-tier.ts`](lib/confidence-tier.ts), and [a test](lib/grading-page.test.ts) checks them against the published explanation, [How we grade](https://readoutkorea.russkysong.com/methodology).

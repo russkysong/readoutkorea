@@ -6983,21 +6983,21 @@ export const patterns: Pattern[] = [
   },
   {
     id: 'unhcr-resettlement-2',
-    topic: "UN refugee agency on asylum → Bringing refugees from abroad to Korea",
+    topic: "UN refugee agency handbook on resettlement → Bringing refugees from abroad to Korea",
     globalText:
-      "The UN refugee agency says everyone has the right to seek asylum from war and persecution. Some of these people are later recognised as refugees.",
+      "The UN refugee agency’s 2011 Resettlement Handbook gives its staff guidance on resettlement policy. Countries that take in refugees, and aid groups, also use it as a reference.",
     globalTextKo:
-      "유엔난민기구는 전쟁과 박해를 피해 누구나 보호를 구할 권리가 있다고 말한다. 그중 일부는 나중에 난민으로 인정된다.",
+      "유엔난민기구의 2011년 재정착 편람은 직원들에게 재정착 정책을 안내한다. 난민을 받는 나라와 구호 단체도 이 편람을 참고한다.",
     koreanText:
-      "2012년에 제정된 난민법에 따라 법무부장관은 해외에 있는 난민이 한국에 정착하도록 허가할 수 있다. 규모와 출신지역은 정부 위원회가 심의한다.",
+      "2012년에 제정된 난민법에 따라 법무부장관은 재정착을 희망하는 해외 난민이 한국에 정착하도록 허가할 수 있다. 규모와 출신지역은 정부 위원회가 심의한다.",
     agendaTags: ['UNHCR'],
     relatedKeywords: ['resettlement', 'ATCR', 'third country', 'permanent residence', '재정착', '난민법', 'UNHCR', '미얀마난민', '법무부', '쿼터', '영주권'],
-    globalSource: 'https://www.unhcr.org/asylum-seekers',
+    globalSource: 'https://www.refworld.org/policy/opguidance/unhcr/2011/97558',
     koreanSource: 'https://www.law.go.kr/법령/난민법',
     koreanSourceLabelKo: '난민법',
-    date: "UNHCR page on asylum-seekers → Refugee Act passed 10 February 2012",
-    similarityHint: "UN refugee agency on asylum → Bringing refugees from abroad to Korea",
-    sourceVerified: false,
+    date: "UNHCR Resettlement Handbook, 2011 edition → Refugee Act passed 10 February 2012",
+    similarityHint: "UN refugee agency handbook on resettlement → Bringing refugees from abroad to Korea",
+    sourceVerified: true,
   },
   {
     id: 'uncitral-ecommerce-2',

@@ -2697,8 +2697,9 @@
     "koreanYear": 2012,
     "koreanDateLabel": "2012.02.10",
     "firstKoreanMention": "제24조",
-    "globalYear": 2004,
-    "koreanYearBasis": "enacted"
+    "globalYear": 2011,
+    "koreanYearBasis": "enacted",
+    "globalDateLabel": "2011"
   },
   "uncitral-ecommerce-2": {
     "globalYear": 1996,

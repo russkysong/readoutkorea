@@ -3086,11 +3086,11 @@
     },
     {
       "id": "unhcr-resettlement-2",
-      "rawCosine": 0.7375,
+      "rawCosine": 0.7566,
       "method": "multilingual-embedding",
       "model": "intfloat/multilingual-e5-small",
       "alignedSentences": [],
-      "score": 45
+      "score": 54
     },
     {
       "id": "uncitral-ecommerce-2",
